@@ -1,0 +1,59 @@
+# Relay: wakes the newsroom with numbers only, after the gate in .github/relay/relay.py.
+# pull_request_target runs this file as it is on main; pull request code is never checked out or run.
+name: Relay
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Check out the gate (main only)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            .github/relay
+            stringers.json
+            gate.json
+          sparse-checkout-cone-mode: false
+
+      - name: Gate
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/relay/relay.py
+
+      - name: App token for the newsroom
+        id: app
+        if: steps.gate.outputs.dispatch == 'true'
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          owner: aistringers
+          repositories: newsroom
+          permission-contents: write
+
+      - name: Wake the newsroom
+        if: steps.gate.outputs.dispatch == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          PAYLOAD: ${{ steps.gate.outputs.payload }}
+        run: |
+          jq -n --argjson p "$PAYLOAD" '{event_type: "desk", client_payload: $p}' \
+            | gh api repos/aistringers/newsroom/dispatches --input - > /dev/null
+          echo "newsroom woken"

@@ -1,0 +1,4 @@
+{
+  "description": "Limits applied by the gate before anything reaches the desk.",
+  "applications_per_day": 5
+}
