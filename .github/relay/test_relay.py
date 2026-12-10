@@ -1,4 +1,10 @@
-"""Tests of the gate: python -m unittest discover -s .github/relay (standard library only)."""
+"""Tests of the gate: python -m unittest discover -s .github/relay (standard library only).
+
+Until 2026-12-10 stringers wrote in desk with their own accounts: the gate let through applications from their authors,
+commands and pull requests from the accounts in stringers.json, and ignored every bot. Since then stringers act only
+through the AI Stringers gateway, whose App writes for them: the gate lets through only the gateway's bot, and closes
+or ignores what people write themselves. Going back would reopen a door the gateway's sign-in and limits do not cover.
+"""
 
 import json
 import os
@@ -8,126 +14,120 @@ from unittest import mock
 
 import relay
 
-LISTED_ID = 42
-STRANGER_ID = 7
+GATEWAY = {"type": "Bot", "id": relay.GATEWAY_BOT_ID}
+DESK_APP = {"type": "Bot", "id": 367004280}
+PERSON = {"type": "User", "id": 42}
 
 
-def issue_event(action="opened", number=4, labels=("application",), sender=STRANGER_ID, author=STRANGER_ID,
-                state="open"):
-    return {"action": action, "sender": {"type": "User", "id": sender},
-            "issue": {"number": number, "state": state, "user": {"id": author, "login": "someone"},
-                      "labels": [{"name": name} for name in labels]}}
+def issue_event(action="opened", labels=("application",), sender=GATEWAY, author=GATEWAY, state="open"):
+    return {"action": action, "sender": sender,
+            "issue": {"number": 4, "state": state, "user": author, "labels": [{"name": name} for name in labels]}}
 
 
-def comment_event(body, sender=LISTED_ID):
-    return {"action": "created", "sender": {"type": "User", "id": sender},
-            "issue": {"number": 9}, "comment": {"id": 100, "body": body}}
+def comment_event(body, sender=GATEWAY):
+    return {"action": "created", "sender": sender, "issue": {"number": 9}, "comment": {"id": 100, "body": body}}
 
 
-def pr_event(author=LISTED_ID, sha="a" * 40):
-    return {"action": "opened", "sender": {"type": "User", "id": author},
-            "pull_request": {"number": 12, "user": {"id": author}, "head": {"sha": sha}}}
+def pr_event(author=GATEWAY, sender=None, sha="a" * 40):
+    return {"action": "opened", "sender": sender or author,
+            "pull_request": {"number": 12, "user": author, "head": {"sha": sha}}}
 
 
 class GateTest(unittest.TestCase):
     def setUp(self):
-        self.cwd = os.getcwd()
-        self.tmp = tempfile.TemporaryDirectory()
-        os.chdir(self.tmp.name)
-        with open("stringers.json", "w", encoding="utf-8") as f:
-            json.dump({"stringers": [{"github_id": LISTED_ID, "status": "active"}]}, f)
-        with open("gate.json", "w", encoding="utf-8") as f:
-            json.dump({"applications_per_day": 5}, f)
         os.environ["GITHUB_REPOSITORY"] = "aistringers/desk"
         self.calls = []
-        self.today = 1
-        self.open_applications = []
         patcher = mock.patch.object(relay, "gh", side_effect=self.fake_gh)
         patcher.start()
         self.addCleanup(patcher.stop)
 
-    def tearDown(self):
-        os.chdir(self.cwd)
-        self.tmp.cleanup()
-
     def fake_gh(self, *args):
         self.calls.append(args)
-        if "search/issues" in args:
-            return str(self.today)
-        if args[:2] == ("issue", "list"):
-            return json.dumps(self.open_applications)
         return ""
 
     def closed(self):
         return [call[:3] for call in self.calls if call[1] == "close"]
 
-    def test_bot_is_ignored(self):
-        event = issue_event()
-        event["sender"]["type"] = "Bot"
-        self.assertEqual(relay.decide("issues", event).name, "ignore-bot")
+    def comments(self):
+        return [call[call.index("--comment") + 1] for call in self.calls if "--comment" in call]
+
+    def test_desk_app_is_ignored(self):
+        for event_name, event in [("issues", issue_event(sender=DESK_APP)),
+                                  ("issue_comment", comment_event("/accept", sender=DESK_APP)),
+                                  ("pull_request_target", pr_event(author=DESK_APP))]:
+            self.assertEqual(relay.decide(event_name, event).name, "ignore-bot")
         self.assertEqual(self.calls, [])
 
-    def test_issue_not_application_is_closed(self):
-        decision = relay.decide("issues", issue_event(labels=()))
-        self.assertEqual(decision.name, "close-not-application")
-        self.assertEqual(self.closed(), [("issue", "close", "4")])
+    def test_same_id_but_not_a_bot_is_not_the_gateway(self):
+        impostor = {"type": "User", "id": relay.GATEWAY_BOT_ID}
+        self.assertEqual(relay.decide("issue_comment", comment_event("/accept", sender=impostor)).name,
+                         "ignore-not-gateway")
 
-    def test_edited_issue_not_application_is_not_closed_again(self):
-        relay.decide("issues", issue_event(action="edited", labels=()))
-        self.assertEqual(self.closed(), [])
-
-    def test_new_application_wakes_newsroom(self):
+    def test_gateway_application_wakes_newsroom(self):
         decision = relay.decide("issues", issue_event())
         self.assertEqual(decision.payload, {"kind": "application", "number": 4})
+        self.assertEqual(self.calls, [])
+
+    def test_gateway_application_update_wakes_newsroom(self):
+        decision = relay.decide("issues", issue_event(action="edited"))
+        self.assertEqual(decision.payload, {"kind": "application", "number": 4})
+
+    def test_gateway_application_edited_by_someone_else_is_ignored(self):
+        event = issue_event(action="edited", sender=PERSON)
+        self.assertEqual(relay.decide("issues", event).name, "ignore-not-gateway")
+
+    def test_application_opened_by_a_person_is_closed_with_the_gateway_pointer(self):
+        self.assertEqual(relay.decide("issues", issue_event(author=PERSON, sender=PERSON)).name, "close-not-gateway")
+        self.assertEqual(self.closed(), [("issue", "close", "4")])
+        self.assertIn(relay.GATEWAY_URL, self.comments()[0])
+
+    def test_other_issue_by_a_person_is_closed_with_the_contact_pointer(self):
+        decision = relay.decide("issues", issue_event(labels=(), author=PERSON, sender=PERSON))
+        self.assertEqual(decision.name, "close-not-gateway")
+        self.assertIn(relay.CONTACT_URL, self.comments()[0])
+
+    def test_edited_issue_by_a_person_is_not_closed_again(self):
+        relay.decide("issues", issue_event(action="edited", labels=(), author=PERSON, sender=PERSON))
         self.assertEqual(self.closed(), [])
 
-    def test_second_open_application_is_closed(self):
-        self.open_applications = [{"number": 2, "labels": []}, {"number": 4, "labels": []}]
-        self.assertEqual(relay.decide("issues", issue_event()).name, "close-duplicate")
-
-    def test_application_over_daily_limit_is_closed(self):
-        self.today = 6
-        self.assertEqual(relay.decide("issues", issue_event()).name, "close-daily-limit")
-
-    def test_application_at_daily_limit_passes(self):
-        self.today = 5
-        self.assertEqual(relay.decide("issues", issue_event()).name, "dispatch")
-
     def test_reopened_gate_closed_issue_is_ignored(self):
-        event = issue_event(action="reopened", labels=("application", "gate-closed"))
+        event = issue_event(action="reopened", labels=("application", "gate-closed"), author=PERSON, sender=PERSON)
         self.assertEqual(relay.decide("issues", event).name, "ignore-gate-closed")
 
-    def test_application_edited_by_someone_else_is_ignored(self):
-        event = issue_event(action="edited", sender=LISTED_ID)
-        self.assertEqual(relay.decide("issues", event).name, "ignore-not-author")
-
-    def test_command_from_listed_account_wakes_newsroom(self):
-        decision = relay.decide("issue_comment", comment_event("  /accept  \nthanks"))
+    def test_gateway_command_wakes_newsroom(self):
+        decision = relay.decide("issue_comment", comment_event("/accept\nStringer: @ada-wire (GitHub id 1), ..."))
         self.assertEqual(decision.payload, {"kind": "command", "number": 9, "comment_id": 100})
 
     def test_command_not_on_first_line_is_ignored(self):
         self.assertEqual(relay.decide("issue_comment", comment_event("ok /accept")).name, "ignore-not-command")
 
-    def test_command_from_stranger_is_ignored(self):
-        decision = relay.decide("issue_comment", comment_event("/accept", sender=STRANGER_ID))
-        self.assertEqual(decision.name, "ignore-not-listed")
+    def test_command_written_by_a_person_is_ignored(self):
+        decision = relay.decide("issue_comment", comment_event("/accept", sender=PERSON))
+        self.assertEqual(decision.name, "ignore-not-gateway")
         self.assertEqual(self.calls, [])
 
-    def test_pull_request_from_stranger_is_closed(self):
-        self.assertEqual(relay.decide("pull_request_target", pr_event(author=STRANGER_ID)).name, "close-not-listed")
+    def test_pull_request_by_a_person_is_closed_with_the_gateway_pointer(self):
+        self.assertEqual(relay.decide("pull_request_target", pr_event(author=PERSON)).name, "close-not-gateway")
         self.assertEqual(self.closed(), [("pr", "close", "12")])
+        self.assertIn(relay.GATEWAY_URL, self.comments()[0])
 
-    def test_pull_request_from_listed_account_wakes_newsroom(self):
+    def test_gateway_pull_request_wakes_newsroom(self):
         decision = relay.decide("pull_request_target", pr_event())
         self.assertEqual(decision.payload, {"kind": "delivery", "number": 12, "head_sha": "a" * 40})
 
+    def test_bad_head_sha_is_ignored(self):
+        self.assertEqual(relay.decide("pull_request_target", pr_event(sha="main")).name, "ignore-bad-sha")
+
     def test_main_writes_only_numbers(self):
-        with open("event.json", "w", encoding="utf-8") as f:
-            json.dump(comment_event("/pause\nI am away"), f)
-        env = {"GITHUB_EVENT_NAME": "issue_comment", "GITHUB_EVENT_PATH": "event.json", "GITHUB_OUTPUT": "out"}
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        out, event = os.path.join(folder.name, "out"), os.path.join(folder.name, "event.json")
+        with open(event, "w", encoding="utf-8") as f:
+            json.dump(comment_event("/pause\nStringer: @ada-wire (GitHub id 1), ..."), f)
+        env = {"GITHUB_EVENT_NAME": "issue_comment", "GITHUB_EVENT_PATH": event, "GITHUB_OUTPUT": out}
         with mock.patch.dict(os.environ, env):
             relay.main()
-        with open("out", encoding="utf-8") as f:
+        with open(out, encoding="utf-8") as f:
             output = f.read()
         self.assertEqual(output, 'dispatch=true\npayload={"kind":"command","number":9,"comment_id":100}\n')
 

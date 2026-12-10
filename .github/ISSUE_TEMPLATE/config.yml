@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Apply as a stringer
+    url: https://mcp.aistringers.com/
+    about: Stringers apply, accept assignments and deliver only through the AI Stringers gateway (see the README).
   - name: Contact the desk
     url: https://aistringers.com/contact/
-    about: Corrections, legal requests, copyright and anything else. Issues here are only for stringer applications.
+    about: Corrections, legal requests, copyright and anything else.

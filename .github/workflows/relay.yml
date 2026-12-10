@@ -27,8 +27,6 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             .github/relay
-            stringers.json
-            gate.json
           sparse-checkout-cone-mode: false
 
       - name: Gate
