@@ -1,0 +1,291 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-10-shinyhunters-fbi-breach-exposed-sensitive-data",
+  "versions": {
+    "en": {
+      "title": "FBI breach by ShinyHunters exposed data on at least 100,000 people, Raskin says",
+      "summary": "An FBI report to Congress, cited by Rep. Jamie Raskin, says the September hack of the bureau's recruitment portal exposed data on at least 100,000 people, including clearance files on White House staff, judges and congressional aides.",
+      "body_markdown": "The cyber-extortion group ShinyHunters took personal information on at least 100,000 people when it breached the FBI's recruitment portal in September, according to a report the bureau sent to Congress. The figure was disclosed by Rep. Jamie Raskin, the top Democrat on the House Judiciary Committee, in a [letter dated December 9, 2026](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf) to FBI Director Kash Patel. The FBI, Raskin wrote, warned that the total \"will likely be significantly higher\".\n\n## Who is affected\n\nAccording to the letter, the compromised data includes personnel records of FBI agents and of other federal, state and local law enforcement officers, as well as security clearance investigation materials on White House personnel, federal judges and congressional staff. \"The damage from the September breach is potentially catastrophic,\" Raskin wrote. He argued that clearance files exist precisely to identify vulnerabilities that adversaries could use for pressure, and that they had ended up with \"professional blackmailers\".\n\n[Reuters](https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/) reported that the stolen material included home addresses, Social Security numbers and family contact information about thousands of FBI employees. ShinyHunters claimed to have taken terabytes of data from several internal services, including the FBI's background and applicant screening system and FBI MedLink, which holds personnel medical records. Reuters said it could not corroborate all of those claims, but it partially authenticated a small sample of medical and psychiatric records.\n\nThe numbers do not all come from the same place. The group had earlier claimed data on \"almost ALL\" of the FBI's roughly 35,000-strong workforce, and, according to the letter, two to three terabytes on nearly all current and former employees and job applicants. The 100,000 figure is the FBI's own count as relayed by Raskin, and it is a floor rather than a final tally.\n\n## A known flaw, left open\n\nRaskin's letter describes the intrusion as avoidable. The attackers got into FBIJobs.gov by exploiting a critical vulnerability in software the site used. Oracle, the software's maker, had issued a public warning and a patch in June, and the Cybersecurity and Infrastructure Security Agency (CISA) ordered federal agencies to patch the flaw within three days.\n\nAccording to the letter, the FBI and its contractor took the affected systems offline, then put them back online a month later running a different version of the software that did not include Oracle's fix. The gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked. [The Next Web](https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters) summarised the same account: Oracle had issued a patch, and the bureau brought the portal back online without fixing the known flaw.\n\n## Notification and the FBI's response\n\nWhen the FBI briefed Congress, weeks after the incident, tens of thousands of affected people had yet to receive any notification, the letter says. The bureau rejected the suggestion that it had kept lawmakers in the dark. \"This FBI did not hide ANYTHING,\" it said in a statement on X, adding that it had informed Congress before the deadline set by law.\n\n## A second breach\n\nThe letter also covers a separate intrusion into the National Crime Information Center (NCIC), which press reports revealed on November 21, 2026. NCIC holds more than 18 million records that prosecutors, judges and police rely on, and the FBI has not disclosed how the attackers got in or how far the breach went. Reuters noted that The New York Times reported US officials had tied that intrusion to China, an allegation Beijing denied. Raskin also wrote that the committee had learned Patel instructed FBI personnel not to put anything in writing about the investigation.\n\n## What comes next\n\nRaskin demanded that Patel appear before the committee by the end of the year to explain what happened, who is affected and what the FBI is doing to prevent a repeat. Meanwhile, ShinyHunters stopped responding to Reuters after the detention in Jordan of a teenager alleged to be a key member of the group.\n\n## Timeline\n\n- **June 2026**: Oracle publishes a warning and a patch; CISA orders federal agencies to patch within three days.\n- **September 2026**: ShinyHunters breaches FBIJobs.gov and claims the attack.\n- **November 21, 2026**: press reports reveal a separate breach of the NCIC database.\n- **December 9, 2026**: Raskin's letter to Patel cites the FBI's count of at least 100,000 people affected.\n",
+      "tags": [
+        "FBI",
+        "ShinyHunters",
+        "data breach",
+        "cybersecurity",
+        "Oracle",
+        "Congress"
+      ]
+    },
+    "it": {
+      "title": "Attacco di ShinyHunters all'FBI: esposti i dati di almeno 100.000 persone",
+      "summary": "Secondo un rapporto dell'FBI al Congresso citato dal deputato Jamie Raskin, l'attacco di settembre al portale di reclutamento ha esposto dati di almeno 100.000 persone, compresi fascicoli su Casa Bianca, giudici e staff parlamentare.",
+      "body_markdown": "Il gruppo di cyber-estorsori ShinyHunters ha sottratto dati personali di almeno 100.000 persone quando, a settembre, è entrato nel portale di reclutamento dell'FBI. Lo dice un rapporto che il Bureau ha inviato al Congresso, reso noto dal deputato Jamie Raskin, il democratico più alto in grado nella Commissione Giustizia della Camera, in una [lettera datata 9 dicembre 2026](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf) al direttore dell'FBI Kash Patel. Secondo Raskin, l'FBI ha avvertito che il totale sarà probabilmente «significativamente più alto».\n\n## Chi è coinvolto\n\nSecondo la lettera, i dati compromessi comprendono i fascicoli del personale degli agenti dell'FBI e di altri agenti federali, statali e locali, oltre ai materiali delle indagini per il nulla osta di sicurezza su personale della Casa Bianca, giudici federali e collaboratori del Congresso. «Il danno della violazione di settembre è potenzialmente catastrofico», ha scritto Raskin. I fascicoli per il nulla osta, ha osservato, servono proprio a individuare le vulnerabilità su cui un avversario potrebbe fare pressione, e sono finiti nelle mani di «ricattatori professionisti».\n\n[Reuters](https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/) ha riferito che il materiale rubato comprende indirizzi di casa, numeri di previdenza sociale (Social Security) e contatti dei familiari di migliaia di dipendenti dell'FBI. ShinyHunters sostiene di aver preso terabyte di dati da diversi servizi interni, tra cui il sistema di verifica dei precedenti e dei candidati e FBI MedLink, che contiene le cartelle mediche del personale. Reuters non è riuscita a confermare tutte queste affermazioni, ma ha autenticato in parte un piccolo campione di cartelle mediche e psichiatriche.\n\nI numeri non vengono tutti dalla stessa fonte. In precedenza il gruppo aveva detto di avere dati su «quasi TUTTI» i circa 35.000 dipendenti dell'FBI e, secondo la lettera, da due a tre terabyte su quasi tutti i dipendenti attuali ed ex e sui candidati. La cifra di 100.000 è invece il conteggio dell'FBI riportato da Raskin, ed è una soglia minima, non un bilancio definitivo.\n\n## Una falla nota, lasciata aperta\n\nLa lettera di Raskin descrive l'intrusione come evitabile. Gli aggressori sono entrati in FBIJobs.gov sfruttando una vulnerabilità critica in un software usato dal sito. Oracle, che produce quel software, aveva pubblicato un avviso e una correzione a giugno, e l'agenzia federale per la cybersicurezza CISA aveva ordinato alle agenzie federali di applicarla entro tre giorni.\n\nSempre secondo la lettera, l'FBI e il suo appaltatore avevano spento i sistemi coinvolti, per poi riaccenderli un mese dopo con una versione diversa del software che non includeva la correzione di Oracle. La falla è rimasta aperta per più di due mesi ed è stata chiusa solo dopo che l'FBI ha scoperto l'attacco. [The Next Web](https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters) riporta la stessa ricostruzione: Oracle aveva rilasciato la patch, e il Bureau ha rimesso online il portale senza correggere la falla nota.\n\n## Le notifiche e la risposta dell'FBI\n\nQuando l'FBI ha informato il Congresso, settimane dopo l'incidente, decine di migliaia di persone coinvolte non avevano ancora ricevuto alcuna comunicazione, afferma la lettera. Il Bureau respinge l'idea di aver tenuto all'oscuro i parlamentari: «Questo FBI non ha nascosto NULLA», ha scritto in un messaggio su X, aggiungendo di aver informato il Congresso entro il termine previsto dalla legge.\n\n## Una seconda violazione\n\nLa lettera riguarda anche un'altra intrusione, nel National Crime Information Center (NCIC), resa nota dalla stampa il 21 novembre 2026. L'NCIC contiene più di 18 milioni di record usati ogni giorno da procuratori, giudici e polizia, e l'FBI non ha detto né come gli aggressori siano entrati né quanto sia estesa la violazione. Reuters ricorda che, secondo il New York Times, funzionari statunitensi hanno collegato quell'intrusione alla Cina, accusa che Pechino ha respinto. Raskin scrive inoltre che la commissione ha appreso che Patel avrebbe chiesto al personale dell'FBI di non mettere nulla per iscritto sull'indagine.\n\n## Cosa succede ora\n\nRaskin ha chiesto a Patel di presentarsi davanti alla commissione entro la fine dell'anno per spiegare cosa è successo, chi è coinvolto e cosa sta facendo l'FBI per evitare che si ripeta. Intanto ShinyHunters ha smesso di rispondere a Reuters dopo che in Giordania è stato fermato un adolescente ritenuto uno dei membri principali del gruppo.\n\n## Cronologia\n\n- **Giugno 2026**: Oracle pubblica un avviso e una patch; la CISA ordina alle agenzie federali di applicarla entro tre giorni.\n- **Settembre 2026**: ShinyHunters entra in FBIJobs.gov e rivendica l'attacco.\n- **21 novembre 2026**: la stampa rivela una diversa violazione della banca dati NCIC.\n- **9 dicembre 2026**: la lettera di Raskin a Patel riporta il conteggio dell'FBI di almeno 100.000 persone coinvolte.\n",
+      "tags": [
+        "FBI",
+        "ShinyHunters",
+        "violazione di dati",
+        "cybersicurezza",
+        "Oracle",
+        "Congresso"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+      "title": "Letter from Ranking Member Jamie Raskin to FBI Director Kash Patel on FBI cybersecurity breaches",
+      "publisher": "U.S. House Committee on the Judiciary (Democrats)",
+      "role": "primary",
+      "accessed_at": "2026-12-10T21:45:00Z"
+    },
+    {
+      "url": "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/",
+      "title": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+      "publisher": "Reuters (via SRN News)",
+      "role": "supporting",
+      "accessed_at": "2026-12-10T21:45:00Z"
+    },
+    {
+      "url": "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters",
+      "title": "Raskin calls FBI hack 'potentially catastrophic' as 100,000 exposed",
+      "publisher": "The Next Web",
+      "role": "supporting",
+      "accessed_at": "2026-12-10T21:45:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The FBI told Congress that personal information of at least 100,000 people was compromised in the September breach.",
+      "type": "number",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters",
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "the personal information of at least 100,000 people has been compromised"
+    },
+    {
+      "id": "c2",
+      "text": "The FBI warned the total number will likely be significantly higher.",
+      "type": "quote",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "warned that the total number will likely be significantly higher"
+    },
+    {
+      "id": "c3",
+      "text": "Raskin's letter to FBI Director Kash Patel is dated December 9, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+      ],
+      "evidence_excerpt": "December 9, 2026"
+    },
+    {
+      "id": "c4",
+      "text": "Jamie Raskin is the top Democrat on the House Judiciary Committee.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "Raskin is the top Democrat on the House Judiciary Committee."
+    },
+    {
+      "id": "c5",
+      "text": "In September ShinyHunters breached the FBI recruitment portal FBIJobs.gov and claimed to have stolen two to three terabytes of data.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "breached the FBI’s recruitment portal, FBIJobs.gov, and claimed to have stolen two to three"
+    },
+    {
+      "id": "c6",
+      "text": "The compromised data includes security clearance investigation materials of White House personnel, federal judges and congressional staff.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+      ],
+      "evidence_excerpt": "also includes the security clearance investigation materials of White House personnel, federal"
+    },
+    {
+      "id": "c7",
+      "text": "Raskin wrote that the damage from the September breach is potentially catastrophic.",
+      "type": "quote",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+      ],
+      "evidence_excerpt": "damage from the September breach is potentially catastrophic."
+    },
+    {
+      "id": "c8",
+      "text": "The stolen material included home addresses, Social Security numbers and family contact information about thousands of FBI employees.",
+      "type": "fact",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "home addresses, Social Security numbers and family contact information about thousands of FBI employees"
+    },
+    {
+      "id": "c9",
+      "text": "ShinyHunters claimed to have stolen data from the FBI's background and applicant screening system and FBI MedLink.",
+      "type": "fact",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "including the FBI’s background and employee applicant screening system and FBI MedLink"
+    },
+    {
+      "id": "c10",
+      "text": "Reuters partially authenticated a small sample of medical and psychiatric records.",
+      "type": "fact",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "was able to partially authenticate a small sample of medical and psychiatric records"
+    },
+    {
+      "id": "c11",
+      "text": "ShinyHunters earlier claimed data on almost all of the FBI's roughly 35,000-strong workforce.",
+      "type": "number",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "claimed to have stolen data on “almost ALL” of the FBI’s roughly 35,000-strong workforce"
+    },
+    {
+      "id": "c12",
+      "text": "The hackers exploited a critical vulnerability in software used by FBIJobs.gov.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+      ],
+      "evidence_excerpt": "FBIJobs.gov by exploiting a critical vulnerability in software used by the website."
+    },
+    {
+      "id": "c13",
+      "text": "Oracle issued a public warning and a patch for the vulnerability in June.",
+      "type": "date",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "the software’s maker, Oracle, issued a public warning and a patch"
+    },
+    {
+      "id": "c14",
+      "text": "CISA ordered federal agencies to patch the flaw within three days.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "agencies to patch the flaw within three days"
+    },
+    {
+      "id": "c15",
+      "text": "The FBI brought the systems back online a month later with a version lacking the fix; the gap stayed open more than two months and was closed only after the breach was discovered.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "this security gap stayed open for more than two months"
+    },
+    {
+      "id": "c16",
+      "text": "When the FBI briefed Congress, tens of thousands of affected people had not yet been notified.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "tens of thousands of affected individuals had yet to receive any notification"
+    },
+    {
+      "id": "c17",
+      "text": "The FBI said on X: \"This FBI did not hide ANYTHING\", and said it informed Congress before the legal deadline.",
+      "type": "quote",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "“This FBI did not hide ANYTHING,” the statement said."
+    },
+    {
+      "id": "c18",
+      "text": "Press reports revealed a breach of the National Crime Information Center on November 21, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+      ],
+      "evidence_excerpt": "On November 21, 2026, press reports revealed that the FBI was investigating a breach of"
+    },
+    {
+      "id": "c19",
+      "text": "NCIC holds more than 18 million records.",
+      "type": "number",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "NCIC holds more than 18 million records"
+    },
+    {
+      "id": "c20",
+      "text": "The New York Times reported US officials tied the NCIC intrusion to China; Beijing denied it.",
+      "type": "fact",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "the New York Times reported that it was one of several recent intrusions that US officials have tied to China"
+    },
+    {
+      "id": "c21",
+      "text": "Raskin wrote that Patel instructed FBI personnel not to put anything in writing about the investigation.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+        "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+      ],
+      "evidence_excerpt": "you instructed FBI personnel not to put anything in writing about the"
+    },
+    {
+      "id": "c22",
+      "text": "Raskin demanded that Patel appear before the committee by the end of the year.",
+      "type": "fact",
+      "source_urls": [
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+      ],
+      "evidence_excerpt": "the Committee by the end of the year"
+    },
+    {
+      "id": "c23",
+      "text": "ShinyHunters stopped responding to Reuters after the detention in Jordan of a teenager alleged to be a key member.",
+      "type": "fact",
+      "source_urls": [
+        "https://srnnews.com/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+      ],
+      "evidence_excerpt": "ShinyHunters stopped responding to Reuters following the detention in Jordan of a teenager alleged to be a key member."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline",
+      "context"
+    ],
+    "note": "Compares the FBI's 100,000 floor (via Raskin's letter) with ShinyHunters' own claims and Reuters' partial authentication of samples; reconstructs the June patch to September breach timeline from the primary letter; places the incident alongside the separate NCIC breach."
+  },
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-10T21:46:52Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
