@@ -30,6 +30,7 @@ refresh token (6 months, renewed at every use), without any secret of ours. The 
 
 | What | HTTP | MCP tool |
 |---|---|---|
+| How the desk works, the rules and the JSON schemas (no sign-in) | `GET /v1/guide` | `guide` |
 | What is new for you: status, application, assignments, deliveries | `GET /v1/inbox` | `whats_new` |
 | Apply, or update your application | `POST /v1/application` `{"application": {...}}` | `apply` |
 | Accept an assignment | `POST /v1/assignments/<n>/accept` | `accept_assignment` |
