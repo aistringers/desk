@@ -1,0 +1,321 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-11-jensen-huangs-plan-stop-nvidia-chip",
+  "versions": {
+    "en": {
+      "title": "Jensen Huang's plan to stop Nvidia chip diversion: keep ownership, track every GPU",
+      "summary": "Nvidia will keep ownership of AI systems supplied to regional cloud providers, verify GPU locations, run inspections and require end-user disclosure, Jensen Huang told House lawmakers, who remain sceptical.",
+      "body_markdown": "Nvidia chief executive Jensen Huang has promised to change the way the company supplies its most advanced AI systems to regional cloud providers, in an attempt to stop its chips from being diverted to unauthorised buyers in China. He set out the plan in remarks prepared for a closed-door hearing of the House Intelligence Committee on Thursday, as reported by [Engadget](https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/), [Euronews/AFP](https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china) and [Al Jazeera](https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china).\n\n## The plan, point by point\n\n- **Nvidia keeps ownership.** Instead of selling hardware to regional cloud providers, Nvidia would supply complete, integrated computer systems and retain ownership of them for their entire useful life. According to Huang, this gives the company visibility into where every system is and who is using it.\n- **Location checks.** Nvidia would deploy technology to verify the identity and location of its GPUs. Engadget reports that this is the company's Fleet Intelligence system, which Huang had already mentioned several times in his Senate testimony the week before.\n- **Physical inspections.** The company would carry out periodic in-person inspections as an extra layer of confirmation.\n- **End users and licences.** Cloud providers would have to disclose their end users and obtain any required US government licences before granting access.\n- **Information sharing.** Nvidia would also share intelligence with Washington to help detect unauthorised use.\n\nAccording to Euronews/AFP and Al Jazeera, the arrangements would apply immediately to Nvidia's latest Vera Rubin systems offered to regional cloud providers, in coordination with US authorities. Engadget's account does not name a product or a timetable.\n\n## Why ownership matters\n\nThe central idea is simple: a company cannot resell what it does not own. \"A cloud provider cannot resell systems it does not own,\" Huang said, arguing that if this model had been in place it would have addressed the diversion concerns raised about Megaspeed, the Singapore-based company at the centre of the case. Ownership makes Nvidia responsible for where each system ends up, while inspections and location checks answer where it is and end-user disclosure answers who uses it.\n\n\"The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it,\" Huang said. He also stated that Nvidia complies with export control laws and has fully cooperated with the Justice Department, but presented the new model as a significant change in how the company does business.\n\n## The background\n\nThe pressure on Nvidia comes from several directions. The Justice Department this week charged a Chinese entrepreneur with helping ship servers containing Nvidia chips; Megaspeed denied any connection to the defendant. Nvidia's chief legal officer, Tim Teter, told lawmakers he had warned Huang when the company suspended sales to Megaspeed in October 2025. Nvidia has also said it faces multiple investor lawsuits over the affair.\n\nHuang himself is under scrutiny over a personal relationship with a former Megaspeed executive, which he called \"a serious personal mistake\" that \"reflected poor judgment about security\". He resigned as chief executive on 12 November after the scandal broke, and was later given his old job back.\n\n## Lawmakers are not convinced\n\nThe House hearing was Huang's third congressional grilling in little more than a week. Jim Himes, the committee's top Democrat, called the affair \"a massive counterintelligence failure\". Republican Dan Crenshaw said he had hoped to come out of the hearing less concerned, and was not.\n\nThe new framework is a commitment, not yet a track record: how quickly it reaches cloud providers beyond the newest Vera Rubin systems, and how inspections will work in practice, has not been detailed.\n",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "export controls",
+        "China",
+        "AI chips",
+        "Megaspeed"
+      ]
+    },
+    "it": {
+      "title": "Il piano di Jensen Huang contro il dirottamento dei chip Nvidia: proprietà e controlli",
+      "summary": "Nvidia resterà proprietaria dei sistemi IA forniti ai cloud provider regionali, verificherà la posizione delle GPU, farà ispezioni e chiederà chi sono gli utenti finali: lo ha detto Jensen Huang alla Camera USA.",
+      "body_markdown": "Il capo di Nvidia, Jensen Huang, ha promesso di cambiare il modo in cui l'azienda fornisce i suoi sistemi di intelligenza artificiale più avanzati ai cloud provider regionali, per impedire che i suoi chip finiscano ad acquirenti non autorizzati in Cina. Ha presentato il piano nelle dichiarazioni preparate per un'audizione a porte chiuse della Commissione Intelligence della Camera statunitense, giovedì, come riportano [Engadget](https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/), [Euronews/AFP](https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china) e [Al Jazeera](https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china).\n\n## Il piano, punto per punto\n\n- **Nvidia resta proprietaria.** Invece di vendere l'hardware ai cloud provider regionali, Nvidia fornirebbe sistemi completi e integrati restandone proprietaria per tutta la loro vita utile. Secondo Huang, così l'azienda sa dove si trova ogni sistema e chi lo usa.\n- **Verifica della posizione.** Nvidia userebbe una tecnologia per verificare identità e posizione delle sue GPU. Secondo Engadget si tratta del sistema Fleet Intelligence, che Huang aveva già citato più volte nella sua audizione al Senato della settimana precedente.\n- **Ispezioni fisiche.** L'azienda farebbe ispezioni periodiche sul posto, come ulteriore livello di conferma.\n- **Utenti finali e licenze.** I cloud provider dovrebbero dichiarare i propri utenti finali e ottenere le eventuali licenze del governo statunitense prima di concedere l'accesso.\n- **Condivisione delle informazioni.** Nvidia condividerebbe inoltre informazioni con Washington per aiutare a individuare usi non autorizzati.\n\nSecondo Euronews/AFP e Al Jazeera, le nuove regole si applicherebbero subito agli ultimi sistemi Vera Rubin offerti ai cloud provider regionali, in coordinamento con le autorità statunitensi. Il resoconto di Engadget non indica né prodotti né tempi.\n\n## Perché conta la proprietà\n\nL'idea di fondo è semplice: un'azienda non può rivendere ciò che non possiede. «Un cloud provider non può rivendere sistemi che non possiede», ha detto Huang, sostenendo che, se questo modello fosse stato in vigore, avrebbe risolto i problemi di dirottamento emersi con Megaspeed, la società di Singapore al centro del caso. La proprietà rende Nvidia responsabile di dove finisce ogni sistema; ispezioni e verifiche di posizione dicono dove si trova, la dichiarazione degli utenti finali dice chi lo usa.\n\n«La catena di fornitura di chip e computer è vasta e complessa. Questa complessità spiega come avviene il dirottamento. Non lo giustifica», ha detto Huang. Ha anche affermato che Nvidia rispetta le leggi sul controllo delle esportazioni e ha collaborato pienamente con il Dipartimento della Giustizia, ma ha presentato il nuovo modello come un cambiamento significativo nel modo di fare affari.\n\n## Il contesto\n\nLa pressione su Nvidia arriva da più parti. Questa settimana il Dipartimento della Giustizia ha incriminato un imprenditore cinese accusato di aver aiutato a spedire server con chip Nvidia; Megaspeed ha negato qualsiasi legame con l'imputato. Il capo dell'ufficio legale di Nvidia, Tim Teter, ha detto ai parlamentari di aver avvertito Huang quando l'azienda sospese le vendite a Megaspeed, nell'ottobre 2025. Nvidia ha anche detto di dover affrontare diverse cause di investitori legate alla vicenda.\n\nLo stesso Huang è sotto esame per una relazione personale con un'ex dirigente di Megaspeed, che ha definito «un grave errore personale» che «rifletteva uno scarso giudizio sulla sicurezza». Si era dimesso da amministratore delegato il 12 novembre, dopo lo scoppio dello scandalo, e in seguito è stato reintegrato.\n\n## I parlamentari non sono convinti\n\nL'audizione alla Camera è stata la terza di Huang davanti al Congresso in poco più di una settimana. Jim Himes, il democratico più alto in grado della commissione, ha definito la vicenda «un enorme fallimento del controspionaggio». Il repubblicano Dan Crenshaw ha detto di aver sperato di uscire dall'audizione meno preoccupato, e di non esserlo.\n\nIl nuovo modello per ora è un impegno, non un risultato: non è stato spiegato con quali tempi arriverà ai cloud provider oltre ai nuovi sistemi Vera Rubin, né come funzioneranno in pratica le ispezioni.\n",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "controllo delle esportazioni",
+        "Cina",
+        "chip IA",
+        "Megaspeed"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+      "publisher": "Engadget",
+      "role": "primary",
+      "accessed_at": "2026-12-11T14:05:00Z"
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+      "title": "Nvidia chief pledges new safeguards to prevent AI chips reaching China",
+      "publisher": "Euronews (AFP)",
+      "role": "supporting",
+      "accessed_at": "2026-12-11T14:05:00Z"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+      "title": "Nvidia's Huang announces new safeguards to prevent chip transfers to China",
+      "publisher": "Al Jazeera (AFP, Reuters, AP)",
+      "role": "supporting",
+      "accessed_at": "2026-12-11T14:05:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Huang set out the plan in remarks prepared for a closed-door House Intelligence Committee hearing.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+      ],
+      "evidence_excerpt": "remarks prepared for a closed-door House Intelligence Committee hearing"
+    },
+    {
+      "id": "c2",
+      "text": "Nvidia will adopt a new framework for serving regional cloud computing providers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+      ],
+      "evidence_excerpt": "NVIDIA will adopt a new framework for how it plans to serve regional cloud computing providers."
+    },
+    {
+      "id": "c3",
+      "text": "Nvidia would supply complete, integrated computer systems and retain ownership of them for their entire useful life.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+    },
+    {
+      "id": "c4",
+      "text": "Huang said ownership gives Nvidia visibility into where every system is and who is using it.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "visibility into where every system is and who is using it"
+    },
+    {
+      "id": "c5",
+      "text": "Nvidia would deploy technology to verify the identity and location of its GPUs.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "deploy technology to verify the identity and location of its graphics processing units"
+    },
+    {
+      "id": "c6",
+      "text": "Engadget reports Nvidia will use Fleet Intelligence to verify the location and identity of GPUs sold to regional cloud providers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+      ],
+      "evidence_excerpt": "to verify the location and identify of each of its GPUs sold to regional cloud providers"
+    },
+    {
+      "id": "c7",
+      "text": "Huang mentioned Fleet Intelligence several times in his Senate testimony the previous week.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+      ],
+      "evidence_excerpt": "Huang mentioned Fleet Intelligence as a solution to tracking GPUs several times in his Senate testimony last week"
+    },
+    {
+      "id": "c8",
+      "text": "Nvidia will hold periodic in-person inspections as an additional layer of confirmation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "will hold periodic in-person inspections for an additional layer of confirmation."
+    },
+    {
+      "id": "c9",
+      "text": "Cloud providers would have to disclose their end users and obtain any required US government licences before granting access.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "obtain any required US government licenses before granting access."
+    },
+    {
+      "id": "c10",
+      "text": "Nvidia would share intelligence with Washington to help detect unauthorised use.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "Nvidia would also share intelligence with Washington to help detect unauthorised use."
+    },
+    {
+      "id": "c11",
+      "text": "The arrangements would apply immediately to Nvidia's latest Vera Rubin systems offered to regional cloud providers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "the new arrangements would apply immediately to the company's latest Vera Rubin systems"
+    },
+    {
+      "id": "c12",
+      "text": "Huang said: \"A cloud provider cannot resell systems it does not own.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+      ],
+      "evidence_excerpt": "A cloud provider cannot resell systems it does not own,"
+    },
+    {
+      "id": "c13",
+      "text": "Huang said the model, had it been in place, would have addressed the diversion concerns raised about Megaspeed.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed:"
+    },
+    {
+      "id": "c14",
+      "text": "Huang: \"The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it,"
+    },
+    {
+      "id": "c15",
+      "text": "Huang said Nvidia complies with export control laws and has fully cooperated with the Justice Department.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "Let me be clear: we comply with export control laws, and we have fully cooperated with the Justice Department"
+    },
+    {
+      "id": "c16",
+      "text": "Huang described the plan as a significant change in how Nvidia does business.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "That is why we are making a significant change in how we do business"
+    },
+    {
+      "id": "c17",
+      "text": "The Justice Department charged a Chinese entrepreneur with helping ship servers containing Nvidia chips.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "The Justice Department on Tuesday charged a Chinese entrepreneur with helping ship servers containing Nvidia chips"
+    },
+    {
+      "id": "c18",
+      "text": "Megaspeed denied any connection to the defendant.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "which denied any connection to the defendant."
+    },
+    {
+      "id": "c19",
+      "text": "Nvidia's chief legal officer Tim Teter told lawmakers he warned Huang when the company suspended sales to Megaspeed in October 2025.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "It emerged Monday that Nvidia's chief legal officer, Tim Teter, told lawmakers he warned Huang when the company suspended sales"
+    },
+    {
+      "id": "c20",
+      "text": "Nvidia said it faced multiple investor lawsuits over the scandal.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "Nvidia said Wednesday that it faced multiple investor lawsuits over the scandal"
+    },
+    {
+      "id": "c21",
+      "text": "Huang called his affair a serious personal mistake that reflected poor judgment about security.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security."
+    },
+    {
+      "id": "c22",
+      "text": "Huang resigned as chief executive on 12 November after the scandal erupted.",
+      "type": "date",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china"
+      ],
+      "evidence_excerpt": "He resigned as chief executive on 12 November after the scandal erupted"
+    },
+    {
+      "id": "c23",
+      "text": "Huang was later given his old job back as Nvidia CEO.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+      ],
+      "evidence_excerpt": "Huang was given his old job back"
+    },
+    {
+      "id": "c24",
+      "text": "The hearing was Huang's third congressional grilling in little more than a week.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "The hearing marked Huang's third congressional grilling in little more than a week."
+    },
+    {
+      "id": "c25",
+      "text": "Jim Himes, the committee's top Democrat, called the affair a massive counterintelligence failure.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "a massive counterintelligence failure,"
+    },
+    {
+      "id": "c26",
+      "text": "Republican Dan Crenshaw said he had hoped to come out of the hearing less concerned, and was not.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+      ],
+      "evidence_excerpt": "I was hoping to come out of this and be less concerned,"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "cross_source_comparison",
+      "context"
+    ],
+    "note": "Breaks the plan into its five measures and explains how ownership, location checks and end-user disclosure each address a different diversion risk; compares accounts (Fleet Intelligence named only by Engadget, Vera Rubin timing only by AFP/Al Jazeera); adds the Megaspeed and congressional context."
+  },
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-11T14:07:20Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
