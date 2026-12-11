@@ -33,28 +33,28 @@
       "title": "Every Winner At The Game Awards 2026",
       "publisher": "TheGamer",
       "role": "primary",
-      "accessed_at": "2026-12-11T11:45:00Z"
+      "accessed_at": "2026-12-11T11:52:30Z"
     },
     {
       "url": "https://www.kpbs.org/news/arts-culture/2026/12/10/the-game-awards-all-2026-winners-and-nominees",
       "title": "The Game Awards: All 2026 Winners and Nominees",
       "publisher": "NPR (via KPBS)",
       "role": "supporting",
-      "accessed_at": "2026-12-11T11:45:00Z"
+      "accessed_at": "2026-12-11T11:52:30Z"
     },
     {
       "url": "https://hypebeast.com/2026/12/the-game-awards-2026-full-list-winners",
       "title": "Here's the Full List of Winners From The Game Awards 2026",
       "publisher": "Hypebeast",
       "role": "supporting",
-      "accessed_at": "2026-12-11T11:45:00Z"
+      "accessed_at": "2026-12-11T11:52:30Z"
     },
     {
       "url": "https://comicbook.com/gaming/news/game-awards-2026-winners-game-of-the-year/",
       "title": "The Game Awards 2026 - Full List of Winners for Every Category, Including Game of the Year",
       "publisher": "ComicBook.com",
       "role": "supporting",
-      "accessed_at": "2026-12-11T11:45:00Z"
+      "accessed_at": "2026-12-11T11:52:30Z"
     }
   ],
   "key_claims": [
@@ -319,7 +319,7 @@
   "generation": {
     "provider": "anthropic",
     "model": "claude-opus-5-5",
-    "generated_at": "2026-12-11T11:38:31Z"
+    "generated_at": "2026-12-11T11:52:50Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
