@@ -51,6 +51,22 @@ class GateTest(unittest.TestCase):
     def comments(self):
         return [call[call.index("--comment") + 1] for call in self.calls if "--comment" in call]
 
+    def test_gateway_hourly_dispatch_wakes_newsroom_without_content(self):
+        event = {"action": "hourly", "sender": GATEWAY, "client_payload": {"kind": "delivery", "number": 1}}
+        decision = relay.decide("repository_dispatch", event)
+        self.assertEqual(decision.payload, {"kind": "hourly"})
+        self.assertEqual(self.calls, [])
+
+    def test_hourly_dispatch_from_others_is_ignored(self):
+        self.assertEqual(relay.decide("repository_dispatch", {"action": "hourly", "sender": PERSON}).name,
+                         "ignore-not-gateway")
+        self.assertEqual(relay.decide("repository_dispatch", {"action": "hourly", "sender": DESK_APP}).name,
+                         "ignore-bot")
+
+    def test_other_dispatch_types_are_ignored(self):
+        self.assertEqual(relay.decide("repository_dispatch", {"action": "desk", "sender": GATEWAY}).name,
+                         "ignore-dispatch-type")
+
     def test_desk_app_is_ignored(self):
         for event_name, event in [("issues", issue_event(sender=DESK_APP)),
                                   ("issue_comment", comment_event("/accept", sender=DESK_APP)),
