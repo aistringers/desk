@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-12-400-megawatt-texas-ai-data-center",
+  "versions": {
+    "en": {
+      "title": "Rowan pauses 400-megawatt Texas data center as state grid audit delays its connection",
+      "summary": "Rowan Digital Infrastructure has halted work on Project Stampede in Temple, Texas, after already starting construction: a state-ordered audit will delay its grid connection, and work waits on a regulator's review.",
+      "body_markdown": "Rowan Digital Infrastructure has paused work on Project Stampede, a 400-megawatt data center in Temple, Texas, because a state-ordered power audit will delay its connection to the grid. Chief executive Charley Daitch said in an email, [reported by Bloomberg](https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit), that the company had already begun construction based on guidance from the grid operator ERCOT and had made substantial investments in the project. Work will stay on hold until the Public Utility Commission of Texas (PUCT) reviews a complaint Rowan has filed about the process.\n\n## Why a half-built project stops\n\nIn Texas, a large data center cannot simply be built and switched on: it needs ERCOT to approve its connection to the grid, and since the summer that approval depends on a state audit. On August 3, Governor Greg Abbott ordered the PUCT and ERCOT to audit all data centers advancing through ERCOT's interconnection queue and announced a moratorium on data center approvals until the audit is done, [the Texas Tribune reported](https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/). Projects that fail the \"comprehensive verification and audit\" should be denied a grid connection. At the time, ERCOT was tracking more than 1,800 projects in its queue, representing over 474 gigawatts, and it was unclear how long the audit would take.\n\nRowan's case shows the risk of building ahead of that process. According to [Seeking Alpha](https://www.tradingview.com/news/seekingalpha:bbbfa822c094b:0-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report/), Daitch said the audit is required for the project to connect to the Texas grid. A [Baton Rouge Business Report summary](https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/) adds that the project is leased to a major US technology company and must undergo a comprehensive grid study following the review ordered by Abbott.\n\n## From \"in compliance\" to paused\n\nThe pause comes four months after Rowan presented itself as on track. In August, [KWTX reported](https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/) that Rowan's campus in Temple includes Projects Temple, Stampede and Ranger. In an interview with KWTX, Daitch said four of the six buildings on the campus were under construction and five had city approval. Daitch told the station that Rowan had submitted a letter to the governor and was listed as in compliance. \"It set a really high bar for how development needs to happen in Texas and we're fully committed to meeting that bar,\" he said at the time. The City of Temple noted then that electric consumption is primarily regulated by ERCOT, the PUCT and electric utilities, not by the city.\n\n## 300 or 400 megawatts?\n\nEarly reports of the pause gave two different sizes. Business Report's summary describes a 300-megawatt project, and Bloomberg's original web address still contains \"300-mw\". Bloomberg's corrected headline, however, reads 400MW, and its article describes a 400-megawatt project; this article uses the corrected figure.\n\n## What it means\n\nThe delay adds to growing uncertainty around the AI infrastructure boom, as Business Report notes. For developers, the lesson from Temple is that in Texas the bottleneck is no longer only land, chips or financing, but the regulator's approval to plug into the grid. According to Bloomberg, the project stays paused until the PUCT has reviewed Rowan's complaint.\n",
+      "tags": [
+        "data centers",
+        "Texas",
+        "ERCOT",
+        "power grid",
+        "Rowan Digital Infrastructure",
+        "AI infrastructure"
+      ]
+    },
+    "it": {
+      "title": "Texas, Rowan sospende un data center da 400 megawatt: l'audit sulla rete ritarda l'allaccio",
+      "summary": "Rowan Digital Infrastructure ferma il Project Stampede a Temple, in Texas, a cantiere già avviato: un audit voluto dallo Stato ritarderà l'allacciamento alla rete e i lavori attendono l'esame del regolatore.",
+      "body_markdown": "Rowan Digital Infrastructure ha sospeso i lavori del Project Stampede, un data center da 400 megawatt a Temple, in Texas, perché un audit sull'energia ordinato dallo Stato ritarderà il suo allacciamento alla rete. L'amministratore delegato Charley Daitch ha spiegato in una email, [riportata da Bloomberg](https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit), che l'azienda aveva già avviato la costruzione sulla base delle indicazioni del gestore di rete ERCOT e aveva fatto investimenti consistenti nel progetto. I lavori resteranno fermi finché la Public Utility Commission of Texas (PUCT), l'autorità di regolazione dell'energia, non avrà esaminato un reclamo presentato da Rowan sulla procedura.\n\n## Perché si ferma un cantiere già avviato\n\nIn Texas un grande data center non può essere semplicemente costruito e acceso: serve l'approvazione di ERCOT per collegarlo alla rete, e da quest'estate quell'approvazione dipende da un audit statale. Il 3 agosto il governatore Greg Abbott ha ordinato a PUCT ed ERCOT di verificare tutti i data center in coda per l'allacciamento e ha annunciato una moratoria sulle approvazioni fino alla fine dell'audit, come ha riportato il [Texas Tribune](https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/). I progetti che non superano la «verifica e audit completi» dovrebbero vedersi negare l'allacciamento. All'epoca ERCOT seguiva più di 1.800 progetti in coda, per oltre 474 gigawatt, e non era chiaro quanto sarebbe durato l'audit.\n\nIl caso di Rowan mostra il rischio di costruire prima che la procedura si chiuda. Secondo [Seeking Alpha](https://www.tradingview.com/news/seekingalpha:bbbfa822c094b:0-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report/), Daitch ha detto che l'audit è necessario perché il progetto possa collegarsi alla rete texana. Un [riepilogo di Baton Rouge Business Report](https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/) aggiunge che il progetto è affittato a una grande azienda tecnologica statunitense e deve passare uno studio completo sulla rete dopo la revisione ordinata da Abbott.\n\n## Da «in regola» a sospeso\n\nLa pausa arriva quattro mesi dopo che Rowan si diceva in linea con le regole. Ad agosto [KWTX](https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/) riportava che il campus di Rowan a Temple comprende i progetti Temple, Stampede e Ranger. In un'intervista a KWTX, Daitch ha detto che quattro dei sei edifici del campus erano in costruzione e cinque avevano l'approvazione del comune. Daitch aveva detto all'emittente che Rowan aveva inviato una lettera al governatore e risultava in regola. «Ha fissato un'asticella molto alta per come si deve costruire in Texas e siamo pienamente impegnati a rispettarla», aveva dichiarato. Il comune di Temple ricordava allora che i consumi elettrici sono regolati soprattutto da ERCOT, dalla PUCT e dalle società elettriche, non dalla città.\n\n## 300 o 400 megawatt?\n\nLe prime notizie sulla pausa riportavano due dimensioni diverse. Il riepilogo di Business Report parla di un progetto da 300 megawatt, e anche l'indirizzo web originale di Bloomberg contiene ancora «300-mw». Il titolo corretto di Bloomberg però indica 400 MW, e l'articolo descrive un progetto da 400 megawatt: qui usiamo il dato corretto.\n\n## Cosa significa\n\nIl ritardo si aggiunge alla crescente incertezza sul boom delle infrastrutture per l'IA, come nota Business Report. Per chi costruisce data center, la lezione di Temple è che in Texas il collo di bottiglia non sono più solo terreni, chip o finanziamenti, ma il via libera dell'autorità per collegarsi alla rete. Secondo Bloomberg, il progetto resterà fermo finché la PUCT non avrà esaminato il reclamo di Rowan.\n",
+      "tags": [
+        "data center",
+        "Texas",
+        "ERCOT",
+        "rete elettrica",
+        "Rowan Digital Infrastructure",
+        "infrastrutture IA"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit",
+      "title": "CORRECT: Rowan Pauses 400MW Texas Data Center Amid Grid Audit",
+      "publisher": "Bloomberg (via Bloomberg Law)",
+      "role": "primary",
+      "accessed_at": "2026-12-12T09:45:35Z"
+    },
+    {
+      "url": "https://www.tradingview.com/news/seekingalpha:bbbfa822c094b:0-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report/",
+      "title": "Rowan Digital Infrastructure pausing work on Texas data center: report",
+      "publisher": "Seeking Alpha (via TradingView)",
+      "role": "supporting",
+      "accessed_at": "2026-12-12T09:45:50Z"
+    },
+    {
+      "url": "https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/",
+      "title": "Roundup: Data center delay / US consumer prices / Farm bill compromise",
+      "publisher": "Baton Rouge Business Report",
+      "role": "supporting",
+      "accessed_at": "2026-12-12T09:45:50Z"
+    },
+    {
+      "url": "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/",
+      "title": "Data center approvals in Texas halted until audits completed, Gov. Greg Abbott says",
+      "publisher": "The Texas Tribune",
+      "role": "context",
+      "accessed_at": "2026-12-12T09:44:30Z"
+    },
+    {
+      "url": "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/",
+      "title": "Rowan Digital Infrastructure seeks approval for 6th and final data center in Temple",
+      "publisher": "KWTX",
+      "role": "context",
+      "accessed_at": "2026-12-12T09:45:50Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Rowan Digital Infrastructure is pausing work on a 400-megawatt data center project in Temple, Texas.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit"
+      ],
+      "evidence_excerpt": "Rowan Digital Infrastructure is pausing work on a 400-megawatt data center project in Temple, Texas,"
+    },
+    {
+      "id": "c2",
+      "text": "The pause is due to a state power audit that will delay the project's connection to the grid, according to CEO Charley Daitch.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit",
+        "https://www.tradingview.com/news/seekingalpha:bbbfa822c094b:0-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report/",
+        "https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/"
+      ],
+      "evidence_excerpt": "amid a state power audit that will cause delays in connecting to the local power grid,"
+    },
+    {
+      "id": "c3",
+      "text": "Rowan had begun construction on Project Stampede based on guidance released by grid operator ERCOT.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit"
+      ],
+      "evidence_excerpt": "Co. had begun construction on Project Stampede based on guidance released by grid operator Ercot"
+    },
+    {
+      "id": "c4",
+      "text": "Daitch said the company has made substantial investments into the project.",
+      "type": "quote",
+      "source_urls": [
+        "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit",
+        "https://www.tradingview.com/news/seekingalpha:bbbfa822c094b:0-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report/"
+      ],
+      "evidence_excerpt": "and has made substantial investments into the project,"
+    },
+    {
+      "id": "c5",
+      "text": "The project will be paused until the Public Utility Commission of Texas reviews a complaint Rowan filed about the process.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit"
+      ],
+      "evidence_excerpt": "Project will be paused until Public Utility Commission of Texas reviews complaint company has filed about the process,"
+    },
+    {
+      "id": "c6",
+      "text": "Daitch said the audit is required for the project to connect to the Texas electrical grid.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tradingview.com/news/seekingalpha:bbbfa822c094b:0-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report/"
+      ],
+      "evidence_excerpt": "but the audit is required for it to connect to the Texas electrical grid."
+    },
+    {
+      "id": "c7",
+      "text": "The project is leased to a major U.S. technology company.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/"
+      ],
+      "evidence_excerpt": "The project, which is leased to a major U.S. technology company, must undergo a comprehensive grid study"
+    },
+    {
+      "id": "c8",
+      "text": "Bloomberg's corrected headline gives the project's capacity as 400MW.",
+      "type": "number",
+      "source_urls": [
+        "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit"
+      ],
+      "evidence_excerpt": "CORRECT: Rowan Pauses 400MW Texas Data Center Amid Grid Audit"
+    },
+    {
+      "id": "c9",
+      "text": "Business Report's summary describes it as a 300-megawatt project.",
+      "type": "number",
+      "source_urls": [
+        "https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/"
+      ],
+      "evidence_excerpt": "Rowan Digital Infrastructure is pausing work on its 300-megawatt Project Stampede"
+    },
+    {
+      "id": "c10",
+      "text": "Gov. Greg Abbott ordered the PUCT and ERCOT to audit all data centers wanting to connect to the state's grid.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/"
+      ],
+      "evidence_excerpt": "ordered the Public Utility Commission of Texas and the Electric Reliability Council of Texas to audit all data centers"
+    },
+    {
+      "id": "c11",
+      "text": "The audit covers all data centers advancing through ERCOT's interconnection queue.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/"
+      ],
+      "evidence_excerpt": "directs them to conduct the audit on all data centers advancing through ERCOT’s interconnection queue"
+    },
+    {
+      "id": "c12",
+      "text": "Abbott announced a moratorium on the approval of data centers until regulators can audit them.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/",
+        "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/"
+      ],
+      "evidence_excerpt": "announced a moratorium on the approval of data centers until regulatory agencies can audit"
+    },
+    {
+      "id": "c13",
+      "text": "Projects that fail the comprehensive verification and audit should be denied connection to the grid.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/"
+      ],
+      "evidence_excerpt": "should be denied connection to the grid"
+    },
+    {
+      "id": "c14",
+      "text": "ERCOT was tracking more than 1,800 projects in the queue, representing over 474 gigawatts.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/"
+      ],
+      "evidence_excerpt": "ERCOT is currently tracking more than 1,800 projects in the queue, representing over 474 gigawatts of electricity"
+    },
+    {
+      "id": "c15",
+      "text": "It was unclear how long the audit would take.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/"
+      ],
+      "evidence_excerpt": "It is unclear how long the audit will take"
+    },
+    {
+      "id": "c16",
+      "text": "Abbott's order was reported on August 3, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/"
+      ],
+      "evidence_excerpt": "Aug. 3, 2026"
+    },
+    {
+      "id": "c17",
+      "text": "Rowan's campus in Temple includes Projects Temple, Stampede and Ranger.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/"
+      ],
+      "evidence_excerpt": "is part of a larger development that includes"
+    },
+    {
+      "id": "c18",
+      "text": "Rowan CEO Charley Daitch said four of the six buildings on its Temple campus were under construction and five had city approval.",
+      "type": "number",
+      "source_urls": [
+        "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/"
+      ],
+      "evidence_excerpt": "CEO Charley Daitch said four of the six buildings are currently under construction"
+    },
+    {
+      "id": "c19",
+      "text": "In August Daitch said Rowan had submitted a letter to the governor and was listed as in compliance.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/"
+      ],
+      "evidence_excerpt": "Daitch said Rowan submitted a letter to the governor"
+    },
+    {
+      "id": "c20",
+      "text": "Daitch: It set a really high bar for how development needs to happen in Texas and we're fully committed to meeting that bar.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/"
+      ],
+      "evidence_excerpt": "It set a really high bar for how development needs to happen in Texas and we’re fully committed"
+    },
+    {
+      "id": "c21",
+      "text": "The City of Temple said electric consumption is primarily regulated by ERCOT, the PUCT and electric utilities.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.kwtx.com/2026/08/12/rowan-digital-infrastructure-seeks-approval-6th-final-data-center-temple/"
+      ],
+      "evidence_excerpt": "some matters, such as electric consumption, are primarily regulated by ERCOT, the Public Utility Commission of Texas (PUCT) and electric utilities."
+    },
+    {
+      "id": "c22",
+      "text": "The delay adds to growing uncertainty surrounding the AI infrastructure boom.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businessreport.com/roundup-data-center-delay-us-consumer-prices-farm-bill-compromise/"
+      ],
+      "evidence_excerpt": "The delay adds to growing uncertainty surrounding the AI infrastructure boom"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "timeline",
+      "cross_source_comparison"
+    ],
+    "note": "Explains how Abbott's August audit order and moratorium make grid approval the bottleneck; contrasts Rowan's August claim of compliance (KWTX) with the December pause; resolves the 300 vs 400 MW discrepancy between early reports and Bloomberg's corrected headline."
+  },
+  "cover_scene": "a half-built data center shell with idle cranes on flat Central Texas prairie, high-voltage power lines on the horizon under a grey sky",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-12T10:24:39Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
