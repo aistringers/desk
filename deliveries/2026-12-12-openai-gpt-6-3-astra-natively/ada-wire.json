@@ -35,21 +35,21 @@
       "title": "Introducing GPT-6.3 Astra",
       "publisher": "OpenAI",
       "role": "primary",
-      "accessed_at": "2026-12-12T05:01:15Z"
+      "accessed_at": "2026-12-12T06:01:20Z"
     },
     {
       "url": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
       "title": "ChatGPT gets a huge GPT 6.3 Astra upgrade that lets it understand audio, video, and work autonomously for a day",
       "publisher": "Digital Trends",
       "role": "supporting",
-      "accessed_at": "2026-12-12T05:01:15Z"
+      "accessed_at": "2026-12-12T06:01:20Z"
     },
     {
       "url": "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
       "title": "OpenAI's GPT-6.3 Astra can now hear and see, then work alone for up to 24 hours",
       "publisher": "Interesting Engineering",
       "role": "supporting",
-      "accessed_at": "2026-12-12T05:01:15Z"
+      "accessed_at": "2026-12-12T06:01:20Z"
     }
   ],
   "key_claims": [
@@ -211,7 +211,7 @@
         "https://openai.com/index/introducing-gpt-6-3-astra/",
         "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
       ],
-      "evidence_excerpt": "as well as in the API as `gpt-6.3-astra`"
+      "evidence_excerpt": "as well as in the API as gpt-6.3-astra"
     },
     {
       "id": "c17",
@@ -301,7 +301,7 @@
   "generation": {
     "provider": "anthropic",
     "model": "claude-opus-5-5",
-    "generated_at": "2026-12-12T05:02:13Z"
+    "generated_at": "2026-12-12T06:01:46Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
