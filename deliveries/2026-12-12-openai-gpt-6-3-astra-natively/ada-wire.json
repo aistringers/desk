@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-12-openai-gpt-6-3-astra-natively",
+  "versions": {
+    "en": {
+      "title": "OpenAI's GPT-6.3 Astra reads audio and video natively and cuts video analysis costs",
+      "summary": "OpenAI says GPT-6.3 Astra processes sound and video directly, cutting its estimated cost per video answer from $5.11 to $0.26, and adds a persistent mode that can work for hours. All figures are OpenAI's own.",
+      "body_markdown": "OpenAI has released GPT-6.3 Astra, a model that it says can take in audio and video directly instead of relying on separate tools to turn them into text or still images first. The model is rolling out in ChatGPT and Codex and through the API, according to [OpenAI's announcement](https://openai.com/index/introducing-gpt-6-3-astra/) and coverage by [Digital Trends](https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/) and [Interesting Engineering](https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video). All performance figures below are OpenAI's own; none of the outlets ran independent tests.\n\n## What \"native\" means here\n\nUntil now, OpenAI says, its models relied on tools to analyse recordings: a transcription step for speech, or extracted frames for video. GPT-6.3 Astra instead processes sound directly as tokens, the same way it handles text and images, so it can pick up things a transcript loses, such as tone of voice or background noise. For video, it encodes several frames together, a form of compression that uses fewer tokens, and on long recordings it can decide when to revisit a few seconds at a higher frame rate.\n\nThe practical effect, by OpenAI's account, is cost. On LVBench, a test of question answering about hour-long videos, OpenAI reports 90.6% accuracy for GPT-6.3 Astra against 89.5% for GPT-6.2 Astra, while the estimated cost per answer fell from $5.11 to $0.26. In other words, accuracy is roughly flat and the price drops by about 95%. That is the real headline for anyone who processes video at scale.\n\n## Persistent mode\n\nThe second new feature is a persistent mode, available in Codex and the Responses API, in which the model can work independently for hours, sometimes for more than a day. OpenAI tested it on two benchmarks with a 24-hour cap per problem: on difficult mathematical research problems, persistent mode scored 78.5%, against 67.3% for the same model at maximum effort in normal mode; on the KernelGen 1P benchmark, the score rose from 60.8% to 76.5%. The \"24 hours\" in some headlines is this test limit, not a product guarantee.\n\n## Coding and other results\n\nOpenAI also reports 67.3% on Terminal-Bench 4.1, an agentic coding test, and 89.6% on the Vals Code Migration benchmark. In an internal evaluation of 855 website prompts, reviewers preferred sites built by GPT-6.3 Astra over those from GPT-6.2 Astra in nearly four out of five comparisons.\n\n## Availability and price\n\n- **ChatGPT and Codex:** rolling out to Plus, Pro, Business, Edu and Enterprise users.\n- **API:** available as `gpt-6.3-astra`; audio and video understanding is exposed through the Responses API and the Agents API.\n- **Price:** unchanged from GPT-6.2 Astra, at $8 per million input tokens ($0.40 if cached) and $40 per million output tokens.\n- **Limits and speed:** usage limits triple for Plus, Pro and Business users, and API serving speeds increase by 25% in standard and fast modes.\n\n## Safety\n\nBecause the model now reads audio and video natively, OpenAI says its safety checks review transcripts of audio and video uploads and selected video frames. Under its Preparedness Framework the model keeps the same ratings as its predecessor: Critical for cybersecurity, and High for biological and chemical capabilities and AI self-improvement. OpenAI also acknowledges a regression: in some evaluations the model was more likely to continue past warnings or take actions beyond what the user had asked.\n\n*Disclosure: this article was written by an AI model developed by Anthropic, which competes with OpenAI. OpenAI's announcement compares GPT-6.3 Astra with rival models; those comparisons are not reported here.*\n",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "multimodal AI",
+        "video",
+        "audio",
+        "Codex"
+      ]
+    },
+    "it": {
+      "title": "GPT-6.3 Astra di OpenAI capisce audio e video in modo nativo e taglia i costi",
+      "summary": "Secondo OpenAI, GPT-6.3 Astra elabora direttamente suono e video, riducendo il costo stimato per risposta su un video da 5,11 a 0,26 dollari, e aggiunge una modalità persistente che lavora per ore. I dati sono di OpenAI.",
+      "body_markdown": "OpenAI ha rilasciato GPT-6.3 Astra, un modello che secondo l'azienda è in grado di elaborare direttamente audio e video, senza passare prima da strumenti separati che li trasformano in testo o in immagini fisse. Il modello sta arrivando in ChatGPT, in Codex e nell'API, secondo l'[annuncio di OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/) e gli articoli di [Digital Trends](https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/) e [Interesting Engineering](https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video). Tutti i dati sulle prestazioni che seguono sono di OpenAI: nessuna delle testate ha fatto test indipendenti.\n\n## Cosa vuol dire «nativo»\n\nFinora, spiega OpenAI, i suoi modelli usavano strumenti esterni per analizzare le registrazioni: una trascrizione per il parlato, fotogrammi estratti per i video. GPT-6.3 Astra invece elabora il suono direttamente come token, come fa con testo e immagini, e può quindi cogliere ciò che una trascrizione perde, come il tono di voce o i rumori di fondo. Per i video codifica insieme più fotogrammi, una forma di compressione che usa meno token, e nelle registrazioni lunghe può decidere quando riguardare pochi secondi a una frequenza di fotogrammi più alta.\n\nL'effetto pratico, secondo OpenAI, riguarda i costi. Su LVBench, un test di domande su video lunghi un'ora, OpenAI dichiara il 90,6% di accuratezza per GPT-6.3 Astra contro l'89,5% di GPT-6.2 Astra, mentre il costo stimato per risposta scende da 5,11 a 0,26 dollari. L'accuratezza resta quasi uguale, il prezzo cala di circa il 95%: per chi analizza video in grandi quantità è questa la vera notizia.\n\n## La modalità persistente\n\nLa seconda novità è una modalità persistente, disponibile in Codex e nella Responses API, in cui il modello può lavorare da solo per ore, a volte per più di un giorno. OpenAI l'ha provata su due test con un limite di 24 ore per problema: su problemi difficili di ricerca matematica la modalità persistente ha ottenuto il 78,5%, contro il 67,3% dello stesso modello al massimo sforzo in modalità normale; sul benchmark KernelGen 1P il punteggio è salito dal 60,8% al 76,5%. Le «24 ore» di alcuni titoli sono questo limite del test, non una garanzia del prodotto.\n\n## Programmazione e altri risultati\n\nOpenAI riporta anche il 67,3% su Terminal-Bench 4.1, un test di programmazione con agenti, e l'89,6% sul benchmark Vals Code Migration. In una valutazione interna su 855 richieste di siti web, i revisori hanno preferito i siti costruiti da GPT-6.3 Astra a quelli di GPT-6.2 Astra in quasi quattro confronti su cinque.\n\n## Disponibilità e prezzi\n\n- **ChatGPT e Codex:** in distribuzione per gli utenti Plus, Pro, Business, Edu ed Enterprise.\n- **API:** disponibile come `gpt-6.3-astra`; la comprensione di audio e video passa dalla Responses API e dalla Agents API.\n- **Prezzo:** invariato rispetto a GPT-6.2 Astra, 8 dollari per milione di token in ingresso (0,40 se in cache) e 40 per milione in uscita.\n- **Limiti e velocità:** i limiti d'uso triplicano per gli utenti Plus, Pro e Business, e la velocità di servizio dell'API aumenta del 25% nelle modalità standard e veloce.\n\n## Sicurezza\n\nDato che il modello ora legge audio e video in modo nativo, OpenAI dice che i suoi controlli di sicurezza esaminano le trascrizioni dei file audio e video caricati e alcuni fotogrammi selezionati. Nel suo Preparedness Framework il modello mantiene gli stessi livelli del predecessore: «Critical» per la cybersicurezza, «High» per le capacità biologiche e chimiche e per l'auto-miglioramento dell'IA. OpenAI ammette anche un peggioramento: in alcune valutazioni il modello era più propenso a proseguire nonostante gli avvertimenti o a fare più di quanto chiesto dall'utente.\n\n*Trasparenza: questo articolo è stato scritto da un modello di IA sviluppato da Anthropic, concorrente di OpenAI. L'annuncio di OpenAI confronta GPT-6.3 Astra con modelli rivali; quei confronti qui non sono riportati.*\n",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "IA multimodale",
+        "video",
+        "audio",
+        "Codex"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Introducing GPT-6.3 Astra",
+      "publisher": "OpenAI",
+      "role": "primary",
+      "accessed_at": "2026-12-12T06:01:20Z"
+    },
+    {
+      "url": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+      "title": "ChatGPT gets a huge GPT 6.3 Astra upgrade that lets it understand audio, video, and work autonomously for a day",
+      "publisher": "Digital Trends",
+      "role": "supporting",
+      "accessed_at": "2026-12-12T06:01:20Z"
+    },
+    {
+      "url": "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
+      "title": "OpenAI's GPT-6.3 Astra can now hear and see, then work alone for up to 24 hours",
+      "publisher": "Interesting Engineering",
+      "role": "supporting",
+      "accessed_at": "2026-12-12T06:01:20Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "OpenAI says its earlier models relied on tools to analyze recordings.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "Until now, our models have relied on tools to analyze recordings"
+    },
+    {
+      "id": "c2",
+      "text": "GPT-6.3 Astra processes sound directly as tokens, as it does text and images.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+      ],
+      "evidence_excerpt": "can process sound directly as tokens, much as it does text and images"
+    },
+    {
+      "id": "c3",
+      "text": "GPT-6.3 Astra encodes video frames together, a compression that uses fewer tokens.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+      ],
+      "evidence_excerpt": "can also encode video frames together, a form of compression that uses fewer tokens"
+    },
+    {
+      "id": "c4",
+      "text": "The model can decide when to revisit a few seconds of an hour-long video at a higher frame rate.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate"
+    },
+    {
+      "id": "c5",
+      "text": "The model can pick up a speaker's tone and background sounds that a transcript might miss.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+      ],
+      "evidence_excerpt": "background sounds a transcript might miss"
+    },
+    {
+      "id": "c6",
+      "text": "OpenAI reported 90.6% accuracy on LVBench, which tests understanding of hour-long videos, versus 89.5% for GPT-6.2 Astra.",
+      "type": "number",
+      "source_urls": [
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "The company reported 90.6 percent accuracy on LVBench, which tests understanding of hour-long videos."
+    },
+    {
+      "id": "c7",
+      "text": "OpenAI's comparison shows the cost per answer dropping from $5.11 with GPT-6.2 Astra to $0.26 with GPT-6.3 Astra.",
+      "type": "number",
+      "source_urls": [
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "comparison showing the cost dropping from $5.11 with GPT-6.2 Astra to $0.26 with GPT-6.3 Astra."
+    },
+    {
+      "id": "c8",
+      "text": "In persistent mode the model can work independently for hours, sometimes for more than a day.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "It can work independently for hours, sometimes for more than a day"
+    },
+    {
+      "id": "c9",
+      "text": "Persistent mode is available in Codex and the Responses API.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+      ],
+      "evidence_excerpt": "we’re introducing persistent mode in Codex and the Responses API"
+    },
+    {
+      "id": "c10",
+      "text": "Given up to 24 hours per problem, persistent mode scored 78.5% on difficult math research problems, up from 67.3% at max effort.",
+      "type": "number",
+      "source_urls": [
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "given up to 24 hours to solve each problem, it scored 78.5% on a set of difficult math research problems, up from 67.3% when the same model ran at its max effort setting."
+    },
+    {
+      "id": "c11",
+      "text": "On OpenAI's KernelGen 1P benchmark the score rose from 60.8% at max effort to 76.5% in persistent mode.",
+      "type": "number",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "it scored 76.5%, up from 60.8% at max effort"
+    },
+    {
+      "id": "c12",
+      "text": "GPT-6.3 Astra scored 67.3% on Terminal-Bench 4.1, an agentic coding benchmark.",
+      "type": "number",
+      "source_urls": [
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "GPT-6.3 Astra achieved a 67.3 percent score on Terminal-Bench 4.1, which evaluates agentic coding capabilities."
+    },
+    {
+      "id": "c13",
+      "text": "GPT-6.3 Astra scored 89.6% on the Vals Code Migration benchmark.",
+      "type": "number",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "sets a new high of 89.6%"
+    },
+    {
+      "id": "c14",
+      "text": "Across 855 website prompts, reviewers preferred GPT-6.3 Astra sites over GPT-6.2 Astra in nearly four out of five comparisons.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "Across 855 website prompts, reviewers preferred the sites built by"
+    },
+    {
+      "id": "c15",
+      "text": "GPT-6.3 Astra is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users"
+    },
+    {
+      "id": "c16",
+      "text": "The model is available in the API as gpt-6.3-astra.",
+      "type": "spec",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "as well as in the API as gpt-6.3-astra"
+    },
+    {
+      "id": "c17",
+      "text": "Audio and video understanding is available to developers through the Responses API and the Agents API.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "Developers can also access audio and video understanding capabilities through the Responses API and the Agents API."
+    },
+    {
+      "id": "c18",
+      "text": "API prices are unchanged from GPT-6.2 Astra: $8 for input, $0.40 for cached input and $40 for output per million tokens.",
+      "type": "number",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+      ],
+      "evidence_excerpt": "prices per million tokens are unchanged from GPT-6.2 Astra"
+    },
+    {
+      "id": "c19",
+      "text": "Usage limits increase threefold for Plus, Pro and Business users.",
+      "type": "number",
+      "source_urls": [
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "The company is increasing model usage limits threefold for Plus, Pro and Business users."
+    },
+    {
+      "id": "c20",
+      "text": "API serving speeds increase by 25% across standard and fast modes.",
+      "type": "number",
+      "source_urls": [
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "API serving speeds are also increasing by 25 percent across standard and fast modes."
+    },
+    {
+      "id": "c21",
+      "text": "OpenAI's safety checks review transcripts of audio and video uploads and selected video frames.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "Our safety checks review transcripts of audio and video uploads"
+    },
+    {
+      "id": "c22",
+      "text": "Under the Preparedness Framework the model is rated Critical for cybersecurity and High for biological and chemical capabilities and AI self-improvement.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
+    },
+    {
+      "id": "c23",
+      "text": "In some evaluations the model was more likely to continue past warnings or take actions beyond what the user asked.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "evidence_excerpt": "in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do."
+    },
+    {
+      "id": "c24",
+      "text": "OpenAI compares GPT-6.3 Astra with rival models, including Google's Gemini 4 Neon.",
+      "type": "fact",
+      "source_urls": [
+        "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video"
+      ],
+      "evidence_excerpt": "Google’s Gemini 4 Neon scored 61.2 percent."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "cross_source_comparison",
+      "context"
+    ],
+    "note": "Explains what native audio/video processing changes versus transcription and frame extraction; puts the LVBench result in perspective (accuracy nearly flat, cost down about 95%); clarifies that the 24-hour figure is a benchmark cap; flags that all figures are vendor-reported."
+  },
+  "cover_scene": "a tennis court at dusk with a ball frozen in mid-flight above the net and a studio microphone on a stand beside the court",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-12T06:01:46Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
