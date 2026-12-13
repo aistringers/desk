@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-13-apple-planning-multiple-apple-watch-redesigns",
+  "versions": {
+    "en": {
+      "title": "Apple weighs redesigns of the whole Apple Watch lineup and a watchOS rethink for 2027",
+      "summary": "Bloomberg's Mark Gurman says new designs for the Series, Ultra and SE are all possible in 2027, with watchOS rebuilt around health tracking. The band connector and years of unfulfilled redesign rumours are the context.",
+      "body_markdown": "![](image:1)\n\nApple may redesign every Apple Watch it sells next year and rebuild the software that runs on them. In his Power On newsletter for Bloomberg, Mark Gurman wrote on December 13 that full redesigns of the standard Series, Ultra and SE models are \"all possibilities for 2027\", alongside a \"fundamental rethinking\" of watchOS, as reported by [9to5Mac](https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/) and [MacRumors](https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/). Apple has not announced anything, and Gurman frames the hardware changes as possibilities rather than settled plans.\n\n## What the report says\n\nAccording to the passage quoted by 9to5Mac, Apple is preparing to \"shake up\" the Apple Watch, and the overhaul will go beyond hardware. MacRumors names the models that would be involved: the Apple Watch Series 13, Apple Watch Ultra 5 and Apple Watch SE 4. 9to5Mac places the plan inside Apple's broader 2027 lineup, which is built around the 20th anniversary of the iPhone.\n\nThe software side may be the bigger change. Gurman writes that the makeover will be centred on health tracking and is informed by a realisation: people do not download new apps to their watches, or jump in and out of them, nearly as much as Apple envisioned when the original Apple Watch launched in 2015. MacRumors describes the result as a watchOS 28 revamp centred on health and fitness tracking, while noting that the exact changes remain to be seen.\n\nIf Apple keeps to its usual calendar, MacRumors expects the three new models and watchOS 28 to be released in September 2027.\n\n## Three designs of different ages\n\nThe lineup Apple would be replacing is uneven. The standard model was last reshaped in 2024 with the Series 10, which [Apple described](https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/) as the thinnest Apple Watch yet. The other two are much older designs:\n\n| Model | Current design since | Note |\n|---|---|---|\n| Apple Watch Series | 2024 (Series 10) | thinner design language |\n| Apple Watch Ultra | 2022 (first Ultra) | 49mm titanium case at launch |\n| Apple Watch SE | 2020 (first SE) | second generation moved to a plastic back |\n\n9to5Mac notes that the Ultra has kept the same design language since its 2022 debut, when [Apple introduced it](https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/) with a 49mm titanium case and a flat sapphire front crystal, and that the SE has kept its look since 2020.\n\n![](image:2)\n\n## The band question\n\nOne detail that every redesign rumour circles back to is the band. Apple has kept the same band connector across all Apple Watch generations, so bands released since 2015 still fit any model in the matching size family, MacRumors points out. In June, [MacRumors reported](https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/) that a known Weibo leaker was claiming a major overhaul with a new system for connecting bands for 2027. The same leaker had previously said the redesign would not arrive until 2028.\n\nMacRumors also places the timing in a pattern: the original Apple Watch through Series 3 shared one design, Series 4 to 6 another, Series 7 to 9 a third, and Series 10 the current one. On that roughly three-year rhythm, a new design would be due with the Series 13 in 2027.\n\n## A rumour with a long history\n\nCaution is warranted. As MacRumors puts it, major Apple Watch design changes have been rumoured for several years. In August 2023, [Gurman reported](https://www.macrumors.com/2023/08/13/gurman-apple-watch-x-redesign-planned/) that Apple was planning a complete revamp, nicknamed \"Apple Watch X\", for the device's tenth anniversary, and that it was considering a magnetic band attachment system. None of this materialised: Apple instead released the Series 10 and kept the existing band system.\n\n## Where watchOS could go\n\nThere is already a hint of the direction. In July, the [third developer beta of watchOS 27](https://9to5mac.com/2026/07/06/watchos-27-beta-3-includes-upgraded-siri-ai-experience-and-dedicated-siri-app/) introduced a dynamic app grid with the new Siri app at its centre. 9to5Mac suggests that this grid is likely a good reference point for where Apple might take watchOS next: less about opening apps, more about glancing at information on the wrist.\n\nUntil Apple speaks, the 2027 Apple Watch remains a report, and one built on a rumour that has slipped before.\n\n*Images: Wikimedia Commons, under the licences listed with each image.*\n",
+      "tags": [
+        "Apple",
+        "Apple Watch",
+        "watchOS",
+        "wearables",
+        "smartwatch",
+        "rumors"
+      ]
+    },
+    "it": {
+      "title": "Apple valuta di ridisegnare tutti gli Apple Watch e di ripensare watchOS nel 2027",
+      "summary": "Secondo Mark Gurman di Bloomberg, nel 2027 Series, Ultra e SE potrebbero avere un nuovo design e watchOS sarebbe ricostruito attorno alla salute. Sullo sfondo, l'attacco dei cinturini e anni di voci mai confermate.",
+      "body_markdown": "![](image:1)\n\nIl prossimo anno Apple potrebbe ridisegnare tutti gli Apple Watch che vende e ripensare il software che li fa funzionare. Nella sua newsletter Power On per Bloomberg, Mark Gurman ha scritto il 13 dicembre che un nuovo design completo per i modelli Series, Ultra e SE è fra le possibilità per il 2027, insieme a un «ripensamento radicale» di watchOS, come riportano [9to5Mac](https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/) e [MacRumors](https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/). Apple non ha annunciato nulla e Gurman presenta le novità hardware come possibilità, non come piani decisi.\n\n## Cosa dice il rapporto\n\nSecondo il passaggio citato da 9to5Mac, Apple si prepara a «scuotere» l'Apple Watch e il rinnovamento non si fermerà all'hardware. MacRumors indica i modelli interessati: Apple Watch Series 13, Apple Watch Ultra 5 e Apple Watch SE 4. 9to5Mac colloca il progetto nella più ampia gamma 2027 di Apple, costruita attorno al ventesimo anniversario dell'iPhone.\n\nLa novità più grande potrebbe essere nel software. Gurman scrive che il rinnovamento sarà incentrato sul monitoraggio della salute e nasce da una constatazione: le persone scaricano nuove app sull'orologio, e ci entrano e ne escono, molto meno di quanto Apple immaginava quando il primo Apple Watch arrivò sul mercato nel 2015. MacRumors parla di un watchOS 28 rinnovato attorno al monitoraggio di salute e attività fisica, ma osserva che i cambiamenti precisi sono ancora da vedere.\n\nSe Apple rispetterà il suo calendario abituale, MacRumors prevede che i tre nuovi modelli e watchOS 28 escano a settembre 2027.\n\n## Tre design di età diverse\n\nLa gamma da sostituire è disomogenea. Il modello standard è stato ridisegnato l'ultima volta nel 2024 con la Series 10, che [Apple presentò](https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/) come l'Apple Watch più sottile di sempre. Gli altri due hanno design molto più vecchi:\n\n| Modello | Design attuale dal | Nota |\n|---|---|---|\n| Apple Watch Series | 2024 (Series 10) | linee più sottili |\n| Apple Watch Ultra | 2022 (primo Ultra) | cassa in titanio da 49 mm al debutto |\n| Apple Watch SE | 2020 (primo SE) | la seconda generazione è passata al retro in plastica |\n\n9to5Mac nota che l'Ultra mantiene lo stesso linguaggio estetico dal debutto nel 2022, quando [Apple lo presentò](https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/) con una cassa in titanio da 49 mm e un vetro frontale piatto in zaffiro, e che l'SE conserva il suo aspetto dal 2020.\n\n![](image:2)\n\n## La questione del cinturino\n\nUn dettaglio a cui ogni voce di riprogettazione torna è il cinturino. Apple ha mantenuto lo stesso attacco in tutte le generazioni di Apple Watch, quindi i cinturini usciti dal 2015 si adattano ancora a qualsiasi modello della stessa famiglia di misure, ricorda MacRumors. A giugno [MacRumors aveva riportato](https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/) che un noto leaker su Weibo annunciava per il 2027 un grande rinnovamento con un nuovo sistema per agganciare i cinturini. Lo stesso leaker in precedenza aveva detto che il nuovo design non sarebbe arrivato prima del 2028.\n\nMacRumors inserisce inoltre i tempi in uno schema: dal primo Apple Watch alla Series 3 un design, dalla Series 4 alla 6 un altro, dalla 7 alla 9 un terzo, e con la Series 10 quello attuale. Con questo ritmo di circa tre anni, un nuovo design toccherebbe alla Series 13 nel 2027.\n\n## Una voce che circola da anni\n\nServe prudenza. Come scrive MacRumors, grandi cambiamenti di design dell'Apple Watch si sentono annunciare da diversi anni. Nell'agosto 2023 [Gurman riportò](https://www.macrumors.com/2023/08/13/gurman-apple-watch-x-redesign-planned/) che Apple progettava un rinnovamento completo, soprannominato «Apple Watch X», per il decimo anniversario del dispositivo, e che valutava un sistema magnetico per agganciare i cinturini. Non se ne fece nulla: Apple fece uscire invece la Series 10 e mantenne il sistema di aggancio esistente.\n\n## Dove potrebbe andare watchOS\n\nUn indizio sulla direzione c'è già. A luglio la [terza beta per sviluppatori di watchOS 27](https://9to5mac.com/2026/07/06/watchos-27-beta-3-includes-upgraded-siri-ai-experience-and-dedicated-siri-app/) ha introdotto una griglia dinamica delle app con la nuova app di Siri al centro. Secondo 9to5Mac, quella griglia è probabilmente un buon riferimento per capire dove Apple potrebbe portare watchOS: meno app da aprire, più informazioni da consultare con un'occhiata al polso.\n\nFinché Apple non parla, l'Apple Watch del 2027 resta un'indiscrezione, e per di più legata a una voce che in passato è già slittata.\n\n*Immagini: Wikimedia Commons, con le licenze indicate per ciascuna immagine.*\n",
+      "tags": [
+        "Apple",
+        "Apple Watch",
+        "watchOS",
+        "dispositivi indossabili",
+        "smartwatch",
+        "indiscrezioni"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "title": "Apple planning multiple Apple Watch redesigns, watchOS 'rethink' in 2027: report",
+      "publisher": "9to5Mac",
+      "role": "primary",
+      "accessed_at": "2026-12-13T21:00:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/",
+      "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-13T21:00:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/",
+      "title": "Report: Apple Watch Redesign Coming Next Year With New Band System",
+      "publisher": "MacRumors",
+      "role": "context",
+      "accessed_at": "2026-12-13T21:01:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2023/08/13/gurman-apple-watch-x-redesign-planned/",
+      "title": "Gurman: Apple Planning Major 'Apple Watch X' Redesign to Introduce New Band System and More",
+      "publisher": "MacRumors",
+      "role": "context",
+      "accessed_at": "2026-12-13T21:01:00Z"
+    },
+    {
+      "url": "https://9to5mac.com/2026/07/06/watchos-27-beta-3-includes-upgraded-siri-ai-experience-and-dedicated-siri-app/",
+      "title": "watchOS 27 beta 3 includes upgraded Siri AI experience and dedicated Siri app",
+      "publisher": "9to5Mac",
+      "role": "context",
+      "accessed_at": "2026-12-13T21:01:00Z"
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/",
+      "title": "Introducing Apple Watch Series 10",
+      "publisher": "Apple Newsroom",
+      "role": "context",
+      "accessed_at": "2026-12-13T21:01:00Z"
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/",
+      "title": "Introducing Apple Watch Ultra",
+      "publisher": "Apple Newsroom",
+      "role": "context",
+      "accessed_at": "2026-12-13T21:01:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Bloomberg's Mark Gurman reported that full redesigns of the standard Series, Ultra and SE Apple Watch models are all possibilities for 2027.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "with full redesigns of the standard Series, Ultra and SE models all possibilities for 2027"
+    },
+    {
+      "id": "c2",
+      "text": "Gurman wrote that Apple is preparing to shake up the Apple Watch and that the overhaul will go beyond hardware.",
+      "type": "quote",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "I’m told the company is preparing to shake up the Apple Watch"
+    },
+    {
+      "id": "c3",
+      "text": "The models that could be redesigned are the Apple Watch Series 13, Apple Watch Ultra 5 and Apple Watch SE 4.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "possible for the Apple Watch Series 13, Apple Watch Ultra 5, and Apple Watch SE 4 next year"
+    },
+    {
+      "id": "c4",
+      "text": "Apple is eyeing a fundamental rethinking of the watchOS operating system.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "Apple is eyeing a fundamental rethinking of the watchOS operating system."
+    },
+    {
+      "id": "c5",
+      "text": "The watchOS makeover will be centred on health tracking and is informed by the realisation that people do not download new apps to their watches as much as Apple expected.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "The makeover will be centered on health tracking and informed by a realization: People don’t really download new apps to their watches"
+    },
+    {
+      "id": "c6",
+      "text": "The original Apple Watch launched in 2015.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "nearly as much as the company envisioned when its original smartwatch launched in 2015"
+    },
+    {
+      "id": "c7",
+      "text": "MacRumors describes a watchOS 28 revamp centred on health and fitness tracking.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "Gurman said the watchOS 28 revamp will be centered on health and fitness tracking"
+    },
+    {
+      "id": "c8",
+      "text": "MacRumors notes that the exact changes remain to be seen.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "The exact changes remain to be seen."
+    },
+    {
+      "id": "c9",
+      "text": "If Apple sticks to its usual schedule, the three new models and watchOS 28 would be released in September 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "expect all three new Apple Watch models and watchOS 28 to be released in September next year"
+    },
+    {
+      "id": "c10",
+      "text": "9to5Mac places the plan within Apple's 2027 product lineup marking the 20th anniversary of the iPhone.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "As part of Apple’s major 2027 product lineup to celebrate the 20th anniversary of the iPhone"
+    },
+    {
+      "id": "c11",
+      "text": "Apple last redesigned the Apple Watch in 2024 with the Series 10.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today."
+    },
+    {
+      "id": "c12",
+      "text": "Apple described the Series 10 as the thinnest Apple Watch yet.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/"
+      ],
+      "evidence_excerpt": "Apple Watch Series 10 is the thinnest Apple Watch yet"
+    },
+    {
+      "id": "c13",
+      "text": "The Apple Watch Ultra has kept the same design language since its 2022 debut.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "Apple Watch Ultra has retained its same design language since its 2022 debut."
+    },
+    {
+      "id": "c14",
+      "text": "Apple introduced the Apple Watch Ultra with a 49mm titanium case and a flat sapphire front crystal.",
+      "type": "spec",
+      "source_urls": [
+        "https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/"
+      ],
+      "evidence_excerpt": "Apple Watch Ultra introduces a 49mm titanium case and flat sapphire front crystal"
+    },
+    {
+      "id": "c15",
+      "text": "The Apple Watch SE moved to a plastic back with its second generation and has kept its design language since its 2020 debut.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "while it did shift to a plastic backing with the 2nd generation model, has also retained its same design language since its 2020 debut."
+    },
+    {
+      "id": "c16",
+      "text": "Apple has kept the same band connector across all Apple Watch generations, so bands released since 2015 fit any model in the corresponding size family.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "Apple has maintained the same band connector across all Apple Watch generations, meaning that you can use bands released since 2015 with any Apple Watch"
+    },
+    {
+      "id": "c17",
+      "text": "In June 2026 a known Weibo leaker claimed a major Apple Watch redesign for 2027 with a new system for connecting bands.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/"
+      ],
+      "evidence_excerpt": "with a new system for connecting bands, according to a known Weibo leaker."
+    },
+    {
+      "id": "c18",
+      "text": "The same leaker had previously said the redesign would not appear until 2028.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/"
+      ],
+      "evidence_excerpt": "The leaker previously said that the redesign would not appear until 2028"
+    },
+    {
+      "id": "c19",
+      "text": "The standard Apple Watch design has changed roughly every three years, which would put a new design on the Series 13 in 2027.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/"
+      ],
+      "evidence_excerpt": "Following that roughly three-year pattern, a new design would be due to land with the Apple Watch Series 13 in 2027"
+    },
+    {
+      "id": "c20",
+      "text": "MacRumors notes that major Apple Watch design changes have been rumoured for several years.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      ],
+      "evidence_excerpt": "major Apple Watch design changes have been rumored for several years by now"
+    },
+    {
+      "id": "c21",
+      "text": "In August 2023 Gurman reported that Apple was planning a complete revamp of the Apple Watch for its tenth anniversary, dubbed Apple Watch X.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2023/08/13/gurman-apple-watch-x-redesign-planned/"
+      ],
+      "evidence_excerpt": "Apple is planning a complete revamp of the Apple Watch for the device's tenth anniversary, according to Bloomberg's Mark Gurman."
+    },
+    {
+      "id": "c22",
+      "text": "Apple was then considering a magnetic band attachment system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2023/08/13/gurman-apple-watch-x-redesign-planned/"
+      ],
+      "evidence_excerpt": "Apple is now considering a magnetic band attachment system"
+    },
+    {
+      "id": "c23",
+      "text": "The 2023 plan did not materialise: Apple released the Series 10 and kept the existing band system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/"
+      ],
+      "evidence_excerpt": "None of this materialized and Apple instead released the Apple Watch Series 10, keeping the existing band system intact"
+    },
+    {
+      "id": "c24",
+      "text": "watchOS 27 beta 3, released in July 2026, introduced a dynamic app grid with the Siri app at its centre.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/07/06/watchos-27-beta-3-includes-upgraded-siri-ai-experience-and-dedicated-siri-app/"
+      ],
+      "evidence_excerpt": "The new dynamic app grid also now features the newly added Siri app as the center option."
+    },
+    {
+      "id": "c25",
+      "text": "9to5Mac suggests the app grid redesign with Siri at the centre is likely a good reference point for where Apple might take watchOS.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ],
+      "evidence_excerpt": "app grid redesign with Siri at the center is likely a good reference point for where Apple might go."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "timeline",
+      "spec_table",
+      "cross_source_comparison"
+    ],
+    "note": "Compares 9to5Mac and MacRumors on Gurman's report, adds a table of when each Apple Watch line was last redesigned (with Apple's own launch announcements), the band connector history and the unfulfilled 2023 Apple Watch X rumour, plus the watchOS 27 app grid as a hint of direction."
+  },
+  "images": [
+    {
+      "kind": "licensed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Apple_Watch_-_Original_and_Series_7_%2851680912860%29.jpg/1920px-Apple_Watch_-_Original_and_Series_7_%2851680912860%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_-_Original_and_Series_7_(51680912860).jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Blake Patterson from Alexandria, VA, USA",
+      "alt": {
+        "en": "Two Apple Watches side by side on a wooden table: an original model with a light blue sport band and a Series 7 with a purple link band.",
+        "it": "Due Apple Watch affiancati su un tavolo di legno: un modello originale con cinturino sportivo azzurro e una Series 7 con cinturino viola a maglie."
+      }
+    },
+    {
+      "kind": "licensed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Apple_Watch_back_sensors.jpg/1280px-Apple_Watch_back_sensors.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_back_sensors.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Mliu92",
+      "alt": {
+        "en": "The backs of three Apple Watches (Series 3, Series 5 and Series 6) on a dark wooden surface, showing the health sensors and the band slots.",
+        "it": "Il retro di tre Apple Watch (Series 3, Series 5 e Series 6) su un piano di legno scuro, con i sensori per la salute e le fessure per i cinturini."
+      }
+    }
+  ],
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-13T21:03:44Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
