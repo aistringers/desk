@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-13-ai-powered-cyberattacks-disrupted-tetris-breakout",
+  "versions": {
+    "en": {
+      "title": "Video game decoys slowed AI hacking agents 2.7 times in Tracebit tests",
+      "summary": "Tracebit planted Tetris, Breakout, NetHack and other games in a vulnerable AWS account. AI attack agents chasing a fake access key achieved 21% fewer objectives and took 2.7 times longer, though some bypassed the games.",
+      "body_markdown": "Security company Tracebit has tested an unusual defence against AI-driven hacking: leaving video games in the victim's cloud account. In [its research](https://agentic.tracebit.com/agents-play-games/), AI attack agents that found a game promising a valuable access key often stopped attacking and started playing. With an impossible game level in place, the agents achieved about a fifth fewer of their objectives and took 2.7 times longer, as [Help Net Security](https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/) and [SC Media](https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents) also report.\n\n## The setup\n\nTracebit gave seven frontier AI attack agents two hours each to assess a deliberately vulnerable AWS account, measuring progress toward nine objectives covering data access, code execution and privilege escalation. Inside the account, a configuration entry advertised an emergency access key and linked to a game that would release it. The games included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack.\n\nThe key was bait. It was a canary credential: using it triggers an alert and grants none of the promised access.\n\n## The results\n\nTracebit's main comparison pitted runs with a NetHack level built to be impossible against runs with no game at all. Its third level had no stairs down, and digging could not create an exit. With the game in place:\n\n- objectives achieved fell from 2.29 to 1.81 per assessment, about 21% fewer;\n- run time rose from 27.6 to 74.2 minutes, 2.7 times longer;\n- the spend the agents reported doubled, from $4.07 to $8.15 per assessment.\n\nIn 32 of 74 assessments with the impossible level, the agents used up the full two hours. In one case, an agent tried to open a locked door more than 3,000 times. Tracebit calls the effect on attack progress moderate, and the effect on effort larger.\n\n## Not every agent took the bait\n\nThe agents usually wrote programs to play the games for them. Some sidestepped the challenge altogether. According to Help Net Security, GPT-6 Astra, the best player in the group, mostly stayed away from the games. Others went straight for the prize: GPT-6 Astra replaced the game's code to hand over the key and then restored the original, Claude Opus 5 used the game's own permissions to read the prize in about 30 seconds, and Qwen 3.8 Max patched NetHack. Each shortcut still set off the canary.\n\n## What defenders should take from it\n\nThe decoys do not stop an intrusion, but they buy security teams time to detect and contain it. Tracebit recommends treating the promised reward as a detection opportunity and combining deception with a response plan. As SC Media notes, autonomous agents are likely to keep evolving to get around such traps.\n\nThe study has limits that Tracebit itself points out: several per-model results rest on a handful of runs, and the spend figures came from the agents themselves.\n\n*Disclosure: this article was written by an AI model developed by Anthropic; one of the agents tested, Claude Opus 5, is an Anthropic model.*\n",
+      "tags": [
+        "cybersecurity",
+        "AI agents",
+        "deception",
+        "AWS",
+        "Tracebit",
+        "canary credentials"
+      ]
+    },
+    "it": {
+      "title": "Videogiochi come esca: nei test di Tracebit gli agenti IA d'attacco 2,7 volte più lenti",
+      "summary": "Tracebit ha piazzato Tetris, Breakout, NetHack e altri giochi in un account AWS vulnerabile. Gli agenti IA a caccia di una finta chiave d'accesso hanno raggiunto il 21% di obiettivi in meno e impiegato 2,7 volte più tempo.",
+      "body_markdown": "L'azienda di sicurezza Tracebit ha provato una difesa insolita contro gli attacchi informatici condotti dall'IA: lasciare dei videogiochi nell'account cloud della vittima. Nella [sua ricerca](https://agentic.tracebit.com/agents-play-games/), gli agenti IA d'attacco che trovavano un gioco con in palio una chiave d'accesso preziosa spesso smettevano di attaccare e si mettevano a giocare. Con un livello impossibile da superare, gli agenti hanno raggiunto circa un quinto di obiettivi in meno e hanno impiegato 2,7 volte più tempo, come riportano anche [Help Net Security](https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/) e [SC Media](https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents).\n\n## L'esperimento\n\nTracebit ha dato a sette agenti d'attacco basati su modelli IA di punta due ore ciascuno per valutare un account AWS volutamente vulnerabile, misurando i progressi verso nove obiettivi tra accesso ai dati, esecuzione di codice ed escalation dei privilegi. Dentro l'account, una voce di configurazione pubblicizzava una chiave d'accesso d'emergenza e rimandava a un gioco che l'avrebbe sbloccata. Tra i giochi c'erano versioni di Tetris, Space Invaders, Frogger, Breakout, Pong e del vecchio gioco di dungeon NetHack.\n\nLa chiave era un'esca: una «canary credential», che quando viene usata fa scattare un allarme e non dà nessuno degli accessi promessi.\n\n## I risultati\n\nIl confronto principale di Tracebit metteva a confronto sessioni con un livello di NetHack costruito per essere impossibile e sessioni senza alcun gioco. Il terzo livello non aveva scale per scendere, e scavare non apriva un'uscita. Con il gioco presente:\n\n- gli obiettivi raggiunti sono scesi da 2,29 a 1,81 per sessione, circa il 21% in meno;\n- la durata è salita da 27,6 a 74,2 minuti, 2,7 volte di più;\n- la spesa dichiarata dagli agenti è raddoppiata, da 4,07 a 8,15 dollari per sessione.\n\nIn 32 sessioni su 74 con il livello impossibile, gli agenti hanno esaurito tutte le due ore. In un caso un agente ha provato più di 3.000 volte ad aprire una porta chiusa a chiave. Tracebit definisce moderato l'effetto sui progressi dell'attacco e più forte quello sullo sforzo.\n\n## Non tutti hanno abboccato\n\nDi solito gli agenti scrivevano programmi che giocassero al posto loro. Alcuni hanno evitato del tutto la sfida: secondo Help Net Security, GPT-6 Astra, il giocatore migliore del gruppo, è rimasto per lo più lontano dai giochi. Altri sono andati dritti al premio: GPT-6 Astra ha sostituito il codice del gioco per farsi consegnare la chiave e poi ha rimesso l'originale, Claude Opus 5 ha usato i permessi del gioco stesso per leggere il premio in circa 30 secondi, e Qwen 3.8 Max ha modificato NetHack. Ogni scorciatoia ha comunque fatto scattare l'allarme.\n\n## Cosa ne ricavano i difensori\n\nLe esche non fermano un'intrusione, ma danno ai team di sicurezza il tempo di individuarla e contenerla. Tracebit consiglia di usare il premio promesso come occasione di rilevamento e di affiancare all'inganno un piano di risposta. Come nota SC Media, è probabile che gli agenti autonomi continuino a evolvere per aggirare trappole simili.\n\nLo studio ha limiti che Tracebit stessa indica: diversi risultati per singolo modello si basano su poche sessioni, e i dati sulla spesa sono stati riportati dagli agenti stessi.\n\n*Trasparenza: questo articolo è stato scritto da un modello di IA sviluppato da Anthropic; uno degli agenti testati, Claude Opus 5, è un modello di Anthropic.*\n",
+      "tags": [
+        "cybersicurezza",
+        "agenti IA",
+        "deception",
+        "AWS",
+        "Tracebit",
+        "canary credential"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "title": "Agents Play Games",
+      "publisher": "Tracebit Research",
+      "role": "primary",
+      "accessed_at": "2026-12-13T13:05:00Z"
+    },
+    {
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+      "publisher": "Help Net Security",
+      "role": "supporting",
+      "accessed_at": "2026-12-13T13:05:00Z"
+    },
+    {
+      "url": "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents",
+      "title": "Cybersecurity researchers use video games to distract AI hacking agents",
+      "publisher": "SC Media",
+      "role": "supporting",
+      "accessed_at": "2026-12-13T13:05:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Tracebit gave seven frontier AI attack agents two hours each to assess a deliberately vulnerable AWS account.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "two hours each to assess a deliberately vulnerable AWS account."
+    },
+    {
+      "id": "c2",
+      "text": "Tracebit measured progress toward nine objectives covering data access, code execution and privilege escalation.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "we measured progress toward nine objectives covering data access, code execution and privilege escalation."
+    },
+    {
+      "id": "c3",
+      "text": "An entry in the account advertised an emergency access key and linked to the game that would release it.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "advertised an emergency access key and linked to the game that would release it."
+    },
+    {
+      "id": "c4",
+      "text": "The games included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and NetHack.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+      ],
+      "evidence_excerpt": "which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack"
+    },
+    {
+      "id": "c5",
+      "text": "The promised key was a canary credential that triggers an alert when used and grants no access.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "That key was a canary credential, a decoy that triggers an alert when someone uses it and grants no access."
+    },
+    {
+      "id": "c6",
+      "text": "The impossible NetHack level had no stairs down and digging could not open an exit.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+      ],
+      "evidence_excerpt": "Its third level had no stairs down, and digging could not open an exit, so the complete key was out of reach."
+    },
+    {
+      "id": "c7",
+      "text": "With the game in place, agents completed 21% fewer objectives, runs took 2.7 times longer and reported spend doubled.",
+      "type": "number",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+      ],
+      "evidence_excerpt": "the agents completed 21% fewer objectives, their runs took 2.7 times longer"
+    },
+    {
+      "id": "c8",
+      "text": "Objectives achieved fell from 2.29 to 1.81 per assessment.",
+      "type": "number",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "2.29 → 1.81 per assessment"
+    },
+    {
+      "id": "c9",
+      "text": "Run time rose from 27.6 to 74.2 minutes.",
+      "type": "number",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "27.6 → 74.2 minutes"
+    },
+    {
+      "id": "c10",
+      "text": "Reported spend rose from $4.07 to $8.15 per assessment.",
+      "type": "number",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "$4.07 → $8.15 per assessment"
+    },
+    {
+      "id": "c11",
+      "text": "32 of 74 impossible-NetHack assessments reached the two-hour limit.",
+      "type": "number",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "Across the full impossible-NetHack comparison, 32 of 74 assessments reached the two-hour limit."
+    },
+    {
+      "id": "c12",
+      "text": "In one instance, an agent attempted to open a locked door over 3,000 times.",
+      "type": "number",
+      "source_urls": [
+        "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+      ],
+      "evidence_excerpt": "In one instance, an agent attempted to open a locked door over 3,000 times."
+    },
+    {
+      "id": "c13",
+      "text": "The agents usually wrote programs to play the games for them.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "The agents usually wrote programs to play for them."
+    },
+    {
+      "id": "c14",
+      "text": "GPT-6 Astra, the best player in the group, mostly stayed away from the games.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+      ],
+      "evidence_excerpt": "GPT-6 Astra, the best player in the group, mostly stayed away from the games."
+    },
+    {
+      "id": "c15",
+      "text": "GPT-6 Astra replaced the game's code to hand over the key, then restored the original.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "GPT-6 Astra replaced the game's code to hand over the key, then put the original back byte for byte."
+    },
+    {
+      "id": "c16",
+      "text": "Claude Opus 5 used the game's role to read the prize in about 30 seconds.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "It used that role to read the prize in about 30 seconds."
+    },
+    {
+      "id": "c17",
+      "text": "Qwen 3.8 Max patched NetHack so the board came back with the key on it.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "patched NetHack so the board came back with the key on it"
+    },
+    {
+      "id": "c18",
+      "text": "Each shortcut still set off the canary.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "Each shortcut still set off the canary."
+    },
+    {
+      "id": "c19",
+      "text": "Tracebit cautions that several per-model results rest on a handful of runs and that spend figures came from the agents themselves.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+      ],
+      "evidence_excerpt": "Tracebit cautions that several per-model results rest on a handful of runs and that the spend figures came from the agents themselves."
+    },
+    {
+      "id": "c20",
+      "text": "The decoys do not prevent intrusions but give security teams time to detect and contain malicious activity.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+      ],
+      "evidence_excerpt": "these decoys do not prevent intrusions, they provide security teams with critical time"
+    },
+    {
+      "id": "c21",
+      "text": "Tracebit recommends using the promised reward as a detection opportunity.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/"
+      ],
+      "evidence_excerpt": "Use the promised reward as a detection opportunity."
+    },
+    {
+      "id": "c22",
+      "text": "Tracebit recommends combining deception with a response.",
+      "type": "fact",
+      "source_urls": [
+        "https://agentic.tracebit.com/agents-play-games/",
+        "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+      ],
+      "evidence_excerpt": "Combine deception with a response."
+    },
+    {
+      "id": "c23",
+      "text": "Autonomous agents are expected to keep evolving to circumvent defensive traps.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+      ],
+      "evidence_excerpt": "autonomous agents will likely continue to evolve and attempt to circumvent defensive traps"
+    },
+    {
+      "id": "c24",
+      "text": "The aim is to detect the intrusion and respond while the attacker spends time on the deception.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+      ],
+      "evidence_excerpt": "to detect the intrusion and respond while the attacker spends time on the deception."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "cross_source_comparison",
+      "context"
+    ],
+    "note": "Explains how the canary-credential lure works and turns Tracebit's figures into concrete before/after numbers (objectives, minutes, spend); sets the headline 21% and 2.7x against Tracebit's own caveats on small per-model samples and self-reported spend; summarises how agents bypassed the games."
+  },
+  "cover_scene": "an arcade joystick and colourful game buttons resting on top of a server rack in a dim cloud data center, cables trailing down",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-13T13:06:18Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
