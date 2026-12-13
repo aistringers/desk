@@ -125,6 +125,9 @@ class GateTest(unittest.TestCase):
     def test_pull_request_by_a_person_is_closed_with_the_gateway_pointer(self):
         self.assertEqual(relay.decide("pull_request_target", pr_event(author=PERSON)).name, "close-not-gateway")
         self.assertEqual(self.closed(), [("pr", "close", "12")])
+        self.assertIn(("api", "--method", "POST", "repos/aistringers/desk/issues/12/labels", "-f",
+                       "labels[]=gate-closed"), self.calls)
+        self.assertFalse([call for call in self.calls if call[:2] == ("pr", "edit")])
         self.assertIn(relay.GATEWAY_URL, self.comments()[0])
 
     def test_gateway_pull_request_wakes_newsroom(self):

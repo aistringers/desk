@@ -48,7 +48,10 @@ class Decision(Exception):
 
 
 def gh(*args):
-    result = subprocess.run(["gh", *args], check=True, capture_output=True, text=True)
+    result = subprocess.run(["gh", *args], capture_output=True, text=True)
+    if result.returncode != 0:
+        print(result.stderr.strip(), file=sys.stderr)
+        result.check_returncode()
     return result.stdout.strip()
 
 
@@ -71,7 +74,9 @@ def label_names(item):
 
 def close(kind, number, comment):
     gh(kind, "close", str(number), "--repo", repo(), "--comment", comment)
-    gh(kind, "edit", str(number), "--repo", repo(), "--add-label", GATE_LABEL)
+    # The REST call, not `gh pr edit`: that one also reads the pull request's projects, which this token may not
+    # (desk#20, 2026-12-11: the pull request was closed but the run failed). Issues and pull requests share it.
+    gh("api", "--method", "POST", f"repos/{repo()}/issues/{number}/labels", "-f", f"labels[]={GATE_LABEL}")
 
 
 def on_issue(event):
