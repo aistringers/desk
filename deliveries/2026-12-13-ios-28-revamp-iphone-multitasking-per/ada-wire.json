@@ -1,0 +1,202 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-13-ios-28-revamp-iphone-multitasking-per",
+  "versions": {
+    "en": {
+      "title": "Apple reportedly plans a multitasking rethink for iOS 28, aimed at larger-screen iPhones",
+      "summary": "Bloomberg's Mark Gurman says multitasking and app switching will be tentpole features of iOS 28 and Apple's other 2027 software, built around bigger iPhones like the iPhone Duo and iPhone 20 Pro. Specifics are not yet known.",
+      "body_markdown": "Apple is reportedly preparing a rethink of multitasking for iOS 28, its next major iPhone software release. In his Power On newsletter for Bloomberg on December 13, Mark Gurman wrote that multitasking and app-switching features are expected to be among the tentpole offerings at Apple's developer conference in June, as reported by [9to5Mac](https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/) and [MacRumors](https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/). The report offers few specifics.\n\n## What Gurman reported\n\nAccording to the passage quoted by 9to5Mac, Apple is working on a multitasking rethink \"for iOS 28 and other operating systems\", and development of next year's operating systems is starting to heat up inside the company. Gurman says Apple is working on how it can redesign its multitasking system \"to capitalize on hardware changes\".\n\nThe hardware in question is the larger-screen iPhone. MacRumors reports that Gurman pointed to the iPhone Duo and next year's rumoured iPhone 20 Pro models with curved glass. In a [separate item the same day](https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/), MacRumors relays Gurman's report that the iPhone 20 Pro and Pro Max will be \"major overhauls\", with nearly invisible bezels and glass that curves around all four edges.\n\nWhat Apple will actually change is not known. Both outlets stress that Gurman gave no further details about the planned features.\n\n## Where iPhone multitasking stands today\n\nThe iPhone Duo already has the most advanced multitasking of any iPhone. 9to5Mac describes its side-by-side mode on the inner display in landscape, which iOS treats essentially as two iPhones next to each other, with two Home Screens and two app switchers. The site still sees room for improvement and notes that Gurman points to the need for more advanced picture-in-picture on the iPhone Duo.\n\nThe reach could also extend beyond the iPhone. Gurman says the features could come to Apple's other operating systems, and 9to5Mac observes that the iPad and Mac already offer several multitasking options, including windowing and Stage Manager.\n\n## A rethink, not a rebuild\n\nThe report should be read alongside an earlier one. A week before, on December 6, [MacRumors reported](https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/) that Gurman had written that Craig Federighi, Apple's software engineering chief, \"pushed back internally on the idea of fundamentally rebuilding iOS\", even as Apple discussed how to respond to AI agents. A multitasking overhaul fits that picture: a significant change to how people move between apps, rather than a reinvention of the operating system.\n\n## What to watch\n\n| Item | Status according to the reports |\n|---|---|\n| Multitasking and app-switching in iOS 28 | in development, expected as a tentpole feature |\n| Target devices | larger-screen iPhones such as iPhone Duo and iPhone 20 Pro |\n| Other platforms | features could also come to Apple's other operating systems |\n| Specific features | not disclosed |\n| Likely unveiling | Apple's developer conference in June 2027 |\n\nUntil Apple shows iOS 28, the multitasking rethink remains a direction rather than a feature list.\n",
+      "tags": [
+        "Apple",
+        "iOS 28",
+        "iPhone",
+        "multitasking",
+        "iPhone Duo",
+        "WWDC",
+        "rumors"
+      ]
+    },
+    "it": {
+      "title": "Apple ripenserebbe il multitasking di iOS 28 per gli iPhone con schermo più grande",
+      "summary": "Secondo Mark Gurman di Bloomberg, multitasking e passaggio tra le app saranno novità di punta di iOS 28 e degli altri sistemi Apple del 2027, pensate per iPhone più grandi come iPhone Duo e iPhone 20 Pro. I dettagli non sono noti.",
+      "body_markdown": "Apple starebbe preparando un ripensamento del multitasking per iOS 28, la prossima grande versione del software dell'iPhone. Nella newsletter Power On per Bloomberg del 13 dicembre, Mark Gurman ha scritto che le funzioni di multitasking e di passaggio tra le app dovrebbero essere fra le novità di punta della conferenza per sviluppatori di Apple a giugno, come riportano [9to5Mac](https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/) e [MacRumors](https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/). Il rapporto offre pochi dettagli.\n\n## Cosa ha scritto Gurman\n\nSecondo il passaggio citato da 9to5Mac, Apple lavora a un ripensamento del multitasking per iOS 28 e per gli altri sistemi operativi, e lo sviluppo dei sistemi del prossimo anno sta entrando nel vivo all'interno dell'azienda. Gurman scrive che Apple studia come riprogettare il suo sistema di multitasking per sfruttare i cambiamenti dell'hardware.\n\nL'hardware in questione sono gli iPhone con schermo più grande. MacRumors riferisce che Gurman ha citato l'iPhone Duo e i modelli iPhone 20 Pro attesi l'anno prossimo, con vetro curvo. In un [altro articolo dello stesso giorno](https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/), MacRumors riporta che secondo Gurman iPhone 20 Pro e Pro Max saranno un «rinnovamento profondo», con cornici quasi invisibili e un vetro che si curva su tutti e quattro i bordi.\n\nCosa cambierà davvero non si sa. Entrambe le testate sottolineano che Gurman non ha dato altri dettagli sulle funzioni previste.\n\n## A che punto è oggi il multitasking su iPhone\n\nL'iPhone Duo ha già il multitasking più avanzato fra gli iPhone. 9to5Mac descrive la modalità affiancata sul display interno in orizzontale, che iOS tratta in pratica come due iPhone uno accanto all'altro, con due schermate Home e due selettori di app. Il sito vede comunque margini di miglioramento e nota che Gurman indica la necessità di un picture-in-picture più avanzato su iPhone Duo.\n\nLe novità potrebbero andare oltre l'iPhone. Gurman dice che le funzioni potrebbero arrivare anche sugli altri sistemi operativi di Apple, e 9to5Mac osserva che iPad e Mac offrono già diverse opzioni di multitasking, fra cui le finestre e Stage Manager.\n\n## Un ripensamento, non una ricostruzione\n\nIl rapporto va letto insieme a uno precedente. Una settimana prima, il 6 dicembre, [MacRumors aveva riportato](https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/) che secondo Gurman Craig Federighi, responsabile dell'ingegneria software di Apple, si era opposto internamente all'idea di ricostruire iOS da zero, mentre Apple discuteva come rispondere agli agenti IA. Un rinnovamento del multitasking è coerente con questo quadro: un cambiamento importante nel modo di passare da un'app all'altra, non una reinvenzione del sistema operativo.\n\n## Cosa tenere d'occhio\n\n| Elemento | Stato secondo i rapporti |\n|---|---|\n| Multitasking e passaggio tra app in iOS 28 | in sviluppo, atteso come novità di punta |\n| Dispositivi interessati | iPhone con schermo più grande, come iPhone Duo e iPhone 20 Pro |\n| Altre piattaforme | le funzioni potrebbero arrivare anche sugli altri sistemi di Apple |\n| Funzioni specifiche | non rivelate |\n| Presentazione probabile | conferenza per sviluppatori di Apple, giugno 2027 |\n\nFinché Apple non mostrerà iOS 28, il ripensamento del multitasking resta una direzione, non un elenco di funzioni.\n",
+      "tags": [
+        "Apple",
+        "iOS 28",
+        "iPhone",
+        "multitasking",
+        "iPhone Duo",
+        "WWDC",
+        "indiscrezioni"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+      "title": "iOS 28 could revamp iPhone multitasking, per report",
+      "publisher": "9to5Mac",
+      "role": "primary",
+      "accessed_at": "2026-12-14T01:07:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+      "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-14T01:06:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/",
+      "title": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
+      "publisher": "MacRumors",
+      "role": "context",
+      "accessed_at": "2026-12-14T01:07:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "publisher": "MacRumors",
+      "role": "context",
+      "accessed_at": "2026-12-14T01:07:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Mark Gurman reported in his Power On newsletter that Apple is working on a multitasking rethink for iOS 28.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+        "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"
+      ],
+      "evidence_excerpt": "Apple is working on a multitasking rethink for iOS 28 and other operating systems."
+    },
+    {
+      "id": "c2",
+      "text": "Gurman wrote that multitasking and app-switching features are expected to be among the tentpole offerings at June's WWDC.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "multitasking and app-switching features are expected to be some of the tentpole offerings at June’s WWDC"
+    },
+    {
+      "id": "c3",
+      "text": "Development of next year's Apple operating systems is starting to heat up inside the company.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "Development of next year’s Apple operating systems is starting to heat up inside the company"
+    },
+    {
+      "id": "c4",
+      "text": "Apple is working on how to redesign its multitasking system to capitalize on hardware changes.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "Apple is working on how it can redesign its multitasking system to capitalize on hardware changes."
+    },
+    {
+      "id": "c5",
+      "text": "Gurman pointed to larger-screen iPhones such as the iPhone Duo and next year's rumored iPhone 20 Pro models with curved glass.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"
+      ],
+      "evidence_excerpt": "for iPhone models with larger screens, such as the iPhone Duo and next year's rumored iPhone 20 Pro models with curved glass."
+    },
+    {
+      "id": "c6",
+      "text": "Gurman did not provide specific details about the planned changes.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "but he did not provide any specific details"
+    },
+    {
+      "id": "c7",
+      "text": "Gurman reported that the iPhone 20 Pro and Pro Max will be major overhauls with nearly invisible bezels and glass that curves around all four edges.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/"
+      ],
+      "evidence_excerpt": "nearly invisible bezels and glass that curves around all four edges of the devices"
+    },
+    {
+      "id": "c8",
+      "text": "On the iPhone Duo, iOS treats the inner display in landscape essentially as two iPhones side by side, with dual Home Screens and app switchers.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "iOS essentially treats it as two iPhones side by side, with dual Home Screens and app switchers."
+    },
+    {
+      "id": "c9",
+      "text": "Gurman points out the need for more advanced picture-in-picture capabilities on iPhone Duo.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "Gurman rightfully points out the need for more advanced picture-in-picture capabilities on iPhone Duo."
+    },
+    {
+      "id": "c10",
+      "text": "Gurman says the features could also come to Apple's other operating systems.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "Gurman says these features could also come to Apple’s other new operating systems"
+    },
+    {
+      "id": "c11",
+      "text": "The iPad and Mac already offer several multitasking options, including windowing and Stage Manager.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "evidence_excerpt": "The iPad and Mac currently have multiple different multi-tasking options, including windowing and Stage Manager."
+    },
+    {
+      "id": "c12",
+      "text": "On December 6, 2026, Gurman reported that Craig Federighi pushed back internally on the idea of fundamentally rebuilding iOS.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/"
+      ],
+      "evidence_excerpt": "pushed back internally on the idea of fundamentally rebuilding iOS."
+    },
+    {
+      "id": "c13",
+      "text": "Apple had begun discussing how to address the emerging world of AI agents.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/"
+      ],
+      "evidence_excerpt": "how it would address the emerging world of AI agents"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "spec_table"
+    ],
+    "note": "Compares 9to5Mac's and MacRumors' readings of Gurman's report, links it to the same-day iPhone 20 Pro redesign report and the December 6 report that Federighi resisted rebuilding iOS, describes current iPhone Duo multitasking, and summarises what is and is not known in a table."
+  },
+  "cover_scene": "a large foldable smartphone lying open on a desk beside a curved-glass phone, morning light in a quiet Cupertino office",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-14T01:08:16Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
