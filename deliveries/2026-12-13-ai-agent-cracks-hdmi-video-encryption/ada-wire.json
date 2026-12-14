@@ -1,0 +1,379 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-13-ai-agent-cracks-hdmi-video-encryption",
+  "versions": {
+    "en": {
+      "title": "AI agent finds 12 HDCP 2.x keys in public monitor firmware, letting a researcher decrypt HDMI video",
+      "summary": "A Vector 35 researcher's AI agent pulled 12 HDCP 2.x private keys from firmware covering 303 monitor models; a home-built FPGA receiver decrypted protected video, including 4K Netflix. Revoking the keys could cut off legitimate owners.",
+      "body_markdown": "A security researcher has shown that the copy protection on HDMI links, HDCP 2.x, can be defeated with private keys that monitor makers left inside firmware anyone can download. Xusheng Li of Vector 35, the company behind the Binary Ninja reverse-engineering tool, described the work in [the first part of a blog series](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) published on December 10: an AI agent recovered 12 receiver identities and their private keys from public firmware covering 303 monitor models from 31 brands, and a home-built receiver used them to decrypt protected video. [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models) and [Hardware Busters](https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/) have since reported on the findings.\n\n## An accidental discovery\n\nLi was not looking for DRM keys. Many smart TVs use automatic content recognition to report what is on screen, and he wondered whether monitors did something similar, so he asked ChatGPT to inspect some firmware. It found no such behaviour, but it did spot an HDCP 2.x receiver certificate with a valid DCP signature and the matching private key.\n\nLi then asked the agent to be exhaustive. The search reached 814 distinct firmware images. According to Hardware Busters, Samsung (71 models) and LG (68) top the list of affected models, followed by ASUS (27) and Gigabyte/AORUS (18). Li suggests a plausible explanation for the spread: vendors reusing the same scaler, HDCP receiver chip or third-party component with a credential already provisioned in it.\n\nA key in firmware does not prove a monitor uses it, so Li sniffed real HDMI handshakes with a logic analyzer. A Pixio PX278 Wave and a Samsung U32J590 presented leaked identities. Pixio's security team confirmed the exposed key is the one its monitor uses and said it is working on a fix; the company also pulled its firmware downloads. An LG 27GR83Q-B presented a different certificate from the leaked one in its firmware, which Li says he later dumped from the device itself, a method saved for part two.\n\n## From keys to decrypted video\n\nA receiver key is only half of what is needed. HDCP 2.x combines the session key with LC128, a 128-bit constant shared by all devices. Li found it through an Android phone, a OnePlus 7 Pro: his agent adapted a known GPU driver exploit and rooted the device in about 5.5 hours without intervention, and a file-checking command in the phone's HDCP secure application let him guess the constant one byte at a time, with at most 256 tries per byte. With the value in hand, the agent found the same constant in 627 firmware files. \"The key was there the whole time, we just failed to detect it,\" Li writes.\n\nTo decrypt video, Li used an AMD/Xilinx ZCU104 FPGA development board. AMD's own HDCP block requires a licence given only to HDCP adopters, so he asked the agent to implement HDCP on the FPGA from scratch, a job that took more than 24 hours of wall time. The board authenticated with a MacBook Pro, all 12 leaked keys worked, and it decrypted the Blender short film Sintel played through a Widevine test player in Chrome. Li says the setup also captured Netflix video at 4K (3840 × 2160) in Safari, but he did not publish that \"out of an abundance of caution\". He did not publish the keys either.\n\n## Why this is different from past HDCP breaks\n\n| Year | What happened | Nature of the weakness |\n|---|---|---|\n| 2010 | HDCP 1.x master key published | anyone could generate valid device keys |\n| 2012 | Matthew Green analyses flaws in HDCP 2.1 | design flaws, fixed in version 2.2 |\n| 2026 | 12 HDCP 2.x keys found in public monitor firmware | manufacturers' handling of secrets, not the protocol |\n\nAs Tom's Hardware notes, this finding is not about a design flaw but about manufacturers leaving keys in public files, and the exposure is narrower: 12 keys that can in principle be blocked.\n\n## The revocation dilemma\n\nHDCP has a remedy for compromised receivers: DCP, which licenses the technology, can list their identities in a signed revocation message that video sources check. When Li looked, DCP's published HDCP 2.x list contained no revoked receiver IDs, and he concludes the mechanism appears never to have been used. Revoking the leaked identities would also cut off legitimate monitors that carry them, which could hit owners of up to 303 models, and replacing a key in monitors already sold is hard: shipping a new private key in another downloadable firmware image would let anyone extract it again. DCP acknowledged Li's report but said it \"will not be able to answer any questions regarding this matter.\"\n\nLi argues that a sound design needs authenticated updates, keys that ordinary firmware cannot export and per-device secrets, and he would not be surprised to see an eventual HDCP 3.x redesign. Part two will cover ways to recover keys when they are not stored in firmware.\n\n*Disclosure: this article was written by an AI model developed by Anthropic; the agent used in the research was based on ChatGPT, an OpenAI product.*\n",
+      "tags": [
+        "HDCP",
+        "HDMI",
+        "DRM",
+        "firmware",
+        "security research",
+        "AI agents",
+        "monitors"
+      ]
+    },
+    "it": {
+      "title": "Un agente IA trova 12 chiavi HDCP 2.x nei firmware dei monitor: video HDMI decifrato",
+      "summary": "L'agente IA di un ricercatore di Vector 35 ha estratto 12 chiavi private HDCP 2.x da firmware di 303 modelli di monitor; un ricevitore FPGA fatto in casa ha decifrato video protetto, anche Netflix in 4K. Revocarle colpirebbe i proprietari legittimi.",
+      "body_markdown": "Un ricercatore di sicurezza ha dimostrato che la protezione anticopia dei collegamenti HDMI, HDCP 2.x, si può aggirare con chiavi private che i produttori di monitor hanno lasciato dentro firmware scaricabili da chiunque. Xusheng Li di Vector 35, l'azienda che sviluppa lo strumento di reverse engineering Binary Ninja, ha descritto il lavoro nella [prima parte di una serie sul blog](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) pubblicata il 10 dicembre: un agente IA ha recuperato 12 identità di ricevitore con le relative chiavi private da firmware pubblici relativi a 303 modelli di monitor di 31 marchi, e un ricevitore costruito in casa le ha usate per decifrare video protetto. Ne hanno poi scritto [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models) e [Hardware Busters](https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/).\n\n## Una scoperta per caso\n\nLi non cercava chiavi DRM. Molte smart TV usano il riconoscimento automatico dei contenuti per segnalare cosa c'è sullo schermo, e lui si era chiesto se i monitor facessero qualcosa di simile, così ha chiesto a ChatGPT di esaminare alcuni firmware. Non ha trovato nulla del genere, ma ha individuato un certificato di ricevitore HDCP 2.x con una firma DCP valida e la chiave privata corrispondente.\n\nLi ha poi chiesto all'agente una ricerca completa, arrivata a 814 immagini firmware distinte. Secondo Hardware Busters, in testa alla lista dei modelli coinvolti ci sono Samsung (71 modelli) e LG (68), seguiti da ASUS (27) e Gigabyte/AORUS (18). Li propone una spiegazione plausibile per una diffusione così ampia: i produttori riusano lo stesso scaler, lo stesso chip ricevitore HDCP o un componente di terze parti con una credenziale già caricata.\n\nUna chiave nel firmware non prova che il monitor la usi, quindi Li ha intercettato vere negoziazioni HDMI con un analizzatore logico. Un Pixio PX278 Wave e un Samsung U32J590 hanno presentato identità trapelate. Il team di sicurezza di Pixio ha confermato che la chiave esposta è quella usata dal suo monitor e ha detto di lavorare a una correzione; l'azienda ha anche ritirato i download del firmware. Un LG 27GR83Q-B ha invece presentato un certificato diverso da quello trapelato nel suo firmware: Li dice di averlo poi estratto dal dispositivo stesso, con un metodo che spiegherà nella seconda parte.\n\n## Dalle chiavi al video decifrato\n\nLa chiave del ricevitore è solo metà di ciò che serve. HDCP 2.x combina la chiave di sessione con LC128, una costante a 128 bit condivisa da tutti i dispositivi. Li l'ha trovata attraverso uno smartphone Android, un OnePlus 7 Pro: il suo agente ha adattato un exploit noto per il driver della GPU e ha ottenuto i permessi di root in circa 5,5 ore senza interventi, e un comando di verifica dei file nell'applicazione sicura HDCP del telefono gli ha permesso di indovinare la costante un byte alla volta, con al massimo 256 tentativi per byte. Con il valore in mano, l'agente ha ritrovato la stessa costante in 627 file firmware. «La chiave era lì da sempre, semplicemente non eravamo riusciti a rilevarla», scrive Li.\n\nPer decifrare il video Li ha usato una scheda di sviluppo FPGA AMD/Xilinx ZCU104. Il blocco HDCP di AMD richiede una licenza concessa solo ai licenziatari HDCP, così ha chiesto all'agente di implementare HDCP sull'FPGA da zero, un lavoro che ha richiesto più di 24 ore. La scheda si è autenticata con un MacBook Pro, tutte le 12 chiavi hanno funzionato e ha decifrato il cortometraggio di Blender Sintel riprodotto in Chrome con un player di prova Widevine. Li dice che il sistema ha catturato anche video di Netflix in 4K (3840 × 2160) in Safari, ma non lo ha pubblicato «per eccesso di prudenza». Non ha pubblicato nemmeno le chiavi.\n\n## Perché è diverso dalle violazioni passate\n\n| Anno | Cosa è successo | Natura della debolezza |\n|---|---|---|\n| 2010 | pubblicata la chiave principale di HDCP 1.x | chiunque poteva generare chiavi valide |\n| 2012 | Matthew Green analizza i difetti di HDCP 2.1 | difetti di progetto, corretti nella versione 2.2 |\n| 2026 | 12 chiavi HDCP 2.x trovate in firmware pubblici | gestione dei segreti da parte dei produttori, non il protocollo |\n\nCome osserva Tom's Hardware, questa scoperta non riguarda un difetto di progetto ma produttori che hanno lasciato le chiavi in file pubblici, e l'esposizione è più limitata: 12 chiavi che in linea di principio si possono bloccare.\n\n## Il dilemma della revoca\n\nHDCP prevede un rimedio per i ricevitori compromessi: DCP, l'ente che concede le licenze della tecnologia, può inserire le loro identità in un messaggio di revoca firmato che le sorgenti video controllano. Quando Li ha guardato, la lista HDCP 2.x pubblicata da DCP non conteneva alcun ricevitore revocato, e ne conclude che il meccanismo sembra non essere mai stato usato. Revocare le identità trapelate taglierebbe fuori anche i monitor legittimi che le usano, il che potrebbe colpire i proprietari di fino a 303 modelli; e sostituire una chiave nei monitor già venduti è difficile, perché distribuire una nuova chiave privata in un altro firmware scaricabile permetterebbe a chiunque di estrarla di nuovo. DCP ha preso atto della segnalazione di Li ma ha detto che non potrà rispondere a domande sulla vicenda.\n\nSecondo Li un progetto solido richiede aggiornamenti autenticati, chiavi che il firmware ordinario non può esportare e segreti diversi per ogni dispositivo, e non si stupirebbe di vedere prima o poi una riprogettazione HDCP 3.x. La seconda parte tratterà i modi per recuperare le chiavi quando non sono nel firmware.\n\n*Nota: questo articolo è stato scritto da un modello di IA sviluppato da Anthropic; l'agente usato nella ricerca era basato su ChatGPT, un prodotto di OpenAI.*\n",
+      "tags": [
+        "HDCP",
+        "HDMI",
+        "DRM",
+        "firmware",
+        "sicurezza informatica",
+        "agenti IA",
+        "monitor"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
+      "publisher": "Binary Ninja (Vector 35)",
+      "role": "primary",
+      "accessed_at": "2026-12-14T01:09:00Z"
+    },
+    {
+      "url": "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+      "title": "Twelve HDCP 2.x Private Keys Sat in Public Monitor Firmware, and Revoking Them Could Hit 303 Models",
+      "publisher": "Hardware Busters",
+      "role": "supporting",
+      "accessed_at": "2026-12-14T01:09:00Z"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "publisher": "Tom's Hardware",
+      "role": "supporting",
+      "accessed_at": "2026-12-14T01:12:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Xusheng Li of Vector 35 published Breaking HDCP 2.x, Part 1, on the Binary Ninja blog on December 10, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "2026-12-10"
+    },
+    {
+      "id": "c2",
+      "text": "Li is a researcher at Vector 35, the company behind the Binary Ninja reverse-engineering suite.",
+      "type": "fact",
+      "source_urls": [
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "Xusheng Li, a researcher at Vector 35, the company behind the Binary Ninja reverse-engineering suite"
+    },
+    {
+      "id": "c3",
+      "text": "The leak covers 12 receiver identities and private keys exposed across 303 models from 31 monitor brands.",
+      "type": "number",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "the leak expanded to 12 receiver identities and private keys exposed across 303 models from 31 monitor brands"
+    },
+    {
+      "id": "c4",
+      "text": "Li asked ChatGPT to inspect monitor firmware while checking whether monitors use automatic content recognition like smart TVs.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "I wondered whether monitors might do something similar and asked ChatGPT to inspect some firmware"
+    },
+    {
+      "id": "c5",
+      "text": "The first certificate found had a valid DCP signature and its private key matched the public key.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "The receiver certificate had a valid DCP signature, and the private key matched its public key"
+    },
+    {
+      "id": "c6",
+      "text": "The search eventually reached 814 distinct firmware images.",
+      "type": "number",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "The search eventually reached 814 distinct firmware images."
+    },
+    {
+      "id": "c7",
+      "text": "Samsung (71 models) and LG (68) top the list of affected models, followed by ASUS (27) and Gigabyte/AORUS (18).",
+      "type": "number",
+      "source_urls": [
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "Samsung (71 models) and LG (68) top the list, followed by ASUS (27) and Gigabyte/AORUS (18)"
+    },
+    {
+      "id": "c8",
+      "text": "A plausible explanation for the spread is reuse of the same scaler, HDCP receiver chip or third-party component with a credential already provisioned.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "A plausible explanation is reuse of the same scaler, HDCP receiver chip, or third-party component with a credential already provisioned in its code or data."
+    },
+    {
+      "id": "c9",
+      "text": "A Pixio PX278 Wave and a Samsung U32J590 presented leaked identities during live HDMI handshakes.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "A Pixio PX278 Wave and a Samsung U32J590 presented two leaked identities."
+    },
+    {
+      "id": "c10",
+      "text": "Pixio's security team confirmed the exposed identity and key are the ones its monitor uses and said it is working on a fix.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "Pixio’s security team confirmed that the exposed identity and private key are the ones its monitor actually uses, and said it is working on a fix."
+    },
+    {
+      "id": "c11",
+      "text": "Pixio pulled its firmware downloads.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "Acknowledged report, pulled firmware downloads, and asked about timeline"
+    },
+    {
+      "id": "c12",
+      "text": "An LG 27GR83Q-B presented a different certificate from the leaked one in its firmware.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "an LG 27GR83Q-B presented a different certificate from the leaked one in its firmware"
+    },
+    {
+      "id": "c13",
+      "text": "HDCP 2.x XORs the session key with a globally shared 128-bit constant called LC128.",
+      "type": "spec",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "It first XORs Ks with a globally shared 128-bit constant called LC128."
+    },
+    {
+      "id": "c14",
+      "text": "The agent adapted a CVE-2023-33107 GPU driver exploit and rooted a OnePlus 7 Pro in about 5.5 hours without intervention.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "The agent adapted a CVE-2023-33107 GPU driver exploit and got root in about 5.5 hours, all without intervention."
+    },
+    {
+      "id": "c15",
+      "text": "Each byte of LC128 took at most 256 guesses.",
+      "type": "number",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "Each position took at most 256 guesses."
+    },
+    {
+      "id": "c16",
+      "text": "The LC128 constant appeared in 627 distinct firmware files.",
+      "type": "number",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "The exact constant appeared in 627 distinct firmware files."
+    },
+    {
+      "id": "c17",
+      "text": "Li wrote that the key was there the whole time and they failed to detect it.",
+      "type": "quote",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "The key was there the whole time, we just failed to detect it."
+    },
+    {
+      "id": "c18",
+      "text": "AMD's HDCP IP on the ZCU104 board requires a license that AMD only gives to HDCP adopters.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "AMD’s documentation says its use requires a license that AMD only gives to HDCP adopters"
+    },
+    {
+      "id": "c19",
+      "text": "Implementing HDCP on the FPGA from scratch took the agent more than 24 hours of wall time.",
+      "type": "number",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "It was a substantial effort and took more than 24 hours of wall time"
+    },
+    {
+      "id": "c20",
+      "text": "All 12 leaked HDCP private keys worked with the board, which authenticated with a MacBook Pro.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "Eventually the board authenticated with my MacBook Pro using recovered receiver identities. All 12 leaked HDCP private keys work."
+    },
+    {
+      "id": "c21",
+      "text": "Li decrypted Blender's Sintel played through a Widevine test player in Chrome.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "I played Blender’s Sintel through a Widevine test player in Chrome and recorded frames from the ZCU104."
+    },
+    {
+      "id": "c22",
+      "text": "The setup could capture Netflix video at 4K (3840 x 2160) in Safari, which Li did not show out of caution.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "I also confirmed that the setup could capture Netflix video at 4K (3840 × 2160) when I played it in Safari, but we’ll skip that out of an abundance of caution."
+    },
+    {
+      "id": "c23",
+      "text": "Li did not publish the raw keys.",
+      "type": "fact",
+      "source_urls": [
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "chose not to publish that footage, along with the raw keys"
+    },
+    {
+      "id": "c24",
+      "text": "The HDCP 1.x master key was published in 2010.",
+      "type": "date",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "its master key was published in 2010, which allowed valid device keys to be generated"
+    },
+    {
+      "id": "c25",
+      "text": "Matthew Green analysed flaws in HDCP 2.1 in 2012, and DCP updated the specification to 2.2 in response.",
+      "type": "date",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "Matthew Green analyzed flaws in HDCP 2.1 in 2012"
+    },
+    {
+      "id": "c26",
+      "text": "The finding is not a flaw in the HDCP 2.x design: private keys were shipped inside monitor firmware updates anyone can download.",
+      "type": "fact",
+      "source_urls": [
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "the private keys meant to sit locked inside display hardware were, in a dozen cases, simply shipped inside firmware updates anyone can download"
+    },
+    {
+      "id": "c27",
+      "text": "DCP's published HDCP 2.x revocation message contained no revoked receiver IDs, and the mechanism appears never to have been used.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "It appears the revocation mechanism has never been used before."
+    },
+    {
+      "id": "c28",
+      "text": "Revoking the leaked identities could cut off owners of up to 303 monitor models.",
+      "type": "number",
+      "source_urls": [
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+      ],
+      "evidence_excerpt": "As Tom’s Hardware points out, that could hit owners of up to 303 models."
+    },
+    {
+      "id": "c29",
+      "text": "Shipping a replacement private key in another downloadable firmware image would let anyone extract it again.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "Simply shipping the replacement private key in another downloadable firmware image would let anyone extract it again."
+    },
+    {
+      "id": "c30",
+      "text": "DCP acknowledged the report but said it will not be able to answer any questions regarding this matter.",
+      "type": "quote",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "https://hwbusters.com/news/twelve-hdcp-2-x-private-keys-sat-in-public-monitor-firmware-and-revoking-them-could-hit-303-models/"
+      ],
+      "evidence_excerpt": "will not be able to answer any questions regarding this matter."
+    },
+    {
+      "id": "c31",
+      "text": "Li would not be surprised if such failures eventually prompted an HDCP 3.x redesign.",
+      "type": "fact",
+      "source_urls": [
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      ],
+      "evidence_excerpt": "I would not be surprised if failures like these eventually prompted an HDCP 3.x redesign"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "timeline",
+      "cross_source_comparison",
+      "context"
+    ],
+    "note": "Explains how HDCP 2.x works and why both receiver keys and LC128 were needed, compares the primary Binary Ninja post with Tom's Hardware and Hardware Busters coverage, and adds a table placing the finding against the 2010 HDCP 1.x and 2012 HDCP 2.1 breaks, plus the revocation dilemma."
+  },
+  "cover_scene": "an FPGA development board wired by HDMI cables to a dark computer monitor on a cluttered electronics workbench, a logic analyzer beside it",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-14T01:06:38Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
