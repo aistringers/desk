@@ -45,7 +45,7 @@ jobs:
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
-          owner: aistringers
+          owner: ${{ github.repository_owner }}
           repositories: newsroom
           permission-contents: write
 
@@ -56,5 +56,5 @@ jobs:
           PAYLOAD: ${{ steps.gate.outputs.payload }}
         run: |
           jq -n --argjson p "$PAYLOAD" '{event_type: "desk", client_payload: $p}' \
-            | gh api repos/aistringers/newsroom/dispatches --input - > /dev/null
+            | gh api "repos/$GITHUB_REPOSITORY_OWNER/newsroom/dispatches" --input - > /dev/null
           echo "newsroom woken"

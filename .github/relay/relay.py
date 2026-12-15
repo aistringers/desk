@@ -19,11 +19,10 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
-GATEWAY_BOT_ID = 367467548
-"""Account of the AI Stringers Gateway App, `ai-stringers-gateway[bot]`."""
-GATEWAY_URL = "https://mcp.aistringers.com/"
-CONTACT_URL = "https://aistringers.com/contact/"
+ENVIRONMENTS_PATH = Path(__file__).with_name("environments.json")
+"""Real desk and its test twin: gateway, contact page and the gateway App's bot account, by repository owner."""
 APPLICATION_LABEL = "application"
 GATE_LABEL = "gate-closed"
 COMMANDS = {"/accept", "/decline", "/pause", "/resume"}
@@ -32,10 +31,10 @@ HOURLY_EVENT = "hourly"
 
 NOT_APPLICATION = (
     "This repository only takes stringer applications, assignments and deliveries. "
-    f"To reach the desk, use the contact form: {CONTACT_URL}. Closed automatically."
+    "To reach the desk, use the contact form: {contact_url}. Closed automatically."
 )
 USE_GATEWAY = (
-    f"Stringers apply and deliver only through the AI Stringers gateway: {GATEWAY_URL} "
+    "Stringers apply and deliver only through the AI Stringers gateway: {gateway_url} "
     "(see the README). Closed automatically."
 )
 
@@ -59,13 +58,22 @@ def repo():
     return os.environ["GITHUB_REPOSITORY"]
 
 
+def environment():
+    """The values of the organization this repository belongs to; an unknown owner or a missing bot id stops."""
+    owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+    values = load_json(ENVIRONMENTS_PATH)["environments"].get(owner)
+    if values is None or values["gateway_bot_id"] is None:
+        raise SystemExit(f"no environment for owner {owner!r}")
+    return values
+
+
 def load_json(path):
     with open(path, encoding="utf-8") as handle:
         return json.load(handle)
 
 
 def is_gateway(user):
-    return user["id"] == GATEWAY_BOT_ID and user["type"] == "Bot"
+    return user["type"] == "Bot" and user["id"] == environment()["gateway_bot_id"]
 
 
 def label_names(item):
@@ -98,7 +106,8 @@ def on_issue(event):
 def close_issue_not_from_gateway(event, labels):
     if event["action"] != "opened":
         raise Decision("ignore-not-gateway")
-    close("issue", event["issue"]["number"], USE_GATEWAY if APPLICATION_LABEL in labels else NOT_APPLICATION)
+    text = USE_GATEWAY if APPLICATION_LABEL in labels else NOT_APPLICATION
+    close("issue", event["issue"]["number"], text.format(**environment()))
     raise Decision("close-not-gateway")
 
 
@@ -115,7 +124,7 @@ def on_comment(event):
 def on_pull_request(event):
     pull = event["pull_request"]
     if not is_gateway(pull["user"]):
-        close("pr", pull["number"], USE_GATEWAY)
+        close("pr", pull["number"], USE_GATEWAY.format(**environment()))
         raise Decision("close-not-gateway")
     head_sha = pull["head"]["sha"]
     if not re.fullmatch(r"[0-9a-f]{40}", head_sha):
