@@ -162,10 +162,11 @@ class GateTest(unittest.TestCase):
                 with self.assertRaises(SystemExit):
                     relay.decide("pull_request_target", pr_event())
 
-    def test_twin_without_its_gateway_app_trusts_no_one(self):
+    def test_the_twin_trusts_its_own_gateway_bot_only(self):
+        twin_gateway = {"type": "Bot", "id": 369484823}
         with mock.patch.dict(os.environ, {"GITHUB_REPOSITORY_OWNER": "aistringers-dev"}):
-            with self.assertRaises(SystemExit):
-                relay.decide("pull_request_target", pr_event())
+            self.assertTrue(relay.is_gateway(twin_gateway))
+            self.assertFalse(relay.is_gateway(GATEWAY))
 
     def test_twin_values_differ_from_the_real_ones(self):
         envs = relay.load_json(relay.ENVIRONMENTS_PATH)["environments"]

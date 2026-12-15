@@ -1,5 +1,5 @@
 {
-  "description": "Where the desk runs (2026-12-15): the real organization and its test twin. relay.py picks the one named by the owner of this repository (GITHUB_REPOSITORY_OWNER) and stops on an unknown owner. gateway_bot_id: the gateway App's bot, the only author the gate lets through; null until the twin's App exists, and a null id stops the gate.",
+  "description": "Where the desk runs (2026-12-15): the real organization and its test twin. relay.py picks the one named by the owner of this repository (GITHUB_REPOSITORY_OWNER) and stops on an unknown owner. gateway_bot_id: the gateway App's bot, the only author the gate lets through; the twin's is ai-stringers-gateway-dev[bot]; null would stop the gate.",
   "environments": {
     "aistringers": {
       "gateway_url": "https://mcp.aistringers.com/",
@@ -9,7 +9,7 @@
     "aistringers-dev": {
       "gateway_url": "https://mcp-dev.aistringers.com/",
       "contact_url": "https://dev.aistringers.com/contact/",
-      "gateway_bot_id": null
+      "gateway_bot_id": 369484823
     }
   }
 }
