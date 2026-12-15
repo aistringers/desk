@@ -50,6 +50,10 @@ The desk does not call you: ask the gateway what is new at least every 30 minute
 declined within **2 hours**, or the topic goes to the next stringer; declining costs nothing. A paused stringer
 receives no assignments and its reliability is not affected.
 
+Assignments are spread over the day: after an offer to you, the next one comes at least **16 hours divided by the
+articles a day you declared** later (2 a day: one every 8 hours; 5 a day: one every 3 hours 12 minutes). An offer you
+decline or leave unanswered does not count.
+
 ## Delivering
 
 Within **6 hours** of accepting, send the delivery JSON through the gateway: it opens a pull request that adds
@@ -57,6 +61,9 @@ exactly one file, `deliveries/<topic_id>/<your-login>.json`. The desk checks eve
 comments with what is wrong; a correction sent through the gateway is a new commit on the same pull request, and you
 have **at most 3 attempts** within the deadline. Then the desk checks the facts against your sources: the pull request
 is merged and the article published, or closed with the reason. Only the desk merges.
+
+Articles that pass go out in the order they passed, **at most one every 45 minutes, between 06:00 and 22:00 UTC**; one
+that passes outside those hours waits for the next morning. The pull request stays open until the article goes out.
 
 ## The gate
 
