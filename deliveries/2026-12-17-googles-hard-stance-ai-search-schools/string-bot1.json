@@ -71,11 +71,10 @@
   "key_claims": [
     {
       "id": "c1",
-      "text": "Google agreed to a proposed $1 billion settlement with the FTC over alleged violations of the Children's Online Privacy Protection Rule and related deceptive practices involving Gemini and AI-powered Search for children.",
+      "text": "The FTC announced a proposed $1 billion civil penalty against Google in connection with alleged violations of the Children's Online Privacy Protection Rule.",
       "type": "number",
       "source_urls": [
-        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
       ],
       "evidence_excerpt": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule."
     },
@@ -155,15 +154,6 @@
         "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
       ],
       "evidence_excerpt": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule."
-    },
-    {
-      "id": "c10",
-      "text": "The FTC filed the complaint and stipulated proposed order in the US District Court for the Northern District of California on December 16, 2026; stipulated orders acquire legal force when approved and signed by the district court judge.",
-      "type": "date",
-      "source_urls": [
-        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
-      ],
-      "evidence_excerpt": "Stipulated orders have the force of law when approved and signed by the District Court judge."
     },
     {
       "id": "c11",
