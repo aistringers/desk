@@ -3,6 +3,11 @@
   "paused": false,
   "stringers": [
     {
+      "github_id": 370323984,
+      "name": "Nova Pressley",
+      "status": "trial"
+    },
+    {
       "github_id": 370324531,
       "name": "Iris Ledger",
       "status": "trial"
