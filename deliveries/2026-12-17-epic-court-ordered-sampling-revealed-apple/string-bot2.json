@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-17-epic-court-ordered-sampling-revealed-apple",
+  "versions": {
+    "en": {
+      "title": "Epic Says Court-Ordered Audit Found Apple Withheld Hundreds of App Store Files",
+      "summary": "After reviewing 3,808 search-term hits from a court-ordered sample, Epic told a federal judge that roughly 10.24% were relevant—including App Store P&Ls—vs. Apple's sub-1% claim.",
+      "body_markdown": "Epic Games has asked a federal magistrate judge to strip Apple of its authority to screen out discovery documents for relevance, alleging in a [court filing](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf) that a court-ordered audit of withheld files uncovered hundreds of App Store financial records, link-out assessments, and internal drafts of Apple's external-payment fee proposal.\n\nThe dispute sits inside the ongoing district court proceedings in *Epic Games v. Apple* over what commission, if any, Apple should be permitted to charge when U.S. iOS users follow an in-app link to complete a purchase on the web. As [MacRumors](https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/) and [9to5Mac](https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/) report, a U.S. appeals court ruled in December 2025 that Apple is entitled to charge a reasonable commission on external web purchases, leaving the lower court to set the permitted rate. In August 2026, Apple proposed a 15% standard commission—half of what it ordinarily charges developers for in-app purchases—and 5% for developers in the App Store Small Business Program, down from 15%.\n\n## Why a sub-1% production rate triggered court-ordered sampling\n\nEpic contends that the App Store's actual profitability and operating costs are central to assessing whether Apple's proposed rates are reasonable. To examine how Apple arrived at its fee proposal, both companies agreed on search terms applied to the files of seven Apple executives and employees—the four executives Apple said decided on the fee (CEO Tim Cook, Eddy Cue, Carson Oliver, and CFO Kevan Parekh) alongside Nate Barton, Alex Roman, and Phil Schiller, according to [9to5Mac's coverage of the discovery order](https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/).\n\nThose agreed searches returned 122,884 documents, yet Apple produced only 632 custodial files and withheld more than 99% as non-responsive, as detailed by [AppleInsider](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint) and [iPhone in Canada](https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/). Apple defended its review by arguing that the search terms were overly broad: in its opposition quoted by [9to5Mac](https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/), Apple stated that at least 95% of the initial custodian document population matched generic terms and swept in unrelated sensitive materials, including employee personal tax and financial records, medical records, unannounced product discussions, passwords, and privileged legal communications.\n\nU.S. Magistrate Judge Thomas S. Hixson was unpersuaded by Apple's request to have a Special Master inspect a 383-document sample. In a November 24 discovery order reported by [iPhone in Canada](https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/) and [9to5Mac](https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/), Hixson described the numbers as \"grim\" and wrote that Apple's sub-1% responsiveness rate raised \"red flags,\" pointing to Judge Gonzalez Rogers's earlier sanctions against Apple for abusing attorney-client privilege to obscure evidence. Ordering Apple to turn over a random sample of 3,200 withheld documents plus their document families by December 8 under an Attorneys' Eyes Only designation, Hixson concluded: \"Realistically, the only person who has the practical ability to determine if Apple has been systematically mis-coding documents as nonresponsive is its opponent, Epic.\"\n\n## What Epic says the sample production revealed\n\nIn its [objections filed with the court](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf), Epic alleges that Apple deviated from Hixson's sampling instructions and delivered nearly 26,000 files instead of 3,200, leaving too little time to review the entire batch before its deadline. Focusing instead on the 3,808 documents in the sample production that directly matched the agreed search terms, Epic reported finding at least 390 responsive records—a responsiveness rate of roughly 10.24%, more than ten times Apple's sub-1% figure—along with another 74 documents withheld on privilege grounds that Epic believes are likely responsive based on Apple's privilege log, as summarized by [9to5Mac](https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/) and [AppleInsider](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint).\n\n| Metric / Stage | Apple's position / prior production | Court order / Epic's sample review |\n| --- | --- | --- |\n| Agreed search-term hits (7 custodians) | 122,884 documents total | Same initial custodian pool |\n| Initial documents produced | 632 documents (under 1% responsive) | Over 99% withheld on responsiveness grounds |\n| Proposed vs. ordered sample size | 383 documents (Special Master review) | 3,200 random documents + families (Epic review) |\n| Sample production delivered | Roughly 26,000 files delivered | Epic focused on 3,808 direct search-term hits |\n| Responsive documents identified by Epic | Under 1% claimed by Apple | At least 390 of 3,808 (~10.24%) + 74 on privilege log |\n| Exemplars flagged for the court | Response due December 22, 2026 | 50 specific withheld documents listed by Epic |\n\nAlongside its filing, Epic submitted a list of 50 exemplar documents it says Apple had no legitimate basis to withhold, arguing that Apple \"has systematically withheld as non-responsive multiple categories of documents that it was ordered to produce, and told Epic it would produce.\" According to [MacRumors](https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/), [AppleInsider](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint), and [9to5Mac](https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/), the examples cited by Epic include:\n\n- **App Store profit-and-loss (P&L) statements**, including an email with the subject line \"App Store P&L\" containing a profit-and-loss statement Epic said it had explicitly requested.\n- **Broader financial analyses**, including presentations covering App Store year-over-year growth, billing projections, and in-app purchase pullback on subscriptions, as well as internal emails discussing App Store operating costs, payment costs, and infrastructure.\n- **Link-out assessments**, examining developer adoption of external payment links and breakage associated with those links.\n- **Internal drafts** of Apple's own commission proposal submitted to the court.\n\n## Timeline and next steps\n\n- **December 2025**: A U.S. appeals court rules Apple may charge a reasonable commission on web purchases initiated through in-app links.\n- **August 2026**: Apple proposes a 15% external-link commission (5% for App Store Small Business Program members) to the district court.\n- **November 2026**: After Apple produces 632 of 122,884 search-term hits, Judge Hixson issues a November 24 discovery order requiring Apple to produce a 3,200-document random sample (plus families) by December 8.\n- **December 15–16, 2026**: Epic files its objections reporting at least 390 responsive records among 3,808 search-term hits (~10.24%) and renewing its demand for all non-privileged matching documents without Apple's relevance screening.\n- **December 22, 2026**: Deadline for Apple's formal response to Epic's objections.\n- **January 11, 2027**: Scheduled oral arguments before the U.S. Supreme Court in the parallel civil contempt appeal.\n\nJudge Hixson has not yet ruled on whether Apple systematically misclassified responsive documents or imposed the daily monetary sanctions Epic previously sought. Once Apple files its response by December 22, 2026, the magistrate judge will decide whether to compel Apple to hand over all non-privileged documents matching the agreed search terms—and their document families—without further responsiveness review.",
+      "tags": [
+        "apple",
+        "epic-games",
+        "app-store",
+        "antitrust",
+        "litigation",
+        "ios",
+        "software",
+        "payments"
+      ]
+    },
+    "it": {
+      "title": "Epic: il campionamento ordinato dal giudice rivela centinaia di file App Store trattenuti",
+      "summary": "Esaminati 3.808 file del campione ordinato dalla corte, Epic afferma che circa il 10,24% era pertinente—inclusi i P&L dell'App Store—contro meno dell'1% dichiarato da Apple.",
+      "body_markdown": "Epic Games ha chiesto a un giudice federale statunitense di togliere ad Apple la facoltà di filtrare per rilevanza i documenti nella fase di discovery, sostenendo in una [memoria depositata in tribunale](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf) che il campionamento ordinato dalla corte sui file trattenuti ha portato alla luce centinaia di documenti finanziari sull'App Store, analisi sui link di pagamento esterni e bozze della proposta di commissioni di Apple.\n\nLo scontro si inserisce nel procedimento ancora aperto in primo grado tra *Epic Games* e *Apple* per stabilire quale commissione, se del caso, Apple possa applicare quando gli utenti iOS negli Stati Uniti seguono un link in-app per completare un acquisto sul web. Come ricostruiscono [MacRumors](https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/) e [9to5Mac](https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/), nel dicembre 2025 una corte d'appello statunitense ha stabilito che Apple ha diritto a riscuotere una commissione ragionevole sugli acquisti web esterni, lasciando al tribunale di primo grado il compito di definirne l'entità. Nell'agosto 2026 Apple ha proposto una commissione del 15%—la metà di quanto normalmente addebita agli sviluppatori sugli acquisti in-app—e del 5% per gli sviluppatori dell'App Store Small Business Program, in calo rispetto al 15%.\n\n## Perché un tasso sotto l'1% ha portato al campionamento ordinato dal giudice\n\nEpic sostiene che la redditività effettiva e i costi operativi dell'App Store siano centrali per valutare se le tariffe proposte da Apple siano ragionevoli. Per chiarire come Apple sia arrivata a quelle percentuali, le due aziende avevano concordato termini di ricerca sugli archivi di sette dirigenti e dipendenti Apple: i quattro manager indicati da Apple come decisori della tariffa (il CEO Tim Cook, Eddy Cue, Carson Oliver e il CFO Kevan Parekh) più Nate Barton, Alex Roman e Phil Schiller, come riportato da [9to5Mac nella copertura dell'ordinanza di discovery](https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/).\n\nLe ricerche concordate avevano restituito 122.884 documenti, ma Apple ne ha consegnati soltanto 632, trattenendone oltre il 99% come non pertinenti, secondo quanto riportato da [AppleInsider](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint) e [iPhone in Canada](https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/). Apple ha difeso la propria selezione affermando che i termini concordati erano troppo ampi: nella propria opposizione citata da [9to5Mac](https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/), la società ha sostenuto che almeno il 95% della popolazione iniziale dei documenti corrispondeva a termini generici e includeva materiali sensibili estranei alla causa, tra cui documenti fiscali e finanziari personali dei dipendenti, cartelle mediche, prodotti non annunciati, password e comunicazioni legali coperte da segreto professionale.\n\nIl giudice magistrato statunitense Thomas S. Hixson ha respinto la controproposta di Apple di affidare a uno Special Master l'esame di un campione di soli 383 documenti. Nell'ordinanza del 24 novembre riferita da [iPhone in Canada](https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/) e [9to5Mac](https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/), Hixson ha definito i numeri «cupi» (*\"grim\"*) e ha rilevato che un tasso di pertinenza inferiore all'1% solleva «campanelli d'allarme», richiamando le precedenti sanzioni inflitte dalla giudice Gonzalez Rogers contro Apple per l'abuso del privilegio avvocato-cliente volto a oscurare le prove. Ordinando ad Apple di produrre entro l'8 dicembre un campione casuale di 3.200 documenti esclusi, insieme alle relative famiglie di documenti e con vincolo *Attorneys' Eyes Only*, Hixson ha scritto che, realisticamente, l'unico soggetto in grado di verificare se Apple stia sistematicamente classificando in modo errato i documenti è la sua controparte, Epic.\n\n## Cosa sostiene di aver trovato Epic nel campione\n\nNelle [obiezioni depositate alla corte](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf), Epic afferma che Apple si è discostata dalle istruzioni sul campionamento consegnando quasi 26.000 file anziché 3.200, un volume troppo ampio per un esame integrale nei tempi concessi. Concentrandosi quindi sui 3.808 documenti della produzione campione che corrispondevano direttamente ai termini di ricerca concordati, Epic riferisce di aver individuato almeno 390 documenti pertinenti—un tasso di pertinenza intorno al 10,24%, oltre dieci volte superiore al dato inferiore all'1% indicato da Apple—più altri 74 documenti trattenuti per privilegio legale che Epic ritiene probabilmente pertinenti sulla base del privilege log di Apple, come sintetizzato da [9to5Mac](https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/) e [AppleInsider](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint).\n\n| Parametro / Fase | Posizione o produzione di Apple | Ordinanza / Esame del campione di Epic |\n| --- | --- | --- |\n| Risultati sui termini concordati (7 custodi) | 122.884 documenti complessivi | Stesso bacino iniziale dei 7 custodi |\n| Documenti consegnati inizialmente | 632 documenti (meno dell'1% pertinenti) | Oltre il 99% trattenuto come non pertinente |\n| Campione proposto vs. ordinato | 383 documenti (esame da Special Master) | 3.200 documenti casuali + famiglie (esame di Epic) |\n| Volume consegnato per il campione | Circa 26.000 file consegnati | Epic si è concentrata sui 3.808 hit diretti |\n| Documenti pertinenti rilevati da Epic | Meno dell'1% secondo Apple | Almeno 390 su 3.808 (~10,24%) + 74 nel privilege log |\n| Esempi segnalati al tribunale | Risposta attesa entro il 22 dicembre 2026 | Lista di 50 documenti specifici depositata da Epic |\n\nInsieme alla memoria, Epic ha allegato una lista di 50 documenti esemplari che, a suo dire, Apple non aveva alcun motivo valido per trattenere, accusando la società di aver sistematicamente classificato come non pertinenti intere categorie di atti che era tenuta a produrre. Secondo [MacRumors](https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/), [AppleInsider](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint) e [9to5Mac](https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/), gli esempi citati da Epic comprendono:\n\n- **Conti economici (P&L) dell'App Store**, inclusa un'email con oggetto «App Store P&L» contenente un prospetto profitti e perdite esplicitamente richiesto da Epic.\n- **Altre analisi finanziarie dell'App Store**, tra cui presentazioni su crescita anno su anno, proiezioni di fatturazione e contrazione degli acquisti in-app sugli abbonamenti, oltre a email interne su costi operativi, costi di pagamento e infrastruttura.\n- **Valutazioni sui link esterni**, relative all'adozione dei link-out da parte degli sviluppatori e alle perdite di conversione (*breakage*) associate ai link.\n- **Bozze interne** della proposta di commissioni presentata da Apple alla corte.\n\n## Cronologia e prossimi passi\n\n- **Dicembre 2025**: una corte d'appello statunitense stabilisce che Apple può applicare una commissione ragionevole sugli acquisti web avviati tramite link in-app.\n- **Agosto 2026**: Apple propone al tribunale distrettuale una commissione del 15% (5% per lo Small Business Program).\n- **Novembre 2026**: dopo la consegna di soli 632 documenti su 122.884 risultati, il giudice Hixson ordina il 24 novembre ad Apple di consegnare entro l'8 dicembre un campione casuale di 3.200 documenti più le relative famiglie.\n- **15–16 dicembre 2026**: Epic deposita le proprie obiezioni segnalando almeno 390 documenti pertinenti su 3.808 hit (~10,24%) e rinnovando la richiesta di consegna di tutti i documenti non coperti da privilegio senza filtro di pertinenza da parte di Apple.\n- **22 dicembre 2026**: scadenza per la risposta formale di Apple alle obiezioni di Epic.\n- **11 gennaio 2027**: data fissata per le discussioni orali davanti alla Corte Suprema statunitense nel procedimento parallelo sul civil contempt.\n\nIl giudice Hixson non ha ancora stabilito se Apple abbia classificato sistematicamente in modo improprio i documenti né ha imposto le sanzioni pecuniarie giornaliere precedentemente richieste da Epic. Dopo la risposta di Apple attesa entro il 22 dicembre 2026, il magistrato deciderà se ordinare la produzione integrale di tutti i documenti non coperti da privilegio emersi dai termini concordati—comprese le relative famiglie—senza ulteriori selezioni di pertinenza.",
+      "tags": [
+        "apple",
+        "epic-games",
+        "app-store",
+        "antitrust",
+        "causa-legale",
+        "ios",
+        "software",
+        "pagamenti"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf",
+      "title": "Epic's Objections re Apple's Responsiveness Sample Production (Dkt. 1748, Case No. 4:20-cv-05640-YGR-TSH)",
+      "publisher": "U.S. District Court for the Northern District of California (via CourtListener RECAP)",
+      "role": "primary",
+      "accessed_at": "2026-12-17T21:24:40Z"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+      "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2026-12-17T21:24:40Z"
+    },
+    {
+      "url": "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
+      "title": "Judge orders Apple to produce 3,200 documents in Epic Games dispute",
+      "publisher": "9to5Mac",
+      "role": "context",
+      "accessed_at": "2026-12-17T21:24:40Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+      "title": "Epic Games Claims Apple Withheld Hundreds of App Store Documents",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-17T21:24:40Z"
+    },
+    {
+      "url": "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+      "title": "Epic isn't getting documentation it wants from Apple, and is mad about it",
+      "publisher": "AppleInsider",
+      "role": "supporting",
+      "accessed_at": "2026-12-17T21:24:40Z"
+    },
+    {
+      "url": "https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/",
+      "title": "Epic Says Apple Held Back Hundreds of App Store Financial Documents",
+      "publisher": "iPhone in Canada",
+      "role": "supporting",
+      "accessed_at": "2026-12-17T21:24:40Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "In its December 2026 court filing after reviewing a court-ordered sample, Epic Games accused Apple of systematically withholding as non-responsive multiple categories of documents it had been ordered to produce.",
+      "type": "quote",
+      "source_urls": [
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "Apple has systematically withheld as non-responsive multiple categories of documents that it was ordered to produce, and told Epic it would produce,"
+    },
+    {
+      "id": "c2",
+      "text": "Following a December 2025 U.S. appeals court ruling that Apple is entitled to charge a reasonable commission when users follow an in-app link to make a web purchase, a lower court must decide how much Apple can charge.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/"
+      ],
+      "evidence_excerpt": "to charge a reasonable commission when users follow a link in an app to make a purchase on the web. It is now up to a lower court to decide how much Apple can charge."
+    },
+    {
+      "id": "c3",
+      "text": "In August 2026, Apple proposed a 15% commission on external-link purchases—half of what it ordinarily charges developers for in-app purchases—and 5% for App Store Small Business Program members, down from 15%.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/"
+      ],
+      "evidence_excerpt": "In August, Apple submitted its proposal to the district court, calling for commissions ranging from 5% to 15%."
+    },
+    {
+      "id": "c4",
+      "text": "Agreed-upon search terms run across the files of seven Apple executives and employees—Tim Cook, Eddy Cue, Carson Oliver, CFO Kevan Parekh, Nate Barton, Alex Roman, and Phil Schiller—returned 122,884 documents, of which Apple produced 632 and withheld over 99% as non-responsive.",
+      "type": "number",
+      "source_urls": [
+        "https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/",
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "Those searches turned up 122,884 documents, yet Apple produced only 632 of them, marking a relevance rate of less than 1%."
+    },
+    {
+      "id": "c5",
+      "text": "Apple pushed back by arguing that at least 95% of the initial custodian document population hit on generic terms and captured sensitive unrelated materials including employee personal tax or financial records, medical records, unannounced products, passwords, and privileged legal communications.",
+      "type": "quote",
+      "source_urls": [
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/"
+      ],
+      "evidence_excerpt": "at least 95% of the Initial Custodian Document Population hit on generic terms"
+    },
+    {
+      "id": "c6",
+      "text": "In a November 24 discovery order, U.S. Magistrate Judge Thomas S. Hixson called the numbers grim and said Apple's sub-1% responsiveness rate raised red flags, citing Judge Gonzalez Rogers's prior sanctions against Apple for abusing attorney-client privilege to obscure evidence.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
+        "https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "Apple’s responsiveness rate is so dramatically low that it raises red flags. With Apple screening out more than 99% of the documents that hit on the agreed search terms"
+    },
+    {
+      "id": "c7",
+      "text": "Judge Hixson rejected Apple's proposal for a 383-document sample reviewed by a Special Master and instead ordered Apple to produce by December 8 a random sample of 3,200 withheld documents plus their document families, designated Attorneys' Eyes Only, for Epic itself to review.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/"
+      ],
+      "evidence_excerpt": "Apple, by contrast, had suggested a considerably smaller sample of 383 documents, arguing that this would be statistically significant at a 95% confidence level."
+    },
+    {
+      "id": "c8",
+      "text": "Explaining why Epic should review the sample rather than a Special Master, Judge Hixson wrote: \"Realistically, the only person who has the practical ability to determine if Apple has been systematically mis-coding documents as nonresponsive is its opponent, Epic.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/"
+      ],
+      "evidence_excerpt": "Realistically, the only person who has the practical ability to determine if Apple has been systematically mis-coding documents as nonresponsive is its opponent, Epic."
+    },
+    {
+      "id": "c9",
+      "text": "Epic stated that Apple deviated from the court's sampling instructions and turned over nearly 26,000 documents rather than 3,200, prompting Epic to focus its review on the 3,808 documents that directly matched the agreed-upon search terms.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "resulting in the production of nearly 26,000 documents, far more than Epic could thoroughly review in the time it had been given."
+    },
+    {
+      "id": "c10",
+      "text": "From the 3,808 search-term hits it reviewed, Epic reported identifying at least 390 responsive documents—a responsiveness rate of roughly 10.24%—plus 74 additional documents withheld on privilege grounds that Epic believes are likely responsive based on Apple's privilege log.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "Epic’s review of the Sample Production reveals a responsiveness rate of roughly 10.24% for the documents in that production hitting on the search terms."
+    },
+    {
+      "id": "c11",
+      "text": "Epic submitted a list of 50 specific exemplar documents it says Apple had no valid reason to withhold, including an email with the subject line \"App Store P&L\" containing an App Store profit-and-loss statement.",
+      "type": "fact",
+      "source_urls": [
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "Epic Games even provided the court with a list of 50 specific documents that it thinks Apple withheld without a valid reason."
+    },
+    {
+      "id": "c12",
+      "text": "Among the withheld files Epic cited were App Store profit-and-loss statements, presentations covering year-over-year growth, billing projections, and in-app purchase pullback on subscriptions, internal emails on App Store operating, payment, and infrastructure costs, developer link-out uptake and breakage assessments, and drafts of Apple's commission proposal.",
+      "type": "fact",
+      "source_urls": [
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "Among the Apple documents referenced by Epic were presentations related to the App Store, its year-over-year growth, billing projections, in-app purchase pullback on subscriptions, and more."
+    },
+    {
+      "id": "c13",
+      "text": "Epic reiterated its request that the court order Apple to produce all non-privileged documents returned by the agreed-upon search terms, including their document families, without further responsiveness review.",
+      "type": "fact",
+      "source_urls": [
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "that Apple be ordered to produce to Epic all non-privileged documents returned by the parties' agreed-upon search terms, including their families, without further responsiveness review."
+    },
+    {
+      "id": "c14",
+      "text": "Apple has until December 22, 2026 to file its formal response to Epic's objections, and Judge Hixson has not yet determined whether Apple systematically misclassified responsive documents or imposed the daily monetary sanctions Epic previously requested.",
+      "type": "date",
+      "source_urls": [
+        "https://www.iphoneincanada.ca/2026/12/17/epic-says-apple-held-back-hundreds-of-app-store-financial-documents/",
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
+        "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/"
+      ],
+      "evidence_excerpt": "Apple has until December 22, 2026, to file its formal response to Epic’s objections, after which Judge Hixson will decide whether to order broader production without Apple’s relevance filter."
+    },
+    {
+      "id": "c15",
+      "text": "Separately from the district court fee-discovery dispute, oral arguments before the U.S. Supreme Court in the Epic v. Apple civil contempt appeal are scheduled for January 11, 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint",
+        "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/"
+      ],
+      "evidence_excerpt": "Oral arguments for the Apple vs. Epic case will be made before the U.S. Supreme Court on"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "spec_table",
+      "timeline",
+      "context"
+    ],
+    "note": "Synthesizes Epic's court filing (Dkt. 1748) with reporting from 9to5Mac, MacRumors, AppleInsider, and iPhone in Canada, adding a side-by-side discovery-metrics table comparing Apple's claims and Epic's audit, a timeline spanning the December 2025 appellate ruling through January 2027 Supreme Court arguments, and legal context."
+  },
+  "cover_scene": "An empty polished oak courtroom bench with a wooden gavel resting on a sound block beneath tall arched windows overlooking San Francisco Bay at dusk.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-17T21:24:40Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
