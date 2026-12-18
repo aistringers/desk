@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-18-redis-suffers-security-breach-exposing-customer",
+  "versions": {
+    "en": {
+      "title": "Redis Breach Exposes 26 Customer Database Backups and Prompts Signing-Key Rotation",
+      "summary": "Attackers compromised Redis test systems and GitHub tokens to steal 8.4 MB from 26 entry-level database backups; Redis's completed audit confirmed no software tampering and moved signing to AWS KMS.",
+      "body_markdown": "Redis has disclosed a security breach of its development and build infrastructure in which an attacker stole 8.4 MB of backup data from 26 entry-level customer databases and pushed secret-stealing GitHub Actions workflows across internal and public repositories, before a completed release audit confirmed that no official Redis software was tampered with.\n\nAccording to [Redis's incident disclosure](https://redis.io/blog/security-incident-redis-development-systems-122026/), initially published on December 16, 2026 and updated late on December 17 at 23:26 UTC, the stolen backups belonged to a small subset of entry-level databases purchased through third-party services and held in Redis-managed storage. Redis said the exposure did not extend to any other database tier or production Redis Cloud systems, and that it contacted the owners of all 26 affected databases directly, as also reported by [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) and [CSO Online](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html).\n\n## From a test-results service to GitHub Actions\n\nRedis traced the intrusion to December 13, 2026, when an attacker gained unauthorized access to an internal service used to manage software test results and later used a compromised access key to read stored credentials. On December 14, the threat actor used compromised GitHub tokens to push malicious workflows to internal repositories—where jobs executed and exposed a limited number of credentials in job logs and files—and to nine public repositories, including projects supporting Redis Search, RedisJSON, and Redis Time Series.\n\nIndependent reconstructions by Aikido Security and StepSecurity, detailed by [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/), and [CSO Online](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html), added further technical context from public GitHub records:\n\n- **Two hijacked engineer accounts**: One account pushed 27 commits—one harmless probe followed by 26 secret-dumping workflows—across nine repositories in roughly 15 minutes between 18:45 and 19:00 UTC on December 14, deleting branches and four workflow runs afterward.\n- **Secret harvesting**: The workflows used GitHub's `toJSON(secrets)` expression, hex-encoding output to bypass GitHub's log masking or writing secrets to temporary branches. Aikido Security noted that reachable secrets included AWS keys, GitHub App private keys, a `jsonpath_rs` publishing token, and OpenAI and Claude Code tokens.\n- **The `memtier_benchmark` signing-key path**: StepSecurity traced the most sensitive exposure risk to `memtier_benchmark`, whose December 8 release ran a signing job in an unrestricted GitHub Actions environment named `Build` holding the private key for `packages.redis.io` APT indexes. Because the environment lacked branch or reviewer restrictions, both attacker workflows in that repository requested it.\n\nRedis revoked the compromised GitHub tokens on December 14, confirmed by December 15 that GitHub Actions had been disabled across 208 repositories in its incident inventory, and replaced three GitHub App release keys for Redis JSON, Redis Time Series, and Redis Bloom.\n\n## Completed release audit: no tampered software\n\nWhile security researchers initially urged users to pause automatic upgrades and pin versions released before December 14 pending verification, [Redis's December 17 update (23:26 UTC)](https://redis.io/blog/security-incident-redis-development-systems-122026/) reported that its full review of software releases is now complete and confirmed the attacker did not modify, replace, or publish any Redis software.\n\n| Component / Artifact | Verification outcome (as of Dec 17, 2026, 23:26 UTC) | User action required |\n| --- | --- | --- |\n| Customer database backups | 8.4 MB stolen from 26 entry-level third-party-purchased DBs | Affected owners contacted directly by Redis |\n| Redis Open Source (`packages.redis.io`) | No unauthorized code/package changes; APT & RPM keys rotated via AWS KMS | Replace old signing key before next install/update |\n| Redis Software (Enterprise) storage | Attacker read a small number of existing artifacts; no writes or deletions | No rollback or reinstall required |\n| Redis Cloud | No releases deployed during incident; no access to DB hosting systems | None |\n| Public modules (Search, JSON, Time Series) | Malicious workflows held by GitHub for approval and never ran | None |\n| Docker Hub images (`redis`, `redislabs`) | Logs reviewed; no attacker activity found | None |\n| Redis Cloud Terraform provider `v2.21.0` | All 13 platform archives rebuilt byte-for-byte identically from source | None |\n| Registries (`crates.io`, PyPI, npm, Maven) | No new versions published; `jsonpath_rs` token revoked Dec 16 | None |\n\nIn particular, Redis confirmed that the malicious workflows added to the public Redis Search, RedisJSON, and Redis Time Series repositories never executed because GitHub held them for approval and none were approved. For Redis Cloud Terraform provider version 2.21.0—published during the December 14 window—Redis audited every commit since 2.20.0, checked signatures and Terraform and OpenTofu Registry records, and rebuilt all 13 platform binaries from tagged source, verifying each was byte-for-byte identical to the published archive.\n\n## Key rotation, paused releases, and wider CI/CD context\n\nAlthough Redis stated users do not need to roll back, pin, or reinstall any version, it issued one mandatory operational step: anyone installing or updating Redis Open Source from `packages.redis.io` must remove the previous signing key and configure the replacement keys. As [Redis](https://redis.io/blog/security-incident-redis-development-systems-122026/) and [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/) noted, Redis split its old Open Source signing key into separate APT and RPM keys, re-signed the repositories, and moved signature generation into AWS Key Management Service (AWS KMS) so private signing keys no longer reside inside GitHub Actions. New Redis releases remain paused while build and release pipelines are restored with fresh credentials.\n\nThe incident also underscores a wider wave of CI/CD pipeline attacks in December 2026. Both [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html) and [CSO Online](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html) noted that the Redis intrusion followed a December 5 attack on HashiCorp—where two automation accounts pushed secret-stealing workflows to 12 repositories—while StepSecurity and The Hacker News observed a near-identical workflow template in an attack on Beancount.io (`bex`), though researchers have not established a shared operator across the incidents.",
+      "tags": [
+        "redis",
+        "security-breach",
+        "supply-chain",
+        "github-actions",
+        "ci-cd",
+        "backups",
+        "aws-kms",
+        "linux"
+      ]
+    },
+    "it": {
+      "title": "Violazione Redis: esposti i backup di 26 database e ruotate le chiavi di firma pacchetti",
+      "summary": "Un attacco ai sistemi di test e ai token GitHub di Redis ha sottratto 8,4 MB di backup da 26 database entry-level; l'audit finale esclude manomissioni software e sposta le firme su AWS KMS.",
+      "body_markdown": "Redis ha reso nota una violazione della propria infrastruttura di sviluppo e build nella quale un attaccante ha sottratto 8,4 MB di backup da 26 database entry-level di clienti e ha iniettato workflow GitHub Actions per il furto di credenziali in repository interni e pubblici, prima che la verifica finale confermasse l'assenza di manomissioni sul software ufficiale.\n\nSecondo il [bollettino ufficiale di Redis](https://redis.io/blog/security-incident-redis-development-systems-122026/), pubblicato il 16 dicembre 2026 e aggiornato il 17 dicembre alle 23:26 UTC, i backup sottratti riguardavano un ristretto gruppo di database di fascia base acquistati tramite servizi di terze parti e custoditi in storage gestito da Redis. L'azienda ha precisato che l'esposizione non ha coinvolto nessun altro livello di servizio né i database di produzione su Redis Cloud, e che tutti i proprietari dei 26 database interessati sono stati contattati direttamente, come riportato anche da [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) e [CSO Online](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html).\n\n## Dal servizio di gestione dei test fino a GitHub Actions\n\nRedis fa risalire l'intrusione al 13 dicembre 2026, quando l'attaccante ha ottenuto accesso non autorizzato a un servizio interno usato per gestire i risultati dei test software, sfruttando poi una chiave di accesso compromessa per leggere credenziali archiviate. Il 14 dicembre l'intruso ha utilizzato token GitHub compromessi per aggiungere workflow malevoli nei repository interni—dove i job sono stati eseguiti esponendo un numero limitato di credenziali nei log e in file—e in nove repository pubblici, tra cui progetti legati a Redis Search, RedisJSON e Redis Time Series.\n\nLe ricostruzioni indipendenti di Aikido Security e StepSecurity, riferite da [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) e [CSO Online](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html), aggiungono dettagli emersi dai registri pubblici di GitHub:\n\n- **Due account di ingegneri compromessi**: un account ha inviato 27 commit—una prima sonda innocua e 26 workflow per l'estrazione di segreti—su nove repository in circa 15 minuti, tra le 18:45 e le 19:00 UTC del 14 dicembre, rimuovendo poi i branch e quattro esecuzioni di workflow.\n- **Raccolta dei segreti**: i workflow usavano l'espressione GitHub `toJSON(secrets)`, codificando in esadecimale l'output per aggirare il mascheramento automatico dei log di GitHub o scrivendolo su branch temporanei. Aikido Security ha indicato tra i segreti potenzialmente raggiungibili chiavi AWS, chiavi private di GitHub App, un token di pubblicazione per `jsonpath_rs` e token per OpenAI e Claude Code.\n- **Il percorso della chiave di firma via `memtier_benchmark`**: StepSecurity ha ricondotto il rischio più delicato a `memtier_benchmark`, il cui rilascio dell'8 dicembre eseguiva un job di firma in un ambiente GitHub Actions chiamato `Build` privo di restrizioni su branch o approvazioni e dotato della chiave privata APT per gli indici di `packages.redis.io`, ambiente richiesto da entrambi i workflow malevoli in quel repository.\n\nRedis ha revocato i token GitHub compromessi il 14 dicembre, confermato entro il 15 dicembre la disattivazione di GitHub Actions su 208 repository nell'inventario dell'incidente e sostituito tre chiavi GitHub App di rilascio per Redis JSON, Redis Time Series e Redis Bloom.\n\n## Verifica dei rilasci completata: nessuna manomissione del software\n\nMentre in un primo momento le società di sicurezza avevano invitato a sospendere gli aggiornamenti automatici e fissare versioni precedenti al 14 dicembre, nell'[aggiornamento del 17 dicembre (23:26 UTC)](https://redis.io/blog/security-incident-redis-development-systems-122026/) Redis ha annunciato la conclusione dell'audit sui rilasci, confermando che l'attaccante non ha modificato, sostituito né pubblicato alcun software Redis.\n\n| Componente / Artefatto | Esito verifica (al 17 dicembre 2026, 23:26 UTC) | Azione richiesta agli utenti |\n| --- | --- | --- |\n| Backup database clienti | 8,4 MB sottratti da 26 DB entry-level via terze parti | Proprietari già contattati direttamente da Redis |\n| Redis Open Source (`packages.redis.io`) | Nessuna modifica a codice o pacchetti; chiavi APT/RPM ruotate su AWS KMS | Sostituire la vecchia chiave di firma prima del prossimo update |\n| Storage Redis Software (Enterprise) | Lettura di pochi artefatti esistenti; nessuna scrittura o cancellazione | Nessun rollback o reinstallazione necessaria |\n| Redis Cloud | Nessun rilascio durante l'incidente; nessun accesso ai sistemi dei DB | Nessuna |\n| Moduli pubblici (Search, JSON, Time Series) | Workflow malevoli bloccati da GitHub in attesa di approvazione, mai eseguiti | Nessuna |\n| Immagini Docker Hub (`redis`, `redislabs`) | Log verificati; nessuna attività dell'attaccante | Nessuna |\n| Provider Terraform Redis Cloud `v2.21.0` | Tutti i 13 archivi ricompilati dal sorgente identici byte per byte | Nessuna |\n| Registry (`crates.io`, PyPI, npm, Maven) | Nessuna nuova versione pubblicata; token `jsonpath_rs` revocato il 16 dic | Nessuna |\n\nIn particolare, Redis ha chiarito che i workflow inseriti nei repository pubblici di Redis Search, RedisJSON e Redis Time Series non sono mai stati eseguiti perché GitHub li ha trattenuti per approvazione e nessuno li ha approvati. Per il provider Terraform di Redis Cloud `v2.21.0`—pubblicato proprio il 14 dicembre—Redis ha esaminato ogni commit dalla `2.20.0`, verificato firme e registri Terraform e OpenTofu e ricompilato da sorgente tutti i 13 binari multipiattaforma, riscontrando corrispondenza identica byte per byte.\n\n## Rotazione delle chiavi, rilasci in pausa e contesto CI/CD\n\nPur precisando che non occorre eseguire rollback, pinning o reinstallazioni, Redis indica un'unica operazione necessaria: chi installa o aggiorna Redis Open Source da `packages.redis.io` deve rimuovere la vecchia chiave di firma e configurare le nuove chiavi. Come riferiscono [Redis](https://redis.io/blog/security-incident-redis-development-systems-122026/) e [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/), l'azienda ha separato la vecchia chiave in chiavi distinte per APT e RPM, rifirmato i repository e spostato la generazione delle firme in AWS Key Management Service (AWS KMS) per mantenere le chiavi private fuori da GitHub Actions. I nuovi rilasci restano in pausa fino al ripristino delle pipeline con credenziali rinnovate.\n\nL'episodio si colloca in una serie più ampia di attacchi alle pipeline CI/CD nel dicembre 2026: sia [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html) sia [CSO Online](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html) ricordano l'attacco del 5 dicembre a HashiCorp—in cui due account di automazione hanno inviato workflow per il furto di segreti su 12 repository—mentre StepSecurity e The Hacker News hanno rilevato un template quasi identico in un attacco contro Beancount.io (`bex`), senza tuttavia elementi sufficienti per attribuire gli episodi allo stesso attore.",
+      "tags": [
+        "redis",
+        "data-breach",
+        "supply-chain",
+        "github-actions",
+        "ci-cd",
+        "backup",
+        "aws-kms",
+        "linux"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "title": "Security Incident: Update on Redis development systems and software releases",
+      "publisher": "Redis",
+      "role": "primary",
+      "accessed_at": "2026-12-18T15:23:07Z"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2026-12-18T15:23:07Z"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "accessed_at": "2026-12-18T15:23:07Z"
+    },
+    {
+      "url": "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+      "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
+      "publisher": "CSO Online",
+      "role": "supporting",
+      "accessed_at": "2026-12-18T15:23:07Z"
+    },
+    {
+      "url": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+      "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+      "publisher": "Infosecurity Magazine",
+      "role": "supporting",
+      "accessed_at": "2026-12-18T15:23:07Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "On December 16, 2026, Redis disclosed that an attacker retrieved 8.4 MB of backup data from 26 entry-level databases purchased through third-party services and held in Redis-managed storage, stating that no other tiers were affected and that all affected owners were contacted directly.",
+      "type": "number",
+      "source_urls": [
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+      ],
+      "evidence_excerpt": "the attacker retrieved 8.4 MB of backup data from 26 entry-level databases that customers had bought through third party services and that were held in Redis-managed storage."
+    },
+    {
+      "id": "c2",
+      "text": "Redis traced the intrusion to December 13, 2026, when an attacker gained access to a service used to manage software test results and used a compromised access key to read stored credentials before running unauthorized code via GitHub Actions on December 14.",
+      "type": "date",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+      ],
+      "evidence_excerpt": "On December 13, the attacker gained access to a service we use to manage software test results. Later that day, the attacker used a compromised access key to read stored credentials."
+    },
+    {
+      "id": "c3",
+      "text": "On December 14, 2026, the attacker used compromised GitHub tokens to push malicious workflows to internal repositories—where they exposed credentials in job output and files—and to nine public repositories including projects for Redis Search, RedisJSON, and Redis Time Series.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html"
+      ],
+      "evidence_excerpt": "We disabled GitHub Actions in all nine public repositories where we found malicious workflow files. These repositories include projects that provide Redis Search, RedisJSON, and Redis Time Series"
+    },
+    {
+      "id": "c4",
+      "text": "Redis revoked the compromised GitHub tokens on December 14, confirmed by December 15 that GitHub Actions had been disabled across 208 repositories in its incident inventory, and replaced three GitHub App release keys for Redis JSON, Redis Time Series, and Redis Bloom.",
+      "type": "number",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+      ],
+      "evidence_excerpt": "By December 15, we had confirmed that GitHub Actions was disabled across 208 repositories in our incident inventory."
+    },
+    {
+      "id": "c5",
+      "text": "Aikido Security and StepSecurity reported that the attack used two Redis engineers' GitHub accounts, with one account pushing 27 commits—one harmless probe and 26 secret-dumping workflows—across nine repositories in about 15 minutes between 18:45 and 19:00 UTC on December 14.",
+      "type": "number",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+      ],
+      "evidence_excerpt": "Across the nine repositories, the attacker pushed 27 commits in about 15 minutes: one harmless probe, then 26 secret-dumping workflows."
+    },
+    {
+      "id": "c6",
+      "text": "According to Aikido Security and StepSecurity, the workflows used GitHub's toJSON(secrets) expression to harvest secrets, hex-encoded output to evade GitHub log masking or wrote it to temporary branches, and deleted four workflow runs.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+      ],
+      "evidence_excerpt": "The researchers also found evidence that four workflow runs had been deleted, likely to reduce the trace left by the attack."
+    },
+    {
+      "id": "c7",
+      "text": "StepSecurity traced the main signing-key exposure risk to memtier_benchmark, whose December 8 release ran a signing job in an unrestricted GitHub Actions environment named Build holding the packages.redis.io APT private key, which both attacker workflows in that repository requested.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+      ],
+      "evidence_excerpt": "That tool's December 8 release ran a signing job in an environment named Build that loaded the private key for the packages.redis.io APT indexes."
+    },
+    {
+      "id": "c8",
+      "text": "Aikido Security reported that secrets the workflows could read included Amazon Web Services keys, two GitHub App private keys, a publishing token for the jsonpath_rs software library, and tokens for OpenAI and Claude Code.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+      ],
+      "evidence_excerpt": "the secrets the workflows could read include Amazon Web Services keys, two GitHub App private keys, a publishing token for the jsonpath_rs software library, and tokens for OpenAI and Claude Code."
+    },
+    {
+      "id": "c9",
+      "text": "On December 17, 2026 at 23:26 UTC, Redis announced its release review was complete, confirming no Redis Open Source, Redis Software, Redis Cloud, module, container image, client library, or Terraform provider software was modified, replaced, or published, and stating users need not roll back, pin, or reinstall any version.",
+      "type": "date",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "We have completed our review of Redis software releases. The attacker did not modify, replace, or publish any Redis software."
+    },
+    {
+      "id": "c10",
+      "text": "Redis reported that the malicious workflows added to the public Redis Search, RedisJSON, and Redis Time Series repositories never ran because GitHub held them for approval and none were approved.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "The malicious workflows the attacker added to the public Redis Search, RedisJSON, and Redis Time Series repositories never ran: GitHub held them for approval and none were approved."
+    },
+    {
+      "id": "c11",
+      "text": "Redis completed verification of Redis Cloud Terraform provider version 2.21.0, confirming all 13 published platform archives matched their signed checksums and Terraform and OpenTofu Registry records, and rebuilt all 13 binaries from tagged source byte-for-byte identically.",
+      "type": "number",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "We also rebuilt all 13 provider binaries from the tagged source, and each was byte-for-byte identical to the published file."
+    },
+    {
+      "id": "c12",
+      "text": "Redis confirmed no new package versions were published to crates.io, PyPI, npm, or Maven Central during the incident and that the jsonpath_rs crates.io publishing token never reached the attacker's jobs and was revoked on December 16 as a precaution.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "No new version of any Redis package was published to crates.io, PyPI, npm, or Maven Central during the incident. The crates.io publishing token for jsonpath_rs never reached the attacker's jobs"
+    },
+    {
+      "id": "c17",
+      "text": "Redis reviewed Docker Hub activity for the redis and redislabs organizations and found no attacker activity.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "We reviewed Docker Hub activity for the redis and redislabs organizations and found no attacker activity."
+    },
+    {
+      "id": "c13",
+      "text": "Redis confirmed the attacker read a small number of existing artifacts in Redis Software distribution storage without writes, deletions, or permission changes, and found no attacker access to systems running Redis Cloud customer databases.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "the attacker's access to storage we use to distribute Redis Software was limited to reading a small number of existing artifacts. The audit records for that storage show no writes, deletions"
+    },
+    {
+      "id": "c14",
+      "text": "As a precaution, Redis replaced its Open Source signing key with separate APT and RPM keys, moved signature generation into AWS Key Management Service (AWS KMS) to keep private signing keys out of GitHub Actions, re-signed packages.redis.io repositories, and instructed users to configure the replacement key before their next install or update.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+      ],
+      "evidence_excerpt": "we replaced the previous Open Source Redis signing key and created separate signing keys for APT and RPM. We are improving our security posture further by generating signatures in AWS Key Management"
+    },
+    {
+      "id": "c15",
+      "text": "Redis stated that new Redis releases remain paused while it restores its build and release systems with new credentials and signing keys held outside those systems.",
+      "type": "fact",
+      "source_urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "evidence_excerpt": "New Redis releases are paused while we restore our build and release systems with new credentials and signing keys held outside those systems."
+    },
+    {
+      "id": "c16",
+      "text": "The Hacker News and CSO Online noted the incident followed a December 5, 2026 attack on HashiCorp using two automation accounts across 12 repositories, while StepSecurity and The Hacker News also noted a near-identical workflow template in an attack on Beancount.io (bex) without proving a shared operator.",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+      ],
+      "evidence_excerpt": "used two automation accounts to push secret-stealing code to 12 repositories, after which the vendor paused its releases and told users to hold automated upgrades."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "spec_table",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines Redis's December 17 (23:26 UTC) final release audit with earlier independent reconstructions from BleepingComputer, The Hacker News, CSO Online, and Infosecurity Magazine (covering Aikido Security and StepSecurity findings), adding a component-by-component verification and action table plus December 2026 CI/CD supply-chain context."
+  },
+  "cover_scene": "Stainless steel server blades and glowing red status LEDs inside a glass-walled cloud operations vault with disconnected dark backup tape cartridges on a metal cart.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-18T15:23:07Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
