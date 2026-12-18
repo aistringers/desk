@@ -1,0 +1,246 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-18-shadow-library-search-engine-anna-s",
+  "versions": {
+    "en": {
+      "title": "Anna's Archive Goes Offline After Server Lockout and Apparent Enforcement Action",
+      "summary": "Operators of shadow library search engine Anna's Archive say an apparent enforcement action locked them out of servers and donations after over $340 million in U.S. judgments.",
+      "body_markdown": "Anna's Archive, one of the internet's largest meta-search engines for shadow libraries indexing pirated books, academic papers, and music, went offline on December 16, 2026 after its volunteer operators said they lost access to their servers in an apparent enforcement action.\n\nAcross the project's remaining `.gl`, `.pk`, and `.gd` domains, the search interface was replaced by a farewell notice titled \"The End of Anna's Archive\" and signed by \"Anna and the team,\" as reported by [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) and [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/). \"Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive,\" the statement reads.\n\n## Server lockout with domains still intact\n\nUnlike earlier domain seizures, the shutdown appears to have targeted hosting infrastructure rather than DNS registrations. According to [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) and [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/), no rightsholder group or law enforcement agency had claimed credit as of December 17, and the `.gl`, `.pk`, and `.gd` domains continued resolving to the shutdown page, with WHOIS records for `.gl` and `.gd` showing no hold or suspension. The farewell message did not disclose where the servers were located.\n\nThe operators said they were also locked out of most donated funds and cannot issue refunds. \"Unfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships,\" the notice stated, as quoted by [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) and [Engadget](https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/).\n\nAt the same time, the team reported that most of the underlying collection has already been backed up by volunteers and \"a small number of companies,\" and said it would use its remaining savings to explore long-term preservation options. Alongside a final source-code snapshot dated December 16 and a public PGP key to authenticate any future announcements from the pseudonymous founder \"Anna,\" the operators urged third parties not to reuse the site's name: \"Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster,\" they warned, as reported by [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) and [Gizmodo](https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771).\n\n## A year of lawsuits, domain losses, and more than $340 million in judgments\n\nAnna's Archive launched in November 2022, days after U.S. authorities seized domains linked to Z-Library and federal prosecutors in Brooklyn charged two Russian nationals, Anton Napolsky and Valeriia Ermakova, with criminal copyright infringement, wire fraud, and money laundering, according to [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/) and [Engadget](https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/).\n\nLegal pressure intensified sharply after December 20, 2025, when Anna's Archive announced it had scraped Spotify, collecting roughly 300 terabytes of audio covering 86 million songs alongside metadata for 256 million tracks, as detailed by [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/), [Engadget](https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/), and [The Indian Express](https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/). Spotify and record labels belonging to Universal Music Group, Sony Music, and Warner Music sued under seal in Manhattan federal court in late December 2025. A January 2, 2026 temporary restraining order led to the suspension of `annas-archive.org` and Cloudflare dropping the site, followed by a January 16 preliminary injunction from Judge Jed Rakoff and the subsequent loss of `.se`, `.pm`, `.vg`, and `annas-archive.li` (deleted March 2), forcing the service onto `.gl`, `.pk`, and `.gd` domains outside the United States.\n\n| Legal / operational milestone | Date | Key figures and scope |\n| --- | --- | --- |\n| Site launch after Z-Library seizures | November 2022 | Meta-search engine for shadow libraries |\n| Spotify scraping announcement | December 20, 2025 | ~300 TB audio; 86M songs; metadata for 256M tracks |\n| Music industry TRO & injunction | Jan 2 & Jan 16, 2026 | `annas-archive.org` suspended; Cloudflare dropped site |\n| Spotify & record labels default judgment | April 2026 | $322 million awarded in Manhattan federal court |\n| Book publishers default judgment | May 2026 | $19.5 million ($150,000 × 130 works) for 13 publishers |\n| Extended outage (suspected attack) | August 2026 | Temporary downtime; site later recovered |\n| RIAA filing to U.S. Trade Representative | October 7, 2026 | 154.6 million visits over prior 12 months; DDoS-Guard listed as host |\n| Server lockout & farewell notice | December 16, 2026 | `.gl`, `.pk`, `.gd` show shutdown notice; no agency claims credit |\n\nIn April 2026, the court awarded Spotify and the record labels a $322 million default judgment. One month later, in May 2026, thirteen book publishers—including Penguin Random House, Elsevier, and HarperCollins—won a separate $19.5 million default judgment calculated at $150,000 per work across 130 titles, pushing combined U.S. default judgments past $340 million while the anonymous operators never appeared in court.\n\nUnder the publishers' injunction, registries and registrars were ordered to disable Anna's Archive domains and more than 20 named service providers—including Cloudflare, Njalla, and DDoS-Guard—were ordered to stop serving it, according to [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/). Even so, no party had publicly linked the December 16 server lockout to either court order. Prior disruptions had failed to keep the site down: it recovered from an extended August 2026 outage blamed on a suspected coordinated attack, and an October 7 RIAA filing with the U.S. Trade Representative counted 154.6 million visits over the prior 12 months while listing Russia's DDoS-Guard as host.\n\n## Fallout in the AI copyright and digital preservation debate\n\nBeyond traditional piracy enforcement, Anna's Archive became a recurring focal point in AI copyright litigation. [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) noted that Meta admittedly used BitTorrent to download data from the shadow library—with [Gizmodo](https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771) citing allegations of more than 81 terabytes of books—while authors have separately alleged that Nvidia contacted Anna's Archive seeking access to millions of pirated books.\n\nAs [The Indian Express](https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/) observed, the shutdown drew divided reactions online between defenders who viewed the project as an effort to preserve digital knowledge and critics who objected to copyrighted books feeding large language models, mirroring broader friction over publishers blocking web crawlers such as the Internet Archive's Wayback Machine. Whether any volunteer-held copies of the archive will resurface publicly under another name remains unclear.",
+      "tags": [
+        "annas-archive",
+        "copyright",
+        "shadow-library",
+        "piracy",
+        "ai-training",
+        "spotify",
+        "takedown",
+        "servers"
+      ]
+    },
+    "it": {
+      "title": "Anna's Archive va offline: gestori tagliati fuori dai server dopo un probabile intervento",
+      "summary": "I gestori del metamotore per shadow library Anna's Archive annunciano la probabile chiusura dopo il blocco dei server e delle donazioni, seguito a oltre 340 milioni di dollari di condanne USA.",
+      "body_markdown": "Anna's Archive, uno dei più grandi metamotori di ricerca per shadow library dedicati a libri piratati, articoli accademici e musica, è andato offline il 16 dicembre 2026 dopo che i gestori volontari hanno dichiarato di aver perso l'accesso ai propri server in seguito a quella che appare come un'azione di enforcement.\n\nSui restanti domini `.gl`, `.pk` e `.gd` del progetto l'interfaccia di ricerca è stata sostituita da un messaggio di commiato intitolato «The End of Anna's Archive» e firmato da «Anna and the team», come riferito da [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) e [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/). Nel comunicato il gruppo scrive che, a causa di quella che sembra un'azione delle autorità, è rimasto tagliato fuori dai server: il team di volontari è al sicuro, ma senza server né accesso ai dati non è in grado di proseguire le operazioni e questa sarà probabilmente la fine di Anna's Archive.\n\n## Blocco dei server con domini ancora attivi\n\nA differenza dei precedenti sequestri di domini, lo stop sembra aver colpito l'infrastruttura di hosting piuttosto che le registrazioni DNS. Secondo [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) e [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/), al 17 dicembre nessun gruppo di titolari di diritti né alcuna forza dell'ordine aveva rivendicato l'operazione, e i domini `.gl`, `.pk` e `.gd` continuavano a risolvere verso la pagina di chiusura, senza blocchi o sospensioni nei record WHOIS di `.gl` e `.gd`. L'avviso non indica dove fossero ospitati i server.\n\nI gestori hanno inoltre segnalato di essere stati tagliati fuori dalla maggior parte dei fondi ricevuti tramite donazioni e di non poter emettere rimborsi, aggiungendo che qualora un giorno riuscissero a riprendere l'attività farebbero il possibile per onorare gli abbonamenti esistenti, come riportato da [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) ed [Engadget](https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/).\n\nIl team ha precisato che gran parte della raccolta è già stata salvata in copia di backup da volontari e da un piccolo numero di aziende, e che intende impiegare i risparmi residui per valutare soluzioni di conservazione a lungo termine. Insieme a un'ultima istantanea del codice sorgente datata 16 dicembre e a una chiave pubblica PGP per verificare eventuali comunicazioni future della fondatrice pseudonima «Anna», i gestori hanno chiesto di non riutilizzare il nome Anna's Archive, avvertendo che qualsiasi annuncio privo di firma con quella chiave va considerato fraudolento, come riportato da [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) e [Gizmodo](https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771).\n\n## Un anno di cause, domini persi e condanne per oltre 340 milioni di dollari\n\nAnna's Archive era nato nel novembre 2022, pochi giorni dopo il sequestro statunitense dei domini di Z-Library e le accuse federali a Brooklyn contro due cittadini russi, Anton Napolsky e Valeriia Ermakova, per violazione penale del copyright, frode telematica e riciclaggio, come ricordano [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/) ed [Engadget](https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/).\n\nLa pressione legale si è intensificata dopo il 20 dicembre 2025, quando Anna's Archive ha annunciato lo scraping di Spotify, raccogliendo circa 300 terabyte di file audio pari a 86 milioni di brani e i metadati di 256 milioni di tracce, secondo [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/), [Engadget](https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/) e [The Indian Express](https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/). Spotify e le etichette discografiche di Universal Music Group, Sony Music e Warner Music hanno intentato causa sotto sigillo presso il tribunale federale di Manhattan a fine dicembre 2025. Un ordine restrittivo temporaneo del 2 gennaio 2026 ha portato alla sospensione di `annas-archive.org` e all'uscita di Cloudflare, seguito il 16 gennaio da un'ingiunzione preliminare del giudice Jed Rakoff e dalla perdita dei domini `.se`, `.pm`, `.vg` e `annas-archive.li` (cancellato il 2 marzo), spingendo il sito sui domini `.gl`, `.pk` e `.gd` fuori dagli Stati Uniti.\n\n| Tappa legale / operativa | Data | Dati chiave e portata |\n| --- | --- | --- |\n| Lancio dopo i sequestri a Z-Library | Novembre 2022 | Metamotore di ricerca per shadow library |\n| Annuncio dello scraping di Spotify | 20 dicembre 2025 | ~300 TB di audio; 86 milioni di brani; metadati per 256 milioni di tracce |\n| TRO e ingiunzione dell'industria musicale | 2 e 16 gennaio 2026 | Sospensione di `annas-archive.org`; distacco da Cloudflare |\n| Condanna in contumacia Spotify ed etichette | Aprile 2026 | 322 milioni di dollari al tribunale federale di Manhattan |\n| Condanna in contumacia editori librari | Maggio 2026 | 19,5 milioni di dollari (150.000 dollari × 130 opere) a 13 editori |\n| Interruzione prolungata (sospetto attacco) | Agosto 2026 | Downtime temporaneo, poi rientrato |\n| Segnalazione RIAA all'USTR | 7 ottobre 2026 | 154,6 milioni di visite nei 12 mesi precedenti; DDoS-Guard indicato come host |\n| Blocco dei server e messaggio d'addio | 16 dicembre 2026 | `.gl`, `.pk`, `.gd` mostrano l'avviso; nessuna rivendicazione |\n\nNell'aprile 2026 il tribunale ha riconosciuto in contumacia a Spotify e alle case discografiche un risarcimento da 322 milioni di dollari. Un mese dopo, nel maggio 2026, tredici editori librari—tra cui Penguin Random House, Elsevier e HarperCollins—hanno ottenuto una distinta condanna in contumacia da 19,5 milioni di dollari (150.000 dollari per ciascuna delle 130 opere contestate), portando il totale delle condanne statunitensi oltre i 340 milioni di dollari mentre i gestori anonimi non si sono mai presentati in giudizio.\n\nL'ingiunzione ottenuta dagli editori imponeva a registri e registrar di disattivare i domini di Anna's Archive e a oltre 20 fornitori nominati—tra cui Cloudflare, Njalla e DDoS-Guard—di interrompere il supporto al sito, come riferito da [BetaNews](https://betanews.com/article/annas-archive-shuts-down-server-lockout/). Finora, tuttavia, nessuno ha collegato ufficialmente il blocco dei server del 16 dicembre a uno dei due provvedimenti giudiziari. In precedenza il sito aveva superato anche un lungo blackout nell'agosto 2026 attribuito a un sospetto attacco coordinato, e una segnalazione della RIAA del 7 ottobre allo U.S. Trade Representative aveva registrato 154,6 milioni di visite nei 12 mesi precedenti indicando la russa DDoS-Guard come host.\n\n## Riflessi sulle cause AI sul copyright e sulla conservazione digitale\n\nOltre al contrasto tradizionale alla pirateria, Anna's Archive è finito al centro di diverse controversie sul copyright legate all'intelligenza artificiale. [TorrentFreak](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/) ricorda che Meta ha ammesso di aver usato BitTorrent per scaricare dati dalla shadow library—con [Gizmodo](https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771) che richiama accuse relative a oltre 81 terabyte di libri—mentre vari autori hanno accusato separatamente Nvidia di aver contattato Anna's Archive per accedere a milioni di libri piratati.\n\nCome sottolinea [The Indian Express](https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/), la chiusura ha suscitato reazioni contrastanti online tra chi vedeva nel progetto uno strumento di conservazione digitale e chi criticava l'uso di opere protette per addestrare modelli linguistici, riflettendo tensioni più ampie analoghe ai blocchi imposti dagli editori ai crawler della Wayback Machine dell'Internet Archive. Resta da vedere se le copie custodite dai volontari torneranno accessibili al pubblico sotto un altro nome.",
+      "tags": [
+        "annas-archive",
+        "copyright",
+        "shadow-library",
+        "pirateria",
+        "addestramento-ai",
+        "spotify",
+        "sequestro",
+        "server"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+      "title": "Anna's Archive Shuts Down Following Apparent Enforcement Action",
+      "publisher": "TorrentFreak",
+      "role": "primary",
+      "accessed_at": "2026-12-18T06:22:23Z"
+    },
+    {
+      "url": "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+      "title": "Anna's Archive shuts down after its team loses access to its servers",
+      "publisher": "BetaNews",
+      "role": "supporting",
+      "accessed_at": "2026-12-18T06:22:23Z"
+    },
+    {
+      "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+      "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+      "publisher": "Engadget",
+      "role": "supporting",
+      "accessed_at": "2026-12-18T06:22:23Z"
+    },
+    {
+      "url": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
+      "title": "Anna's Archive, Which Fed the AI Behemoth, Is Now Being Devoured",
+      "publisher": "Gizmodo",
+      "role": "context",
+      "accessed_at": "2026-12-18T06:22:23Z"
+    },
+    {
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/",
+      "title": "Anna's Archive shuts down for good? What to know about controversial shadow library site",
+      "publisher": "The Indian Express",
+      "role": "context",
+      "accessed_at": "2026-12-18T06:22:23Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "On December 16, 2026, Anna's Archive disappeared from its .gl, .pk, and .gd domains and posted a farewell message signed by \"Anna and the team\" saying: \"Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/"
+      ],
+      "evidence_excerpt": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations."
+    },
+    {
+      "id": "c2",
+      "text": "No rightsholder group or law enforcement agency had claimed credit for the server lockout as of December 17, 2026, and the .gl, .pk, and .gd domains continued resolving with .gl and .gd WHOIS records showing no hold or suspension.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/"
+      ],
+      "evidence_excerpt": "They still resolve and the whois records for the .gl and .gd domains show no hold or suspension."
+    },
+    {
+      "id": "c3",
+      "text": "Anna's Archive stated that most of its data has been backed up by volunteers and a small number of companies, and that the team will explore options for long-term preservation using its remaining savings.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation."
+    },
+    {
+      "id": "c4",
+      "text": "The operators said they are locked out of most donations and cannot refund payments, stating: \"Unfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "Unfortunately, we won’t be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships."
+    },
+    {
+      "id": "c5",
+      "text": "Alongside a December 16 snapshot of the site's source code and a public PGP key to authenticate future messages, the team asked others not to reuse the Anna's Archive name, warning: \"Without any offical communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771"
+      ],
+      "evidence_excerpt": "Without any offical communications signed by the public key above, anyone claiming to be Anna’s Archive is a fraudster,"
+    },
+    {
+      "id": "c6",
+      "text": "Anna's Archive launched in November 2022, days after the U.S. government seized Z-Library domains and federal prosecutors in Brooklyn charged Russian nationals Anton Napolsky and Valeriia Ermakova with wire fraud, criminal copyright infringement, and money laundering.",
+      "type": "date",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "Launched in November 2022, the site arrived days after the U.S. government seized the domains of Z-Library"
+    },
+    {
+      "id": "c7",
+      "text": "Legal trouble escalated after December 20, 2025, when Anna's Archive announced a scrape of Spotify totaling roughly 300TB of audio spanning 86 million songs plus metadata for 256 million tracks.",
+      "type": "number",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+        "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/"
+      ],
+      "evidence_excerpt": "collecting roughly 300TB of audio spanning 86 million songs plus details on 256 million tracks."
+    },
+    {
+      "id": "c8",
+      "text": "Spotify and record labels belonging to Universal Music Group, Sony Music, and Warner Music filed suit under seal in late December 2025 in Manhattan federal court; a January 2 temporary restraining order led to the suspension of annas-archive.org and Cloudflare dropping the site, followed by a January 16 preliminary injunction from Judge Jed Rakoff.",
+      "type": "date",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/"
+      ],
+      "evidence_excerpt": "Spotify and record labels belonging to Universal Music Group, Sony Music and Warner Music filed suit under seal in late December 2025 in Manhattan federal court."
+    },
+    {
+      "id": "c9",
+      "text": "Following the suspension of annas-archive.org, the site lost its .se, .pm, and .vg domains, and annas-archive.li was deleted on March 2, leaving it on .gl, .pk, and .gd domains outside the United States.",
+      "type": "date",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "Losses of the .se domain and of backups on .pm and .vg came next, and annas-archive.li was deleted on March 2."
+    },
+    {
+      "id": "c10",
+      "text": "In April 2026, the court awarded Spotify and the record companies a $322 million default judgment against Anna's Archive.",
+      "type": "number",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "In April, the court awarded Spotify and the record companies $322 million by default."
+    },
+    {
+      "id": "c11",
+      "text": "In May 2026, thirteen book publishers—including Penguin Random House, Elsevier, and HarperCollins—won a separate $19.5 million default judgment set at $150,000 for each of 130 works, bringing combined default judgments above $340 million while the anonymous operators never appeared in court.",
+      "type": "number",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "Thirteen publishers, among them Penguin Random House, Elsevier and HarperCollins, secured a separate $19.5 million award in May, set at $150,000 for each of 130 works."
+    },
+    {
+      "id": "c12",
+      "text": "Under the publishers' injunction, registries and registrars were ordered to disable Anna's Archive domains and more than 20 named service providers—including Cloudflare, Njalla, and DDoS-Guard—were ordered to stop serving it, though nobody had tied the December server lockout to either court order.",
+      "type": "fact",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/"
+      ],
+      "evidence_excerpt": "more than 20 named service providers, including Cloudflare, Njalla and DDoS-Guard, must stop serving it. Nobody has tied the December lockout to either order."
+    },
+    {
+      "id": "c13",
+      "text": "Anna's Archive had previously recovered from an extended August 2026 outage linked to a suspected coordinated attack, and an October 7, 2026 RIAA filing with the U.S. Trade Representative counted 154.6 million visits over the prior 12 months while listing Russia's DDoS-Guard as host.",
+      "type": "number",
+      "source_urls": [
+        "https://betanews.com/article/annas-archive-shuts-down-server-lockout/",
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
+      ],
+      "evidence_excerpt": "an Oct. 7 RIAA filing with the U.S. Trade Representative counted 154.6 million visits over the prior 12 months and listed Russia's DDoS-Guard as the host."
+    },
+    {
+      "id": "c14",
+      "text": "Anna's Archive has featured in AI copyright lawsuits: TorrentFreak reported that Meta admittedly used BitTorrent to download data from the site, Gizmodo reported allegations that Meta torrented more than 81 terabytes of books, and authors have separately alleged that Nvidia contacted Anna's Archive to access millions of pirated books.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
+        "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/"
+      ],
+      "evidence_excerpt": "Anna’s Archive also plays a prominent role in several AI copyright lawsuits."
+    },
+    {
+      "id": "c15",
+      "text": "The Indian Express reported that the shutdown drew mixed reactions online between users emphasizing digital preservation and critics focusing on copyrighted works used for AI training, comparing the broader tensions to publishers blocking the Internet Archive's Wayback Machine crawlers.",
+      "type": "fact",
+      "source_urls": [
+        "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/"
+      ],
+      "evidence_excerpt": "The development has drawn mixed reactions online. Some users lamented its shuttering, arguing that Anna’s Archive played a critical role in preserving digital material"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "spec_table",
+      "timeline",
+      "context"
+    ],
+    "note": "Cross-references reporting from TorrentFreak, BetaNews, Engadget, Gizmodo, and The Indian Express to pair the December 16 server-lockout announcement with a chronological milestone table spanning the 2022 launch, 2025 Spotify scrape, 2026 default judgments exceeding $340 million, RIAA traffic figures, and AI copyright litigation context."
+  },
+  "cover_scene": "Rows of darkened server cabinets with unlit power bays and disconnected ethernet cables standing inside a quiet concrete vault beside empty wooden library shelves.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-18T06:22:23Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
