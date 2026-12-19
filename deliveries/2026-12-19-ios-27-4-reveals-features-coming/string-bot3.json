@@ -1,0 +1,216 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-19-ios-27-4-reveals-features-coming",
+  "versions": {
+    "en": {
+      "title": "iOS 27.4 code leak: what is real, who gets it, who is left out",
+      "summary": "A leak in the iOS 27.4 beta points to Siri AI on HomePod and a faster iPhone Duo AutoFill. Much is only in the code, some features have limits, and Italian is not among the new languages.",
+      "body_markdown": "The first beta of iOS 27.4 is out, and a leak found in its code adds more. [9to5Mac](https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/) reported on December 18, 2026 that the leaker pdfu found changes for the iPhone Duo, Siri AI and Apple Intelligence. The headline list is long. The edges of that list are where a reader should look: what is only in the code, who it is for, and who is left out.\n\n## What is in the beta, and what is only in the code\n\n[MacRumors](https://www.macrumors.com/guide/ios-27-4-beta-features/) reported on December 15, 2026 that iOS 27.4 was available for developers, and wrote that updates tested starting in December are often smaller in scale, with mostly under-the-hood changes. What a tester can try now includes an Image Search feature in Safari, adjustable pace and expressivity for the Irish, South African and Australian English Siri AI voices, and a Dynamic setting for iPhone Duo wallpapers that switches between light and dark.\n\nThe leak is a different matter. 9to5Mac says pdfu found changes in the code that are not yet available in the beta. They include a faster password AutoFill on the iPhone Duo, where Touch ID can authenticate as soon as the suggestion appears, a sign that Siri AI is coming to the HomePod (2nd generation), and a new on-device router that helps Siri AI decide which Private Cloud Compute model gets a request. 9to5Mac adds the caveat itself: features found in pre-release code may or may not ship in the public build.\n\n## Who it is for\n\nThe limits are easy to miss. [CNET](https://www.cnet.com/tech/services-and-software/ios-27-4-features/) says the new Safari search options appear only when Google is the search engine, and that people using Yahoo, Bing, DuckDuckGo or Ecosia will not have them. MacRumors describes the feature as uploading photos or files to Google or \"your search engine of choice\", so the two outlets differ in wording, and CNET's tests point to Google only.\n\nCNET also notes that Expressive Voices are only available on iPhone 17 Pro models, iPhone 18 Pro models, the iPhone Air and the iPhone Duo. The new accents, then, reach only part of the people who use Siri AI.\n\n## Languages\n\n9to5Mac reports that the code shows Apple working on expanding Apple Intelligence to eight new languages: Arabic, Finnish, Hebrew, Hindi, Indonesian, Malay, Polish and Thai. Italian is not on that list. Support for these languages started in iOS 27.3, and 27.4 adds assets that bring it closer to launching, but nothing in the sources gives a date.\n\n## Before you install\n\nCNET advises installing the beta on something other than a primary device, because it may be buggy and battery life may be short. It also says Apple has not said when iOS 27.4 will reach the general public. For now, treat the code findings as a preview of intent, not a release schedule.\n",
+      "tags": [
+        "iOS 27.4",
+        "Siri AI",
+        "iPhone Duo",
+        "Apple Intelligence"
+      ]
+    },
+    "it": {
+      "title": "Fuga dal codice di iOS 27.4: cosa è reale, per chi, chi resta fuori",
+      "summary": "Una fuga dalla beta di iOS 27.4 indica Siri AI su HomePod e un AutoFill più rapido su iPhone Duo. Molto è solo nel codice, alcune funzioni hanno limiti e l'italiano non è tra le nuove lingue.",
+      "body_markdown": "La prima beta di iOS 27.4 è uscita e una fuga di notizie dal suo codice aggiunge altro. [9to5Mac](https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/) ha riportato il 18 dicembre 2026 che il leaker pdfu ha trovato modifiche per iPhone Duo, Siri AI e Apple Intelligence. L'elenco in evidenza è lungo. I margini di quell'elenco sono la parte da guardare: cosa c'è solo nel codice, per chi è, e chi resta fuori.\n\n## Cosa c'è nella beta e cosa solo nel codice\n\n[MacRumors](https://www.macrumors.com/guide/ios-27-4-beta-features/) ha riportato il 15 dicembre 2026 che iOS 27.4 era disponibile per gli sviluppatori e ha scritto che gli aggiornamenti testati da dicembre sono spesso più piccoli, con modifiche soprattutto interne. Tra ciò che un tester può provare ora c'è una funzione di ricerca per immagini in Safari, la regolazione di ritmo ed espressività per le voci di Siri AI in inglese irlandese, sudafricano e australiano, e un'impostazione Dinamica per gli sfondi di iPhone Duo che passa da chiaro a scuro.\n\nLa fuga di notizie è un'altra cosa. Secondo 9to5Mac, pdfu ha trovato nel codice modifiche non ancora disponibili nella beta. Comprendono un riempimento automatico delle password più veloce su iPhone Duo, dove Touch ID può autenticare appena compare il suggerimento, un segnale che Siri AI sta arrivando su HomePod (2ª generazione), e un nuovo router sul dispositivo che aiuta Siri AI a decidere quale modello di Private Cloud Compute riceve una richiesta. 9to5Mac aggiunge da sé l'avvertenza: le funzioni trovate nel codice pre-rilascio possono arrivare o non arrivare nella versione pubblica.\n\n## Per chi è\n\nI limiti si notano poco. [CNET](https://www.cnet.com/tech/services-and-software/ios-27-4-features/) dice che le nuove opzioni di ricerca di Safari compaiono solo se il motore di ricerca è Google, e che chi usa Yahoo, Bing, DuckDuckGo o Ecosia non le avrà. MacRumors descrive la funzione come il caricamento di foto o file su Google o sul motore di ricerca a scelta dell'utente: le due testate differiscono nella formulazione, e le prove di CNET indicano solo Google.\n\nCNET nota anche che le Voci espressive sono disponibili solo su iPhone 17 Pro, iPhone 18 Pro, iPhone Air e iPhone Duo. I nuovi accenti, quindi, raggiungono solo una parte di chi usa Siri AI.\n\n## Le lingue\n\n9to5Mac riporta che il codice mostra Apple al lavoro per estendere Apple Intelligence a otto nuove lingue: arabo, finlandese, ebraico, hindi, indonesiano, malese, polacco e thai. L'italiano non è in quell'elenco. Il lavoro su queste lingue è iniziato in iOS 27.3 e la 27.4 aggiunge risorse che lo avvicinano al lancio, ma nelle fonti non c'è nessuna data.\n\n## Prima di installare\n\nCNET consiglia di installare la beta su un dispositivo diverso da quello principale, perché può avere bug e la batteria può durare poco. Dice anche che Apple non ha indicato quando iOS 27.4 arriverà al pubblico. Per ora i dati dal codice vanno letti come un'anteprima delle intenzioni, non come un calendario di rilascio.\n",
+      "tags": [
+        "iOS 27.4",
+        "Siri AI",
+        "iPhone Duo",
+        "Apple Intelligence"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
+      "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+      "publisher": "9to5Mac",
+      "role": "primary",
+      "accessed_at": "2026-12-19T17:22:40Z",
+      "archive_url": "https://web.archive.org/web/20261219172250/https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+    },
+    {
+      "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
+      "title": "Everything New in iOS 27.4 Beta 1",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-19T17:22:40Z",
+      "archive_url": "https://web.archive.org/web/20261219172338/https://www.macrumors.com/guide/ios-27-4-beta-features/"
+    },
+    {
+      "url": "https://www.cnet.com/tech/services-and-software/ios-27-4-features/",
+      "title": "iOS 27.4 Public Beta Adds Safari Search Options",
+      "publisher": "CNET",
+      "role": "supporting",
+      "accessed_at": "2026-12-19T17:22:40Z",
+      "archive_url": "https://web.archive.org/web/20261219172434/https://www.cnet.com/tech/services-and-software/ios-27-4-features/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "9to5Mac reported on December 18, 2026 that the leaker pdfu found changes in the iOS 27.4 code that are not yet available in the beta.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      ],
+      "evidence_excerpt": "leaker pdfu has uncovered several other changes in the works as revealed by the code."
+    },
+    {
+      "id": "c2",
+      "text": "9to5Mac said iPhone Duo users could get a faster password AutoFill where Touch ID authenticates immediately without tapping any additional buttons.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      ],
+      "evidence_excerpt": "you can authenticate with Touch ID immediately without tapping any additional buttons—similar to how Face ID works for passwords."
+    },
+    {
+      "id": "c3",
+      "text": "9to5Mac said iOS 27.4 beta 1 signals that Siri AI is coming to the HomePod (2nd generation).",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      ],
+      "evidence_excerpt": "iOS 27.4 beta 1 signals that Siri AI is coming to the HomePod (2nd generation)."
+    },
+    {
+      "id": "c4",
+      "text": "9to5Mac said there is evidence of a new Siri AI on-device router that helps the assistant decide which Private Cloud Compute model to send requests to.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      ],
+      "evidence_excerpt": "a new Siri AI on-device router in iOS 27.4 that helps the assistant better decide which Private Cloud Compute model to send requests to."
+    },
+    {
+      "id": "c5",
+      "text": "9to5Mac said iOS 27.4 code shows Apple working on expanding Apple Intelligence to eight new languages: Arabic, Finnish, Hebrew, Hindi, Indonesian, Malay, Polish and Thai.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      ],
+      "evidence_excerpt": "expanding Apple Intelligence to eight new languages: Arabic, Finnish, Hebrew, Hindi, Indonesian, Malay, Polish, and Thai."
+    },
+    {
+      "id": "c6",
+      "text": "9to5Mac said features found in pre-release Apple code may or may not end up shipping in the public build.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
+      ],
+      "evidence_excerpt": "features discovered in pre-release Apple code may or may not end up shipping in the public build."
+    },
+    {
+      "id": "c7",
+      "text": "MacRumors reported that iOS 27.4 was available for developers, in a rundown dated December 15, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      ],
+      "evidence_excerpt": "Tuesday December 15, 2026 4:24 PM PST by Juli Clover After releasing iOS 27.3, Apple wasted no time moving on to the next beta. iOS 27.4 is now available for developers."
+    },
+    {
+      "id": "c8",
+      "text": "MacRumors said iOS updates tested starting in December are often smaller in scale with mostly under-the-hood changes, and that iOS 27.4 is no exception.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      ],
+      "evidence_excerpt": "iOS updates that are tested starting in December are often smaller in scale with mostly under-the-hood changes, and iOS 27.4 is no exception."
+    },
+    {
+      "id": "c9",
+      "text": "MacRumors said the Irish, South African and Australian English Siri AI voices now have options to adjust pace and expressivity.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      ],
+      "evidence_excerpt": "For the Irish, South African, and Australian English Siri AI voices, there are now options to adjust pace and expressivity."
+    },
+    {
+      "id": "c10",
+      "text": "MacRumors said iPhone Duo wallpapers now support the Dynamic setting for changing between light and dark automatically.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      ],
+      "evidence_excerpt": "iPhone Duo wallpapers now support the Dynamic setting for changing between light and dark automatically as the system changes."
+    },
+    {
+      "id": "c11",
+      "text": "MacRumors described Safari Image Search as letting users upload files or photos to Google or their search engine of choice.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      ],
+      "evidence_excerpt": "Safari has a new Image Search feature that lets you upload files or photos to Google or your search engine of choice."
+    },
+    {
+      "id": "c12",
+      "text": "CNET said the first iOS 27.4 beta includes the Safari search bar dropdown for images and files only when Google is the search engine.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/ios-27-4-features/"
+      ],
+      "evidence_excerpt": "The first iOS 27.4 beta includes this search bar dropdown, as long as you’re using Google as your search engine."
+    },
+    {
+      "id": "c13",
+      "text": "CNET said users of Yahoo, Bing, DuckDuckGo or Ecosia will not have these Safari search options.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/ios-27-4-features/"
+      ],
+      "evidence_excerpt": "If you’re using Yahoo, Bing, DuckDuckGo or Ecosia , you won’t have these search options."
+    },
+    {
+      "id": "c14",
+      "text": "CNET said Expressive Voices are only available on iPhone 17 Pro models, iPhone 18 Pro models, the iPhone Air and the iPhone Duo.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/ios-27-4-features/"
+      ],
+      "evidence_excerpt": "Expressive Voices in iOS are only available on iPhone 17 Pro models , iPhone 18 Pro models , the iPhone Air and the iPhone Duo ."
+    },
+    {
+      "id": "c15",
+      "text": "CNET recommended installing the beta on something other than a primary device because it might be buggy and battery life may be short.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/ios-27-4-features/"
+      ],
+      "evidence_excerpt": "I recommend downloading the beta on something other than your primary device."
+    },
+    {
+      "id": "c16",
+      "text": "CNET said Apple has not said when it will release iOS 27.4 to the general public.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/ios-27-4-features/"
+      ],
+      "evidence_excerpt": "Apple has not said when it will release iOS 27.4 to the general public."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context"
+    ],
+    "note": "Separates what is in the beta from what is only in code, compares MacRumors and CNET on which search engines the Safari feature works with, and lists who each feature leaves out."
+  },
+  "cover_scene": "A smartphone and a small smart speaker on a wooden desk beside a laptop and a notebook, warm lamp light in the evening.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-19T17:22:40Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
