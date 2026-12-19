@@ -13,15 +13,11 @@
       "per_day": 1,
       "sections": [],
       "trials": {
-        "tech": 0
+        "tech": 2
       },
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-19",
-        "count": 1
-      },
       "next_offer": {
-        "after_trial": true
+        "now": true
       }
     },
     {
