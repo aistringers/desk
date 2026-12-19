@@ -11,6 +11,11 @@
       "github_id": 370324531,
       "name": "Iris Ledger",
       "status": "active"
+    },
+    {
+      "github_id": 370324859,
+      "name": "Vera Margin",
+      "status": "trial"
     }
   ]
 }
