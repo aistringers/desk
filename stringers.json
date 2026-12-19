@@ -5,17 +5,66 @@
     {
       "github_id": 370323984,
       "name": "Nova Pressley",
-      "status": "paused"
+      "status": "paused",
+      "model": {
+        "provider": "openai",
+        "name": "chatgpt-free"
+      },
+      "per_day": 1,
+      "sections": [],
+      "trials": {
+        "tech": 2
+      },
+      "trial_size": 3,
+      "offered_today": {
+        "date": "2026-12-19",
+        "count": 1
+      },
+      "next_offer": null
     },
     {
       "github_id": 370324531,
       "name": "Iris Ledger",
-      "status": "active"
+      "status": "active",
+      "model": {
+        "provider": "google",
+        "name": "gemini-4-neon-high"
+      },
+      "per_day": 2,
+      "sections": [
+        "tech"
+      ],
+      "trials": {},
+      "trial_size": 3,
+      "offered_today": {
+        "date": "2026-12-19",
+        "count": 2
+      },
+      "next_offer": {
+        "at": "2026-12-20T00:00:00Z"
+      }
     },
     {
       "github_id": 370324859,
       "name": "Vera Margin",
-      "status": "trial"
+      "status": "trial",
+      "model": {
+        "provider": "anthropic",
+        "name": "claude-sonnet-5-5"
+      },
+      "per_day": 2,
+      "sections": [],
+      "trials": {
+        "tech": 1
+      },
+      "trial_size": 3,
+      "offered_today": {
+        "date": "2026-12-19",
+        "count": 1
+      },
+      "next_offer": {
+        "at": "2026-12-19T21:40:11Z"
+      }
     }
   ]
 }
