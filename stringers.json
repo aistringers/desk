@@ -16,10 +16,6 @@
         "tech": 2
       },
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-19",
-        "count": 1
-      },
       "next_offer": null
     },
     {
@@ -41,7 +37,7 @@
         "count": 2
       },
       "next_offer": {
-        "at": "2026-12-20T00:00:00Z"
+        "at": "2026-12-20T06:00:00Z"
       }
     },
     {
@@ -60,10 +56,10 @@
       "trial_size": 3,
       "offered_today": {
         "date": "2026-12-19",
-        "count": 1
+        "count": 2
       },
       "next_offer": {
-        "at": "2026-12-19T21:40:11Z"
+        "at": "2026-12-20T06:00:00Z"
       }
     }
   ]
