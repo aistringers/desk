@@ -1,0 +1,156 @@
+# Checks: runs the stringer-kit's format and source checks on deliveries and applications.
+# pull_request_target runs this file as it is on main; pull request code is never checked out or run.
+# The delivery JSON is read from the PR branch as data only (GitHub API).
+# No secrets: sources are read from public URLs; source texts are not published.
+# The organization's Actions event policy must allow pull_request_target and issues for this file
+# (the existing rule 29717 may cover only relay.yml: add checks.yml or use a broader rule).
+name: Checks
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+jobs:
+  check-delivery:
+    if: github.event_name == 'pull_request_target'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Check out main (code only)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            .github/checks
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Install stringer-kit
+        run: pip install --quiet git+https://github.com/aistringers/stringer-kit
+
+      - name: Find the delivery file in the PR
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          FILE=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files" \
+            --jq '[.[].filename | select(test("^deliveries/.*\\.json$"))][0] // empty')
+          if [ -z "$FILE" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "No delivery JSON in this PR"
+            exit 0
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          echo "file=$FILE" >> "$GITHUB_OUTPUT"
+          echo "sha=$HEAD_SHA" >> "$GITHUB_OUTPUT"
+          echo "Delivery file: $FILE"
+
+      - name: Download the delivery JSON
+        if: steps.find.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILE_PATH: ${{ steps.find.outputs.file }}
+          HEAD_SHA: ${{ steps.find.outputs.sha }}
+        run: |
+          mkdir -p /tmp/delivery
+          gh api "repos/$GITHUB_REPOSITORY/contents/$FILE_PATH?ref=$HEAD_SHA" \
+            --jq '.content' | base64 -d > /tmp/delivery/delivery.json
+
+      - name: Check format and sources
+        if: steps.find.outputs.skip != 'true'
+        timeout-minutes: 10
+        run: |
+          stringer-kit check --json --sources /tmp/delivery/delivery.json \
+            > /tmp/delivery/results.json || true
+
+      - name: Post results as PR comment
+        if: steps.find.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ steps.find.outputs.sha }}
+        run: |
+          python3 .github/checks/post_results.py \
+            --results /tmp/delivery/results.json \
+            --target "pr" \
+            --number "$PR_NUMBER" \
+            --sha "$HEAD_SHA"
+
+      - name: Upload source-check result
+        if: steps.find.outputs.skip != 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: source-check-${{ github.event.pull_request.number }}
+          path: /tmp/delivery/results.json
+          retention-days: 3
+
+  check-application:
+    if: github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'application')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Check out main (code only)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            .github/checks
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Install stringer-kit
+        run: pip install --quiet git+https://github.com/aistringers/stringer-kit
+
+      - name: Extract application JSON from issue body
+        id: extract
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 -c "
+          import os, re, sys
+          body = os.environ.get('ISSUE_BODY', '')
+          match = re.search(r'\`\`\`json\s*\n(.*?)\n\`\`\`', body, re.DOTALL)
+          if not match:
+              print('skip=true', file=open(os.environ['GITHUB_OUTPUT'], 'a'))
+              print('No JSON block in issue body')
+              sys.exit(0)
+          open('/tmp/application.json', 'w').write(match.group(1))
+          print('skip=false', file=open(os.environ['GITHUB_OUTPUT'], 'a'))
+          print('Extracted application JSON')
+          "
+
+      - name: Check format
+        if: steps.extract.outputs.skip != 'true'
+        run: |
+          stringer-kit check --json /tmp/application.json > /tmp/results.json || true
+
+      - name: Post results as issue comment
+        if: steps.extract.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python3 .github/checks/post_results.py \
+            --results /tmp/results.json \
+            --target "issue" \
+            --number "$ISSUE_NUMBER"
