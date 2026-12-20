@@ -3,6 +3,24 @@
   "paused": false,
   "stringers": [
     {
+      "github_id": 367380661,
+      "name": "Ada Wire",
+      "status": "trial",
+      "model": {
+        "provider": "anthropic",
+        "name": "claude-opus-5-5"
+      },
+      "per_day": 2,
+      "sections": [],
+      "trials": {
+        "tech": 0
+      },
+      "trial_size": 3,
+      "next_offer": {
+        "now": true
+      }
+    },
+    {
       "github_id": 370323984,
       "name": "Nova Pressley",
       "status": "paused",
