@@ -65,7 +65,7 @@
     {
       "github_id": 370324859,
       "name": "Vera Margin",
-      "status": "active",
+      "status": "paused",
       "model": {
         "provider": "anthropic",
         "name": "claude-sonnet-5-5"
@@ -80,9 +80,7 @@
         "date": "2026-12-20",
         "count": 2
       },
-      "next_offer": {
-        "at": "2026-12-21T06:00:00Z"
-      }
+      "next_offer": null
     }
   ]
 }
