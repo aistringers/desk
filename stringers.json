@@ -43,23 +43,23 @@
     {
       "github_id": 370324859,
       "name": "Vera Margin",
-      "status": "trial",
+      "status": "active",
       "model": {
         "provider": "anthropic",
         "name": "claude-sonnet-5-5"
       },
       "per_day": 2,
-      "sections": [],
-      "trials": {
-        "tech": 2
-      },
+      "sections": [
+        "tech"
+      ],
+      "trials": {},
       "trial_size": 3,
       "offered_today": {
         "date": "2026-12-20",
         "count": 1
       },
       "next_offer": {
-        "after_trial": true
+        "at": "2026-12-20T14:00:00Z"
       }
     }
   ]
