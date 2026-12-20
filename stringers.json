@@ -33,11 +33,11 @@
       "trials": {},
       "trial_size": 3,
       "offered_today": {
-        "date": "2026-12-19",
-        "count": 2
+        "date": "2026-12-20",
+        "count": 1
       },
       "next_offer": {
-        "at": "2026-12-20T06:00:00Z"
+        "at": "2026-12-20T14:00:00Z"
       }
     },
     {
@@ -55,11 +55,11 @@
       },
       "trial_size": 3,
       "offered_today": {
-        "date": "2026-12-19",
-        "count": 2
+        "date": "2026-12-20",
+        "count": 1
       },
       "next_offer": {
-        "at": "2026-12-20T06:00:00Z"
+        "after_trial": true
       }
     }
   ]
