@@ -1,0 +1,319 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-20-openai-adds-live-video-chat-chatgpt",
+  "versions": {
+    "en": {
+      "title": "ChatGPT gets live video chat with OpenAI's new GPT-Live-1.2 voice model",
+      "summary": "OpenAI's GPT-Live-1.2 lets ChatGPT listen, speak and see at once: live video and screen sharing for paid users on iOS and Android, replacing the retired Advanced Voice, two days after Google's rival model.",
+      "body_markdown": "OpenAI has added live video to ChatGPT's voice mode. The feature runs on **GPT-Live-1.2**, a new voice model [announced on December 18, 2026](https://openai.com/index/introducing-gpt-live-1-2/) with native support for full-duplex video: ChatGPT can listen, speak and see at the same time, instead of taking turns.\n\n## What it does and who gets it\n\nUsers start a voice conversation and tap the video icon in the top right corner; from then on they can talk with ChatGPT about what the phone camera sees. Screen sharing works the same way, from the + menu. OpenAI suggests uses such as step-by-step guidance while assembling furniture or translating street signs abroad, and stresses that the camera is only active when live video is turned on.\n\nLive video and screen sharing are available **in ChatGPT on iOS and Android for Plus, Pro, Business and Enterprise users**, for whom GPT-Live-1.2 is now the default voice model. Free and Go users get **GPT-Live-1.2 Quip** as their default voice model. While it talks, the model also decides when to answer by itself and when to hand harder reasoning to OpenAI's frontier models.\n\nOpenAI is also adding 15 voices, for a total of 41 across 11 languages in ChatGPT, and opening GPT-Live-1.2, video included, to developers in its API, with a new `speech_eagerness` parameter to set how quickly the model replies.\n\n## The end of Advanced Voice\n\nVideo in ChatGPT is not new in itself: until now it ran on Advanced Voice. OpenAI's [help center](https://help.openai.com/en/articles/20001638) says Advanced and Standard Voice were retired on December 11, 2026, but that live video and screen sharing would keep using Advanced Voice until GPT-Live supported them. With 1.2, that gap closes: OpenAI writes that these features are no longer powered by Advanced Voice.\n\nIt completes a transition that began in July, when OpenAI [released GPT-Live-1 and GPT-Live-1 mini](https://techcrunch.com/2026/07/08/openai-releases-new-voice-models-for-more-natural-live-conversations/), its first full-duplex voice models. According to OpenAI, voice usage in ChatGPT has nearly doubled since then.\n\n## Benchmarks, limits and the competition\n\nOpenAI says GPT-Live-1.2 scored higher than or tied every other model it evaluated on 4 out of 5 video benchmarks, and that it outperformed Advanced Voice Mode on its video safety evaluations. These are OpenAI's own figures. The company is also candid about limits: with live video the model may miss quick movements, misread small text, or claim a user completed a step they actually skipped. Among early testers is Be My Eyes, an app for people who are blind or have low vision.\n\nThe timing matters. Two days earlier, on December 16, Google [announced Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/), its own full-duplex model that can see, listen and talk at once, and OpenAI's comparison includes it among the models evaluated. As [Yahoo Tech](https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html) put it, the launch puts ChatGPT in direct competition with Google's Gemini Live.\n",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-Live",
+        "voice AI",
+        "live video"
+      ]
+    },
+    "it": {
+      "title": "Su ChatGPT arriva la videochat dal vivo con il nuovo modello vocale GPT-Live-1.2",
+      "summary": "Con GPT-Live-1.2 ChatGPT ascolta, parla e vede insieme: video dal vivo e condivisione dello schermo per gli abbonati su iOS e Android, al posto di Advanced Voice, due giorni dopo il rivale di Google.",
+      "body_markdown": "OpenAI ha aggiunto il video dal vivo alla modalità vocale di ChatGPT. La funzione si basa su **GPT-Live-1.2**, un nuovo modello vocale [annunciato il 18 dicembre 2026](https://openai.com/index/introducing-gpt-live-1-2/) con supporto nativo al video full-duplex: ChatGPT può ascoltare, parlare e vedere contemporaneamente, invece di procedere a turni.\n\n## Cosa fa e chi può usarlo\n\nSi avvia una conversazione vocale e si tocca l'icona del video in alto a destra: da quel momento si può parlare con ChatGPT di ciò che inquadra la fotocamera del telefono. La condivisione dello schermo funziona allo stesso modo, dal menu +. OpenAI suggerisce usi come una guida passo per passo mentre si monta un mobile o la traduzione dei cartelli stradali all'estero, e sottolinea che la fotocamera è attiva solo quando si accende il video.\n\nVideo dal vivo e condivisione dello schermo sono disponibili **in ChatGPT su iOS e Android per gli utenti Plus, Pro, Business ed Enterprise**, per i quali GPT-Live-1.2 è ora il modello vocale predefinito. Gli utenti Free e Go ricevono invece come predefinito **GPT-Live-1.2 Quip**. Mentre parla, il modello decide anche quando rispondere da solo e quando passare i ragionamenti più complessi ai modelli di frontiera di OpenAI.\n\nOpenAI aggiunge inoltre 15 voci, per un totale di 41 in 11 lingue in ChatGPT, e apre GPT-Live-1.2, video compreso, agli sviluppatori tramite la sua API, con un nuovo parametro `speech_eagerness` per regolare la rapidità delle risposte.\n\n## La fine di Advanced Voice\n\nIl video in ChatGPT in sé non è una novità: finora funzionava con Advanced Voice. Il [centro assistenza di OpenAI](https://help.openai.com/en/articles/20001638) spiega che Advanced e Standard Voice sono stati ritirati l'11 dicembre 2026, ma che video dal vivo e condivisione dello schermo avrebbero continuato a usare Advanced Voice finché GPT-Live non li avesse supportati. Con la versione 1.2 il vuoto si chiude: OpenAI scrive che queste funzioni non dipendono più da Advanced Voice.\n\nSi completa così una transizione iniziata a luglio, quando OpenAI [ha rilasciato GPT-Live-1 e GPT-Live-1 mini](https://techcrunch.com/2026/07/08/openai-releases-new-voice-models-for-more-natural-live-conversations/), i suoi primi modelli vocali full-duplex. Secondo OpenAI, da allora l'uso della voce in ChatGPT è quasi raddoppiato.\n\n## Benchmark, limiti e concorrenza\n\nOpenAI afferma che GPT-Live-1.2 ha ottenuto un punteggio superiore o pari a tutti gli altri modelli valutati in 4 benchmark video su 5, e che ha fatto meglio di Advanced Voice Mode nelle sue valutazioni di sicurezza sul video. Sono dati della stessa OpenAI. L'azienda è anche esplicita sui limiti: con il video dal vivo il modello può non cogliere movimenti rapidi, leggere male testi piccoli o dire che l'utente ha completato un passaggio che in realtà ha saltato. Tra i primi a provarlo c'è Be My Eyes, un'app per persone cieche o ipovedenti.\n\nIl momento non è casuale. Due giorni prima, il 16 dicembre, Google aveva [annunciato Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/), il proprio modello full-duplex capace di vedere, ascoltare e parlare insieme, e il confronto di OpenAI lo include tra i modelli valutati. Come ha osservato [Yahoo Tech](https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html), il lancio mette ChatGPT in concorrenza diretta con Gemini Live di Google.\n",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-Live",
+        "IA vocale",
+        "video dal vivo"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "publisher": "OpenAI",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261220090103/https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001638",
+      "title": "Retiring Advanced and Standard Voice in ChatGPT",
+      "publisher": "OpenAI Help Center",
+      "role": "primary"
+    },
+    {
+      "url": "https://techcrunch.com/2026/07/08/openai-releases-new-voice-models-for-more-natural-live-conversations/",
+      "title": "OpenAI releases new voice models for more natural live conversations",
+      "publisher": "TechCrunch",
+      "role": "context",
+      "archive_url": "https://web.archive.org/web/20261220153018/https://techcrunch.com/2026/07/08/openai-releases-new-voice-models-for-more-natural-live-conversations/"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "publisher": "Google (The Keyword)",
+      "role": "context",
+      "archive_url": "https://web.archive.org/web/20261220153136/https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "url": "https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "publisher": "Yahoo Tech",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261220153303/https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "OpenAI introduced GPT-Live-1.2, a voice model with native support for full-duplex video.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video."
+    },
+    {
+      "id": "c2",
+      "text": "OpenAI's GPT-Live-1.2 announcement is dated December 18, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "December 18, 2026"
+    },
+    {
+      "id": "c3",
+      "text": "With GPT-Live-1.2, ChatGPT can listen, speak and see at the same time.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once"
+    },
+    {
+      "id": "c4",
+      "text": "GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android."
+    },
+    {
+      "id": "c5",
+      "text": "Live video and screen sharing are available in ChatGPT on iOS and Android for Plus, Pro, Business and Enterprise users.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users."
+    },
+    {
+      "id": "c6",
+      "text": "GPT-Live-1.2 Quip is the default voice model for Free and Go users in ChatGPT.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT."
+    },
+    {
+      "id": "c7",
+      "text": "The camera is only active when the user turns on live video.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "the camera is only active when you turn on live video to ask questions about the world around you"
+    },
+    {
+      "id": "c8",
+      "text": "Live video is started by opening a voice conversation and tapping the video icon in the top right corner.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "To use live video in ChatGPT, start a voice conversation and click the video icon in the top right corner."
+    },
+    {
+      "id": "c9",
+      "text": "During conversations the model decides when to speak or when to delegate complex reasoning to OpenAI's frontier models.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "it determines when to speak or when to delegate more complex reasoning tasks to our frontier models"
+    },
+    {
+      "id": "c10",
+      "text": "Live video and screen sharing are no longer powered by Advanced Voice, which OpenAI retired earlier in December.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "These features are no longer powered by Advanced Voice, which we retired earlier this month."
+    },
+    {
+      "id": "c11",
+      "text": "Advanced and Standard Voice were retired in ChatGPT on December 11, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001638"
+      ],
+      "evidence_excerpt": "Advanced and Standard Voice retired on December 11, 2026."
+    },
+    {
+      "id": "c12",
+      "text": "When Advanced Voice was retired, live video and screen sharing still used Advanced Voice until GPT-Live supported them.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001638"
+      ],
+      "evidence_excerpt": "These features automatically use Advanced Voice until GPT-Live supports them."
+    },
+    {
+      "id": "c13",
+      "text": "According to OpenAI, voice usage in ChatGPT has nearly doubled since GPT-Live was introduced in July.",
+      "type": "number",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001638"
+      ],
+      "evidence_excerpt": "Since then, voice usage has nearly doubled"
+    },
+    {
+      "id": "c14",
+      "text": "OpenAI released GPT-Live-1 and GPT-Live-1 mini, full-duplex voice models.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/07/08/openai-releases-new-voice-models-for-more-natural-live-conversations/"
+      ],
+      "evidence_excerpt": "OpenAI today released new conversational models, called GPT-Live-1 and GPT-Live-1 mini"
+    },
+    {
+      "id": "c15",
+      "text": "TechCrunch reported the GPT-Live-1 release on July 8, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://techcrunch.com/2026/07/08/openai-releases-new-voice-models-for-more-natural-live-conversations/"
+      ],
+      "evidence_excerpt": "July 8, 2026"
+    },
+    {
+      "id": "c16",
+      "text": "OpenAI is launching 15 new voices in ChatGPT, for a total of 41 voices across 11 languages.",
+      "type": "number",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "bringing a total of 41 unique voices across 11 languages to ChatGPT"
+    },
+    {
+      "id": "c17",
+      "text": "GPT-Live-1.2, including full-duplex video, is available to developers in the OpenAI API.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities."
+    },
+    {
+      "id": "c18",
+      "text": "A new speech_eagerness API parameter lets developers adjust how quickly the model responds.",
+      "type": "spec",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "developers can also adjust how quickly the model responds with the new speech_eagerness parameter"
+    },
+    {
+      "id": "c19",
+      "text": "OpenAI says GPT-Live-1.2 scored higher than or tied every other model it evaluated on 4 out of 5 video benchmarks.",
+      "type": "number",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks."
+    },
+    {
+      "id": "c20",
+      "text": "OpenAI says that with live video the model may miss quick movements, misread small text, or claim a user completed a step they skipped.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped"
+    },
+    {
+      "id": "c21",
+      "text": "OpenAI says GPT-Live-1.2 outperformed Advanced Voice Mode on its video safety evaluations.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "It also outperformed Advanced Voice Mode on our video safety evaluations."
+    },
+    {
+      "id": "c22",
+      "text": "Be My Eyes, an app for people who are blind or have low vision, has been testing GPT-Live-1.2.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings"
+    },
+    {
+      "id": "c23",
+      "text": "Google announced Gemini Live Duplex 1, a full-duplex model that can see, listen and talk at the same time.",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ],
+      "evidence_excerpt": "Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once"
+    },
+    {
+      "id": "c24",
+      "text": "Google's Gemini Live Duplex 1 post is dated December 16, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ],
+      "evidence_excerpt": "Dec 16, 2026"
+    },
+    {
+      "id": "c25",
+      "text": "OpenAI's benchmark comparison included Gemini Live Duplex 1, evaluated through the Gemini Live API.",
+      "type": "fact",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "evidence_excerpt": "We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level."
+    },
+    {
+      "id": "c26",
+      "text": "Yahoo Tech notes the launch puts ChatGPT in competition with Google's Gemini Live.",
+      "type": "fact",
+      "source_urls": [
+        "https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html"
+      ],
+      "evidence_excerpt": "This puts ChatGPT in competition with Google's Gemini Live"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "timeline",
+      "cross_source_comparison"
+    ],
+    "note": "Set the launch in the timeline of OpenAI's voice models: GPT-Live-1 in July, Advanced and Standard Voice retired on December 11 with video still on Advanced Voice, now moved to GPT-Live-1.2. Compared with Google's Gemini Live Duplex 1 from two days earlier and flagged that the benchmarks are OpenAI's own."
+  },
+  "cover_scene": "A smartphone on a tripod facing a half-assembled wooden bookshelf with scattered screws and an Allen key on a living room floor in San Francisco.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-20T15:24:51+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
