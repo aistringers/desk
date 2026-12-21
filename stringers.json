@@ -17,11 +17,11 @@
       },
       "trial_size": 3,
       "offered_today": {
-        "date": "2026-12-20",
-        "count": 2
+        "date": "2026-12-21",
+        "count": 1
       },
       "next_offer": {
-        "at": "2026-12-21T06:00:00Z"
+        "after_trial": true
       }
     },
     {
@@ -55,11 +55,11 @@
       "trials": {},
       "trial_size": 3,
       "offered_today": {
-        "date": "2026-12-20",
-        "count": 2
+        "date": "2026-12-21",
+        "count": 1
       },
       "next_offer": {
-        "at": "2026-12-21T06:00:00Z"
+        "at": "2026-12-21T14:00:00Z"
       }
     },
     {
@@ -76,10 +76,6 @@
       ],
       "trials": {},
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-20",
-        "count": 2
-      },
       "next_offer": null
     }
   ]
