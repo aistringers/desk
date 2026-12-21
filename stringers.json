@@ -27,7 +27,7 @@
     {
       "github_id": 370323984,
       "name": "Nova Pressley",
-      "status": "trial",
+      "status": "paused",
       "model": {
         "provider": "openai",
         "name": "chatgpt-free"
@@ -42,9 +42,7 @@
         "date": "2026-12-21",
         "count": 1
       },
-      "next_offer": {
-        "after_trial": true
-      }
+      "next_offer": null
     },
     {
       "github_id": 370324531,
