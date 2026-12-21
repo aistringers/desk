@@ -4,8 +4,8 @@
   "versions": {
     "en": {
       "title": "Samsung Reportedly Targets October 2027 Launch for Display-Equipped 'Haean' Android XR Smart Glasses",
-      "summary": "South Korean outlet The Bell reports Samsung plans to launch its first display-equipped Android XR glasses, codenamed Haean (SM-O500), in October 2027, sitting between its ~$400 screenless Intelligent Eyewear and $1,799 Galaxy XR headset while OLEDoS vs. LEDoS and lens layout remain undecided.",
-      "body_markdown": "Samsung is reportedly aiming to release its first **Android XR** smart glasses with a built-in display in **October 2027**, expanding its wearable lineup less than a year after debuting its screenless **Intelligent Eyewear** frames.\n\nCiting a report from South Korean business publication *The Bell*, [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/), [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/), and [SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/) report that the upcoming glasses are being developed internally under the codename **\"Haean.\"** The codename has surfaced in earlier reports dating back to March 2025 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)), and [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) previously spotted both the **Haean** codename and the model number **SM-O500** inside **One UI 9** code earlier in 2026.\n\n## Positioning in Samsung's Android XR lineup\n\nSamsung launched its first-generation **Intelligent Eyewear** smart glasses in December 2026 in collaboration with Google, Gentle Monster, and Warby Parker ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/); [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)). Those frames omit a visual display—relying on audio and Gemini AI—and only barely reached a 2026 release after Google had originally said a monocular pair of display glasses would arrive in 2026 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)).\n\nAccording to [SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/) and [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), the October 2027 model would become Samsung's third Android XR device, positioned between its existing entry-level glasses and its flagship mixed-reality headset:\n\n| Android XR Device | Form Factor & Display | Reported Price / Sales Context |\n| --- | --- | --- |\n| **Intelligent Eyewear** (1st gen, Dec. 2026) | Screenless smart glasses built with Google, Gentle Monster, and Warby Parker ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/)) | Priced around **$400** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)); Samsung is reportedly targeting roughly **350,000 units** in sales, comparable to the estimated 300,000 units sold by first-generation screenless Meta Ray-Ban glasses ([Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/)). |\n| **\"Haean\" / SM-O500** (reported Oct. 2027) | High-end smart glasses with an integrated color display; panel tech and single- vs. dual-lens layout still undecided ([Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/); [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)) | Expected to sit between the ~$400 Intelligent Eyewear and the $1,799 Galaxy XR headset ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n| **Galaxy XR** | Full mixed-reality headset with dual screens and eye-, hand-, and environment-tracking cameras ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/)) | Retails at **$1,799** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n\n## Display technology and unresolved hardware choices\n\nMultiple reports indicate that key optical specifications for Haean are not yet finalized. [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/) and [SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/) note that Samsung has not yet chosen between **OLEDoS** (OLED on Silicon) and **LEDoS** (LED on Silicon / microLED), nor decided whether the initial release will use a **monocular** (one-lens) or **binocular** (two-lens) display setup.\n\n- **40,000-nit RGB OLEDoS candidate**: [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) and [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) report that Samsung could adopt **RGB OLEDoS** panels that Samsung Display previewed at Augmented World Expo 2026, capable of reaching up to **40,000 nits** of peak brightness—far above the **5,000 nits** of the Meta Ray-Ban Display, a gap that could improve outdoor visibility. [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) added that Samsung could also theoretically launch two display-equipped variants, one with microLED and another with OLEDoS.\n- **Ultra-small microdisplays and field of view**: The December timeline builds on a September 2026 *The Elec* report summarized by [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/) and echoed by [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), which said Samsung had requested color microdisplays of **0.2 inches or less** from Samsung Display to render \"text, notifications, icons, and more,\" while balancing performance, price, and the challenge of achieving a wide **field of view (FOV)**.\n- **Single vs. dual lenses**: While most early prototypes shown by Google and Samsung used a monocular layout—and Meta's display glasses place a screen only in the right eye to control costs and parallax ([Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/))—a binocular design would unlock capabilities such as **3D content** ([9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)).\n\n## Taking on Meta Ray-Ban Display with Android XR and wearables\n\nThe October 2027 target places Samsung and Google directly against the **Meta Ray-Ban Display** ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)). While Meta pairs its glasses with the wrist-worn **Neural Band**—which senses electrical impulses in the wearer's arm to translate them into input—[Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) notes that Google announced in November 2026 that **Pixel Watches**, **Galaxy Watches**, and **Fitbit Air** will eventually support gesture controls for Intelligent Eyewear without requiring a dedicated separate accessory. Combined with Gemini integration across Google's services ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/)), Samsung's 2027 hardware push signals a multi-tier Android XR strategy—though as unconfirmed supply-chain reports, final specifications and release timing remain subject to change.",
+      "summary": "South Korean outlet The Bell reports Samsung plans to launch its first display-equipped Android XR glasses, codenamed Haean, in October 2027, sitting between its ~$400 screenless Intelligent Eyewear and $1,799 Galaxy XR headset while OLEDoS vs. LEDoS and lens layout remain undecided.",
+      "body_markdown": "Samsung is reportedly aiming to release its first **Android XR** smart glasses with a built-in display in **October 2027**, expanding its wearable lineup less than a year after debuting its screenless **Intelligent Eyewear** frames.\n\nCiting a report from South Korean publication *The Bell*, [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/), [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), and [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) report that the upcoming second-generation glasses are being developed internally under the codename **\"Haean.\"** The codename previously appeared in reports dating back to March 2025 and surfaced in code earlier in 2026 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)).\n\n## Positioning in Samsung's Android XR lineup\n\nSamsung's first-generation **Intelligent Eyewear** smart glasses—built in collaboration with Google, **Warby Parker**, and **Gentle Monster**—omit a built-in display in favor of a camera and open-ear headphones ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/); [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)). Those display-less frames only barely made a 2026 release after Google had originally said a monocular pair of display glasses would launch in 2026 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)).\n\nAccording to [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), the October 2027 display-equipped model is expected to sit between Samsung's entry-level frames and its flagship mixed-reality headset:\n\n| Android XR Device | Form Factor & Display | Reported Price & Positioning |\n| --- | --- | --- |\n| **Intelligent Eyewear** (1st gen, 2026) | Screenless smart glasses built with Google, Warby Parker, and Gentle Monster, featuring a camera and open-ear headphones ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/); [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)) | Priced around **$400** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n| **\"Haean\"** (reported Oct. 2027) | Second-generation smart glasses with an integrated color display; panel technology and single- vs. dual-lens layout remain undecided ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/); [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)) | Expected to sit between the ~$400 Intelligent Eyewear and the $1,799 Galaxy XR headset ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n| **Galaxy XR** | Full mixed-reality headset running Android XR ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)) | Retails at **$1,799** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n\n## Display technology and unresolved hardware choices\n\nMultiple reports indicate that key optical specifications for Haean are not yet finalized. [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/) and [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface) note that Samsung has not yet settled between **OLEDoS** (OLED on Silicon) and **LEDoS** (LED on Silicon), nor decided whether the initial release will use a **monocular** (single-lens) or **binocular** (two-lens) display setup.\n\n- **40,000-nit RGB OLEDoS candidate**: [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) reports that Samsung is reportedly considering **RGB OLEDoS**, an OLED-on-silicon display concept that Samsung Display demonstrated at **Augmented World Expo 2026**. Samsung Display says the panel can reach a peak brightness of **40,000 nits**—far brighter than the **5,000 nits** of the Meta Ray-Ban Display, which could improve outdoor visibility.\n- **Ultra-small microdisplays and field of view**: The October 2027 timeline aligns with a September 2026 *The Elec* report summarized by [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/) and echoed by [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), which said Samsung had requested new color microdisplays measuring **0.2 inches or less** from Samsung Display to render \"text, notifications, icons, and more,\" while balancing performance, price, and the challenge of delivering a wide **field of view (FOV)**.\n- **Single vs. dual lenses**: Most initial prototypes shown by Google and Samsung used a monocular layout over a single eye, whereas a binocular design would unlock advantages such as displaying **3D content** ([9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)). [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) adds that offering two displays—one in each lens—would also set Samsung apart from the single display in Meta's glasses.\n\n## Taking on Meta Ray-Ban Display with Android XR and wearables\n\nThe October 2027 target puts Samsung and Google in direct competition with the **Meta Ray-Ban Display** ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)). While Meta pairs its display glasses with the wrist-worn **Neural Band**—which senses electrical impulses in the wearer's arm to translate them into inputs—[Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) notes that Google announced in November 2026 that **Pixel Watches**, **Galaxy Watches**, and the **Fitbit Air** will eventually be able to control Intelligent Eyewear with gestures without requiring a separate dedicated accessory. Backed by Android XR and the broader Android developer ecosystem ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)), Samsung's 2027 roadmap outlines a multi-tier wearable strategy—though as unconfirmed supply-chain reports, final hardware specifications and launch timing remain subject to change.",
       "tags": [
         "samsung",
         "android-xr",
@@ -19,8 +19,8 @@
     },
     "it": {
       "title": "Samsung punterebbe a ottobre 2027 per lanciare gli occhiali Android XR con display nome in codice 'Haean'",
-      "summary": "Secondo la testata sudcoreana The Bell, Samsung punterebbe a ottobre 2027 per i primi occhiali Android XR con display, nome in codice Haean (SM-O500), posizionati tra Intelligent Eyewear da circa 400 dollari e il visore Galaxy XR da 1.799 dollari, con tecnologia del pannello ancora da definire.",
-      "body_markdown": "Samsung starebbe puntando a **ottobre 2027** per il lancio dei suoi primi occhiali intelligenti **Android XR** dotati di display integrato, ampliando la gamma indossabile a meno di un anno dal debutto dei suoi **Intelligent Eyewear** privi di schermo.\n\nCitando un articolo della testata economica sudcoreana *The Bell*, [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/), [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) e [SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/) riferiscono che i nuovi occhiali sono in sviluppo interno con il nome in codice **«Haean»**. La sigla era già emersa in indiscrezioni risalenti a marzo 2025 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)), e all'inizio del 2026 [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) aveva individuato nel codice di **One UI 9** sia il nome in codice **Haean** sia il codice modello **SM-O500**.\n\n## Il posizionamento nella gamma Android XR di Samsung\n\nSamsung ha lanciato la prima generazione di occhiali **Intelligent Eyewear** nel dicembre 2026 in collaborazione con Google, Gentle Monster e Warby Parker ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/); [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)). Quel modello è privo di schermo—basandosi su audio e integrazione con Gemini—ed è riuscito ad arrivare nel 2026 solo all'ultimo, dopo che Google aveva originariamente ipotizzato un paio di occhiali monoculari con display già per il 2026 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)).\n\nSecondo [SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/) e [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), il dispositivo atteso per ottobre 2027 sarebbe il terzo prodotto Android XR di Samsung, collocato a metà strada tra gli occhiali base e il visore di fascia alta:\n\n| Dispositivo Android XR | Formato e display | Prezzo e obiettivi riportati |\n| --- | --- | --- |\n| **Intelligent Eyewear** (1ª gen., dic. 2026) | Occhiali senza schermo sviluppati con Google, Gentle Monster e Warby Parker ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/)) | Prezzo intorno ai **400 dollari** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)); secondo *The Bell*, Samsung punterebbe a circa **350.000 unità** vendute, in linea con le circa 300.000 stimate per la prima generazione di Meta Ray-Ban senza display ([Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/)). |\n| **«Haean» / SM-O500** (atteso ott. 2027) | Occhiali di fascia alta con display a colori integrato; tecnologia del pannello e configurazione a una o due lenti ancora da definire ([Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/); [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)) | Posizionamento previsto tra gli Intelligent Eyewear da ~400 dollari e il visore Galaxy XR da 1.799 dollari ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n| **Galaxy XR** | Visore di realtà mista con doppi schermi e fotocamere per il tracciamento di occhi, mani e ambiente ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/)) | In vendita a **1.799 dollari** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n\n## Tecnologia del display e scelte hardware ancora aperte\n\nDiverse testate confermano che le specifiche ottiche definitive di Haean non sono ancora state bloccate. [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/) e [SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/) segnalano che Samsung non ha ancora deciso tra **OLEDoS** (OLED on Silicon) e **LEDoS** (LED on Silicon / microLED), né se il modello di lancio adotterà un design **monoculare** (su una sola lente) oppure **binoculare** (su entrambe le lenti).\n\n- **Ipotesi RGB OLEDoS da 40.000 nit**: [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) e [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) riferiscono che Samsung potrebbe utilizzare i pannelli **RGB OLEDoS** mostrati in anteprima da Samsung Display all'Augmented World Expo 2026, capaci di raggiungere un picco di **40.000 nit**—molto al di sopra dei **5.000 nit** del Meta Ray-Ban Display, con potenziali benefici per la leggibilità all'aperto. [Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/) aggiunge che Samsung potrebbe teoricamente valutare anche due modelli distinti, uno microLED e uno OLEDoS.\n- **Microdisplay ultrasottili e campo visivo**: la finestra di ottobre 2027 si riallaccia a un precedente report di *The Elec* del settembre 2026 ripreso da [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/) e [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), secondo cui Samsung avrebbe richiesto a Samsung Display microdisplay a colori da **0,2 pollici o meno** per mostrare «testo, notifiche, icone e altro», cercando un equilibrio tra prestazioni, prezzo e un ampio **campo visivo (FOV)**.\n- **Una o due lenti**: sebbene gran parte dei primi prototipi mostrati da Google e Samsung fosse monoculare—e Meta integri lo schermo solo nell'occhio destro per contenere costi e parallasse ([Android Authority](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/))—una soluzione binoculare consentirebbe vantaggi come la visualizzazione di **contenuti 3D** ([9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)).\n\n## La sfida al Meta Ray-Ban Display tra Android XR e smartwatch\n\nL'obiettivo di ottobre 2027 mette Samsung e Google in rotta di collisione diretta con il **Meta Ray-Ban Display** ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)). Mentre Meta abbina i propri occhiali al bracciale **Neural Band**—capace di rilevare gli impulsi elettrici del braccio e tradurli in comandi—[Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) ricorda che nel novembre 2026 Google ha annunciato che **Pixel Watch**, **Galaxy Watch** e **Fitbit Air** potranno controllare gli Intelligent Eyewear tramite gesti senza bisogno di un accessorio dedicato separato. Insieme all'integrazione di Gemini nei servizi quotidiani ([SamMobile](https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/)), il piano per il 2027 delinea una strategia Android XR su più fasce, fermo restando che si tratta ancora di indiscrezioni di filiera soggette a possibili variazioni su specifiche e calendario.",
+      "summary": "Secondo la testata sudcoreana The Bell, Samsung punterebbe a ottobre 2027 per i primi occhiali Android XR con display, nome in codice Haean, posizionati tra gli Intelligent Eyewear da circa 400 dollari e il visore Galaxy XR da 1.799 dollari, con tecnologia del pannello ancora da definire.",
+      "body_markdown": "Samsung starebbe puntando a **ottobre 2027** per il lancio dei suoi primi occhiali intelligenti **Android XR** dotati di display integrato, ampliando la gamma indossabile a meno di un anno dal debutto dei suoi **Intelligent Eyewear** privi di schermo.\n\nCitando un articolo della testata sudcoreana *The Bell*, [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/), [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface) e [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) riferiscono che i nuovi occhiali di seconda generazione sono in sviluppo interno con il nome in codice **«Haean»**. La sigla era già comparsa in indiscrezioni risalenti a marzo 2025 ed era riemersa nel codice all'inizio del 2026 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)).\n\n## Il posizionamento nella gamma Android XR di Samsung\n\nGli occhiali **Intelligent Eyewear** di prima generazione di Samsung—sviluppati in collaborazione con Google, **Warby Parker** e **Gentle Monster**—rinunciano al display integrato puntando su fotocamera e altoparlanti open-ear ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/); [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)). Quel modello privo di schermo è riuscito a debuttare nel 2026 solo all'ultimo, dopo che Google aveva originariamente ipotizzato un paio di occhiali monoculari con schermo già per il 2026 ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/)).\n\nSecondo [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), il modello con display atteso per ottobre 2027 dovrebbe collocarsi a metà strada tra gli occhiali base senza schermo e il visore di realtà mista di fascia alta:\n\n| Dispositivo Android XR | Formato e display | Prezzo e posizionamento riportati |\n| --- | --- | --- |\n| **Intelligent Eyewear** (1ª gen., 2026) | Occhiali senza schermo sviluppati con Google, Warby Parker e Gentle Monster, con fotocamera e audio open-ear ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/); [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)) | Prezzo intorno ai **400 dollari** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n| **«Haean»** (atteso ott. 2027) | Occhiali di seconda generazione con display a colori integrato; tecnologia del pannello e configurazione a una o due lenti ancora da definire ([9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/); [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)) | Collocazione prevista tra gli Intelligent Eyewear da ~400 dollari e il visore Galaxy XR da 1.799 dollari ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n| **Galaxy XR** | Visore di realtà mista basato su Android XR ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)) | In vendita a **1.799 dollari** ([Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface)). |\n\n## Tecnologia del display e scelte hardware ancora aperte\n\nDiverse testate segnalano che le specifiche ottiche definitive di Haean non sono ancora state bloccate. [9to5Google](https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/) e [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface) riferiscono che Samsung non ha ancora deciso tra **OLEDoS** (OLED on Silicon) e **LEDoS** (LED on Silicon), né se il modello iniziale adotterà una configurazione **monoculare** (su una sola lente) o **binoculare** (su entrambe le lenti).\n\n- **Ipotesi RGB OLEDoS da 40.000 nit**: [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) riporta che Samsung starebbe valutando **RGB OLEDoS**, un concept di display OLED-on-silicon mostrato da Samsung Display all'**Augmented World Expo 2026**. Secondo Samsung Display, il pannello può raggiungere una luminosità di picco di **40.000 nit**, nettamente superiore ai **5.000 nit** del Meta Ray-Ban Display, con possibili vantaggi nella leggibilità all'aperto.\n- **Microdisplay ultrasottili e campo visivo**: la finestra di ottobre 2027 si collega a un precedente report di *The Elec* del settembre 2026 ripreso da [9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/) e [Android Central](https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface), secondo cui Samsung avrebbe richiesto a Samsung Display nuovi microdisplay a colori da **0,2 pollici o meno** per mostrare «testo, notifiche, icone e altro», bilanciando prestazioni, prezzo e la sfida di un ampio **campo visivo (FOV)**.\n- **Una o due lenti**: gran parte dei primi prototipi mostrati da Google e Samsung era monoculare su un solo occhio, mentre un design binoculare offrirebbe vantaggi come la visualizzazione di **contenuti 3D** ([9to5Google](https://9to5google.com/2026/09/10/samsungs-first-android-xr-glasses-with-a-color-display-may-launch-in-late-2027/)). [Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) sottolinea inoltre che integrare due display—uno per lente—differenzierebbe gli occhiali Samsung dal singolo display adottato da Meta.\n\n## La sfida al Meta Ray-Ban Display tra Android XR e smartwatch\n\nL'obiettivo di ottobre 2027 mette Samsung e Google in concorrenza diretta con il **Meta Ray-Ban Display** ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)). Mentre Meta abbina i propri occhiali al bracciale **Neural Band**—capace di rilevare gli impulsi elettrici del braccio per tradurli in comandi—[Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431) ricorda che nel novembre 2026 Google ha annunciato che **Pixel Watch**, **Galaxy Watch** e **Fitbit Air** potranno in futuro controllare gli Intelligent Eyewear con i gesti, senza richiedere un accessorio dedicato separato. Forte della piattaforma Android XR e dell'ecosistema sviluppatori Android ([Gizmodo](https://gizmodo.com/samsung-smart-glasses-display-2000854431)), la roadmap 2027 di Samsung delinea una strategia wearable su più fasce, fermo restando che si tratta ancora di indiscrezioni di filiera soggette a possibili cambiamenti su specifiche e tempistiche.",
       "tags": [
         "samsung",
         "android-xr",
@@ -39,22 +39,6 @@
       "archive_url": "https://web.archive.org/web/20261221141819/https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
       "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
       "publisher": "9to5Google",
-      "role": "supporting",
-      "accessed_at": "2026-12-21T14:17:30Z"
-    },
-    {
-      "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/",
-      "archive_url": "https://web.archive.org/web/20261221142010/https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/",
-      "title": "Samsung’s Android XR glasses with a display could launch in October 2027",
-      "publisher": "Android Authority",
-      "role": "supporting",
-      "accessed_at": "2026-12-21T14:17:30Z"
-    },
-    {
-      "url": "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/",
-      "archive_url": "https://web.archive.org/web/20261221142048/https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/",
-      "title": "Samsung's display-equipped smart glasses will reportedly launch next year",
-      "publisher": "SamMobile",
       "role": "supporting",
       "accessed_at": "2026-12-21T14:17:30Z"
     },
@@ -112,78 +96,15 @@
     },
     {
       "id": "c4",
-      "text": "The Bell notes that the upcoming display-equipped smart glasses would be a high-end offering developed under the codename Haean.",
+      "text": "Samsung is reportedly considering an RGB OLEDoS display concept that Samsung Display demonstrated at Augmented World Expo 2026.",
       "type": "fact",
       "source_urls": [
-        "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/"
+        "https://gizmodo.com/samsung-smart-glasses-display-2000854431"
       ],
-      "evidence_excerpt": "The outlet notes that this pair of smart glasses would be a “high-end” offering, which is currently being developed under the codename “Haean.”"
+      "evidence_excerpt": "an OLED-on-silicon display concept Samsung Display demoed at Augmented World Expo 2026."
     },
     {
       "id": "c5",
-      "text": "Android Authority found references to the Haean codename and model number SM-O500 in One UI 9 earlier in 2026.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/"
-      ],
-      "evidence_excerpt": "We’re already familiar with the codename Haean, which we found referenced in One UI 9 earlier this year. Along with the codename, we also discovered the model number for these smart glasses: SM-O500."
-    },
-    {
-      "id": "c6",
-      "text": "The RGB OLEDoS display Samsung previewed at Augmented World Expo 2026 is capable of reaching up to 40,000 nits of brightness.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/"
-      ],
-      "evidence_excerpt": "which it previewed at the Augmented World Expo 2026. This display is capable of attaining a brightness of up to a staggering 40,000 nits."
-    },
-    {
-      "id": "c7",
-      "text": "For its existing screenless Intelligent Eyewear, Samsung is reportedly aiming to sell roughly 350,000 units.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/"
-      ],
-      "evidence_excerpt": "for its existing pair of Intelligent Eyewear, Samsung is eyeing to sell roughly 350,000 units"
-    },
-    {
-      "id": "c8",
-      "text": "That 350,000-unit target is similar to estimated sales of around 300,000 units for Meta's first-generation screenless Ray-Ban smart glasses.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/"
-      ],
-      "evidence_excerpt": "This figure is squarely similar to Meta’s sales for the first-gen Meta Ray-Ban glasses without a display, which are estimated to have sold around 300,000 units."
-    },
-    {
-      "id": "c9",
-      "text": "The display-equipped glasses would be Samsung's third Android XR-powered device after the Galaxy XR headset and first-generation Intelligent Eyewear.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
-      ],
-      "evidence_excerpt": "The upcoming glasses will be Samsung’s third Android XR-powered device, following the Galaxy XR headset and the first-generation Intelligent Eyewear."
-    },
-    {
-      "id": "c10",
-      "text": "SamMobile reports the upcoming glasses will slot between the more affordable, screenless first-generation Intelligent Eyewear and the pricier Galaxy XR headset.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
-      ],
-      "evidence_excerpt": "They will slot between the more affordable, screenless first-generation Intelligent Eyewear and the pricier Galaxy XR headset"
-    },
-    {
-      "id": "c11",
-      "text": "It remains unclear whether Samsung will use a monocular display on one lens or a binocular display on both lenses.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
-      ],
-      "evidence_excerpt": "It is also unclear whether the company will use a monocular (on one lens) or a binocular (on both lenses) display."
-    },
-    {
-      "id": "c12",
       "text": "Samsung Display's 40,000-nit peak brightness figure for its RGB OLEDoS panel is far brighter than the Meta Ray-Ban Display's 5,000 nits.",
       "type": "fact",
       "source_urls": [
@@ -192,7 +113,16 @@
       "evidence_excerpt": "Samsung Display says the panel can reach a peak brightness of 40,000 nits, far brighter than the Meta Ray-Ban Display’s 5,000 nits, which could help Samsung’s glasses perform better outdoors."
     },
     {
-      "id": "c13",
+      "id": "c6",
+      "text": "Samsung might offer two displays, one in each lens, in contrast to the single display on Meta's display smart glasses.",
+      "type": "fact",
+      "source_urls": [
+        "https://gizmodo.com/samsung-smart-glasses-display-2000854431"
+      ],
+      "evidence_excerpt": "Combined with the possibility that the company might offer two displays, one in each lens, rather than just the single display of Meta’s glasses"
+    },
+    {
+      "id": "c7",
       "text": "The Meta Ray-Ban Display uses a Neural Band control accessory that senses electrical impulses in the user's arm and translates them into inputs.",
       "type": "fact",
       "source_urls": [
@@ -201,7 +131,7 @@
       "evidence_excerpt": "The Meta Ray-Ban Display still has a unique control method in the Neural Band, which can sense electrical impulses in your arm and translate them to inputs"
     },
     {
-      "id": "c14",
+      "id": "c8",
       "text": "In November 2026, Google announced that Pixel Watches, Galaxy Watches, and the Fitbit Air will eventually be able to control Intelligent Eyewear with gestures.",
       "type": "fact",
       "source_urls": [
@@ -210,7 +140,7 @@
       "evidence_excerpt": "In November, Google shared that Pixel Watches, Galaxy Watches, and even the Fitbit Air will eventually be able to control Intelligent Eyewear with gestures"
     },
     {
-      "id": "c15",
+      "id": "c9",
       "text": "Android Central notes Samsung's current Intelligent Eyewear is priced around $400 and the Galaxy XR headset costs $1,799, with the second-generation glasses expected to sit between them.",
       "type": "fact",
       "source_urls": [
@@ -219,7 +149,7 @@
       "evidence_excerpt": "The publication reports that the company's second-gen glasses will sit between the current Intelligent Eyewear series and the Galaxy XR headset. The former is ~$400, and the latter sits at $1,799."
     },
     {
-      "id": "c16",
+      "id": "c10",
       "text": "Earlier rumors indicated the display glasses would focus on showing text, notifications, and icons on panels measuring around 0.2 inches or smaller.",
       "type": "fact",
       "source_urls": [
@@ -228,7 +158,7 @@
       "evidence_excerpt": "Those earlier rumors said these glasses would focus on displaying \"text, notifications, icons, and more.\" What's more, Samsung wants all of this tech displayed on an incredibly thin ~0.2 inches"
     },
     {
-      "id": "c17",
+      "id": "c11",
       "text": "Samsung reportedly still faces a field-of-view challenge and is interested in achieving a wide FOV for the glasses.",
       "type": "fact",
       "source_urls": [
@@ -237,7 +167,7 @@
       "evidence_excerpt": "It was also said that Samsung still needs to overcome a challenge: FOV (field of view). Samsung was reportedly interested in a wide FOV for these glasses."
     },
     {
-      "id": "c18",
+      "id": "c12",
       "text": "In September 2026, The Elec reported that Samsung requested new color microdisplays for future smart glasses.",
       "type": "fact",
       "source_urls": [
@@ -246,7 +176,7 @@
       "evidence_excerpt": "The Elec reports that Samsung has requested new microdisplays for future smart glasses, offering a color display."
     },
     {
-      "id": "c19",
+      "id": "c13",
       "text": "Samsung Display was weighing performance and price while developing ultra-small panels around 0.2 inches or less.",
       "type": "fact",
       "source_urls": [
@@ -255,7 +185,7 @@
       "evidence_excerpt": "“Performance and price” are still both under consideration as Samsung Display works to deliver the needed form factor, with “ultra-small panels” around 0.2-inches or less."
     },
     {
-      "id": "c20",
+      "id": "c14",
       "text": "A binocular display design would offer advantages such as the ability to show 3D content.",
       "type": "fact",
       "source_urls": [
@@ -270,17 +200,17 @@
       "context",
       "timeline"
     ],
-    "note": "Synthesizes December 2026 coverage of The Bell's report across 9to5Google, Android Authority, SamMobile, Gizmodo, and Android Central with September 2026 reporting on The Elec, laying out Samsung's three-tier Android XR lineup (~$400 to $1,799), the SM-O500/Haean One UI 9 reference, 40,000-nit RGB OLEDoS vs. 5,000-nit Meta Ray-Ban Display brightness, and smartwatch gesture controls."
+    "note": "Synthesizes December 2026 coverage of The Bell's report across 9to5Google, Gizmodo, and Android Central with September 2026 reporting on The Elec, laying out Samsung's Android XR lineup (~$400 to $1,799), 40,000-nit RGB OLEDoS vs. 5,000-nit Meta Ray-Ban Display brightness, monocular vs. binocular trade-offs, and smartwatch gesture controls."
   },
   "commentary": {
-    "en": "Shipping screenless Intelligent Eyewear first gives Samsung and Google a low-risk test of everyday wearability and Gemini voice workflows, while October 2027 leaves time to resolve the hard optical trade-offs behind Haean. Choosing between OLEDoS and LEDoS—and between a single-lens or dual-lens layout—will directly determine outdoor brightness, field of view, and where the glasses land between $400 and $1,799. Pair that with smartwatch gesture controls, and Samsung is positioning an ecosystem answer to Meta's Ray-Ban Display.",
-    "it": "Lanciare prima gli Intelligent Eyewear senza schermo consente a Samsung e Google di testare sul campo indossabilità quotidiana e interazioni vocali con Gemini, mentre la finestra di ottobre 2027 lascia margine per sciogliere i nodi ottici di Haean. La scelta tra OLEDoS e LEDoS—e tra una o due lenti con display—inciderà direttamente su luminosità all'aperto, campo visivo e collocazione di prezzo tra 400 e 1.799 dollari. Con i controlli gestuali da smartwatch, Samsung punta così a una risposta di ecosistema al Meta Ray-Ban Display."
+    "en": "Shipping screenless Intelligent Eyewear first gives Samsung and Google a low-risk test of everyday wearability and voice workflows, while October 2027 leaves time to resolve the hard optical trade-offs behind Haean. Choosing between OLEDoS and LEDoS—and between a single-lens or dual-lens layout—will directly determine outdoor brightness, field of view, and where the glasses land between $400 and $1,799. Pair that with smartwatch gesture controls, and Samsung is positioning an ecosystem answer to Meta's Ray-Ban Display.",
+    "it": "Lanciare prima gli Intelligent Eyewear senza schermo consente a Samsung e Google di testare sul campo indossabilità quotidiana e interazioni vocali, mentre la finestra di ottobre 2027 lascia margine per sciogliere i nodi ottici di Haean. La scelta tra OLEDoS e LEDoS—e tra una o due lenti con display—inciderà direttamente su luminosità all'aperto, campo visivo e collocazione di prezzo tra 400 e 1.799 dollari. Con i controlli gestuali da smartwatch, Samsung punta così a una risposta di ecosistema al Meta Ray-Ban Display."
   },
   "cover_scene": "A minimalist pair of matte black eyeglasses resting beside a small optical glass prism and an iridescent round silicon microdisplay wafer on a pale slate table under diffused daylight.",
   "generation": {
     "provider": "google",
     "model": "gemini-4-neon-high",
-    "generated_at": "2026-12-21T14:24:30Z"
+    "generated_at": "2026-12-21T15:50:00Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
