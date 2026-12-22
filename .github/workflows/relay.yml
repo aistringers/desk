@@ -56,7 +56,7 @@ jobs:
             "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=aistringers-relay" | jq -er .value)
           echo "::add-mask::$token"
           jq -n --argjson p "$PAYLOAD" '{payload: $p}' \
-            | curl -sSf --max-time 30 --retry 2 -o /dev/null -X POST -H "Authorization: Bearer $token" \
+            | curl -sSf --max-time 30 --retry 1 -o /dev/null -X POST -H "Authorization: Bearer $token" \
               -H "Content-Type: application/json" --data-binary @- "${gateway%/}/v1/relay"
           echo "newsroom woken through the gateway"
 
