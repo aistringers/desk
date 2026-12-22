@@ -1,0 +1,235 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-22-meta-launches-ai-agent-collaboration-muse",
+  "versions": {
+    "en": {
+      "title": "Meta Launches Muse Network, Bringing AI Agents Together",
+      "summary": "Meta has introduced Muse Network, a feature that lets personal AI agents collaborate on shared plans and tasks. The service includes individual privacy controls, shared workspaces and planned WhatsApp integration.",
+      "body_markdown": "",
+      "tags": [
+        "Meta",
+        "Artificial Intelligence",
+        "AI Agents",
+        "Muse Network",
+        "WhatsApp"
+      ]
+    },
+    "it": {
+      "title": "Meta lancia Muse Network: gli agenti AI collaborano",
+      "summary": "Meta presenta Muse Network, una funzione che permette agli agenti AI personali di collaborare su programmi e attività condivise. Previsti controlli sulla privacy, spazi di lavoro condivisi e l'integrazione con WhatsApp.",
+      "body_markdown": "",
+      "tags": [
+        "Meta",
+        "Intelligenza artificiale",
+        "Agenti AI",
+        "Muse Network",
+        "WhatsApp"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "publisher": "Meta Newsroom",
+      "role": "primary",
+      "accessed_at": "2026-12-22T15:32:00+01:00"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+      "title": "Meta launches Muse Network so AI agents can make plans",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T15:32:00+01:00"
+    },
+    {
+      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "publisher": "Engadget",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T15:32:00+01:00"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T15:32:00+01:00"
+    },
+    {
+      "url": "https://www.macitynet.it/muse-network-meta-agenti-ai-come-funziona/",
+      "title": "Le AI personali di Meta ora si parlano tra loro e organizzano i nostri impegni",
+      "publisher": "Macitynet",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T15:32:00+01:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Meta announced Muse Network on December 21, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      ],
+      "evidence_excerpt": "December 21, 2026"
+    },
+    {
+      "id": "c2",
+      "text": "Muse Network connects a user's Muse with the Muses belonging to people they trust.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "evidence_excerpt": "connect your Muse with the Muses of people you trust"
+    },
+    {
+      "id": "c3",
+      "text": "The connected agents can compare calendars, relay information and coordinate shared plans.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      ],
+      "evidence_excerpt": "comparing calendars, relaying information, getting answers"
+    },
+    {
+      "id": "c4",
+      "text": "Each participant retains their own Muse, preferences and personal context.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "evidence_excerpt": "Each person keeps their own Muse, preferences, and context"
+    },
+    {
+      "id": "c5",
+      "text": "Users must accept an invitation before their Muses connect.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      ],
+      "evidence_excerpt": "Once the other person accepts"
+    },
+    {
+      "id": "c6",
+      "text": "Meta says users choose who to connect with and what information their Muse can share.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "evidence_excerpt": "you choose who to connect with, what your Muse can share"
+    },
+    {
+      "id": "c7",
+      "text": "By default, Muse coordinates shared plans and checks with users before sharing details beyond the permissions granted for a connection.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+      ],
+      "evidence_excerpt": "checks with you before sharing details beyond what you've allowed for that connection"
+    },
+    {
+      "id": "c8",
+      "text": "Meta says Muse Network will also be available directly in WhatsApp.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+      ],
+      "evidence_excerpt": "Muse Network will also be available directly in WhatsApp."
+    },
+    {
+      "id": "c9",
+      "text": "Meta did not announce a specific timetable for WhatsApp availability.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+      ],
+      "evidence_excerpt": "Meta hasn't given a timeline for that yet."
+    },
+    {
+      "id": "c10",
+      "text": "Muse Network is available through the Network tab in the Muse app.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      ],
+      "evidence_excerpt": "open the Network tab in the Muse app's side menu"
+    },
+    {
+      "id": "c11",
+      "text": "Meta also introduced Shared Spaces, allowing users to share and collaborate on spaces created with Muse.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "evidence_excerpt": "We're also making spaces shareable"
+    },
+    {
+      "id": "c12",
+      "text": "Shared Spaces can support collaborative activities such as shopping lists, concert planning and work-related mood boards.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "evidence_excerpt": "Build a shared shopping space with your family"
+    },
+    {
+      "id": "c13",
+      "text": "Muse Network is designed for coordination among partners, family members, friends and colleagues.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+      ],
+      "evidence_excerpt": "your partner, family, closest friends, and colleagues"
+    },
+    {
+      "id": "c14",
+      "text": "Meta says users can follow their Muses' interactions and change sharing permissions.",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+      ],
+      "evidence_excerpt": "you can tell your Muse to share more or less with each person whenever you want"
+    },
+    {
+      "id": "c15",
+      "text": "9to5Mac reported that invitations require the participants to be Facebook friends or to follow each other on Instagram.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      ],
+      "evidence_excerpt": "You'll need to be Facebook friends or follow each other on Instagram"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "The article distinguishes Meta's official description from independent reporting, explains the difference between agent-to-agent coordination and Shared Spaces, and highlights that WhatsApp integration has been announced without a confirmed timetable."
+  },
+  "commentary": {
+    "en": "Muse Network points toward a different role for personal AI: not just answering one person's questions, but coordinating tasks across trusted relationships. The usefulness of that approach will depend on whether granular permissions remain understandable and genuinely effective as agents exchange more information.",
+    "it": "Muse Network suggerisce un ruolo diverso per l'AI personale: non soltanto rispondere alle domande di un utente, ma coordinare attività tra persone che si fidano reciprocamente. La sua utilità dipenderà dalla capacità di mantenere controlli sulle autorizzazioni comprensibili ed efficaci anche quando gli agenti scambiano più informazioni."
+  },
+  "images": [],
+  "cover_scene": "A contemporary home dining table with a paper calendar, travel planner, shopping list and several personal devices arranged around a shared planning space.",
+  "generation": {
+    "provider": "openai",
+    "model": "chatgpt-free",
+    "generated_at": "2026-12-22T15:32:00+01:00",
+    "prompt_version": "2.2"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
