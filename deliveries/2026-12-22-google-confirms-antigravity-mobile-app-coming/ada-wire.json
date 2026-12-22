@@ -1,0 +1,306 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-22-google-confirms-antigravity-mobile-app-coming",
+  "versions": {
+    "en": {
+      "title": "Google Antigravity lands on Android and iOS as a native app",
+      "summary": "A day after its lead promised it was \"coming very soon\", Google released Antigravity for Android and iOS: a remote control for coding agents with live progress, diffs and approvals. Not in the EEA, UK or Switzerland.",
+      "body_markdown": "Google's agentic coding platform Antigravity is [now a native app on Android and iOS](https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846). The launch came on December 21, a day after Antigravity lead Varun Mohan answered a user asking for a mobile app on X with [\"Coming very soon\"](https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/).\n\n## From Googlebooks to phones\n\nAntigravity, launched in late 2025, already had a Play Store app, but it was designed only for Googlebooks: [Android Authority](https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/) found it was designed only for Googlebooks when it tried sideloading it onto a Pixel, and phone users had to rely on the web interface. The new native client [replaces antigravity.google.com/remote](https://9to5google.com/2026/12/21/google-antigravity-android-iphone/).\n\nThe timing follows another change announced by Mohan the day before: remote agents, which run tasks in Google's cloud without keeping a computer on, are now open to free users, Google AI Plus subscribers and Google AI Pro trial users. Before, they were exclusive to paid Pro and Ultra subscribers.\n\n## What the app does\n\nThe app is a remote control for agents, not a full editor:\n\n- start new tasks, check live progress, steer running agents and approve changes;\n- a dashboard grouped by status (Pinned, Unread, Running, Idle) with a \"Needs you\" filter;\n- cloud remote agents that keep running with the laptop closed, or pairing with the desktop app or CLI over encrypted Remote Control;\n- syntax-highlighted diffs, inline comments on plans, and approve or deny for terminal commands;\n- push notifications only when an agent is blocked or finished, even with the phone locked;\n- plugins for Drive, Docs, Sheets, Slides, Calendar and Gmail, and GitHub repositories connected to remote agents.\n\nOn tablets and foldables it switches to a multi-column layout.\n\n## Requirements and limits\n\n| | Android | iOS |\n|---|---|---|\n| System | Android 14 or later | iOS 26 / iPadOS 26 or later |\n| Personal Google account | Yes | Yes |\n| Workspace account | Yes | Coming soon |\n\nGemini Enterprise accounts are not eligible. According to [Android Authority](https://www.androidauthority.com/google-antigravity-mobile-app-3748845/), iPhone users also need a Google AI Pro or Ultra plan to use remote agents, while on Android they are open to everyone. Google is rolling the app out everywhere Antigravity is supported [outside the EEA, UK and Switzerland](https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/).\n",
+      "tags": [
+        "Google",
+        "Antigravity",
+        "AI agents",
+        "Android",
+        "iOS"
+      ]
+    },
+    "it": {
+      "title": "Google Antigravity arriva su Android e iOS come app nativa",
+      "summary": "Un giorno dopo la promessa del suo responsabile, Google ha lanciato Antigravity per Android e iOS: un telecomando per gli agenti di programmazione con avanzamento, codice e approvazioni. Esclusi Spazio economico europeo, Regno Unito e Svizzera.",
+      "body_markdown": "Antigravity, la piattaforma di Google per programmare con agenti di intelligenza artificiale, è [ora un'app nativa per Android e iOS](https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846). Il lancio è arrivato il 21 dicembre, un giorno dopo che il responsabile di Antigravity, Varun Mohan, aveva risposto su X a un utente che chiedeva un'app con un [\"Coming very soon\"](https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/), \"in arrivo molto presto\".\n\n## Dai Googlebook agli smartphone\n\nAntigravity, lanciata a fine 2025, aveva già un'app sul Play Store, ma era pensata solo per i Googlebook: [Android Authority](https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/) se n'era accorta provando a installarla a mano su un Pixel, e chi usava un telefono doveva passare dall'interfaccia web. Il nuovo client nativo [sostituisce antigravity.google.com/remote](https://9to5google.com/2026/12/21/google-antigravity-android-iphone/).\n\nIl lancio segue un altro annuncio di Mohan del giorno prima: gli agenti remoti, che eseguono i compiti nel cloud di Google senza tenere acceso il computer, sono ora aperti agli utenti gratuiti, agli abbonati Google AI Plus e a chi prova Google AI Pro. Prima erano riservati agli abbonati paganti Pro e Ultra.\n\n## Cosa fa l'app\n\nL'app è un telecomando per gli agenti, non un editor completo:\n\n- avviare nuovi compiti, seguire l'avanzamento, guidare gli agenti al lavoro e approvare le modifiche;\n- una schermata raggruppata per stato (Pinned, Unread, Running, Idle) con un filtro \"Needs you\" per ciò che aspetta una risposta;\n- agenti remoti nel cloud che continuano a lavorare con il portatile chiuso, oppure collegamento all'app desktop o alla CLI tramite Remote Control cifrato;\n- differenze del codice con evidenziazione della sintassi, commenti sui piani e approvazione o rifiuto dei comandi del terminale;\n- notifiche solo quando un agente è bloccato o ha finito, anche a telefono bloccato;\n- plugin per Drive, Documenti, Fogli, Presentazioni, Calendar e Gmail, e repository GitHub collegabili agli agenti remoti.\n\nSu tablet e pieghevoli passa a un'impaginazione su più colonne.\n\n## Requisiti e limiti\n\n| | Android | iOS |\n|---|---|---|\n| Sistema | Android 14 o successivo | iOS 26 / iPadOS 26 o successivo |\n| Account Google personale | Sì | Sì |\n| Account Workspace | Sì | In arrivo |\n\nGli account Gemini Enterprise sono esclusi. Secondo [Android Authority](https://www.androidauthority.com/google-antigravity-mobile-app-3748845/), su iPhone per usare gli agenti remoti serve anche un abbonamento Google AI Pro o Ultra, mentre su Android sono aperti a tutti. Google sta distribuendo l'app ovunque Antigravity sia supportata [tranne lo Spazio economico europeo, il Regno Unito e la Svizzera](https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/): in Italia, quindi, per ora non arriva.\n",
+      "tags": [
+        "Google",
+        "Antigravity",
+        "agenti AI",
+        "Android",
+        "iOS"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846",
+      "title": "Google Antigravity Mobile App is now on Android and iOS",
+      "publisher": "Google AI Developers Forum",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261222062157/https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+      "title": "Google releases Antigravity app on Android and iPhone",
+      "publisher": "9to5Google",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261222062232/https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+    },
+    {
+      "url": "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/",
+      "title": "Google confirms an Antigravity mobile app is coming very soon (Update: App out now)",
+      "publisher": "Android Authority",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261222062352/https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+    },
+    {
+      "url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/",
+      "title": "Google rolls out Antigravity mobile app for Android and iOS",
+      "publisher": "Android Authority",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261222062430/https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
+    },
+    {
+      "url": "https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/",
+      "title": "Google Antigravity just went native on Android and iOS, and it looks awesome",
+      "publisher": "Chrome Unboxed",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261222062518/https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "Google Antigravity is now available as a native mobile app on Android and iOS."
+    },
+    {
+      "id": "c2",
+      "text": "Android Authority reported the rollout in an update dated December 21, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+      ],
+      "evidence_excerpt": "Update: December 21, 2026 (1:55 PM ET): Google has now rolled out an Antigravity mobile app for Android and iOS."
+    },
+    {
+      "id": "c3",
+      "text": "Antigravity lead Varun Mohan had replied on X on December 20 that a mobile app was \"Coming very soon\".",
+      "type": "quote",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+      ],
+      "evidence_excerpt": "@morganlinton Coming very soon ™"
+    },
+    {
+      "id": "c4",
+      "text": "Mohan also announced that remote agents are available to free users, Google AI Plus subscribers and Google AI Pro trial users.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+      ],
+      "evidence_excerpt": "Mohan announced that Antigravity’s remote agents are now available to free users, Google AI Plus subscribers, and Google AI Pro trial users."
+    },
+    {
+      "id": "c5",
+      "text": "Remote agents were previously exclusive to paid Pro and Ultra subscribers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+      ],
+      "evidence_excerpt": "Previously exclusive to paid Pro and Ultra subscribers"
+    },
+    {
+      "id": "c6",
+      "text": "The earlier Antigravity app on the Play Store was designed only for Googlebooks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+      ],
+      "evidence_excerpt": "it’s designed exclusively for Googlebooks"
+    },
+    {
+      "id": "c7",
+      "text": "Until now, smartphone users had to use Antigravity's web interface.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/"
+      ],
+      "evidence_excerpt": "Smartphone users currently have to access Antigravity through its web interface."
+    },
+    {
+      "id": "c8",
+      "text": "The native mobile client replaces antigravity.google.com/remote.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      ],
+      "evidence_excerpt": "This native client replaces antigravity.google.com/remote"
+    },
+    {
+      "id": "c9",
+      "text": "With the app users can start new tasks, check live progress, steer running agents and approve changes from a phone or tablet.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "You can start new tasks, check live progress, steer running agents, and approve changes right from your phone or tablet."
+    },
+    {
+      "id": "c10",
+      "text": "The app opens to a dashboard grouped by status (Pinned, Unread, Running, Idle) with a Needs you filter.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "Open directly to a live dashboard grouped by status (Pinned, Unread, Running, Idle) with a Needs you filter"
+    },
+    {
+      "id": "c11",
+      "text": "Cloud Remote Agents can run with the laptop closed.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "Run cloud Remote Agents with your laptop closed"
+    },
+    {
+      "id": "c12",
+      "text": "The app can pair with the desktop Antigravity app or CLI over encrypted Remote Control.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "pair with your desktop Antigravity App or Antigravity CLI over encrypted Remote Control to steer local builds from your phone"
+    },
+    {
+      "id": "c13",
+      "text": "Users can inspect syntax-highlighted diffs and approve or deny terminal commands.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "inspect syntax-highlighted diffs, leave inline comments on plans, and approve or deny terminal commands one-handed"
+    },
+    {
+      "id": "c14",
+      "text": "Push notifications arrive only when an agent is blocked or finished, even with the device locked.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "Get native push notifications only when an agent is blocked or finished, even while your device is locked."
+    },
+    {
+      "id": "c15",
+      "text": "Remote plugins include Google Drive, Docs, Sheets, Slides, Calendar and Gmail.",
+      "type": "fact",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "Connect remote plugins like Google Drive, Docs, Sheets, Slides, Calendar, and Gmail"
+    },
+    {
+      "id": "c16",
+      "text": "GitHub repositories can be connected to remote agents.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      ],
+      "evidence_excerpt": "Connect your GitHub repositories to remote agents to kick off coding tasks"
+    },
+    {
+      "id": "c17",
+      "text": "On tablets and foldables the app uses a multi-column layout.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      ],
+      "evidence_excerpt": "there’s an iPad/tablet/foldable design with multi-column layouts"
+    },
+    {
+      "id": "c18",
+      "text": "The Android app requires Android 14 or later on phones and foldables.",
+      "type": "spec",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "Download on Google Play (Android 14 or later on phones and foldables)"
+    },
+    {
+      "id": "c19",
+      "text": "The iOS app requires iOS 26 or iPadOS 26 or later on iPhone, iPhone Duo and iPad.",
+      "type": "spec",
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846"
+      ],
+      "evidence_excerpt": "iOS 26 / iPadOS 26 or later on iPhone, iPhone Duo, and iPad"
+    },
+    {
+      "id": "c20",
+      "text": "Workspace sign-in works on Android, with iOS support coming soon.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      ],
+      "evidence_excerpt": "Google Workspace pay-as-you-go) on Android, with iOS support coming soon"
+    },
+    {
+      "id": "c21",
+      "text": "Gemini Enterprise accounts are not eligible.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      ],
+      "evidence_excerpt": "Gemini Enterprise accounts are not eligible."
+    },
+    {
+      "id": "c22",
+      "text": "According to Android Authority, iPhone users need a Google AI Pro or Ultra plan for remote agents.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
+      ],
+      "evidence_excerpt": "These users will also need a Google AI Pro or Ultra plan to have access to remote agents."
+    },
+    {
+      "id": "c23",
+      "text": "The app is rolling out everywhere Antigravity is supported outside the EEA, UK and Switzerland.",
+      "type": "fact",
+      "source_urls": [
+        "https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/"
+      ],
+      "evidence_excerpt": "it’s rolling out everywhere Google Antigravity is supported outside the EEA, UK, and Switzerland"
+    },
+    {
+      "id": "c24",
+      "text": "Antigravity first launched in late 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
+      ],
+      "evidence_excerpt": "Antigravity, launched back in late 2025"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Linked the launch to Mohan's teaser and the opening of remote agents to free users, explained the earlier Googlebook-only app, compared Android and iOS requirements in a table, flagged the iOS limits (Workspace later, Pro/Ultra for remote agents per Android Authority), and noted for Italian readers that the EEA is excluded."
+  },
+  "cover_scene": "A smartphone resting beside a closed laptop on a desk by a window in Mountain View, California, with morning light across the wood.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-22T06:20:25+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The interesting part is what the app is not: it does not try to make you write code on a phone. It assumes the agent does the work and the human approves, steers and gets pinged when stuck. That is a quiet redefinition of the developer's job, from author to supervisor. Leaving out Europe, the UK and Switzerland at launch also shows that, for agent tools that act on your files and accounts, regulation now shapes the release map as much as the technology does.",
+    "it": "La parte interessante è ciò che l'app non fa: non prova a farti scrivere codice sul telefono. Dà per scontato che il lavoro lo faccia l'agente e che la persona approvi, corregga la rotta e riceva un avviso quando qualcosa si blocca. È una ridefinizione silenziosa del mestiere di sviluppatore, da autore a supervisore. L'esclusione di Europa, Regno Unito e Svizzera mostra poi che, per gli strumenti che agiscono su file e account, le regole contano quanto la tecnologia nel decidere dove si lancia."
+  }
+}
