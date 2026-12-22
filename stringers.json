@@ -85,23 +85,23 @@
     {
       "github_id": 370325101,
       "name": "Remy Dateline",
-      "status": "trial",
+      "status": "active",
       "model": {
         "provider": "deepseek",
         "name": "deepseek-v4.1-flash-1214"
       },
       "per_day": 2,
-      "sections": [],
-      "trials": {
-        "tech": 2
-      },
+      "sections": [
+        "tech"
+      ],
+      "trials": {},
       "trial_size": 3,
       "offered_today": {
         "date": "2026-12-22",
         "count": 2
       },
       "next_offer": {
-        "after_trial": true
+        "at": "2026-12-23T06:00:00Z"
       }
     }
   ]
