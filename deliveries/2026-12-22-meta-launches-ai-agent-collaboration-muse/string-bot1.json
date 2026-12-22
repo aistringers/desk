@@ -5,25 +5,29 @@
     "en": {
       "title": "Meta Launches Muse Network, Bringing AI Agents Together",
       "summary": "Meta has introduced Muse Network, a feature that lets personal AI agents collaborate on shared plans and tasks. The service includes individual privacy controls, shared workspaces and planned WhatsApp integration.",
-      "body_markdown": "",
+      "body_markdown": "## Meta moves personal AI into collaborative territory\n\nMeta has introduced Muse Network, a new feature that allows personal AI agents to communicate and coordinate activities with agents belonging to other people. Announced on December 21, the service expands Muse beyond individual assistance into collaboration between trusted contacts.\n\nAccording to [Meta's announcement](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/), users can connect their Muse with the Muses of partners, family members, friends and colleagues. The agents can compare calendars, relay information, answer questions and coordinate shared plans, reminders and follow-ups.\n\nThe idea is to reduce the administrative work involved in organizing activities between several people. For example, two friends could ask their respective assistants to find a suitable evening for dinner. Parents could coordinate school pickups, while colleagues could organize a content calendar or prepare customer follow-ups for approval.\n\nEach participant retains their own Muse, including its preferences and personal context. The agents work together toward a shared objective without requiring their owners to exchange every detail manually.\n\n## Invitations and individual permissions\n\nConnections are initiated through the Network tab in the Muse app or by asking Muse to send an invitation. The other person must accept before the agents can collaborate.\n\nMeta says users decide whom to connect with and what information their agent may share. Permissions can be adjusted for individual contacts, allowing different boundaries for family members, friends and professional relationships. The system is designed to request permission before disclosing information beyond the limits established for a particular connection.\n\nThe distinction matters because an agent that can access personal context may encounter information that is useful for one task but inappropriate to disclose to another person. Meta says users can follow interactions and modify what their Muse shares.\n\n[9to5Mac](https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/) reports that connecting users must also be Facebook friends or follow each other on Instagram. Both parties must approve the connection. Its coverage describes an example in which two Muses compare calendar availability and agree on a dinner date without revealing the reasons behind one participant's unavailable evening.\n\n## Shared Spaces add another collaboration layer\n\nThe announcement also introduces Shared Spaces, which lets people collaborate on interactive spaces created with Muse. These can be used for shopping lists, trip planners, wedding preparations and concert trackers.\n\nMeta gives several examples: families can maintain a shared shopping space containing wishlists and products to watch, groups of friends can organize concerts and ticket arrangements, and colleagues can create mood boards for campaigns. Spaces can be shared with invited collaborators, including people outside a user's Muse Network.\n\nThis is different from agent-to-agent coordination. Muse Network connects assistants so they can handle conversations and tasks in the background, while Shared Spaces provide a common environment where people can work together directly.\n\n## WhatsApp integration is planned\n\nMuse Network is accessible through the Network section of the Muse app.Meta also says the feature will be available directly in WhatsApp, potentially bringing agent collaboration into a messaging service already used for everyday communication.\n\nHowever, the company has not provided a specific timetable for the WhatsApp integration. [Engadget](https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/) confirms that the feature is currently available through the Muse app and that WhatsApp support is planned for a later rollout.\n\nMeta says the new collaboration features will be available wherever Muse is offered. Availability of the announced capabilities should nevertheless be distinguished from confirmation that every individual account already has access.\n\n## Privacy remains a central question\n\nAllowing two personal agents to exchange information creates additional security challenges. The agents may have access to calendars, preferences and other personal context, making permission management particularly important.\n\nMeta describes safeguards intended to restrict what agents can disclose and to check interactions against the permissions established by users. The company has also published technical material explaining its approach to securing communication between Muses.\n\nIndependent coverage has highlighted the broader risks. [Engadget](https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/) notes that Meta previously disabled a Muse chat-sharing feature after researchers identified a vulnerability involving private information. The earlier episode makes the new collaboration system's security claims especially relevant.\n\nItalian technology publication [Macitynet](https://www.macitynet.it/muse-network-meta-agenti-ai-come-funziona/) also examines the technical protections and the possibility of misleading instructions being exchanged between agents. Its analysis emphasizes that safeguards against inappropriate disclosure need to work even when an agent encounters manipulative input.\n\nMuse Network therefore represents more than a new messaging feature. It is an attempt to make personal AI assistants useful across relationships and shared responsibilities. Whether that model becomes genuinely convenient will depend not only on how effectively agents coordinate, but also on how clearly users can understand and control the information they exchange.",
       "tags": [
         "Meta",
         "Artificial Intelligence",
         "AI Agents",
         "Muse Network",
-        "WhatsApp"
+        "WhatsApp",
+        "Privacy",
+        "Shared Spaces"
       ]
     },
     "it": {
       "title": "Meta lancia Muse Network: gli agenti AI collaborano",
       "summary": "Meta presenta Muse Network, una funzione che permette agli agenti AI personali di collaborare su programmi e attività condivise. Previsti controlli sulla privacy, spazi di lavoro condivisi e l'integrazione con WhatsApp.",
-      "body_markdown": "",
+      "body_markdown": "## Meta porta l'intelligenza artificiale nella collaborazione tra persone\n\nMeta ha presentato Muse Network, una nuova funzione che permette agli agenti AI personali di comunicare e coordinare attività con quelli appartenenti ad altre persone. Annunciato il 21 dicembre, il servizio amplia le possibilità di Muse, passando dall'assistenza individuale alla collaborazione tra contatti fidati.\n\nSecondo [l'annuncio ufficiale di Meta](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/), gli utenti possono collegare il proprio Muse agli assistenti di partner, familiari, amici e colleghi. Gli agenti possono confrontare calendari, scambiarsi informazioni, cercare risposte e coordinare programmi, promemoria e attività successive.\n\nL'obiettivo è ridurre il lavoro organizzativo necessario per gestire attività condivise. Due amici, per esempio, possono chiedere ai rispettivi assistenti di trovare una serata adatta per una cena. I genitori possono coordinare gli orari di accompagnamento dei figli a scuola, mentre i colleghi possono organizzare un calendario editoriale o preparare risposte ai clienti da sottoporre ad approvazione.\n\nOgni partecipante conserva il proprio Muse, con preferenze e contesto personale. Gli agenti collaborano verso un obiettivo comune senza richiedere ai rispettivi proprietari di scambiarsi manualmente ogni dettaglio.\n\n## Inviti e autorizzazioni individuali\n\nIl collegamento si avvia dalla scheda Network dell'app Muse oppure chiedendo direttamente all'assistente di inviare un invito. L'altra persona deve accettare prima che gli agenti possano collaborare.\n\nMeta afferma che ciascun utente decide con chi collegarsi e quali informazioni autorizzare alla condivisione. Le autorizzazioni possono essere configurate per ogni contatto, mantenendo limiti differenti per familiari, amici e colleghi. Il sistema è progettato per chiedere il permesso prima di comunicare informazioni che superano i limiti stabiliti per una determinata connessione.\n\nLa distinzione è importante perché un agente che dispone di informazioni personali può incontrare dettagli utili per un'attività, ma inappropriati da comunicare a un'altra persona. Meta dichiara che gli utenti possono seguire le interazioni e modificare le informazioni condivisibili.\n\nSecondo [9to5Mac](https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/), per collegarsi è inoltre necessario essere amici su Facebook oppure seguirsi reciprocamente su Instagram. Entrambe le persone devono approvare la connessione. La pubblicazione descrive un esempio nel quale due Muse confrontano la disponibilità dei rispettivi calendari e concordano una data per una cena senza rivelare i motivi per cui uno dei partecipanti non è disponibile in un'altra serata.\n\n## Shared Spaces per lavorare insieme\n\nL'annuncio comprende anche Shared Spaces, una funzione che permette di collaborare negli spazi interattivi creati con Muse. Questi ambienti possono essere utilizzati per liste della spesa, programmi di viaggio, preparativi per matrimoni e calendari di concerti.\n\nMeta propone diversi esempi: una famiglia può mantenere uno spazio condiviso con liste dei desideri e prodotti da monitorare, un gruppo di amici può organizzare concerti e biglietti, mentre i colleghi possono creare raccolte di ispirazioni per campagne. Gli spazi possono essere condivisi con collaboratori invitati, anche esterni alla propria rete Muse.\n\nLe due funzioni hanno obiettivi distinti. Muse Network collega gli assistenti affinché possano gestire conversazioni e attività in background; Shared Spaces mette invece a disposizione un ambiente comune nel quale le persone possono lavorare direttamente insieme.\n\n## L'integrazione con WhatsApp arriverà successivamente\n\nMuse Network è accessibile attraverso la sezione Network dell'app Muse.Meta ha inoltre dichiarato che la funzione sarà disponibile direttamente su WhatsApp, portando potenzialmente la collaborazione tra agenti all'interno di un servizio di messaggistica già utilizzato nelle comunicazioni quotidiane.\n\nL'azienda, tuttavia, non ha comunicato una data precisa per questa integrazione. [Engadget](https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/) conferma che la funzione è attualmente disponibile nell'app Muse e che il supporto WhatsApp è previsto in una fase successiva.\n\nMeta afferma che le nuove funzionalità saranno disponibili nei mercati in cui è presente Muse. È comunque importante distinguere la disponibilità annunciata del servizio dalla conferma che ogni singolo account abbia già ricevuto l'accesso.\n\n## La privacy resta una questione centrale\n\nConsentire a due agenti personali di scambiarsi informazioni introduce ulteriori problemi di sicurezza. Gli assistenti possono avere accesso a calendari, preferenze e altri dati personali, rendendo particolarmente importante la gestione delle autorizzazioni.\n\nMeta descrive una serie di protezioni progettate per limitare le informazioni divulgabili e verificare le interazioni rispetto ai permessi concessi dagli utenti. L'azienda ha pubblicato anche documentazione tecnica dedicata alla protezione delle comunicazioni tra gli assistenti.\n\nLe analisi indipendenti sottolineano i rischi più ampi. [Engadget](https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/) ricorda che Meta aveva precedentemente disattivato una funzione di condivisione delle conversazioni Muse dopo che alcuni ricercatori avevano individuato una vulnerabilità relativa alle informazioni private. Il precedente rende particolarmente rilevanti le nuove garanzie di sicurezza.\n\nAnche la testata tecnologica italiana [Macitynet](https://www.macitynet.it/muse-network-meta-agenti-ai-come-funziona/) analizza le protezioni tecniche e il rischio che tra gli agenti possano circolare istruzioni ingannevoli. La sua analisi evidenzia l'importanza di impedire divulgazioni inappropriate anche quando un agente riceve contenuti manipolativi.\n\nMuse Network rappresenta quindi qualcosa di più di una nuova funzione di messaggistica. È un tentativo di rendere gli assistenti AI personali utili anche nelle relazioni e nelle responsabilità condivise. Il successo di questo modello dipenderà non soltanto dalla capacità degli agenti di coordinarsi, ma anche dalla possibilità per gli utenti di comprendere e controllare chiaramente le informazioni scambiate.",
       "tags": [
         "Meta",
         "Intelligenza artificiale",
         "Agenti AI",
         "Muse Network",
-        "WhatsApp"
+        "WhatsApp",
+        "Privacy",
+        "Shared Spaces"
       ]
     }
   },
@@ -46,13 +50,6 @@
       "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
       "title": "Meta launches Muse Network, letting users' personal AI agents work together",
       "publisher": "Engadget",
-      "role": "supporting",
-      "accessed_at": "2026-12-22T15:32:00+01:00"
-    },
-    {
-      "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
-      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
-      "publisher": "MacRumors",
       "role": "supporting",
       "accessed_at": "2026-12-22T15:32:00+01:00"
     },
@@ -105,7 +102,7 @@
     },
     {
       "id": "c5",
-      "text": "Users must accept an invitation before their Muses connect.",
+      "text": "The other participant must accept an invitation before their Muses connect.",
       "type": "fact",
       "source_urls": [
         "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
@@ -127,8 +124,7 @@
       "text": "By default, Muse coordinates shared plans and checks with users before sharing details beyond the permissions granted for a connection.",
       "type": "fact",
       "source_urls": [
-        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-        "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
       ],
       "evidence_excerpt": "checks with you before sharing details beyond what you've allowed for that connection"
     },
@@ -153,11 +149,11 @@
     },
     {
       "id": "c10",
-      "text": "Muse Network is available through the Network tab in the Muse app.",
+      "text": "Muse Network is accessible through the Network tab in the Muse app.",
       "type": "fact",
       "source_urls": [
         "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-        "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+        "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
       ],
       "evidence_excerpt": "open the Network tab in the Muse app's side menu"
     },
@@ -191,22 +187,48 @@
     },
     {
       "id": "c14",
-      "text": "Meta says users can follow their Muses' interactions and change sharing permissions.",
+      "text": "Meta says users can adjust what their Muse shares with individual contacts.",
       "type": "fact",
       "source_urls": [
-        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-        "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
       ],
       "evidence_excerpt": "you can tell your Muse to share more or less with each person whenever you want"
     },
     {
       "id": "c15",
-      "text": "9to5Mac reported that invitations require the participants to be Facebook friends or to follow each other on Instagram.",
+      "text": "9to5Mac reported that invitations require participants to be Facebook friends or follow each other on Instagram.",
       "type": "fact",
       "source_urls": [
         "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
       ],
       "evidence_excerpt": "You'll need to be Facebook friends or follow each other on Instagram"
+    },
+    {
+      "id": "c16",
+      "text": "Engadget reported that Meta previously disabled a Muse chat-sharing feature after researchers found a vulnerability involving private information.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+      ],
+      "evidence_excerpt": "disable a feature for sharing Muse chats after researchers found a vulnerability that exposed users' private information"
+    },
+    {
+      "id": "c17",
+      "text": "Macitynet reports that Meta's technical design includes isolated agents and additional checks on proposed responses.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macitynet.it/muse-network-meta-agenti-ai-come-funziona/"
+      ],
+      "evidence_excerpt": "un secondo modello per esaminare le proposte di risposta"
+    },
+    {
+      "id": "c18",
+      "text": "Macitynet reports that users can follow exchanges in real time and interrupt a connection.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macitynet.it/muse-network-meta-agenti-ai-come-funziona/"
+      ],
+      "evidence_excerpt": "Si possono seguire gli scambi in tempo reale, intervenire e interrompere il collegamento."
     }
   ],
   "added_value": {
@@ -215,11 +237,11 @@
       "context",
       "explainer"
     ],
-    "note": "The article distinguishes Meta's official description from independent reporting, explains the difference between agent-to-agent coordination and Shared Spaces, and highlights that WhatsApp integration has been announced without a confirmed timetable."
+    "note": "The article distinguishes Meta's official product description from independent reporting, explains the difference between agent-to-agent coordination and Shared Spaces, and examines privacy concerns alongside the planned WhatsApp integration."
   },
   "commentary": {
-    "en": "Muse Network points toward a different role for personal AI: not just answering one person's questions, but coordinating tasks across trusted relationships. The usefulness of that approach will depend on whether granular permissions remain understandable and genuinely effective as agents exchange more information.",
-    "it": "Muse Network suggerisce un ruolo diverso per l'AI personale: non soltanto rispondere alle domande di un utente, ma coordinare attività tra persone che si fidano reciprocamente. La sua utilità dipenderà dalla capacità di mantenere controlli sulle autorizzazioni comprensibili ed efficaci anche quando gli agenti scambiano più informazioni."
+    "en": "Muse Network points toward a different role for personal AI: not just answering one person's questions, but coordinating tasks across trusted relationships. Its usefulness will depend on whether granular permissions remain understandable and effective as agents exchange more information.",
+    "it": "Muse Network suggerisce un ruolo diverso per l'AI personale: non soltanto rispondere alle domande di un utente, ma coordinare attività tra persone che si fidano reciprocamente. La sua utilità dipenderà dalla capacità di mantenere controlli sulle autorizzazioni comprensibili ed efficaci."
   },
   "images": [],
   "cover_scene": "A contemporary home dining table with a paper calendar, travel planner, shopping list and several personal devices arranged around a shared planning space.",
