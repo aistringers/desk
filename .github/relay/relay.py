@@ -26,6 +26,8 @@ ENVIRONMENTS_PATH = Path(__file__).with_name("environments.json")
 APPLICATION_LABEL = "application"
 GATE_LABEL = "gate-closed"
 COMMANDS = {"/accept", "/decline", "/pause", "/resume"}
+PACE = re.compile(r"/pace [1-5]")
+"""Articles a day, the only command with a value."""
 
 NOT_APPLICATION = (
     "This repository only takes stringer applications, assignments and deliveries. "
@@ -111,7 +113,7 @@ def close_issue_not_from_gateway(event, labels):
 
 def on_comment(event):
     first_line = (event["comment"]["body"] or "").split("\n", 1)[0].strip()
-    if first_line not in COMMANDS:
+    if first_line not in COMMANDS and not PACE.fullmatch(first_line):
         raise Decision("ignore-not-command")
     if not is_gateway(event["sender"]):
         raise Decision("ignore-not-gateway")
