@@ -42,6 +42,16 @@ class PublicCommentTest(unittest.TestCase):
                 self.assertEqual(before.count("`") % 2, 1, line)  # inside a code span
 
 
+class ResultsAreDataTest(unittest.TestCase):
+    def test_an_unknown_kind_and_many_problems(self):
+        problems = [{"where": "x" * 200, "reason": "y" * 300}] * 2000
+        comment = build_comment({"kind": HOSTILE, "format": {"ok": False, "problems": problems}}, "a" * 40)
+        self.assertIn("Document: 2000 problem(s)", comment)
+        self.assertIn("and 1950 more", comment)
+        self.assertNotIn("@everyone", comment)
+        self.assertLess(len(comment), 65536)
+
+
 class OwnCommentTest(unittest.TestCase):
     def posted(self, found):
         calls = []

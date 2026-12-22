@@ -46,9 +46,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          FILE=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files?per_page=100" \
+          FILES=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files?per_page=100" \
             --jq '.[] | select(.status != "removed") | .filename
-                  | select(test("\\A" + "deliveries/[a-z0-9-]+/[A-Za-z0-9_-]+[.]json" + "\\z"))' | head -n 1)
+                  | select(test("\\A" + "deliveries/[a-z0-9-]+/[A-Za-z0-9_-]+[.]json" + "\\z"))')
+          FILE=${FILES%%$'\n'*}
           if [ -z "$FILE" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "No delivery JSON in this PR"

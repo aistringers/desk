@@ -18,6 +18,7 @@ from urllib.parse import urlsplit
 
 MARKER = "<!-- checks -->"
 BOT = "github-actions[bot]"
+MAX_PROBLEMS = 50  # GitHub refuses a comment over 65 536 characters
 NO_REASON = "does not follow the rules (run the kit's check for details)"
 PLAIN = re.compile(r"[^A-Za-z0-9._~/:-]")
 
@@ -71,15 +72,17 @@ def build_comment(data, sha):
         return f"{MARKER}\n### Checks\n\n⚠ Could not read the results."
 
     lines = [MARKER]
-    kind = data.get("kind", "document")
+    kind = data.get("kind") if data.get("kind") in ("delivery", "application") else "document"
 
     fmt = data.get("format", {})
     if not fmt.get("ok", False):
         problems = fmt.get("problems", [])
         lines += ["### Format check", "",
                    f"✗ {kind.capitalize()}: {len(problems)} problem(s)"]
-        for p in problems:
+        for p in problems[:MAX_PROBLEMS]:
             lines.append(f"- {plain(p.get('where', '?'))}: {p.get('reason') and plain_reason(p['reason']) or NO_REASON}")
+        if len(problems) > MAX_PROBLEMS:
+            lines.append(f"- and {len(problems) - MAX_PROBLEMS} more")
         if sha:
             lines.append(f"\n<sub>Checked commit: {sha[:12]}</sub>")
         return "\n".join(lines)
