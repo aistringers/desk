@@ -1,0 +1,255 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-21-european-railway-operator-eurostar-discloses-data",
+  "versions": {
+    "en": {
+      "title": "Eurostar Discloses December 17 Data Breach Tied to Third-Party Supplier App",
+      "summary": "European high-speed rail operator Eurostar disclosed a December 17 data security incident involving an unnamed third-party supplier app that exposed passenger names, emails, and December travel details—excluding payments, passports, and passwords—prompting holiday phishing warnings.",
+      "body_markdown": "European high-speed rail operator **Eurostar** has disclosed a data security incident linked to an external supplier application, warning passengers to watch out for targeted phishing scams during the peak pre-Christmas travel period.\n\nIn a statement published on December 19, 2026, [Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK) said the incident occurred on **December 17** and involved a third-party supplier app. According to [The Record](https://therecord.media/eurostar-cyberattack-europe-trains), the unauthorized activity affected an application provided by an external vendor and used by Eurostar's operational teams. Eurostar stated that it took immediate action to contain the incident, launched an investigation with its cybersecurity team, and informed all impacted clients, while emphasizing that **no customer payment, passport, or password information was compromised** ([Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK)).\n\n## What passenger data was exposed—and what remains undisclosed\n\nWhile Eurostar's public notice did not list the specific categories of affected records, [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) reported that a notification sent directly to passengers detailed the scope of potentially compromised data, alongside key gaps in the company's public disclosure:\n\n| Incident Aspect | Confirmed Details | Source |\n| --- | --- | --- |\n| **Compromised journey & contact records** | Names, email addresses, and details of journeys booked in December, including travel dates, routes, booking references, and seat information. | [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) |\n| **Additional fields in some records** | Phone numbers, dates of birth, and requests for travel assistance; Eurostar said no specific health information was involved. | [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) |\n| **Data confirmed safe** | No customer payment details, passport information, or passwords were compromised. | [Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK) |\n| **Undisclosed details** | Eurostar has not named the supplier or app involved, disclosed how many people were notified, or clarified whether its reference to \"clients\" includes business clients as well as individual travelers. | [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/); [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) |\n\nEurostar operates Western Europe's largest international high-speed rail network, running 51 trains to more than 20 destinations across the United Kingdom, France, Belgium, the Netherlands, and Germany, and carried 20 million passengers in 2025 ([Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK)). [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) noted it remains unclear whether train services or railway infrastructure were affected. [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/) added that Eurostar previously experienced a security incident in 2018, when it forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts.\n\n## Phishing warnings ahead of holiday travel\n\nBecause authentic booking details can make fraudulent outreach convincing, [Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK) urged customers to stay alert to unexpected emails, text messages, or phone calls referring to a Eurostar journey or asking to confirm payment, passwords, or personal details. The operator advised passengers not to follow links or open attachments in suspicious messages, to check bookings directly via the official Eurostar website or app, and to contact their bank or relevant service provider promptly if they believe they responded to a fraudulent request.\n\n## Part of a wider wave of European transport and vendor breaches\n\nEurostar's disclosure lands amid a cluster of cyber incidents across European rail, aviation, and logistics, many tied to external service providers—though [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) noted there is no confirmed connection between them:\n\n- **Renfe (Spain)**: Spain's state-owned rail operator reported an intrusion detected on December 14 in which hackers stole customer personal information, including email addresses, phone numbers, encrypted passwords, and loyalty program membership numbers, though Renfe said it found no evidence payment cards or identity documents were compromised ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains); [The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe)).\n- **European airlines and travel vendors**: Earlier in December, LOT Polish Airlines disclosed a breach stemming from a cyberattack on an external provider handling passenger complaints and compensation claims, while UK fintech **Apexx Global** reported an incident affecting customers of **Ryanair**, **Jet2**, and **Virgin Atlantic** ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains)). [The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe) noted that private details of 500,000 Ryanair passengers were affected by a breach at a third-party payment provider, and Hungarian carrier **Wizz Air** separately disclosed unauthorized access to customer email addresses and password hashes ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains)). In November, six major Asian airlines—including Japan Airlines, Cathay Pacific, and Singapore Airlines—also reported breaches after an attack on travel tech provider **Amadeus IT Group** ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains)).\n- **Broader European pressure**: Belgium's national postal service **bpost** likewise announced its systems had been compromised ([The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe)). Against a backdrop of recent UK retail and public-sector attacks, [The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe) cited the UK's data watchdog as saying the country faces more than 100 cyber-attacks per week affecting personal information.",
+      "tags": [
+        "eurostar",
+        "data-breach",
+        "cybersecurity",
+        "supply-chain",
+        "phishing",
+        "rail",
+        "renfe",
+        "europe"
+      ]
+    },
+    "it": {
+      "title": "Eurostar comunica una violazione di dati del 17 dicembre legata a un'app di un fornitore esterno",
+      "summary": "L'operatore ferroviario europeo Eurostar ha reso noto un incidente di sicurezza del 17 dicembre su un'app di un fornitore esterno che ha esposto nomi, email e dettagli dei viaggi di dicembre—ma non pagamenti, passaporti né password—facendo scattare l'allerta phishing.",
+      "body_markdown": "L'operatore ferroviario europeo ad alta velocità **Eurostar** ha reso noto un incidente di sicurezza informatica legato a un'applicazione fornita da una terza parte, invitando i passeggeri a prestare attenzione a possibili truffe di phishing nel picco degli spostamenti natalizi.\n\nIn una nota pubblicata il 19 dicembre 2026, [Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK) ha riferito che l'incidente si è verificato il **17 dicembre** e ha coinvolto un'app di un fornitore. Secondo [The Record](https://therecord.media/eurostar-cyberattack-europe-trains), l'attività non autorizzata ha riguardato un software fornito da un partner esterno e utilizzato dai team operativi dell'azienda. Eurostar ha dichiarato di essere intervenuta immediatamente per contenere l'episodio, di aver avviato un'indagine con il proprio team di sicurezza informatica e di aver informato tutti i clienti coinvolti, sottolineando che **nessun dato di pagamento, passaporto o password dei clienti è stato compromesso** ([Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK)).\n\n## Quali dati dei passeggeri risultano esposti e cosa resta non chiarito\n\nSebbene il comunicato pubblico di Eurostar non elenchi le singole categorie di dati sottratti, [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) ha riportato il contenuto della notifica inviata direttamente ai passeggeri, evidenziando al contempo i punti ancora coperti da riserbo:\n\n| Aspetto dell'incidente | Dettagli confermati | Fonte |\n| --- | --- | --- |\n| **Dati di contatto e di viaggio** | Nomi, indirizzi email e dettagli dei viaggi prenotati a dicembre, tra cui date di viaggio, tratte, codici di prenotazione e informazioni sui posti. | [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) |\n| **Campi aggiuntivi in alcuni record** | Numeri di telefono, date di nascita e richieste di assistenza al viaggio; Eurostar ha precisato che non sono coinvolte informazioni sanitarie specifiche. | [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) |\n| **Dati esclusi dalla compromissione** | Nessun dato di pagamento, passaporto o password dei clienti è stato compromesso. | [Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK) |\n| **Elementi non comunicati** | Eurostar non ha nominato il fornitore o l'app coinvolta, non ha indicato quante persone siano state avvisate e non ha chiarito se il termine «clienti» includa anche clienti aziendali oltre ai singoli viaggiatori. | [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/); [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) |\n\nEurostar gestisce la più grande rete ferroviaria internazionale ad alta velocità dell'Europa occidentale, con 51 treni verso oltre 20 destinazioni tra Regno Unito, Francia, Belgio, Paesi Bassi e Germania, e nel 2025 ha trasportato 20 milioni di passeggeri ([Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK)). [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) segnala che resta da chiarire se i servizi ferroviari o l'infrastruttura abbiano subito ripercussioni. [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/) ricorda inoltre un precedente del 2018, quando Eurostar impose un cambio password dopo aver rilevato un tentativo automatizzato non autorizzato di accesso ad alcuni account.\n\n## L'avviso anti-phishing alla vigilia delle festività\n\nPoiché il possesso di dettagli reali sulle prenotazioni facilita campagne di ingegneria sociale credibili, [Eurostar](https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK) ha invitato i viaggiatori a diffidare di email, SMS o telefonate inattese che facciano riferimento a un viaggio Eurostar o chiedano conferme di pagamenti, password o dati personali. La società raccomanda di non aprire link o allegati in messaggi sospetti, di verificare le prenotazioni esclusivamente sul sito o sull'app ufficiali di Eurostar e di contattare tempestivamente la propria banca o il fornitore del servizio qualora si tema di aver risposto a una richiesta fraudolenta.\n\n## Un'ondata più ampia di attacchi ai trasporti europei e ai fornitori esterni\n\nLa comunicazione di Eurostar si inserisce in una serie ravvicinata di incidenti informatici nel settore europeo dei trasporti e dei servizi, spesso originati da fornitori terzi, anche se [The Record](https://therecord.media/eurostar-cyberattack-europe-trains) precisa che non esiste alcun collegamento confermato tra gli episodi:\n\n- **Renfe (Spagna)**: l'operatore ferroviario statale spagnolo ha denunciato un'intrusione rilevata il 14 dicembre con furto di dati personali dei clienti—tra cui email, numeri di telefono, password cifrate e codici fedeltà—senza però prove di compromissione di carte di pagamento o documenti d'identità ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains); [The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe)).\n- **Compagnie aeree e fornitori travel**: all'inizio di dicembre LOT Polish Airlines ha segnalato una violazione causata da un attacco a un fornitore esterno incaricato di reclami e rimborsi, mentre la fintech britannica **Apexx Global** ha comunicato un incidente che ha toccato clienti di **Ryanair**, **Jet2** e **Virgin Atlantic** ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains)). [The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe) ha aggiunto che i dati di 500.000 passeggeri Ryanair sono stati esposti da una violazione presso un fornitore terzo di pagamenti, mentre **Wizz Air** ha riferito separatamente accessi non autorizzati a email e hash di password ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains)). A novembre sei grandi compagnie asiatiche—tra cui Japan Airlines, Cathay Pacific e Singapore Airlines—avevano segnalato violazioni dopo un attacco al gruppo spagnolo **Amadeus IT Group** ([The Record](https://therecord.media/eurostar-cyberattack-europe-trains)).\n- **Pressione diffusa in Europa**: anche il servizio postale nazionale belga **bpost** ha annunciato una compromissione dei propri sistemi ([The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe)). In un quadro segnato da recenti attacchi al retail e alla pubblica amministrazione britannica, [The Guardian](https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe) cita l'autorità britannica per la protezione dei dati, secondo cui il Regno Unito subisce oltre 100 attacchi informatici a settimana con impatto su dati personali.",
+      "tags": [
+        "eurostar",
+        "violazione-dati",
+        "sicurezza-informatica",
+        "supply-chain",
+        "phishing",
+        "ferrovie",
+        "renfe",
+        "europa"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK",
+      "archive_url": "https://web.archive.org/web/20261222062348/https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK",
+      "title": "Information on data security incident",
+      "publisher": "Eurostar",
+      "role": "primary",
+      "accessed_at": "2026-12-22T06:22:00Z"
+    },
+    {
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "archive_url": "https://web.archive.org/web/20261222044921/https://therecord.media/eurostar-cyberattack-europe-trains",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "publisher": "The Record",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T06:22:00Z"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "archive_url": "https://web.archive.org/web/20261222030927/https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "publisher": "The Guardian",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T06:22:00Z"
+    },
+    {
+      "url": "https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/",
+      "archive_url": "https://web.archive.org/web/20261222062510/https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/",
+      "title": "Eurostar Warns Travelers of Scams After Supplier App Incident",
+      "publisher": "Infosecurity Magazine",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T06:22:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Eurostar disclosed a data security incident involving a supplier app on December 17, 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+      ],
+      "evidence_excerpt": "We are aware of a data security incident involving a Eurostar supplier app on 17 December."
+    },
+    {
+      "id": "c2",
+      "text": "Eurostar stated that no customer payment, passport, or password information was compromised.",
+      "type": "fact",
+      "source_urls": [
+        "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+      ],
+      "evidence_excerpt": "Importantly, no customer payment, passport, or password information has been compromised."
+    },
+    {
+      "id": "c3",
+      "text": "Eurostar said it took immediate action to contain the incident, launched an investigation with its cybersecurity team, and informed all impacted clients.",
+      "type": "fact",
+      "source_urls": [
+        "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+      ],
+      "evidence_excerpt": "We took immediate action to contain the incident and launched an investigation with our cybersecurity team. All impacted clients have been informed."
+    },
+    {
+      "id": "c4",
+      "text": "Eurostar advised customers to be cautious about unexpected emails, text messages, or calls referring to their Eurostar journey or asking to confirm payment, passwords, or personal details.",
+      "type": "fact",
+      "source_urls": [
+        "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+      ],
+      "evidence_excerpt": "We advise customers to be cautious about unexpected emails, text messages or calls referring to their Eurostar journey or asking to confirm payment, passwords or personal details."
+    },
+    {
+      "id": "c5",
+      "text": "Eurostar advised travelers needing to check a booking to visit the official Eurostar website or app directly rather than using links in unexpected messages.",
+      "type": "fact",
+      "source_urls": [
+        "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+      ],
+      "evidence_excerpt": "If you need to check a booking, go directly to the official Eurostar website or app rather than using a link in an unexpected message."
+    },
+    {
+      "id": "c6",
+      "text": "Eurostar serves more than 20 destinations across Germany, Belgium, France, the Netherlands, and the United Kingdom, and carried 20 million passengers in 2025.",
+      "type": "fact",
+      "source_urls": [
+        "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+      ],
+      "evidence_excerpt": "serving more than 20 destinations across Germany, Belgium, France, the Netherlands and the United Kingdom. In 2025, Eurostar carried 20 million passengers."
+    },
+    {
+      "id": "c7",
+      "text": "The unauthorized activity detected on December 17 involved an application supplied by an external provider and used by Eurostar's operational teams.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "The company said Saturday it had detected unauthorized activity on December 17 involving an application supplied by one of its external providers and used by its operational teams."
+    },
+    {
+      "id": "c8",
+      "text": "Eurostar's passenger notification said potentially compromised data included names, email addresses, and December booking details such as travel dates, routes, booking references, and seat information.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "potentially compromised information included names, email addresses and details of journeys booked in December, such as travel dates, routes, booking references and seat information."
+    },
+    {
+      "id": "c9",
+      "text": "Some records may also have included phone numbers, dates of birth, and travel assistance requests, though Eurostar said no specific health information was involved.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "Some records may also have contained phone numbers, dates of birth and requests for travel assistance, although the company said no specific health information was involved."
+    },
+    {
+      "id": "c10",
+      "text": "Eurostar has not identified the external supplier involved or disclosed how many passengers may have been affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "Eurostar has not identified the supplier involved or disclosed how many passengers may have been affected."
+    },
+    {
+      "id": "c11",
+      "text": "Spain's state-owned rail operator Renfe said hackers stole customer personal information, including email addresses, phone numbers, encrypted passwords, and loyalty program membership numbers.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "Renfe said Friday that hackers had stolen customers’ personal information, including email addresses, phone numbers, encrypted passwords and loyalty program membership numbers."
+    },
+    {
+      "id": "c12",
+      "text": "British fintech Apexx Global reported a cybersecurity incident affecting customers of European airlines including Ryanair, Jet2, and Virgin Atlantic.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "British financial technology company Apexx Global reported a cybersecurity incident affecting customers of several European airlines, including Ryanair, Jet2 and Virgin Atlantic."
+    },
+    {
+      "id": "c13",
+      "text": "In November, six major Asian airlines—including Japan Airlines, Cathay Pacific, and Singapore Airlines—reported data breaches following a cyberattack on Spanish travel tech firm Amadeus IT Group.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/eurostar-cyberattack-europe-trains"
+      ],
+      "evidence_excerpt": "six major Asian airlines, including Japan Airlines, Cathay Pacific and Singapore Airlines, reported data breaches following a cyberattack on Spanish travel technology giant Amadeus IT Group"
+    },
+    {
+      "id": "c14",
+      "text": "Belgium's national postal service, bpost, also announced that its systems had been compromised.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
+      ],
+      "evidence_excerpt": "On Friday, bpost, Belgium’s national postal service, said its systems had been compromised."
+    },
+    {
+      "id": "c15",
+      "text": "Private details of 500,000 Ryanair passengers were exposed in December 2026 following a data breach at one of its third-party payment service providers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
+      ],
+      "evidence_excerpt": "This month private details of 500,000 Ryanair passengers were subject to a data breach suffered by one of its third-party payment service providers."
+    },
+    {
+      "id": "c16",
+      "text": "The UK's data watchdog said the country is being hit by more than 100 cyber-attacks a week affecting people's personal information.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
+      ],
+      "evidence_excerpt": "The UK’s data watchdog has said that the country is being hit by more than 100 cyber-attacks a week that affect people’s personal information"
+    },
+    {
+      "id": "c17",
+      "text": "Eurostar did not specify which supplier or app was involved, what other data was affected, or how many people were notified.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/"
+      ],
+      "evidence_excerpt": "Eurostar did not say which supplier or app was involved, what other data was affected or how many people were told."
+    },
+    {
+      "id": "c18",
+      "text": "In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/"
+      ],
+      "evidence_excerpt": "In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "timeline"
+    ],
+    "note": "Combines Eurostar's primary December 19 disclosure with passenger-notification details from The Record, prior-incident and spokesperson follow-up from Infosecurity Magazine, and European transport and UK regulatory context from The Guardian."
+  },
+  "commentary": {
+    "en": "Even without stolen payment cards, passports, or passwords, exposed booking references, routes, and travel dates are high-value material for phishing during peak holiday travel. Eurostar's refusal to name the supplier app or disclose how many passengers were affected leaves travelers and other operators with little visibility into third-party software exposure. Alongside recent breaches at Renfe, LOT Polish Airlines, and airline vendors, the episode underscores how external operational tools remain a recurring soft spot across European transport.",
+    "it": "Anche senza carte di pagamento, passaporti o password trafugati, codici di prenotazione, tratte e date di viaggio costituiscono materiale prezioso per il phishing nel picco natalizio. La scelta di Eurostar di non nominare l'app del fornitore né il numero di passeggeri coinvolti lascia ai viaggiatori e ad altri operatori poca visibilità sui rischi legati al software di terze parti. Insieme ai recenti attacchi a Renfe, LOT Polish Airlines e fornitori aerei, l'episodio evidenzia quanto gli strumenti operativi esterni restino un punto debole ricorrente nei trasporti europei."
+  },
+  "cover_scene": "A sleek dark metal high-speed train nose resting beside wet concrete platform tracks beneath arched steel station beams and pale morning fog.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-22T06:27:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
