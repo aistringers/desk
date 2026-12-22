@@ -17,6 +17,7 @@ import sys
 from urllib.parse import urlsplit
 
 MARKER = "<!-- checks -->"
+BOT = "github-actions[bot]"
 NO_REASON = "does not follow the rules (run the kit's check for details)"
 PLAIN = re.compile(r"[^A-Za-z0-9._~/:-]")
 
@@ -140,9 +141,16 @@ def build_comment(data, sha):
     return "\n".join(lines)
 
 
+def own_comment(number):
+    """The id of the checks comment already there, or "": only one written by this workflow. The marker alone is not
+    enough, anyone can write it (review 2026-12-22): the run failed on it, or its author could change our text later."""
+    ids = gh("api", "--paginate", f"repos/{repo()}/issues/{number}/comments?per_page=100", "--jq",
+             f'.[] | select(.user.login == "{BOT}" and (.body | startswith("{MARKER}"))) | .id')
+    return ids.split("\n")[0].strip()
+
+
 def post_comment(target, number, body):
-    existing = gh("api", f"repos/{repo()}/issues/{number}/comments", "--jq",
-                  f'[.[] | select(.body | startswith("{MARKER}"))][0].id // empty')
+    existing = own_comment(number)
     if existing:
         gh("api", "--method", "PATCH", f"repos/{repo()}/issues/comments/{existing}", "-f", f"body={body}")
         print(f"Updated comment {existing} on {target} #{number}")

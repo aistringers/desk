@@ -1,7 +1,10 @@
 """Nothing written by others reaches the public comment (review 2026-12-22, block 5). Run: python3 -m unittest."""
 
+import os
 import unittest
+from unittest import mock
 
+import post_results
 from post_results import build_comment
 
 HOSTILE = "@everyone [click](https://evil.example) | `x` <b>\nfake"
@@ -37,6 +40,29 @@ class PublicCommentTest(unittest.TestCase):
             for match in re.finditer(r"https?://\S+", line):
                 before = line[:match.start()]
                 self.assertEqual(before.count("`") % 2, 1, line)  # inside a code span
+
+
+class OwnCommentTest(unittest.TestCase):
+    def posted(self, found):
+        calls = []
+
+        def gh(*args):
+            calls.append(args)
+            return found if "--jq" in args else ""
+
+        with mock.patch.object(post_results, "gh", gh), mock.patch.dict(os.environ, GITHUB_REPOSITORY="o/desk"):
+            post_results.post_comment("pr", "7", "body")
+        return calls
+
+    def test_only_the_workflow_s_own_comment_is_updated_on_any_page(self):
+        find, write = self.posted("11\n22")
+        self.assertIn("--paginate", find)
+        self.assertIn('.user.login == "github-actions[bot]"', find[-1])
+        self.assertEqual(write[2:4], ("PATCH", "repos/o/desk/issues/comments/11"))
+
+    def test_without_one_a_new_comment_is_written(self):
+        _, write = self.posted("")
+        self.assertEqual(write[2:4], ("POST", "repos/o/desk/issues/7/comments"))
 
 
 if __name__ == "__main__":
