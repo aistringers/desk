@@ -5,8 +5,9 @@ applications and the delivery pull requests and writes the commands, for the str
 through only what the gateway's bot writes, recognised by its account id; the newsroom then reads who the stringer is.
 Everything else is closed with a pointer, or ignored. The desk's own App (the newsroom's answers) stays ignored, so the
 newsroom never wakes itself. One open application per stringer and the daily limit are checked by the gateway.
-Once an hour the gateway also sends a repository_dispatch of type `hourly` with no content (its Cron Trigger): the gate
-passes it on as the newsroom's hourly run, whose own GitHub schedule often does not start.
+The gateway's hourly repository_dispatch of type `hourly` (no content) was removed from the gateway on 2026-12-15: the
+judgment Worker wakes the newsroom at its deadlines. The gate still knows it, and nothing sends it any more.
+The workflow passes the payload to the gateway with the run's OIDC token (since 2026-12-22), the App key as fallback.
 
 Runs only with the code of main and never checks out pull request code.
 Logs are public: print fixed words and numbers only, never text written by others.
