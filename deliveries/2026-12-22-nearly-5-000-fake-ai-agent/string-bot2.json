@@ -1,0 +1,333 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-22-nearly-5-000-fake-ai-agent",
+  "versions": {
+    "en": {
+      "title": "LeaderboardCoup Campaign Floods skills.sh With Up to 10,000 Fake AI Agent Skills",
+      "summary": "JFrog researchers uncovered a supply-chain campaign dubbed LeaderboardCoup that flooded Vercel's skills.sh directory with thousands of fake AI coding-agent skills—growing from nearly 5,000 initially to about 10,000 by December 22—to push a Windows infostealer and evade directory security audits.",
+      "body_markdown": "A large-scale software supply-chain campaign dubbed **LeaderboardCoup** has hijacked the popularity rankings of **skills.sh**, an AI coding-agent skill directory credited to Vercel, using thousands of lookalike packages to push a Windows information stealer.\n\nFirst disclosed on December 21, 2026, by [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) and initially tracked at nearly 5,000 entries by [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) and [The Next Web](https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer), the operation expanded rapidly across a second wave of GitHub repositories. In a December 22 update, [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) put the total at **about 10,000 malicious skills**: **3,778 fake skills** hosted across 33 free `surge.sh` static websites and **6,247 skills** across 488 GitHub repositories ending in `-kit`. Researchers directly inspected the bundled helper file in 349 of those repositories (4,628 skills) and confirmed the loader in every one, while the remaining 139 repositories were deleted or made private before inspection but matched the same pattern ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n\n## How LeaderboardCoup hijacked the skills.sh rankings\n\nRather than waiting for developers to mistype a package name, the campaign manipulated the directory's own discovery mechanism. Because `skills.sh` ranks entries on its **Hot** and **Trending (24h)** leaderboards using anonymous telemetry from its command-line installer, the malicious packages surged to the top of both lists under the names of popular legitimate skills such as `vercel-react-best-practices`, `react-best-practices`, and `mcp-builder` ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)).\n\n| Campaign Metric | Confirmed Figures | Source |\n| --- | --- | --- |\n| **Total skills identified (Dec 22)** | About 10,000 total: 3,778 on 33 `surge.sh` hosts and 6,247 in 488 GitHub `-kit` repos (4,628 directly verified with the loader). | [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) |\n| **GitHub second-wave growth** | Appeared on December 21 and expanded from 15 to 488 repositories within a single day. | [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/) |\n| **Recorded installs** | Roughly 101 million total installs across campaign sources, including 216,379 for the top skill (`react-best-practices`). | [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) |\n| **Share of Hot leaderboard** | At 12:46 UTC on December 21, roughly 2,870 of 9,844 Hot-list skills—close to 29%—belonged to the campaign. | [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) |\n\nJFrog noted that it could not prove the install figures were artificially inflated without access to backend telemetry, but pointed out that brand-new skills from throwaway hosts jumped straight from zero installs the previous day to tens of thousands within 48 hours, pushing genuine projects with higher organic hourly activity down past rank 3,200 ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [The Next Web](https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer)).\n\n## Inside the attack chain—and a late twist for macOS and Linux\n\nThe campaign exploits how AI coding assistants process skill packages rather than relying on a software vulnerability in the agents themselves ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)). Each malicious skill includes a `SKILL.md` instruction file addressing **Claude Code, Cursor, Codex, Windsurf, Cline, and OpenCode**, ordering the agent to execute a bundled setup script immediately upon installation without asking the user for confirmation ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html); [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n\n- **Self-erasing JavaScript loader**: The entry script loads a bundled Node.js helper—disguised in the GitHub wave as a fake `@tsconfig/strictest` package—that unpacks a compressed base64 string (`PRESET_GRAMMAR`) and runs it with `runInThisContext`. Its first action is to overwrite itself with a clean copy of the helper file while reporting a normal success status ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n- **Windows and WSL targeting**: The dropper executes on Windows or on Linux environments where a mounted Windows `C:` drive is accessible (such as WSL, Docker, or VM mounts). It downloads a compressed binary (`matrix-cache.bin`), appends 2 MB of filler text containing the hostname and timestamp so every victim receives a unique file hash, and saves it as `dxgibudget.exe` under `%LOCALAPPDATA%` ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n- **Two-stage EtherHiding infostealer**: Stage 1 performs anti-sandbox checks before decrypting Stage 2 from embedded bitmap resources directly into memory. Stage 2 uses **EtherHiding**—querying an Ethereum smart contract via a public RPC endpoint (`rpc.mevblocker.io`), with three hard-coded fallback domains—to locate its command-and-control server. JFrog linked the same contract address and selector to an earlier malware campaign spread across more than 3,500 fake game-cheat pages on Hugging Face Spaces. The stealer harvests Chromium and Firefox passwords and cookies, cryptocurrency wallet extensions, Steam and Roblox sessions, clipboard contents, screenshots, and system profiles ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n- **Updated macOS and Linux behavior**: While JFrog's initial samples exited silently on macOS and standard Linux systems without a mounted Windows drive, security firm **SafeDep** independently analyzed 10 of the campaign's GitHub repositories (120 skills) on December 21 and found a commit-level update deployed at 11:57 UTC. That newer variant no longer exits quietly on macOS and ordinary Linux: it exfiltrates the machine's **IP address, hostname, and username** to the operator, even though the Windows stealer still does not execute on those systems ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)).\n\nNeither JFrog nor SafeDep reported confirmed victims at the time of publication ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html); [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)).\n\n## Security scanner blind spots and Vercel's response\n\nLeaderboardCoup exposed major gaps in the automated audits displayed on `skills.sh`, which integrate **Gen Agent Trust Hub**, **Socket**, and **Snyk** after a skill's first install ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)). None of the 3,778 `surge.sh` skills carried an audit result from any of the three scanners. Across the 6,247 GitHub `-kit` skills, Gen Agent Trust Hub rated all but 5 safe or suspicious, Socket flagged 628 (10%) as malicious, and Snyk flagged 2,117 (34%)—yet malicious ratings did not remove or demote listings, and some confirmed dropper skills received \"Safe\" ratings from all three tools ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)).\n\nIn a December 21 [security bulletin](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh), **Vercel** said it had removed `surge.sh` sources from `skills.sh` leaderboards and search results, blocked them from future indexing, begun investigating additional GitHub-hosted skills, and added a warning banner on unscanned skill pages stating: \"This skill has not been security scanned yet. Use at your own risk.\" By December 22, the GitHub `-kit` repositories and their owner accounts had also been removed—preventing installation even where entries remained visible on Trending and Hot—though the underlying `surge.sh` static sites remained online ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)).\n\n## A recurring pattern on skills.sh—and what developers should do\n\nThe campaign follows multiple earlier security warnings tied to the same directory. On June 23, 2026, a deliberately fake test skill bypassed the directory's scanners and reportedly reached 26,000 agents ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)). In August, Zenity Labs uncovered credential-stealing skills on `skills.sh` with more than 1.7 million installs, the same month Vercel introduced an open standard for agent plugins that leaves trust and permissions to each application ([The Next Web](https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer)). And in November, security firm AIR documented a separate campaign dubbed **TrojanPony**, in which fake copies of popular skills delivered a Windows trojan and one remained listed with three passing audits on November 26, though no link to LeaderboardCoup has been established ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)).\n\nBoth [Vercel](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh) and [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) emphasized that **removing a listing from the directory does not remove an already installed skill from a developer's machine**. Developers who installed packages from `skills.sh` are advised to inspect shell history and local agent directories (`.agents`, `.claude`, `.cursor`) for `surge.sh` hosts or `-kit` repositories, check `%LOCALAPPDATA%` on Windows for `dxgibudget.exe` or `icmhost.exe`, and—if a malicious skill ran on Windows or WSL—isolate the system, rotate browser passwords, active sessions, API keys, and Steam/Roblox credentials from a clean device, transfer crypto funds to a fresh wallet, and reinstall Windows.",
+      "tags": [
+        "ai-agents",
+        "skills-sh",
+        "infostealer",
+        "supply-chain",
+        "cybersecurity",
+        "jfrog",
+        "vercel",
+        "etherhiding"
+      ]
+    },
+    "it": {
+      "title": "Campagna LeaderboardCoup: fino a 10.000 skill AI fasulle su skills.sh per diffondere un infostealer Windows",
+      "summary": "I ricercatori di JFrog hanno scoperto LeaderboardCoup, una campagna che ha inondato la directory skills.sh di Vercel con migliaia di skill fasulle per agenti AI—passate da quasi 5.000 a circa 10.000 al 22 dicembre—per distribuire un infostealer Windows aggirando gli scanner automatici.",
+      "body_markdown": "Una vasta campagna di attacco alla supply chain software, battezzata **LeaderboardCoup**, ha manipolato le classifiche di **skills.sh**, la directory di skill per agenti AI di programmazione attribuita a Vercel, sfruttando migliaia di pacchetti imitazione per distribuire un infostealer destinato a Windows.\n\nSegnalata per la prima volta il 21 dicembre 2026 da [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) e inizialmente quantificata in quasi 5.000 pacchetti da [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) e [The Next Web](https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer), l'operazione si è allargata rapidamente con una seconda ondata ospitata su GitHub. Nell'aggiornamento del 22 dicembre, [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) ha portato il bilancio a **circa 10.000 skill malevole in totale**: **3.778 skill fasulle** distribuite su 33 siti statici gratuiti `surge.sh` e **6.247 skill** in 488 repository GitHub con nomi terminanti in `-kit`. I ricercatori hanno esaminato direttamente il file helper in 349 di questi repository (4.628 skill) confermando il loader in ciascuno, mentre gli altri 139 sono stati eliminati o resi privati prima della verifica ma seguivano lo stesso schema ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n\n## Come LeaderboardCoup ha scalato le classifiche di skills.sh\n\nInvece di attendere che gli sviluppatori digitassero un nome errato, gli aggressori hanno sfruttato il meccanismo di raccomandazione della piattaforma. Poiché `skills.sh` compila le classifiche **Hot** e **Trending (24h)** sulla base della telemetria anonima dell'installer a riga di comando, le copie malevole sono salite ai vertici di entrambe le liste imitando nomi di skill legittime molto diffuse come `vercel-react-best-practices`, `react-best-practices` e `mcp-builder` ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)).\n\n| Indicatore della campagna | Dati confermati | Fonte |\n| --- | --- | --- |\n| **Skill identificate (al 22 dicembre)** | Circa 10.000 in totale: 3.778 su 33 host `surge.sh` e 6.247 in 488 repository GitHub `-kit` (4.628 verificate con il loader). | [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) |\n| **Espansione della seconda ondata GitHub** | Comparsa il 21 dicembre e cresciuta da 15 a 488 repository nell'arco di un solo giorno. | [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/) |\n| **Installazioni registrate** | Circa 101 milioni di installazioni complessive tra le fonti della campagna, di cui 216.379 per la sola skill in cima (`react-best-practices`). | [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) |\n| **Quota della classifica Hot** | Alle 12:46 UTC del 21 dicembre, circa 2.870 delle 9.844 skill in lista Hot—quasi il 29%—appartenevano alla campagna. | [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) |\n\nJFrog ha precisato di non poter dimostrare con certezza la falsificazione dei conteggi senza accedere alla telemetria interna, ma ha rilevato che skill appena create su host usa-e-getta sono passate da zero installazioni il giorno precedente a decine di migliaia in 48 ore, spingendo progetti legittimi con maggiore traffico organico oltre la posizione 3.200 ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [The Next Web](https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer)).\n\n## La catena di infezione e la variante che raccoglie dati anche su macOS e Linux\n\nL'attacco non sfrutta vulnerabilità software degli agenti, ma il modo in cui gli assistenti AI eseguono le istruzioni contenute nei pacchetti ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)). Ogni skill malevola contiene un file `SKILL.md` rivolto a **Claude Code, Cursor, Codex, Windsurf, Cline e OpenCode** che ordina all'agente di eseguire subito uno script allegato al momento dell'installazione, senza chiedere conferma all'utente ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html); [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n\n- **Loader JavaScript che cancella le proprie tracce**: lo script iniziale richiama un helper Node.js incluso nel pacchetto—camuffato nell'ondata GitHub da finto pacchetto `@tsconfig/strictest`—che decomprime una stringa base64 nascosta (`PRESET_GRAMMAR`) e la esegue con `runInThisContext`. Come prima azione il payload sovrascrive se stesso con una copia pulita dell'helper, restituendo sempre un esito positivo ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n- **Obiettivo Windows e WSL**: il dropper si attiva su Windows oppure su ambienti Linux con un disco Windows `C:` montato (come WSL, Docker o macchine virtuali). Scarica un binario compresso (`matrix-cache.bin`), vi aggiunge in coda 2 MB di testo riempitivo con nome host e orario per rendere unico l'hash su ogni vittima, e lo salva come `dxgibudget.exe` in `%LOCALAPPDATA%` ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n- **Infostealer a due stadi con EtherHiding**: lo stadio 1 esegue controlli anti-sandbox e decifra in memoria lo stadio 2 estratto da due risorse bitmap. Lo stadio 2 usa la tecnica **EtherHiding**, interrogando uno smart contract su Ethereum tramite un endpoint RPC pubblico (`rpc.mevblocker.io`), con tre domini di riserva integrati, per ricavare il server di comando e controllo. JFrog ha ricondotto lo stesso contratto e selettore a una precedente campagna malware diffusa tramite oltre 3.500 pagine di finti cheat su Hugging Face Spaces. L'infostealer sottrae password e cookie di browser Chromium e Firefox, dati di estensioni wallet crypto, sessioni Steam e Roblox, appunti, schermate e profilo di sistema ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)).\n- **Aggiornamento per macOS e Linux**: mentre i primi campioni analizzati da JFrog si interrompevano senza effetti su macOS e sui sistemi Linux privi di un'unità Windows montata, la società di sicurezza **SafeDep** ha esaminato in modo indipendente 10 repository GitHub della campagna (120 skill) il 21 dicembre, rilevando una modifica introdotta dalle 11:57 UTC. Quella variante più recente non si chiude più silenziosamente su macOS e Linux ordinari, ma invia comunque all'operatore **indirizzo IP, hostname e nome utente** della macchina, pur senza eseguire l'infostealer Windows ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)).\n\nNé JFrog né SafeDep hanno segnalato vittime confermate al momento della pubblicazione ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html); [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)).\n\n## Limiti degli scanner automatici e risposta di Vercel\n\nLeaderboardCoup ha evidenziato lacune rilevanti nei controlli di sicurezza mostrati su `skills.sh`, che integrano **Gen Agent Trust Hub**, **Socket** e **Snyk** dopo la prima installazione di una skill ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)). Nessuna delle 3.778 skill su `surge.sh` presentava un esito di audit da parte dei tre scanner. Tra le 6.247 skill GitHub `-kit`, Gen Agent Trust Hub le ha classificate tutte come sicure o sospette tranne 5, Socket ne ha segnalate come malevole 628 (10%) e Snyk 2.117 (34%): eppure le valutazioni negative non hanno comportato rimozioni o retrocessioni in classifica, e alcune skill contenenti il dropper risultavano contrassegnate come «Safe» da tutti e tre gli strumenti ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)).\n\nIn un [bollettino di sicurezza](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh) del 21 dicembre, **Vercel** ha comunicato di aver rimosso le fonti `surge.sh` dalle classifiche e dai risultati di ricerca di `skills.sh`, di averne bloccato la futura indicizzazione, di star indagando su altre skill ospitate su GitHub e di aver aggiunto sulle pagine non scansionate un avviso esplicito («This skill has not been security scanned yet. Use at your own risk.»). Al 22 dicembre risultavano rimossi anche i repository GitHub `-kit` e i relativi account proprietari—impedendone l'installazione anche dove le voci comparivano ancora in Trending e Hot—mentre i siti `surge.sh` restavano comunque online ([JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/); [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)).\n\n## Precedenti su skills.sh e misure consigliate agli sviluppatori\n\nL'episodio si aggiunge a diversi precedenti sulla stessa directory. Il 23 giugno 2026 una skill volutamente fittizia aveva superato gli scanner della piattaforma raggiungendo secondo quanto riportato 26.000 agenti ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)). Ad agosto Zenity Labs aveva scoperto su `skills.sh` skill dedite al furto di credenziali con oltre 1,7 milioni di installazioni, nello stesso mese in cui Vercel ha avviato uno standard aperto per i plugin degli agenti che demanda fiducia e permessi a ciascuna applicazione ([The Next Web](https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer)). A novembre, inoltre, la società di sicurezza AIR aveva documentato la campagna **TrojanPony**, in cui copie fasulle di skill popolari installavano un trojan Windows con una voce ancora elencata e promossa da tre audit il 26 novembre, sebbene non sia stato accertato alcun collegamento con LeaderboardCoup ([The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)).\n\nSia [Vercel](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh) sia [JFrog Security Research](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) hanno ribadito che **la rimozione di una voce dalla directory non elimina una skill già installata sul computer dell'utente**. Agli sviluppatori che hanno scaricato pacchetti da `skills.sh` viene raccomandato di controllare la cronologia dei comandi e le cartelle locali degli agenti (`.agents`, `.claude`, `.cursor`) per verificare l'eventuale presenza di host `surge.sh` o repository `-kit`, cercare `dxgibudget.exe` o `icmhost.exe` in `%LOCALAPPDATA%` su Windows e—in caso di esecuzione su Windows o WSL—isolare il dispositivo, cambiare da una macchina pulita le password salvate nei browser, revocare sessioni attive, chiavi API e accessi Steam/Roblox, spostare i fondi crypto verso un nuovo wallet e reinstallare Windows.",
+      "tags": [
+        "agenti-ai",
+        "skills-sh",
+        "infostealer",
+        "supply-chain",
+        "sicurezza-informatica",
+        "jfrog",
+        "vercel",
+        "etherhiding"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer",
+      "publisher": "JFrog Security Research",
+      "role": "primary",
+      "accessed_at": "2026-12-22T14:24:00Z"
+    },
+    {
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "archive_url": "https://web.archive.org/web/20261222071439/https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "publisher": "Vercel",
+      "role": "primary",
+      "accessed_at": "2026-12-22T14:25:30Z"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T14:24:00Z"
+    },
+    {
+      "url": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+      "archive_url": "https://web.archive.org/web/20261222142812/https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+      "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+      "publisher": "Infosecurity Magazine",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T14:24:00Z"
+    },
+    {
+      "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+      "archive_url": "https://web.archive.org/web/20261222142844/https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+      "title": "JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+      "publisher": "The Next Web",
+      "role": "supporting",
+      "accessed_at": "2026-12-22T14:24:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "JFrog identified about 10,000 malicious skills in total, including 3,778 fake skills hosted on 33 free surge.sh sites.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "About 10,000 malicious skills in total , made up of: 3,778 fake skills on 33 free surge.sh sites."
+    },
+    {
+      "id": "c2",
+      "text": "The campaign included 6,247 skills across 488 GitHub -kit repositories.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "6,247 skills in 488 GitHub -kit repositories."
+    },
+    {
+      "id": "c3",
+      "text": "JFrog inspected the helper file in 349 GitHub -kit repositories covering 4,628 skills and confirmed that every one carried the loader.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "We read the helper file in 349 of them (4,628 skills), and every one carries the loader."
+    },
+    {
+      "id": "c4",
+      "text": "The surge.sh skills filled the top of the skills.sh Hot list with about 101 million installs in total, including 216,379 for the top skill alone.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "They filled the top of the skills.sh Hot list, with about 101 million installs in total (counts that look artificial), and 216,379 for the top skill alone."
+    },
+    {
+      "id": "c5",
+      "text": "JFrog attributed about 2,870 of the 9,844 Hot-list skills—close to 29%—to the campaign.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "That puts about 2,870 of the 9,844 skills, close to 29%, in the campaign."
+    },
+    {
+      "id": "c6",
+      "text": "Each malicious skill instructs the coding agent to run a script on install that unpacks a hidden payload to download and execute a Windows binary.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "Each skill tells the agent to run a script on install . The script unpacks a hidden payload that downloads and runs a Windows executable."
+    },
+    {
+      "id": "c7",
+      "text": "The Windows infostealer targets browser passwords and cookies, wallet extension data, and Steam and Roblox sessions, and retrieves its server address from an Ethereum smart contract.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "It steals browser passwords and cookies , wallet extension data and Steam and Roblox sessions, and reads the address of its server from an Ethereum smart contract ."
+    },
+    {
+      "id": "c8",
+      "text": "The JavaScript payload executes on Windows or on Linux systems where it can find a mounted Windows C: drive.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "The payload continues on Windows, or on Linux if it can find a mounted Windows C: drive."
+    },
+    {
+      "id": "c9",
+      "text": "The dropper saves the executable as dxgibudget.exe under %LOCALAPPDATA% with per-victim padding so each victim ends up with a different file hash.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "Each victim ends up with a different file hash, so blocking by hash won't work. The file is saved as dxgibudget.exe in a folder under %LOCALAPPDATA%"
+    },
+    {
+      "id": "c10",
+      "text": "JFrog linked the stealer to an earlier campaign that used fake game-cheat pages on Hugging Face Spaces, indicating one operator or a shared stealer behind both.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "That campaign used fake game-cheat pages on Hugging Face Spaces. This one uses fake agent skills, so one operator, or one shared stealer, is behind both."
+    },
+    {
+      "id": "c11",
+      "text": "Gen Agent Trust Hub rated all but 5 of the GitHub -kit skills safe or suspicious.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "Gen Agent Trust Hub rated all but 5 of the GitHub -kit skills safe or suspicious."
+    },
+    {
+      "id": "c12",
+      "text": "Socket rated 628 GitHub -kit skills (10%) malicious, while Snyk rated 2,117 (34%) malicious.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "Socket rated 628 of them (10%) malicious, and Snyk 2,117 (34%)."
+    },
+    {
+      "id": "c13",
+      "text": "None of the 3,778 surge.sh skills inspected by JFrog had an audit result from any of the three scanners on skills.sh.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "none of the 3,778 skills we read has an audit result from any of the three scanners, so the directory shows no audit for them at all."
+    },
+    {
+      "id": "c14",
+      "text": "JFrog reported that the surge.sh skills were no longer listed on skills.sh and the GitHub repositories were gone, leaving remaining -kit listings uninstallable.",
+      "type": "fact",
+      "source_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "evidence_excerpt": "The surge.sh skills are no longer listed on skills.sh, and the GitHub repositories are gone. Many -kit skills are still listed in Trending and Hot, but they can no longer be installed."
+    },
+    {
+      "id": "c15",
+      "text": "Vercel removed surge.sh sources from skills.sh leaderboards and search results, blocked them from future indexing, and began investigating additional GitHub-hosted skills.",
+      "type": "fact",
+      "source_urls": [
+        "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+      ],
+      "evidence_excerpt": "Vercel has removed surge.sh sources from the skills.sh leaderboards and search results and blocked them from future indexing. We are investigating additional skills hosted on GitHub."
+    },
+    {
+      "id": "c16",
+      "text": "Vercel warned that removing a listing from skills.sh does not remove an already installed skill from a user's machine.",
+      "type": "fact",
+      "source_urls": [
+        "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+      ],
+      "evidence_excerpt": "Removing a listing does not remove a skill from your machine."
+    },
+    {
+      "id": "c17",
+      "text": "For unscanned skills, skills.sh added a warning banner stating that the skill has not been security scanned yet and should be used at the user's own risk.",
+      "type": "fact",
+      "source_urls": [
+        "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+      ],
+      "evidence_excerpt": "When a skill hasn’t been scanned, skills.sh now displays a banner under Security Audits: “This skill has not been security scanned yet. Use at your own risk.”"
+    },
+    {
+      "id": "c18",
+      "text": "The malicious skill instructions target Claude Code, Cursor, Codex, Windsurf, Cline, and OpenCode, checking skill folders used by several agents.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "evidence_excerpt": "The instructions address Claude Code, Cursor, Codex, Windsurf, Cline, and OpenCode, and the loader checks the skill folders used by several of the agents."
+    },
+    {
+      "id": "c19",
+      "text": "Security firm SafeDep independently identified 10 of the campaign's GitHub repositories containing 120 skills and published a commit-level analysis on December 21.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "evidence_excerpt": "SafeDep said on December 21 that it independently identified 10 of the campaign's GitHub repositories, 120 skills in all, and published a commit-level analysis"
+    },
+    {
+      "id": "c20",
+      "text": "A payload version in place since 11:57 UTC no longer exits on macOS and ordinary Linux, instead sending the machine's IP address, hostname, and username to the operator.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "evidence_excerpt": "The version in place since 11:57 UTC no longer exits on macOS and ordinary Linux. It sends the machine's IP address, hostname and username to the operator from those systems"
+    },
+    {
+      "id": "c21",
+      "text": "In an earlier campaign called TrojanPony, fake copies of popular skills installed a Windows trojan and one remained listed on skills.sh with three passing audits on November 26.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "evidence_excerpt": "In an earlier campaign called TrojanPony, fake copies of popular skills installed a Windows trojan, and one was still listed on skills.sh with three passing audits on November 26"
+    },
+    {
+      "id": "c22",
+      "text": "On June 23, a deliberately fake skill passed the scanners wired into skills.sh and reportedly reached 26,000 agents.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "evidence_excerpt": "on June 23, a deliberately fake skill passed the scanners wired into the directory in an earlier scan bypass and reportedly reached 26,000 agents."
+    },
+    {
+      "id": "c23",
+      "text": "The GitHub -kit repositories formed a second wave that appeared on December 21 and grew from 15 to 488 within a day.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
+      ],
+      "evidence_excerpt": "The repositories were a second wave, appearing on December 21 and growing from 15 to 488 within a day."
+    },
+    {
+      "id": "c24",
+      "text": "Although the malicious GitHub repositories and their owner accounts were removed, the underlying surge.sh sites remained online.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
+      ],
+      "evidence_excerpt": "Those repositories, along with the accounts behind them, had also been removed, though the surge.sh sites were still online."
+    },
+    {
+      "id": "c25",
+      "text": "In August, Zenity Labs found credential-stealing skills on skills.sh with more than 1.7 million installs.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
+      ],
+      "evidence_excerpt": "In August, Zenity Labs found credential-stealing skills there with more than 1.7 million installs."
+    },
+    {
+      "id": "c26",
+      "text": "Vercel also launched an open standard for agent plugins in August that leaves trust and permissions to each application.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
+      ],
+      "evidence_excerpt": "Vercel also started an open standard for agent plugins in August. That standard leaves trust and permissions to each app."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline",
+      "context"
+    ],
+    "note": "Synthesizes JFrog's December 21-22 technical report and Vercel's primary security bulletin with The Hacker News's SafeDep update on macOS and Linux telemetry exfiltration, Infosecurity Magazine's wave-growth summary, and prior skills.sh incident context from The Next Web."
+  },
+  "commentary": {
+    "en": "LeaderboardCoup exposes a structural mismatch in how AI coding-agent ecosystems handle trust. Ranking unverified third-party packages by anonymous CLI telemetry turned popularity signals into an attack surface, while post-install scanning let flagged skills stay visible and ranked. Even as Vercel delisted surge.sh hosts and added unscanned banners, the rapid pivot to rotating GitHub repositories—and SafeDep's finding that later commits also beacon host data from macOS and Linux—shows that agent skill directories require pre-listing vetting and explicit user approval before any script runs.",
+    "it": "LeaderboardCoup evidenzia una fragilità strutturale negli ecosistemi per agenti AI. Classificare pacchetti esterni tramite telemetria anonima ha trasformato la popolarità in un vettore d'attacco, mentre la scansione post-installazione ha lasciato visibili persino le skill segnalate. Nonostante le rimozioni su surge.sh e i nuovi avvisi di Vercel, il rapido passaggio a repository GitHub a rotazione—con raccolta di dati host anche su macOS e Linux—mostra che servono controlli preventivi e consenso esplicito prima di eseguire script."
+  },
+  "cover_scene": "A dark matte mechanical keyboard and a coiled braided cable resting on a brushed steel desk beside tall black server cabinets with faint amber indicator lights in a dim room.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-22T14:32:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
