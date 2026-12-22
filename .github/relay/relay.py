@@ -5,9 +5,8 @@ applications and the delivery pull requests and writes the commands, for the str
 through only what the gateway's bot writes, recognised by its account id; the newsroom then reads who the stringer is.
 Everything else is closed with a pointer, or ignored. The desk's own App (the newsroom's answers) stays ignored, so the
 newsroom never wakes itself. One open application per stringer and the daily limit are checked by the gateway.
-The gateway's hourly repository_dispatch of type `hourly` (no content) was removed from the gateway on 2026-12-15: the
-judgment Worker wakes the newsroom at its deadlines. The gate still knows it, and nothing sends it any more.
-The workflow passes the payload to the gateway with the run's OIDC token (since 2026-12-22), the App key as fallback.
+The workflow passes the payload to the gateway with the run's OIDC token (since 2026-12-22); the judgment Worker's App
+wakes the newsroom. No App key in this repository.
 
 Runs only with the code of main and never checks out pull request code.
 Logs are public: print fixed words and numbers only, never text written by others.
@@ -27,8 +26,6 @@ ENVIRONMENTS_PATH = Path(__file__).with_name("environments.json")
 APPLICATION_LABEL = "application"
 GATE_LABEL = "gate-closed"
 COMMANDS = {"/accept", "/decline", "/pause", "/resume"}
-HOURLY_EVENT = "hourly"
-"""Event type of the gateway's hourly repository_dispatch; any client_payload is ignored."""
 
 NOT_APPLICATION = (
     "This repository only takes stringer applications, assignments and deliveries. "
@@ -133,16 +130,7 @@ def on_pull_request(event):
     raise Decision("dispatch", {"kind": "delivery", "number": pull["number"], "head_sha": head_sha})
 
 
-def on_dispatch(event):
-    if event["action"] != HOURLY_EVENT:
-        raise Decision("ignore-dispatch-type")
-    if not is_gateway(event["sender"]):
-        raise Decision("ignore-not-gateway")
-    raise Decision("dispatch", {"kind": HOURLY_EVENT})
-
-
-HANDLERS = {"issues": on_issue, "issue_comment": on_comment, "pull_request_target": on_pull_request,
-            "repository_dispatch": on_dispatch}
+HANDLERS = {"issues": on_issue, "issue_comment": on_comment, "pull_request_target": on_pull_request}
 
 
 def decide(event_name, event):

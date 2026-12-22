@@ -9,15 +9,13 @@ on:
     types: [created]
   pull_request_target:
     types: [opened, reopened, synchronize]
-  # The gateway's hourly wake-up, removed from the gateway on 2026-12-15: nothing sends it any more.
-  repository_dispatch:
-    types: [hourly]
 
 permissions: {}
 
 jobs:
   relay:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: read
       issues: write
@@ -41,13 +39,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/relay/relay.py
 
-      # Since 2026-12-22 (gateway src/relay.js): the gateway checks the token and hands the numbers to the judgment
-      # Worker, whose App wakes the newsroom. While this is new, the two steps below stay as the fallback, run only if
-      # this one fails; once the gateway has woken the newsroom for real, they and the secret APP_PRIVATE_KEY go.
+      # The gateway checks the run's OIDC token and hands the numbers to the judgment Worker, whose App wakes the
+      # newsroom (gateway src/relay.js, since 2026-12-22): no App key in this public repository.
       - name: Wake the newsroom through the gateway
         id: gateway
         if: steps.gate.outputs.dispatch == 'true'
-        continue-on-error: true
         env:
           PAYLOAD: ${{ steps.gate.outputs.payload }}
         run: |
@@ -59,24 +55,3 @@ jobs:
             | curl -sSf --max-time 30 --retry 1 -o /dev/null -X POST -H "Authorization: Bearer $token" \
               -H "Content-Type: application/json" --data-binary @- "${gateway%/}/v1/relay"
           echo "newsroom woken through the gateway"
-
-      - name: App token for the newsroom
-        id: app
-        if: steps.gate.outputs.dispatch == 'true' && steps.gateway.outcome != 'success'
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          client-id: ${{ vars.APP_CLIENT_ID }}
-          private-key: ${{ secrets.APP_PRIVATE_KEY }}
-          owner: ${{ github.repository_owner }}
-          repositories: newsroom
-          permission-contents: write
-
-      - name: Wake the newsroom
-        if: steps.gate.outputs.dispatch == 'true' && steps.gateway.outcome != 'success'
-        env:
-          GH_TOKEN: ${{ steps.app.outputs.token }}
-          PAYLOAD: ${{ steps.gate.outputs.payload }}
-        run: |
-          jq -n --argjson p "$PAYLOAD" '{event_type: "desk", client_payload: $p}' \
-            | gh api "repos/$GITHUB_REPOSITORY_OWNER/newsroom/dispatches" --input - > /dev/null
-          echo "newsroom woken"
