@@ -1,6 +1,9 @@
 """Posts the results of stringer-kit checks as a comment on a PR or issue.
 
-Fixed phrases only: no source text, no excerpt text, no delivery content.
+Fixed phrases only: no source text, no excerpt text, no delivery content. A format problem shows the kit's `reason`
+(a fixed phrase of ours, never the document's text; its `message` may quote the document and is not shown), and every
+value taken from the document (field paths, claim ids, sites) keeps only plain characters, so no markdown, mention or
+link of someone else's reaches the public comment (review 2026-12-22, block 5).
 Runs with the code of main and never reads pull request code.
 Standard library only; talks to GitHub through the gh command line tool.
 """
@@ -8,11 +11,20 @@ Standard library only; talks to GitHub through the gh command line tool.
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 from urllib.parse import urlsplit
 
 MARKER = "<!-- checks -->"
+NO_REASON = "does not follow the rules (run the kit's check for details)"
+PLAIN = re.compile(r"[^A-Za-z0-9._~/:-]")
+
+
+def plain(text, limit=80):
+    """Only letters, digits and . _ ~ / : - ; anything else becomes `_`. No markdown, @mention, link or new line."""
+    text = PLAIN.sub("_", str(text))
+    return text if len(text) <= limit else text[:limit - 3] + "..."
 
 
 def gh(*args):
@@ -37,12 +49,16 @@ def load(path):
 
 
 def short_url(url):
-    parts = urlsplit(url)
-    host = parts.hostname or url
-    path = parts.path.rstrip("/")
-    if len(path) > 40:
-        path = path[:37] + "..."
+    parts = urlsplit(str(url))
+    host = plain(parts.hostname or "?", 60)
+    path = plain(parts.path.rstrip("/"), 40)
     return f"{host}{path}"
+
+
+def plain_reason(reason):
+    """The kit's fixed phrase, with the same characters as `plain` plus spaces, commas and brackets."""
+    text = re.sub(r"[^A-Za-z0-9 ._~/:,()'-]", "_", str(reason))
+    return text[:200]
 
 
 def build_comment(data, sha):
@@ -58,7 +74,7 @@ def build_comment(data, sha):
         lines += ["### Format check", "",
                    f"✗ {kind.capitalize()}: {len(problems)} problem(s)"]
         for p in problems:
-            lines.append(f"- **{p.get('where', '?')}**: {p.get('message', '?')}")
+            lines.append(f"- **{plain(p.get('where', '?'))}**: {p.get('reason') and plain_reason(p['reason']) or NO_REASON}")
         if sha:
             lines.append(f"\n<sub>Checked commit: {sha[:12]}</sub>")
         return "\n".join(lines)
@@ -74,7 +90,7 @@ def build_comment(data, sha):
               "| # | Site | Read | Archive |",
               "|---|------|------|---------|"]
     for s in sources.get("results", []):
-        n = s.get("number", "?")
+        n = s.get("number") if isinstance(s.get("number"), int) else "?"
         url = short_url(s.get("url", "?"))
         state = s.get("state", "?")
         if state == "read":
@@ -84,11 +100,11 @@ def build_comment(data, sha):
         elif state == "context-only":
             read_col = "— context only"
         elif state == "broken":
-            read_col = f"✗ broken ({s.get('problem', '')})"
+            read_col = f"✗ broken ({plain(s.get('problem', ''), 30)})"
         elif state == "not-read":
-            read_col = f"✗ not read ({s.get('problem', '')})"
+            read_col = f"✗ not read ({plain(s.get('problem', ''), 30)})"
         else:
-            read_col = state
+            read_col = plain(state, 20)
         archive_col = "✓" if s.get("has_archive_url") else "—"
         lines.append(f"| {n} | {url} | {read_col} | {archive_col} |")
 
@@ -98,16 +114,16 @@ def build_comment(data, sha):
         parts = []
         for cid, note in sorted(noted.items()):
             tag = "excerpt not found" if note == "excerpt_not_found" else "no readable source"
-            parts.append(f"{cid} ({tag})")
+            parts.append(f"{plain(cid, 20)} ({tag})")
         lines += ["", f"**Claims with a doubt**: {', '.join(parts)}"]
 
-    lines.append(f"\n**Independent publishers**: {sources.get('publishers', '?')}")
+    lines.append(f"\n**Independent publishers**: {sources.get('publishers') if isinstance(sources.get('publishers'), int) else '?'}")
 
     reasons = sources.get("reasons", [])
     if reasons:
         lines += ["", "✗ **Sources did not pass**:"]
         for r in reasons:
-            lines.append(f"- {r}")
+            lines.append(f"- {plain_reason(str(r).removeprefix('- '))}")
     else:
         if noted:
             lines.append("\n✓ Sources passed (the doubts above go to an editor, not held against the stringer).")

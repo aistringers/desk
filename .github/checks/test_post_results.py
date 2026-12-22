@@ -1,0 +1,32 @@
+"""Nothing written by others reaches the public comment (review 2026-12-22, block 5). Run: python3 -m unittest."""
+
+import unittest
+
+from post_results import build_comment
+
+HOSTILE = "@everyone [click](https://evil.example) | `x` <b>\nfake"
+
+
+class PublicCommentTest(unittest.TestCase):
+    def test_format_problems_show_the_fixed_reason_never_the_message(self):
+        data = {"kind": "delivery", "format": {"ok": False, "problems": [
+            {"where": f"versions.{HOSTILE}", "message": f"'{HOSTILE}' is too long", "reason": "too long (at most 80)"},
+            {"where": "sources", "message": HOSTILE}]}}
+        comment = build_comment(data, "a" * 40)
+        self.assertIn("too long (at most 80)", comment)
+        self.assertIn("run the kit's check for details", comment)
+        for bad in ("@everyone", "](", "<b>", "evil.example)", "\nfake"):
+            self.assertNotIn(bad, comment)
+
+    def test_sources_claims_and_reasons_are_plain(self):
+        data = {"kind": "delivery", "format": {"ok": True}, "sources": {
+            "results": [{"number": 1, "url": f"https://evil.example/{HOSTILE}", "state": "not-read", "problem": HOSTILE}],
+            "claims": {HOSTILE: "excerpt_not_found"}, "publishers": HOSTILE, "reasons": [f"- source 1: {HOSTILE}"]}}
+        comment = build_comment(data, None)
+        for bad in ("@everyone", "](", "<b>", "| `x`", "\nfake"):
+            self.assertNotIn(bad, comment)
+        self.assertIn("**Independent publishers**: ?", comment)
+
+
+if __name__ == "__main__":
+    unittest.main()
