@@ -27,6 +27,17 @@ class PublicCommentTest(unittest.TestCase):
             self.assertNotIn(bad, comment)
         self.assertIn("**Independent publishers**: ?", comment)
 
+    def test_urls_from_the_document_are_never_links(self):
+        data = {"kind": "delivery", "format": {"ok": False, "problems": [
+            {"where": "versions.https://evil.example/login", "reason": "not a language code"},
+            {"where": "versions.x https://evil.example/login", "reason": "not a language code"}]}}
+        comment = build_comment(data, None)
+        import re
+        for line in comment.splitlines():
+            for match in re.finditer(r"https?://\S+", line):
+                before = line[:match.start()]
+                self.assertEqual(before.count("`") % 2, 1, line)  # inside a code span
+
 
 if __name__ == "__main__":
     unittest.main()

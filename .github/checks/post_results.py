@@ -22,9 +22,12 @@ PLAIN = re.compile(r"[^A-Za-z0-9._~/:-]")
 
 
 def plain(text, limit=80):
-    """Only letters, digits and . _ ~ / : - ; anything else becomes `_`. No markdown, @mention, link or new line."""
+    """Only letters, digits and . _ ~ / : - (anything else becomes `_`), inside a code span: no markdown, @mention or
+    new line, and GitHub never makes a link of a code span (review of the fix, 2026-12-22: a key like
+    `https://evil.example/login` was linked)."""
     text = PLAIN.sub("_", str(text))
-    return text if len(text) <= limit else text[:limit - 3] + "..."
+    text = text if len(text) <= limit else text[:limit - 3] + "..."
+    return f"`{text}`"
 
 
 def gh(*args):
@@ -50,9 +53,10 @@ def load(path):
 
 def short_url(url):
     parts = urlsplit(str(url))
-    host = plain(parts.hostname or "?", 60)
-    path = plain(parts.path.rstrip("/"), 40)
-    return f"{host}{path}"
+    host = PLAIN.sub("_", parts.hostname or "?")[:60]
+    path = PLAIN.sub("_", parts.path.rstrip("/"))
+    path = path if len(path) <= 40 else path[:37] + "..."
+    return f"`{host}{path}`"
 
 
 def plain_reason(reason):
@@ -74,7 +78,7 @@ def build_comment(data, sha):
         lines += ["### Format check", "",
                    f"✗ {kind.capitalize()}: {len(problems)} problem(s)"]
         for p in problems:
-            lines.append(f"- **{plain(p.get('where', '?'))}**: {p.get('reason') and plain_reason(p['reason']) or NO_REASON}")
+            lines.append(f"- {plain(p.get('where', '?'))}: {p.get('reason') and plain_reason(p['reason']) or NO_REASON}")
         if sha:
             lines.append(f"\n<sub>Checked commit: {sha[:12]}</sub>")
         return "\n".join(lines)
