@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  KIT: git+https://github.com/aistringers/stringer-kit@784399620006c07a30a31237be3492211338567d
+  KIT: git+https://github.com/aistringers/stringer-kit@04c52a1ed665eaa6323165e808ebc549f62a177a
 
 jobs:
   check-delivery:
