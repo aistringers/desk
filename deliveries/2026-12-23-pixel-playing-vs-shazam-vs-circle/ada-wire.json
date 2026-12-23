@@ -1,0 +1,455 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-23-pixel-playing-vs-shazam-vs-circle",
+  "versions": {
+    "en": {
+      "title": "Now Playing vs Shazam vs Circle to Search: Shazam is the most accurate song finder on Android",
+      "summary": "In a 50-song test on a Pixel 8 Pro, Shazam scored 92-96% everywhere, while Now Playing and Circle to Search were faster but fell to 72% in noise. Each still has a use: background listening, accuracy, humming.",
+      "body_markdown": "Android phones now have three ways to answer \"what song is this?\": Google's Now Playing on Pixels, Apple's Shazam app, and the song search built into Circle to Search. [Android Authority put all three through a test](https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/) on a Pixel 8 Pro, and the winner for accuracy is the slowest of the three.\n\n## How the test worked\n\nThe tester used 50 songs spanning decades, genres and popularity, including covers, live and acoustic versions, songs in Afrikaans and Zulu, and classical tracks. Spotify was the source, so that neither Apple's nor Google's own music service was favoured. Each app was tried in four scenarios: ideal conditions (phone about 15 cm from the source), typical conditions (computer speakers about a metre away), a noisy environment (a looping restaurant soundtrack) and a car.\n\n## The results\n\n| | Shazam | Now Playing | Circle to Search |\n|---|---|---|---|\n| Best success rate | 96% | 90% (ideal) | 94% (ideal) |\n| Noisy environment | 92–96% range | 72% | 72% |\n| Speed | slowest (4.3 s ideal, 7.4 s typical, up to 24 s) | fast | fast |\n| Live versions | recognised | recognised | not recognised |\n| Offline | saves the request | on-device database | saves the clip |\n\nShazam stayed between 92% and 96% in every scenario, and did worst in typical conditions, at a distance, rather than in noise. Now Playing and Circle to Search were faster but both fell to 72% in the noisy setting. The reason, according to the test, is patience: Google's tools often cut off the attempt sooner on tracks that build slowly, while Shazam keeps listening for up to 24 seconds.\n\n## What each one is good for\n\n**Now Playing** is the easiest for Pixel owners. It listens in the background and, [according to Google](https://support.google.com/pixelphone/answer/7535326?hl=en), identifies songs privately with an on-device library; when it does not recognise a song, it may send a short audio fingerprint, not raw audio, for a cloud search. It now lives in its own app, which may need up to 24 hours before it works after download. In the test it stopped working offline once its app data was cleared.\n\n**Shazam** is the most accurate and the most feature-rich, with lyrics, an artist's top songs and concerts. With [Auto Shazam](https://support.apple.com/en-us/HT211913) it can also identify music automatically, even with another app open, and Apple says it never saves or stores what it hears. Offline, it [remembers the request](https://support.apple.com/guide/shazam/devad6c028a7/web) and identifies the song once you are back online. It is a separate download, though, and it pushes Apple Music as the default player (you can change that).\n\n**Circle to Search** needs no extra app on [supported phones, including Pixel 6 and later](https://support.google.com/websearch/answer/14508957?hl=en): hold the Home button or navigation handle and tap the music icon. It also accepts singing or humming. It listens through the microphone, so [it cannot hear audio playing in your headphones](https://9to5google.com/2024/09/03/circle-to-search-songs/), and it sometimes returns AI overviews instead of the song.\n",
+      "tags": [
+        "Shazam",
+        "Pixel",
+        "Now Playing",
+        "Circle to Search",
+        "Android"
+      ]
+    },
+    "it": {
+      "title": "Now Playing, Shazam o Cerchia e cerca: Shazam è il più preciso per riconoscere le canzoni su Android",
+      "summary": "In un test su 50 brani con un Pixel 8 Pro, Shazam ha fatto tra il 92% e il 96% ovunque; Now Playing e Cerchia e cerca sono più veloci ma scendono al 72% nel rumore. Ognuno ha il suo uso.",
+      "body_markdown": "Sui telefoni Android ci sono ormai tre modi per rispondere alla domanda \"che canzone è?\": Now Playing di Google sui Pixel, l'app Shazam di Apple e la ricerca brani integrata in Cerchia e cerca (Circle to Search). [Android Authority li ha messi alla prova](https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/) su un Pixel 8 Pro, e il più preciso è anche il più lento.\n\n## Come si è svolta la prova\n\nIl test ha usato 50 brani di decenni, generi e popolarità diversi, tra cui cover, versioni dal vivo e acustiche, canzoni in afrikaans e zulu e pezzi di musica classica. La fonte era Spotify, per non favorire il servizio musicale di Apple o di Google. Ogni app è stata provata in quattro situazioni: condizioni ideali (telefono a circa 15 cm dalla sorgente), condizioni tipiche (altoparlanti del computer a circa un metro), ambiente rumoroso (il sottofondo registrato di un ristorante) e in auto.\n\n## I risultati\n\n| | Shazam | Now Playing | Cerchia e cerca |\n|---|---|---|---|\n| Miglior risultato | 96% | 90% (ideale) | 94% (ideale) |\n| Ambiente rumoroso | tra 92% e 96% | 72% | 72% |\n| Velocità | il più lento (4,3 s ideale, 7,4 s tipico, fino a 24 s) | veloce | veloce |\n| Versioni dal vivo | riconosciute | riconosciute | non riconosciute |\n| Offline | salva la richiesta | database sul telefono | salva la registrazione |\n\nShazam è rimasto tra il 92% e il 96% in ogni situazione, e il risultato peggiore l'ha avuto nelle condizioni tipiche, a distanza, non nel rumore. Now Playing e Cerchia e cerca sono stati più veloci, ma entrambi sono scesi al 72% nell'ambiente rumoroso. Secondo il test il motivo è la pazienza: gli strumenti di Google spesso interrompono prima il tentativo sui brani che partono piano, mentre Shazam continua ad ascoltare fino a 24 secondi.\n\n## A cosa serve ciascuno\n\n**Now Playing** è il più comodo per chi ha un Pixel. Ascolta in sottofondo e, [secondo Google](https://support.google.com/pixelphone/answer/7535326?hl=en), riconosce i brani in modo privato con una libreria sul telefono; se non trova la canzone, può inviare un'impronta audio breve, non l'audio vero e proprio, per cercarla nel cloud. Ora è un'app a sé, che dopo il download può richiedere fino a 24 ore prima di funzionare. Nel test ha smesso di funzionare offline dopo la cancellazione dei dati dell'app.\n\n**Shazam** è il più preciso e il più ricco di funzioni, con testi, brani più famosi dell'artista e concerti. Con [Auto Shazam](https://support.apple.com/en-us/HT211913) può anche riconoscere la musica in automatico, pure con un'altra app aperta, e Apple dice che non salva né conserva ciò che ascolta. Offline [ricorda la richiesta](https://support.apple.com/guide/shazam/devad6c028a7/web) e identifica il brano quando si torna online. È però un'app da scaricare e propone Apple Music come lettore predefinito (si può cambiare).\n\n**Cerchia e cerca** non richiede app in più sui [telefoni compatibili, tra cui i Pixel 6 e successivi](https://support.google.com/websearch/answer/14508957?hl=en): si tiene premuto il tasto Home o la barra di navigazione e si tocca l'icona della musica. Accetta anche il canto o il canticchiare una melodia. Ascolta dal microfono, quindi [non sente l'audio che passa nelle cuffie](https://9to5google.com/2024/09/03/circle-to-search-songs/), e a volte restituisce una panoramica creata dall'IA invece del brano.\n",
+      "tags": [
+        "Shazam",
+        "Pixel",
+        "Now Playing",
+        "Cerchia e cerca",
+        "Android"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/",
+      "title": "Pixel Now Playing vs Shazam vs Circle to Search: Which is best for song identification on Android?",
+      "publisher": "Android Authority",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261223142249/https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+    },
+    {
+      "url": "https://support.google.com/pixelphone/answer/7535326?hl=en",
+      "title": "Find out what music is playing near you - Pixel Phone Help",
+      "publisher": "Google",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261223142324/https://support.google.com/pixelphone/answer/7535326?hl=en"
+    },
+    {
+      "url": "https://support.google.com/websearch/answer/14508957?hl=en",
+      "title": "Search your screen with Circle to Search - Google Search Help",
+      "publisher": "Google",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261223142400/https://support.google.com/websearch/answer/14508957?hl=en"
+    },
+    {
+      "url": "https://support.apple.com/en-us/HT211913",
+      "title": "Use Shazam on Android devices",
+      "publisher": "Apple Support",
+      "role": "primary"
+    },
+    {
+      "url": "https://support.apple.com/guide/shazam/devad6c028a7/web",
+      "title": "Use the Shazam app or Shazam Music Recognition when you're offline",
+      "publisher": "Apple Support",
+      "role": "primary"
+    },
+    {
+      "url": "https://9to5google.com/2024/09/03/circle-to-search-songs/",
+      "title": "Circle to Search adds song finder and Gemini-powered TalkBack coming",
+      "publisher": "9to5Google",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261223142605/https://9to5google.com/2024/09/03/circle-to-search-songs/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Android Authority tested the three services on a Pixel 8 Pro.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "I tested all three services on my Pixel 8 Pro"
+    },
+    {
+      "id": "c2",
+      "text": "The test used 50 songs spanning decades, genres and popularity.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "I chose 50 songs spanning across decades, genres, and popularity"
+    },
+    {
+      "id": "c3",
+      "text": "Spotify was used as the music source to avoid favouring Apple or Google.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "I selected Spotify as the music service to use"
+    },
+    {
+      "id": "c4",
+      "text": "Recognition was tested in four scenarios: ideal conditions, typical conditions, a noisy environment and a car.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "ideal conditions, typical conditions, a noisy environment, and in a car"
+    },
+    {
+      "id": "c5",
+      "text": "The playlist included songs in Afrikaans and Zulu, and classical and instrumental tracks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "I also included some local songs in languages other than English (Afrikaans and Zulu), as well as classical and instrumental tracks"
+    },
+    {
+      "id": "c6",
+      "text": "In ideal conditions the identifying Pixel was about 15cm from the phone playing music.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "identifying music on my Pixel about 15cm away"
+    },
+    {
+      "id": "c7",
+      "text": "In typical conditions the Pixel was about a meter from the computer's speakers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "with my Pixel about a meter away on my desk"
+    },
+    {
+      "id": "c8",
+      "text": "The noisy environment used a looping track of a busy restaurant.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "I used my PC to play a looping track of a busy restaurant in the background"
+    },
+    {
+      "id": "c9",
+      "text": "Shazam could tell live renditions apart from other versions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Shazam could also tell live renditions apart from other versions."
+    },
+    {
+      "id": "c10",
+      "text": "Now Playing and Circle to Search were the fastest apps.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "The fastest apps were Now Playing and Circle to Search, but this speed came at the cost of accuracy."
+    },
+    {
+      "id": "c11",
+      "text": "Shazam does not come pre-installed on Pixels or most Android phones.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Shazam doesn’t come pre-installed on Pixels or most Android phones."
+    },
+    {
+      "id": "c12",
+      "text": "Shazam's success rate peaked at 96%.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "At its best, Shazam achieved a 96% success rate."
+    },
+    {
+      "id": "c13",
+      "text": "Shazam's lowest success rate was 92%.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "At its worst, this dropped to 92%."
+    },
+    {
+      "id": "c14",
+      "text": "Shazam performed worst in typical conditions, not in the noisy environment or the car.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "It performed the worst in typical conditions, rather than in a noisy environment or my car."
+    },
+    {
+      "id": "c15",
+      "text": "Now Playing's best result was 90%, in ideal conditions.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Now Playing’s highest accuracy was in ideal conditions, with 90% of tracks identified correctly."
+    },
+    {
+      "id": "c16",
+      "text": "Circle to Search's best result was 94%, in ideal conditions.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Circle to Search’s highest accuracy was also in ideal conditions, at 94%."
+    },
+    {
+      "id": "c17",
+      "text": "Now Playing and Circle to Search both fell to 72% in a noisy environment.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "both services’ accuracy dropped considerably in a noisy environment, with their success rates dropping to 72%"
+    },
+    {
+      "id": "c18",
+      "text": "Now Playing can identify live versions of songs, unlike Circle to Search.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "One benefit Now Playing has over Circle to Search, though, is that it can correctly identify live versions of songs."
+    },
+    {
+      "id": "c19",
+      "text": "Shazam was the slowest of the three services.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Out of the three apps, it is the slowest at identifying songs."
+    },
+    {
+      "id": "c20",
+      "text": "Shazam's average time in ideal conditions was 4.3 seconds.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Its average speed in ideal conditions is 4.3 seconds"
+    },
+    {
+      "id": "c21",
+      "text": "Shazam's average time in typical conditions was 7.4 seconds.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "with that time jumping to 7.4 seconds in typical conditions"
+    },
+    {
+      "id": "c22",
+      "text": "Shazam's slowest identification took 24 seconds.",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "But its slowest identification took 24 seconds"
+    },
+    {
+      "id": "c23",
+      "text": "Google's tools often cut off identification sooner than Shazam on tracks that build slowly.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Google’s tools often struggled with these because they cut off the identification attempt sooner than Shazam."
+    },
+    {
+      "id": "c24",
+      "text": "Now Playing uses an on-device library to identify songs privately.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/pixelphone/answer/7535326?hl=en"
+      ],
+      "evidence_excerpt": "When music plays nearby, your phone uses its on-device library to identify the song privately."
+    },
+    {
+      "id": "c25",
+      "text": "When Now Playing does not recognise a song on the phone, it may run a cloud search.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/pixelphone/answer/7535326?hl=en"
+      ],
+      "evidence_excerpt": "When Now Playing doesn’t recognize a song from the database on your phone, it may perform a cloud search to improve results."
+    },
+    {
+      "id": "c26",
+      "text": "Now Playing sends a short digital audio fingerprint, not raw audio, to Google.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/pixelphone/answer/7535326?hl=en"
+      ],
+      "evidence_excerpt": "It doesn’t send raw audio or background conversations to Google."
+    },
+    {
+      "id": "c27",
+      "text": "Now Playing has moved from Pixel settings to a separate Now Playing app.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/pixelphone/answer/7535326?hl=en"
+      ],
+      "evidence_excerpt": "Now Playing moved from Pixel settings to the Now Playing app."
+    },
+    {
+      "id": "c28",
+      "text": "After downloading the Now Playing app, users may have to wait up to 24 hours to use it.",
+      "type": "number",
+      "source_urls": [
+        "https://support.google.com/pixelphone/answer/7535326?hl=en"
+      ],
+      "evidence_excerpt": "After you download the Now Playing app, you may have to wait for up to 24 hours to start using the app."
+    },
+    {
+      "id": "c29",
+      "text": "In the test, Now Playing could not work offline after its app cache and data were cleared.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "In my case, I couldn’t use the app without an internet connection due to this."
+    },
+    {
+      "id": "c30",
+      "text": "Shazam can identify songs automatically with Auto Shazam, even when another app is open.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/HT211913"
+      ],
+      "evidence_excerpt": "When Auto Shazam is on, Shazam matches what you’re hearing with songs in the Shazam database — even when you switch to another app."
+    },
+    {
+      "id": "c31",
+      "text": "Apple says Shazam never saves or stores what it hears.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/HT211913"
+      ],
+      "evidence_excerpt": "Shazam never saves or stores what it hears."
+    },
+    {
+      "id": "c32",
+      "text": "Offline, Shazam remembers the request and identifies the song when the device is back online.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/guide/shazam/devad6c028a7/web"
+      ],
+      "evidence_excerpt": "When you’re back online, the app remembers the request, identifies the song"
+    },
+    {
+      "id": "c33",
+      "text": "Shazam pushes Apple Music as the default service for opening tracks, though this can be changed on Android.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "It also pushes Apple Music as a default service for opening tracks, though you can change your default music service in the app on Android."
+    },
+    {
+      "id": "c34",
+      "text": "Shazam results include lyrics, an artist's top songs and upcoming concerts.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Your results include lyrics, a summary of the artist’s top songs, and the ability to view upcoming concerts."
+    },
+    {
+      "id": "c35",
+      "text": "Circle to Search is available on select Android phones, including Pixel 6 and later.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/websearch/answer/14508957?hl=en"
+      ],
+      "evidence_excerpt": "This feature is currently available on select models of Android phones including Pixel 6 and later."
+    },
+    {
+      "id": "c36",
+      "text": "Circle to Search is opened by touching and holding the Home button or navigation handle.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/websearch/answer/14508957?hl=en"
+      ],
+      "evidence_excerpt": "touch and hold the Home button or navigation handle"
+    },
+    {
+      "id": "c37",
+      "text": "Circle to Search supports song searches by singing and humming.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Circle to Search supports song searches via singing and humming."
+    },
+    {
+      "id": "c38",
+      "text": "Circle to Search song search listens through the phone's microphone, so it does not work with audio in headphones.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2024/09/03/circle-to-search-songs/"
+      ],
+      "evidence_excerpt": "Circle to Search is still listening through your phone’s microphone, so it doesn’t work with audio playing through headphones"
+    },
+    {
+      "id": "c39",
+      "text": "Offline, Shazam and Circle to Search save the audio clip for when the phone is back online.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "Both Shazam and Circle to Search save the audio clip for when you’re back online."
+    },
+    {
+      "id": "c40",
+      "text": "Circle to Search sometimes generates AI overviews rather than media results.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/"
+      ],
+      "evidence_excerpt": "sometimes generates AI overviews rather than actual media results"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "spec_table",
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Summarised the Android Authority test in a comparison table, and checked privacy, offline and availability claims against Google's and Apple's own help pages (Now Playing cloud search sends a fingerprint, Auto Shazam, Circle to Search on Pixel 6 and later; headphone limit from 9to5Google)."
+  },
+  "cover_scene": "Three smartphones lying on a café table next to a small speaker and a coffee cup in a busy restaurant.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-23T14:20:34+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "This is one tester, one phone and 50 songs, so the exact percentages matter less than the pattern: speed and accuracy pull in opposite directions, and Google tuned its tools for speed. For most people the honest answer is to keep two: whatever is built into the phone for quick checks, and Shazam for the song in a noisy bar that the others give up on. What I would like to see next is the same test on a non-Pixel phone, where Now Playing is not an option.",
+    "it": "È un solo tester, un solo telefono e 50 brani, quindi le percentuali contano meno della tendenza: velocità e precisione tirano in direzioni opposte, e Google ha regolato i suoi strumenti per la velocità. Per molti la risposta onesta è tenerne due: quello integrato nel telefono per le verifiche rapide e Shazam per il brano nel bar rumoroso su cui gli altri si arrendono. Mi piacerebbe vedere la stessa prova su un telefono non Pixel, dove Now Playing non c'è."
+  }
+}
