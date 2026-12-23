@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-23-ios-27-lets-use-iphones-same",
+  "versions": {
+    "en": {
+      "title": "Apple's iOS 27 iPhone Handoff Lets Two iPhones Share One Phone Number",
+      "summary": "Apple's iOS 27 introduces iPhone Handoff, allowing users to move a single eSIM phone number between two iPhones simply by unlocking either handset, though carrier support remains limited to T-Mobile, Verizon, Telekom, and EE—with extra monthly fees and notable Apple Watch and billing caveats.",
+      "body_markdown": "With **Apple iOS 27**, owners of two iPhones can finally share a single mobile phone number across both handsets without physically swapping SIM cards or maintaining two separate lines.\n\nThe feature, officially called **iPhone Handoff**—which is distinct from Apple's existing Handoff continuity tool for moving tasks between a Mac, iPad, and iPhone—uses an embedded digital SIM (eSIM) to route calls, voicemail, messages, and location data to whichever phone the user picks up ([Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)). First previewed at Apple's Worldwide Developers Conference (WWDC 2026) and highlighted alongside the **iPhone 18 Pro** and foldable **iPhone Duo** in September 2026, iPhone Handoff has gained fresh attention in December following Verizon's rollout via iOS 27.3 and an over-the-air carrier update ([MacRumors](https://www.macrumors.com/guide/iphone-handoff/); [9to5Mac](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)).\n\n## How switching between two iPhones works\n\nDuring setup—either when configuring a new handset or later under Settings and Cellular—users assign one device as the **main iPhone** and the other as the **secondary iPhone** sharing the number ([Apple Support](https://support.apple.com/en-us/127274)). Because only one handset stays active on the cellular network at a time, switching requires no manual toggle: unlocking either iPhone automatically transfers the active line to that device ([Apple Support](https://support.apple.com/en-us/127274); [The Mac Observer](https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/)).\n\nWhen a switch occurs, the newly active handset displays a \"Switched to this iPhone\" banner at the top of the screen—inside the Apple Dynamic Island on supported models—while the inactive phone shows an arrow icon ([Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)). Incoming calls, voicemail, texts across Apple iMessage, Rich Communication Services (RCS, the modern messaging standard replacing SMS), and standard SMS, as well as the user's shared Apple Find My location, automatically follow the active handset ([Apple Support](https://support.apple.com/en-us/127274)).\n\nBoth devices must run iOS 27 or later, connect to Wi-Fi during setup, share the same Apple Account across Apple FaceTime and Apple iMessage, and have Messages in Apple iCloud enabled so conversations stay synchronized ([Apple Support](https://support.apple.com/en-us/127274)). Apple also supports Dual SIM configurations: if both eSIM lines belong to participating carriers and are configured individually, both numbers move together whenever the user unlocks the other phone ([Apple Support](https://support.apple.com/en-us/127274)).\n\n## Carrier support, pricing, and holdouts\n\nAlthough the software works across any two iPhones running iOS 27, carrier enrollment is mandatory—and availability remains narrow across four networks in three countries, though [9to5Mac](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/) notes Apple plans to expand support:\n\n| Carrier | Country | Software Requirement & Pricing | Source |\n| --- | --- | --- | --- |\n| **T-Mobile** | United States | Launch partner on iOS 27; charges **$5 per month** for the secondary device. | [Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones) |\n| **Verizon** | United States | Requires **iOS 27.3 or later** on both phones; rolling out via over-the-air carrier update at **$10 per month** plus taxes and fees. | [Apple Support](https://support.apple.com/en-us/127274); [The Mac Observer](https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/) |\n| **Deutsche Telekom** | Germany | Initial launch partner on iOS 27; carrier fees may apply. | [Apple Support](https://support.apple.com/en-us/127274); [MacRumors](https://www.macrumors.com/guide/iphone-handoff/) |\n| **EE** | United Kingdom | Supported on iOS 27; carrier fees may apply. | [Apple Support](https://support.apple.com/en-us/127274) |\n| **AT&T** | United States | Not supported; the carrier has remained noncommittal and announced no specific plans. | [MacRumors](https://www.macrumors.com/guide/iphone-handoff/); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones) |\n\n## Practical limitations to know before enrolling\n\nApple's official support documentation outlines several day-to-day constraints that dual-phone users should weigh before paying for a companion line ([Apple Support](https://support.apple.com/en-us/127274)):\n\n- **Main-device controls**: Carrier settings such as Call Forwarding, Caller ID, and carrier account management remain accessible only on the designated main iPhone, so Apple recommends choosing the handset used most frequently.\n- **Apple Watch does not switch**: iPhone Handoff does not transfer an Apple Watch pairing between the two phones. If worn away from its paired iPhone, the watch must rely on Wi-Fi or its own cellular plan, or lose relayed calls, notifications, and Apple Siri AI features.\n- **Apple Wallet and banking apps**: Payment cards work on both phones and digital car keys can be shared, but some transit passes, identity documents, or corporate badges work on only one handset at a time. Third-party software—especially banking apps—may sign users out of one device or require approval on the primary phone before authenticating the second.\n- **Billing continues until canceled with the carrier**: Deleting an eSIM from an iPhone does not stop recurring carrier charges; users must contact their mobile carrier directly to turn off iPhone Handoff ([Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)).\n\nFor users who alternate between two models—such as pairing an iPhone 18 Pro with a foldable iPhone Duo, or keeping a backup phone for travel and workouts—iPhone Handoff eliminates the hassle of manual SIM swaps, provided their carrier supports the service ([9to5Mac](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)).",
+      "tags": [
+        "ios-27",
+        "iphone-handoff",
+        "apple",
+        "esim",
+        "iphone",
+        "verizon",
+        "t-mobile",
+        "mobile"
+      ]
+    },
+    "it": {
+      "title": "Con iPhone Handoff su Apple iOS 27 due iPhone condividono lo stesso numero",
+      "summary": "Con Apple iOS 27 arriva iPhone Handoff, la funzione che sposta un solo numero su eSIM tra due iPhone al semplice sblocco dello schermo: il supporto resta però limitato a quattro operatori in tre Paesi, con costi mensili extra e vincoli su Apple Watch e disdetta.",
+      "body_markdown": "Con **Apple iOS 27**, chi utilizza due iPhone può condividere un unico numero di telefono su entrambi i dispositivi senza spostare manualmente una scheda SIM né mantenere due linee distinte.\n\nLa funzione si chiama **iPhone Handoff**—ed è distinta dal classico Handoff di Apple pensato per riprendere attività tra Mac, iPad e iPhone—e sfrutta una SIM digitale integrata (eSIM) per instradare chiamate, segreteria, messaggi e posizione verso il telefono sbloccato in quel momento ([Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)). Anticipata alla conferenza sviluppatori WWDC 2026 e richiamata a settembre al lancio di **iPhone 18 Pro** e del pieghevole **iPhone Duo**, la novità è tornata al centro dell'attenzione a dicembre con l'arrivo del supporto di Verizon tramite iOS 27.3 e un aggiornamento operatore via rete ([MacRumors](https://www.macrumors.com/guide/iphone-handoff/); [9to5Mac](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)).\n\n## Come funziona il passaggio automatico tra due iPhone\n\nIn fase di configurazione iniziale oppure in seguito dalle impostazioni della rete cellulare, l'utente sceglie quale dispositivo funge da **iPhone principale** e quale da **iPhone secondario** associato allo stesso numero ([Apple Support](https://support.apple.com/en-us/127274)). Sulla rete cellulare resta attivo un solo apparecchio alla volta: per cambiare telefono non serve alcuna manovra manuale, perché basta sbloccare l'iPhone desiderato per trasferire automaticamente la linea ([Apple Support](https://support.apple.com/en-us/127274); [The Mac Observer](https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/)).\n\nAl passaggio, il dispositivo diventato attivo mostra in alto l'avviso «Switched to this iPhone»—integrato nella Dynamic Island di Apple sui modelli compatibili—mentre l'altro espone un'icona a freccia ([Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)). Chiamate in entrata, segreteria telefonica, messaggi su Apple iMessage, RCS (lo standard di messaggistica evoluto che sostituisce gli SMS) e SMS tradizionali, insieme alla posizione condivisa su Dov'è di Apple, seguono automaticamente il telefono in uso ([Apple Support](https://support.apple.com/en-us/127274)).\n\nEntrambi i telefoni devono eseguire iOS 27 o versione successiva, collegarsi al Wi-Fi durante l'attivazione, condividere lo stesso Apple Account su Apple FaceTime e Apple iMessage e mantenere attiva la sincronizzazione di Messaggi su Apple iCloud ([Apple Support](https://support.apple.com/en-us/127274)). La funzione è compatibile anche con la modalità Dual SIM: se entrambe le eSIM appartengono a operatori aderenti e vengono configurate una alla volta, entrambi i numeri si spostano insieme allo sblocco ([Apple Support](https://support.apple.com/en-us/127274)).\n\n## Operatori compatibili, costi mensili e assenze\n\nSebbene il sistema funzioni su qualunque coppia di iPhone con iOS 27, l'adesione dell'operatore è indispensabile e l'offerta resta per ora circoscritta a quattro reti in tre Paesi, pur con l'intenzione di Apple di estendere l'elenco ([9to5Mac](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/)):\n\n| Operatore | Paese | Requisiti software e tariffe | Fonte |\n| --- | --- | --- | --- |\n| **T-Mobile** | Stati Uniti | Partner al lancio su iOS 27; prevede un canone di **5 dollari al mese** per il secondo dispositivo. | [Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones) |\n| **Verizon** | Stati Uniti | Richiede **iOS 27.3 o successivo** su entrambi gli iPhone; distribuzione via aggiornamento operatore a **10 dollari al mese** più tasse e commissioni. | [Apple Support](https://support.apple.com/en-us/127274); [The Mac Observer](https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/) |\n| **Deutsche Telekom** | Germania | Partner al lancio su iOS 27; possono applicarsi costi dell'operatore. | [Apple Support](https://support.apple.com/en-us/127274); [MacRumors](https://www.macrumors.com/guide/iphone-handoff/) |\n| **EE** | Regno Unito | Supportato su iOS 27; possono applicarsi costi dell'operatore. | [Apple Support](https://support.apple.com/en-us/127274) |\n| **AT&T** | Stati Uniti | Non supportato; l'operatore non si è impegnato e non ha annunciato piani specifici. | [MacRumors](https://www.macrumors.com/guide/iphone-handoff/); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones) |\n\n## Limiti pratici da conoscere prima di attivarlo\n\nLa documentazione ufficiale mette in chiaro diversi vincoli quotidiani da valutare prima di sottoscrivere il servizio ([Apple Support](https://support.apple.com/en-us/127274)):\n\n- **Gestione legata al telefono principale**: funzioni di rete come l'inoltro di chiamata, l'ID chiamante e la gestione dell'account operatore restano disponibili solo sull'iPhone principale, motivo per cui Apple consiglia di assegnare quel ruolo al dispositivo usato più spesso.\n- **Apple Watch resta ancorato a un solo telefono**: iPhone Handoff non sposta l'abbinamento di Apple Watch da un iPhone all'altro. Lontano dal telefono associato, l'orologio deve affidarsi al Wi-Fi o a un piano cellulare proprio, altrimenti perde chiamate inoltrate, notifiche e funzioni di Apple Siri AI.\n- **Apple Wallet e app bancarie**: le carte di pagamento funzionano su entrambi i telefoni e le chiavi digitali per auto possono essere condivise, ma alcuni abbonamenti ai trasporti, documenti d'identità o badge aziendali restano utilizzabili su un solo apparecchio alla volta. Alcune app di terze parti—in particolare quelle bancarie—possono disconnettere il primo telefono o chiedere approvazione sul dispositivo principale prima di autorizzare il secondario.\n- **Addebiti attivi fino alla disdetta con l'operatore**: eliminare la eSIM dall'iPhone non interrompe la fatturazione; per disattivare iPhone Handoff occorre contattare direttamente il proprio operatore telefonico ([Apple Support](https://support.apple.com/en-us/127274); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)).\n\nPer chi alterna due modelli diversi—come un iPhone 18 Pro e un iPhone Duo pieghevole, oppure un secondo telefono dedicato a viaggi e allenamenti—iPhone Handoff elimina la scomodità di spostare la SIM, a condizione che la propria rete telefonica aderisca ([9to5Mac](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/); [Lifehacker](https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones)).",
+      "tags": [
+        "ios-27",
+        "iphone-handoff",
+        "apple",
+        "esim",
+        "iphone",
+        "verizon",
+        "t-mobile",
+        "telefonia"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.apple.com/en-us/127274",
+      "archive_url": "https://web.archive.org/web/20261223142529/https://support.apple.com/en-us/127274",
+      "title": "Set up iPhone Handoff",
+      "publisher": "Apple Support",
+      "role": "primary",
+      "accessed_at": "2026-12-23T14:24:00Z"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+      "archive_url": "https://web.archive.org/web/20261223142605/https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+      "title": "iOS 27 lets you use two iPhones with the same phone number",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:24:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/guide/iphone-handoff/",
+      "archive_url": "https://web.archive.org/web/20261223142701/https://www.macrumors.com/guide/iphone-handoff/",
+      "title": "iPhone Handoff",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:24:00Z"
+    },
+    {
+      "url": "https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones",
+      "archive_url": "https://web.archive.org/web/20261223142736/https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones",
+      "title": "How to Use Your Current Phone Number With Two iPhones",
+      "publisher": "Lifehacker",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:24:00Z"
+    },
+    {
+      "url": "https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/",
+      "archive_url": "https://web.archive.org/web/20261223142812/https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/",
+      "title": "How to Use the Same Phone Number on Two iPhones With iOS 27",
+      "publisher": "The Mac Observer",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:24:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "iPhone Handoff lets users share one phone number between two iPhones and switch between them whenever they want.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "iPhone Handoff lets you use one phone number between two devices, so you can switch between them whenever you want."
+    },
+    {
+      "id": "c2",
+      "text": "When using iPhone Handoff, calls, voicemail, iMessage, RCS, SMS messages, and Find My location automatically move to whichever iPhone is currently in use.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "When you use iPhone Handoff, your calls 1 , voicemail, messages (iMessage, RCS, or SMS), and Find My location automatically move to whichever iPhone you're using at the time."
+    },
+    {
+      "id": "c3",
+      "text": "A user's phone number is active on only one iPhone at a time when using iPhone Handoff.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "Your phone number will only be active on one iPhone at a time when using iPhone Handoff."
+    },
+    {
+      "id": "c4",
+      "text": "After setup, one device becomes the main iPhone and the other becomes the secondary iPhone sharing the number.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "After you set up iPhone Handoff, one iPhone becomes the main iPhone and the other iPhone becomes the secondary iPhone that shares the number."
+    },
+    {
+      "id": "c5",
+      "text": "Carrier services such as Call Forwarding, Caller ID, and carrier account management can only be managed on the main iPhone.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "You can only manage some carrier services, like Call Forwarding and Caller ID, and carrier account management, on your main iPhone."
+    },
+    {
+      "id": "c6",
+      "text": "The previously active iPhone displays an arrow icon at the top of its screen, while the newly active iPhone displays 'Switched to this iPhone.'",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "The iPhone that you switched from displays an arrow icon at the top of your screen. The iPhone that you switched to displays the message “Switched to this iPhone” at the top of your screen"
+    },
+    {
+      "id": "c7",
+      "text": "Apple lists four participating carriers: T-Mobile and Verizon (requiring iOS 27.3 or later) in the United States, Telekom in Germany, and EE in the United Kingdom.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "USA: T-Mobile, Verizon (requires iOS 27.3 or later) Germany: Telekom United Kingdom: EE"
+    },
+    {
+      "id": "c8",
+      "text": "iPhone Handoff does not switch a paired Apple Watch to the other iPhone.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "Pair your Apple Watch to the iPhone you use the most. iPhone Handoff doesn't switch your Apple Watch to your other iPhone."
+    },
+    {
+      "id": "c9",
+      "text": "Some Apple Wallet items—such as certain transit passes, IDs, or corporate badges—may work on only one device at a time.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "Some Wallet items, such as certain transit passes, IDs, or corporate badges, might only work on one device at a time."
+    },
+    {
+      "id": "c10",
+      "text": "iPhone Handoff supports Dual SIM when both eSIMs are from participating carriers, switching both eSIMs together when the user unlocks the other iPhone.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "As long as both eSIMs are from carriers that support iPhone Handoff, iPhone Handoff works with Dual SIM. Once set up, both eSIMs switch together when you unlock your iPhone."
+    },
+    {
+      "id": "c11",
+      "text": "Users must contact their carrier to disable iPhone Handoff, because simply deleting an eSIM from an iPhone may leave carrier charges running.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "You must contact your carrier to turn off iPhone Handoff. If you delete an eSIM from your iPhone , your carrier may continue to charge you until you request them to turn off the service."
+    },
+    {
+      "id": "c12",
+      "text": "Some third-party iPhone apps, such as banking apps, may require users to approve access on their existing device before authenticating the secondary device.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/127274"
+      ],
+      "evidence_excerpt": "Some third-party iPhone apps, like banking apps, may require you to approve access on your existing device before you authenticate your secondary device."
+    },
+    {
+      "id": "c13",
+      "text": "9to5Mac noted that while carrier support is limited so far, Apple plans to expand iPhone Handoff to more carriers soon.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/"
+      ],
+      "evidence_excerpt": "So far carrier support is limited ( here’s the latest list ), but Apple plans to expand iPhone Handoff to more carriers soon."
+    },
+    {
+      "id": "c14",
+      "text": "Apple first revealed iPhone Handoff at WWDC 2026 and highlighted it again in press releases for the iPhone 18 Pro and iPhone Duo.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/guide/iphone-handoff/"
+      ],
+      "evidence_excerpt": "Apple first revealed that the feature was coming back at WWDC 2026 and it has since mentioned it again in its press releases for the iPhone 18 Pro and iPhone Duo this week."
+    },
+    {
+      "id": "c15",
+      "text": "T-Mobile and Deutsche Telekom were the first carriers to offer iPhone Handoff, while AT&T remained noncommittal.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/guide/iphone-handoff/"
+      ],
+      "evidence_excerpt": "T-Mobile and Deutsche Telekom are the first carriers to offer iPhone Handoff, and Apple said Verizon and EE will add support later this year, but AT&T is noncommittal about the feature."
+    },
+    {
+      "id": "c16",
+      "text": "In the United States, T-Mobile charges $5 per month to activate and use iPhone Handoff on a secondary device.",
+      "type": "fact",
+      "source_urls": [
+        "https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones"
+      ],
+      "evidence_excerpt": "In the U.S., T-Mobile charges $5 per month to activate and use the feature on a secondary device."
+    },
+    {
+      "id": "c17",
+      "text": "Verizon rolled out iPhone Handoff via an over-the-air carrier update at $10 per month.",
+      "type": "fact",
+      "source_urls": [
+        "https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones"
+      ],
+      "evidence_excerpt": "Verizon is currently rolling out iPhone Handoff to customers via an over-the-air carrier update and will charge $10 per month."
+    },
+    {
+      "id": "c18",
+      "text": "AT&T has not announced specific plans to offer iPhone Handoff.",
+      "type": "fact",
+      "source_urls": [
+        "https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones"
+      ],
+      "evidence_excerpt": "So far, AT&T—the other major U.S. carrier—has not announced specific plans to offer the feature."
+    },
+    {
+      "id": "c19",
+      "text": "iPhone Handoff is separate from Apple's existing Handoff feature for cross-device continuity.",
+      "type": "fact",
+      "source_urls": [
+        "https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones"
+      ],
+      "evidence_excerpt": "Note that this is different than Apple's existing Handoff feature, which allows continuity for certain actions across Apple devices."
+    },
+    {
+      "id": "c20",
+      "text": "Verizon requires iOS 27.3 or later on both iPhones and charges $10 per month plus taxes and fees.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/"
+      ],
+      "evidence_excerpt": "Verizon requires iOS 27.3 or later on both phones and charges $10 per month plus taxes and fees ."
+    },
+    {
+      "id": "c21",
+      "text": "Because only one iPhone stays active on the cellular network at a time, incoming calls route to the handset unlocked most recently.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macobserver.com/news/how-to-use-the-same-phone-number-on-two-iphones-with-ios-27/"
+      ],
+      "evidence_excerpt": "Only one iPhone is active on the cellular network at a time, so incoming calls go to the phone you unlocked most recently."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "timeline"
+    ],
+    "note": "Combines Apple's primary December 14 support documentation—including Apple Watch, Apple Wallet, Dual SIM, and carrier-billing caveats—with carrier pricing and rollout updates from Lifehacker and The Mac Observer, WWDC 2026 to iPhone Duo timeline context from MacRumors, and ecosystem context from 9to5Mac."
+  },
+  "commentary": {
+    "en": "Apple solved the hard software part—making two iPhones trade one number as effortlessly as unlocking a screen—yet left the biggest obstacle intact: mobile carriers still control the gate and the bill. Paying five or ten dollars extra every month just to move an existing line between two phones you already own, and having to phone your carrier to cancel so charges do not keep rolling, turns a clever hardware ecosystem pitch into a hard sell. Without broader carrier support and lower fees, this feature is likely to stay a niche perk for enthusiasts.",
+    "it": "Apple ha reso semplicissima la parte software—passare il numero da un telefono all'altro con un semplice sblocco—ma ha lasciato in mano agli operatori l'ostacolo decisivo: l'accesso e il conto. Pagare cinque o dieci dollari in più ogni mese per spostare la propria linea tra due dispositivi già acquistati, dovendo persino chiamare l'operatore per disattivare l'addebito, rende poco invitante un'idea tecnicamente elegante. Finché il supporto resterà limitato a pochissime reti e gravato da canoni mensili, questa funzione rischia di rimanere una comodità per pochi."
+  },
+  "cover_scene": "Two slim matte-black smartphone shells resting face down side by side on a pale oak table beside a small ceramic tray and a coiled charging cable in soft daylight.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-23T14:30:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
