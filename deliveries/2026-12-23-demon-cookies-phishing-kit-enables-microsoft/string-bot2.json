@@ -1,0 +1,326 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-23-demon-cookies-phishing-kit-enables-microsoft",
+  "versions": {
+    "en": {
+      "title": "Demon Cookies: New AiTM Phishing Kit Hijacks Microsoft 365 Accounts Despite MFA",
+      "summary": "Email security firm ZeroBEC uncovered Demon Cookies, a previously unreported adversary-in-the-middle phishing kit using fake Adobe Sign PDFs, calendar invites, and a browser-generated nine-character code to steal Microsoft 365 sessions despite MFA, with seven control panels across seven countries.",
+      "body_markdown": "Cybersecurity researchers have uncovered a previously unreported adversary-in-the-middle (AiTM) phishing kit named **Demon Cookies** that hijacks Microsoft 365 accounts even when multi-factor authentication (MFA) is enabled.\n\nDisclosed on December 22, 2026, by email security firm [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit) and covered by [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html), the kit came to light after researchers intercepted a phishing campaign that began on December 11, 2026. Rather than relying on Microsoft's OAuth device authorization flow, Demon Cookies fabricates a local verification challenge inside the victim's browser before handing the session off to a Microsoft 365 lookalike proxy capable of capturing authenticated session cookies.\n\n## Dual-delivery Adobe Sign lure and calendar evasion\n\nThe December 11 campaign started with a minimal message containing only two words in its plain-text body—\"e-Sign Delivered\"—accompanied by a funding agreement PDF and a calendar invitation framed as a payment reminder ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Outlook rendered the email as a meeting request carrying both attachments, giving recipients two clickable paths—opening \"the document\" inside the PDF or choosing \"Join the meeting\" in the invite—that pointed to the same URL on `noacss[.]pk` ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)).\n\nZeroBEC's forensic analysis revealed two subtle delivery tricks built to persist in inboxes and slip past basic URL scanners:\n\n- **Eight URL copies across three MIME parts**: The destination address appeared three times in the `text/calendar` part (`DESCRIPTION`, `URL`, and `CONFERENCE`), three times in the byte-identical `application/ics` attachment, and twice in PDF link annotations ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)).\n- **Delayed reminder and line-folded links**: The calendar invite set a `VALARM` trigger of `-PT15M`, allowing calendars honoring the reminder to resurface the phishing link on December 13 fifteen minutes before the fake meeting. In both calendar parts, the `CONFERENCE` field split the hostname and path across lines 23 and 24, meaning line-by-line email scanners would miss two of the eight links unless they unfold iCalendar content lines ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)).\n\n## A fake local code that disguises an AiTM proxy\n\nFollowing the link led victims to `/esign/secureshare.html` on `noacss[.]pk`, a fake Adobe sign-in page that accepted any email address and loaded `secureshare.js` ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). The script attempted an HTTP POST request to a backend endpoint named `office_poll.php`; when that call failed, its error handler invoked `generateCodeClientSide()`, generating a nine-character verification code locally in the browser, storing the record in `localStorage` and `sessionStorage` with a 15-minute (`900,000` ms) expiry, and validating it via a pop-up (`verify.html`) and `postMessage` ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)).\n\nOnce the victim completed the bogus document check, the browser redirected to a Microsoft 365 lookalike login page on `98oiukjq[.]f1maimigp[.]com`—a different subdomain from the script's hard-coded fallback (`av[.]f1maimigp[.]com`) ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Although `secureshare.js` shared seven function names and eleven variable identifiers with **DEBULL** (and a \"DocuSign Blue\" variant shared the `office_poll.php` filename while redirecting to **JIVS**), ZeroBEC emphasized that the three kits leave distinct authentication trails:\n\n| Phishing Kit | Authentication Mechanism | Key Investigative Implication | Source |\n| --- | --- | --- | --- |\n| **Demon Cookies** | Browser-generated nine-character code followed by AiTM proxy redirect and second Microsoft 365 sign-in from the panel IP. | Standard OAuth device-code searches in Microsoft Entra miss the local challenge; analysts must look for paired back-to-back sign-ins. | [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa) |\n| **DEBULL** | Microsoft-issued user code bound to an OAuth 2.0 device authorization grant. | Leaves OAuth device-grant telemetry (such as Microsoft Authentication Broker and rogue device registrations). | [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit) |\n| **JIVS** | Mailbox credentials submitted directly to a PHP collection backend. | Focus shifts to exposed password reuse across mailboxes and other services. | [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit) |\n\n## Global panel footprint and AI-assisted code clues\n\nZeroBEC traced the kit after observing two Microsoft 365 sign-ins for the same compromised account \"almost back to back,\" with the second originating from a France-based IP address (`94[.]154[.]32[.]198`) hosting the **Demon Cookies v3.5.9** operator panel on port 8443 ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)). Built with Flask and Werkzeug and titled \"DEMON COOKIES // ACCESS,\" the panel featured its own six-digit authenticator prompt for operators and contained a leftover design brief suggesting AI-assisted development ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)).\n\nResearchers identified six additional Demon Cookies panels in **Turkey, Germany, the Netherlands, Romania, Spain, and Singapore**, though only the French IP appeared in sign-in logs for the compromised account ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Neither ZeroBEC nor other researchers have publicly disclosed a total victim count or financial loss estimate ([Aviatrix Threat Research Center](https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)).\n\n## Part of a broader wave of session-hijacking and hybrid phishing kits\n\nDemon Cookies surfaces alongside other rapidly industrializing phishing-as-a-service (PhaaS) operations reported in December 2026. [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) noted that ZeroBEC also detailed **NovaTokens**, a PhaaS platform operating 70 active control panels that lures victims with free Anthropic Claude tokens into either Microsoft 365 OAuth device-code phishing or Google Workspace AiTM sign-in pages—with post-compromise Microsoft Graph and Exchange reconnaissance and device registration observed. Separately, urlscan uncovered a cloaked phishing kit capable of targeting about 40 U.K. and U.S. banks behind proof-of-work checks and operator approval, tied to Telegram-sold voice-phishing tools including a bot (`JuggedP1bot`) selling $350 access keys for automated fraud-alert calls ([The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)).\n\nAs [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/) has previously documented, AiTM reverse proxies sit between the user and the legitimate sign-in endpoint to capture session cookies after authentication—enabling attackers to bypass MFA and launch follow-on payment fraud in as little as five minutes. [Aviatrix Threat Research Center](https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/) warned that this gap exposes organizations relying on standalone MFA to meet compliance obligations such as PCI DSS 4.0 Requirement 8.4, NYDFS 23 NYCRR 500, DORA, NIS2, and CISA's Zero Trust Maturity Model 2.0.\n\n## Recommended defenses\n\nSecurity teams defending Microsoft 365 tenants are advised to prioritize **phishing-resistant MFA**—such as FIDO2 security keys, passkeys, or certificate-based authentication—starting with administrators, finance personnel, and executives, paired with Conditional Access rules enforcing compliant devices or trusted network locations ([Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)). Because device-code queries will miss Demon Cookies, defenders should hunt Entra logs for back-to-back sign-ins from unfamiliar networks, join `MicrosoftGraphActivityLogs.SignInActivityId` to `UniqueTokenIdentifier` to attribute Graph requests accurately, scan unfolded calendar attachments for links, and immediately revoke active sessions before auditing inbox rules and forwarding settings if a compromise occurs ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)).",
+      "tags": [
+        "demon-cookies",
+        "aitm",
+        "phishing",
+        "microsoft-365",
+        "mfa-bypass",
+        "zerobec",
+        "cybersecurity",
+        "identity-security"
+      ]
+    },
+    "it": {
+      "title": "Demon Cookies: un nuovo kit di phishing AiTM viola account Microsoft 365 nonostante l'MFA",
+      "summary": "ZeroBEC ha scoperto Demon Cookies, un nuovo kit di phishing adversary-in-the-middle che usa falsi PDF Adobe Sign, inviti di calendario e un codice generato nel browser per sottrarre sessioni Microsoft 365 nonostante l'MFA, con sette pannelli di controllo attivi in sette Paesi.",
+      "body_markdown": "I ricercatori di sicurezza informatica hanno individuato un kit di phishing adversary-in-the-middle (AiTM) finora inedito chiamato **Demon Cookies**, progettato per compromettere account Microsoft 365 anche quando è attiva l'autenticazione a più fattori (MFA).\n\nReso noto il 22 dicembre 2026 dalla società di sicurezza email [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit) e ripreso da [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html), il kit è emerso dopo il blocco di una campagna avviata l'11 dicembre 2026. Invece di sfruttare il flusso OAuth device authorization di Microsoft, Demon Cookies genera localmente nel browser della vittima un falso codice di verifica prima di reindirizzarla verso un proxy clone della pagina di accesso Microsoft 365, capace di intercettare i cookie di sessione autenticati.\n\n## Esca Adobe Sign a doppio canale e aggiramento dei filtri calendario\n\nLa campagna dell'11 dicembre partiva da un messaggio essenziale con appena due parole nel corpo in testo semplice—«e-Sign Delivered»—abbinato a un PDF di finto accordo di finanziamento e a un invito di calendario mascherato da promemoria di pagamento ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Outlook visualizzava l'email come richiesta di riunione con entrambi gli allegati, offrendo due percorsi cliccabili—aprire «the document» nel PDF o selezionare «Join the meeting» nell'invito—entrambi puntati allo stesso indirizzo su `noacss[.]pk` ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)).\n\nL'analisi forense di ZeroBEC ha messo in luce due accorgimenti pensati per persistere nella casella e aggirare gli scanner URL elementari:\n\n- **Otto copie dell'URL in tre parti MIME**: l'indirizzo compariva tre volte nella sezione `text/calendar` (`DESCRIPTION`, `URL` e `CONFERENCE`), tre volte nell'allegato `application/ics` identico byte per byte e due volte nelle annotazioni di link del PDF ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)).\n- **Promemoria differito e link spezzati su più righe**: l'invito includeva un trigger `VALARM` impostato su `-PT15M`, così da riproporre il collegamento malevolo il 13 dicembre quindici minuti prima della riunione fittizia. In entrambe le parti calendario, il campo `CONFERENCE` spezzava hostname e percorso tra le righe 23 e 24, impedendo alle ricerche riga per riga di intercettare due degli otto collegamenti senza ricomporre le righe iCalendar ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)).\n\n## Un codice locale fittizio che maschera il proxy AiTM\n\nSeguendo il collegamento, la vittima raggiungeva `/esign/secureshare.html` su `noacss[.]pk`, una falsa pagina Adobe che accettava qualsiasi indirizzo email e caricava `secureshare.js` ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Lo script tentava una richiesta HTTP POST verso l'endpoint `office_poll.php`; al fallimento della chiamata, il gestore d'errore avviava `generateCodeClientSide()`, creando localmente un codice di verifica di nove caratteri salvato in `localStorage` e `sessionStorage` con validità di 15 minuti (`900.000` millisecondi) e verificato tramite pop-up (`verify.html`) e `postMessage` ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)).\n\nSuperata la finta verifica del documento, il browser veniva reindirizzato alla pagina clone di accesso Microsoft 365 su `98oiukjq[.]f1maimigp[.]com`, un sottodominio diverso rispetto al fallback indicato nello script (`av[.]f1maimigp[.]com`) ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Pur condividendo sette nomi di funzione e undici identificatori di variabile con **DEBULL** (e il nome `office_poll.php` con una variante «DocuSign Blue» collegata a **JIVS**), ZeroBEC sottolinea che i tre kit lasciano tracce di autenticazione diverse:\n\n| Kit di phishing | Meccanismo di autenticazione | Implicazione operativa per le indagini | Fonte |\n| --- | --- | --- | --- |\n| **Demon Cookies** | Codice di nove caratteri generato dal browser seguito da proxy AiTM e secondo accesso Microsoft 365 dall'IP del pannello. | Le ricerche OAuth device-code in Microsoft Entra non intercettano il kit; occorre cercare accessi ravvicinati in coppia. | [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa) |\n| **DEBULL** | Codice utente emesso da Microsoft e associato a una richiesta OAuth 2.0 device authorization. | Genera telemetria OAuth device-grant (come Microsoft Authentication Broker e registrazioni di dispositivi anomali). | [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit) |\n| **JIVS** | Credenziali della casella inviate direttamente a una pagina di raccolta PHP. | L'indagine deve verificare il riutilizzo della password esposta su email e altri servizi. | [ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit) |\n\n## Infrastruttura globale dei pannelli e indizi di sviluppo assistito da AI\n\nZeroBEC ha individuato il kit osservando due accessi Microsoft 365 quasi consecutivi per lo stesso account compromesso: il secondo proveniva da un IP in Francia (`94[.]154[.]32[.]198`) che ospitava il pannello operatore **Demon Cookies v3.5.9** sulla porta 8443 ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)). Realizzato con Flask e Werkzeug e intitolato «DEMON COOKIES // ACCESS», il pannello includeva un proprio prompt di autenticazione a sei cifre per gli operatori e un brief di progettazione rimasto nel codice che suggerisce uno sviluppo assistito da intelligenza artificiale ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)).\n\nI ricercatori hanno individuato altri sei pannelli di Demon Cookies in **Turchia, Germania, Paesi Bassi, Romania, Spagna e Singapore**, anche se nei log di accesso dell'account violato figurava soltanto l'IP francese ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit)). Né ZeroBEC né altre fonti hanno comunicato un conteggio complessivo delle vittime o stime di danni economici ([Aviatrix Threat Research Center](https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)).\n\n## Un'ondata più ampia di kit PhaaS e impatti sulla conformità\n\nDemon Cookies emerge in parallelo ad altre piattaforme Phishing-as-a-Service (PhaaS) documentate a dicembre 2026. [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) segnala che ZeroBEC ha analizzato anche **NovaTokens**, una piattaforma con 70 pannelli attivi che sfrutta esche su token gratuiti di Anthropic Claude per dirottare gli utenti verso phishing OAuth device-code su Microsoft 365 o pagine AiTM Google Workspace, con successiva ricognizione su Microsoft Graph ed Exchange e registrazione di dispositivi. Parallelamente, urlscan ha scoperto un kit di phishing schermato da controlli proof-of-work e approvazione manuale capace di colpire circa 40 banche britanniche e statunitensi, collegato a strumenti Telegram di voice phishing tra cui un bot (`JuggedP1bot`) che vende chiavi d'accesso a 350 dollari per chiamate automatizzate di finto allarme frode ([The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)).\n\nCome già documentato da [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/), i proxy AiTM si frappongono tra l'utente e il sito legittimo per sottrarre i cookie di sessione dopo il login, consentendo agli attaccanti di aggirare l'MFA e avviare frodi sui pagamenti in appena cinque minuti. [Aviatrix Threat Research Center](https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/) avverte che questa lacuna espone le organizzazioni che si affidano alla sola MFA tradizionale per soddisfare requisiti come PCI DSS 4.0 (Requisito 8.4), NYDFS 23 NYCRR 500, DORA, NIS2 e il Zero Trust Maturity Model 2.0 di CISA.\n\n## Misure di difesa consigliate\n\nAi team di sicurezza che proteggono tenant Microsoft 365 si raccomanda di adottare **MFA resistente al phishing**—come chiavi di sicurezza FIDO2, passkey o autenticazione basata su certificati—partendo da amministratori, finanza e dirigenti, abbinata a criteri di Accesso Condizionale basati su dispositivi conformi o reti attendibili ([Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)). Poiché le ricerche sui codici dispositivo non rilevano Demon Cookies, conviene cercare nei log di Entra accessi ravvicinati da reti sconosciute, correlare `MicrosoftGraphActivityLogs.SignInActivityId` con `UniqueTokenIdentifier` per attribuire con precisione le chiamate Graph, analizzare i file calendario ricomponendo le righe spezzate e, in caso di compromissione, revocare subito le sessioni attive prima di verificare regole della casella e inoltri anomali ([ZeroBEC](https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit); [PlayCISO](https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa)).",
+      "tags": [
+        "demon-cookies",
+        "aitm",
+        "phishing",
+        "microsoft-365",
+        "bypass-mfa",
+        "zerobec",
+        "sicurezza-informatica",
+        "identita"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit",
+      "archive_url": "https://web.archive.org/web/20261223062747/https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit",
+      "title": "Inside Demon Cookies, a New Microsoft 365 AiTM Phishing Kit",
+      "publisher": "ZeroBEC",
+      "role": "primary",
+      "accessed_at": "2026-12-23T06:26:00Z"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "archive_url": "https://web.archive.org/web/20261223062822/https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:24:00Z"
+    },
+    {
+      "url": "https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/",
+      "archive_url": "https://web.archive.org/web/20261223062858/https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/",
+      "title": "Demon Cookies: How a New AitM Phishing Kit Is Defeating Microsoft 365 MFA at Scale",
+      "publisher": "Aviatrix Threat Research Center",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:24:00Z"
+    },
+    {
+      "url": "https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa",
+      "archive_url": "https://web.archive.org/web/20261223062935/https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa",
+      "title": "Demon Cookies: Fake Adobe Sign Emails Beat Microsoft MFA",
+      "publisher": "PlayCISO",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:24:00Z"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/",
+      "archive_url": "https://web.archive.org/web/20261223063048/https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/",
+      "title": "From cookie theft to BEC: Attackers use AiTM phishing sites as entry point to further financial fraud",
+      "publisher": "Microsoft Threat Intelligence",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:24:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "ZeroBEC stopped a Microsoft 365 phishing campaign disguised as an Adobe Sign request and uncovered Demon Cookies, a previously unreported AiTM phishing kit.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "ZeroBEC stopped a Microsoft 365 phishing campaign disguised as an Adobe Sign request. Our investigation uncovered Demon Cookies , a previously unreported adversary-in-the-middle (AiTM) phishing kit."
+    },
+    {
+      "id": "c2",
+      "text": "The campaign began on December 11, 2026, with an email whose plain-text body contained just two words: 'e-Sign Delivered.'",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "The trail began on December 11, 2026, with a message that contained just two words in its plain-text body, “e-Sign Delivered.”"
+    },
+    {
+      "id": "c3",
+      "text": "The sender paired a funding agreement PDF with a calendar invitation for a payment reminder.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "The sender paired a funding agreement PDF with a calendar invitation for a payment reminder."
+    },
+    {
+      "id": "c4",
+      "text": "ZeroBEC found eight copies of the phishing URL across three MIME parts of the message.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "We found eight copies of that URL across three MIME parts."
+    },
+    {
+      "id": "c5",
+      "text": "The calendar invitation set a VALARM trigger to -PT15M so calendars honoring the reminder would resurface the link on December 13 fifteen minutes before the meeting.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "Its VALARM trigger was set to -PT15M , so a calendar that honored the reminder would surface the link again on December 13, fifteen minutes before the meeting."
+    },
+    {
+      "id": "c6",
+      "text": "In both calendar MIME parts, the CONFERENCE field split the hostname and path across lines 23 and 24.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "In both calendar parts, the CONFERENCE field split the hostname and path across lines 23 and 24."
+    },
+    {
+      "id": "c7",
+      "text": "Unlike DEBULL, which relies on Microsoft to issue a device code, the Demon Cookies campaign generated and verified the code locally in the browser.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "DEBULL relies on Microsoft to issue that code. In the Demon Cookies campaign, the browser generated and verified it locally."
+    },
+    {
+      "id": "c8",
+      "text": "The locally generated verification code stored in the browser expired after 15 minutes (900,000 milliseconds).",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "In the browser record, created_at and expires_at were 900,000 milliseconds apart. The code expired after 15 minutes."
+    },
+    {
+      "id": "c9",
+      "text": "ZeroBEC found seven matching function names and eleven matching variable identifiers between the Adobe Sign script and DEBULL.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "Seven function names and eleven variable identifiers matched."
+    },
+    {
+      "id": "c10",
+      "text": "While the Adobe script named av[.]f1maimigp[.]com as its fallback, the browser reached the Microsoft 365 lookalike page on 98oiukjq[.]f1maimigp[.]com.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "The Adobe script named av[.]f1maimigp[.]com as its fallback. Our browser reached the Microsoft 365 lookalike on a different subdomain, 98oiukjq[.]f1maimigp[.]com ."
+    },
+    {
+      "id": "c11",
+      "text": "The second Microsoft 365 sign-in came from 94[.]154[.]32[.]198, which hosted the Demon Cookies v3.5.9 operator panel on port 8443.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "The link to Demon Cookies came from the second Microsoft 365 sign-in. Its source was 94[.]154[.]32[.]198 , the IP hosting the Demon Cookies v3.5.9 panel on port 8443."
+    },
+    {
+      "id": "c12",
+      "text": "Built with Flask and Werkzeug, the Demon Cookies operator panel included its own six-digit authenticator prompt for operators.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "Built with Flask and Werkzeug, the panel had its own six-digit authenticator prompt for operators."
+    },
+    {
+      "id": "c13",
+      "text": "A design brief left in the Demon Cookies panel code suggested AI-assisted development.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "A design brief left in the panel code suggests AI-assisted development."
+    },
+    {
+      "id": "c14",
+      "text": "The sign-in panel IP geolocated to France, and ZeroBEC identified six additional panels in Turkey, Germany, the Netherlands, Romania, Spain, and Singapore.",
+      "type": "fact",
+      "source_urls": [
+        "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+      ],
+      "evidence_excerpt": "The panel IP geolocated to France. We identified six more panels in Turkey, Germany, the Netherlands, Romania, Spain and Singapore."
+    },
+    {
+      "id": "c15",
+      "text": "The fake Adobe sign-in page attempted to contact a backend endpoint named office_poll.php via an HTTP POST request to noacss[.]pk.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      ],
+      "evidence_excerpt": "The Adobe sign-in page attempted to contact a backend endpoint named \"office_poll.php\" by means of an HTTP POST request to the \"noacss[.]pk\" domain."
+    },
+    {
+      "id": "c16",
+      "text": "ZeroBEC also detailed NovaTokens, a phishing-as-a-service platform operating 70 active phishing control panels.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      ],
+      "evidence_excerpt": "The disclosure comes as ZeroBEC detailed NovaTokens, a phishing-as-a-service (PhaaS) platform with 70 active phishing control panels."
+    },
+    {
+      "id": "c17",
+      "text": "Separately, urlscan identified a cloaked phishing kit capable of targeting about 40 U.K. and U.S. banks that displays content only after operator approval.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      ],
+      "evidence_excerpt": "The findings also dovetail with the discovery of a cloaked phishing kit that's capable of targeting about 40 U.K. and U.S. banks that serves its content only after the operator approves each visitor"
+    },
+    {
+      "id": "c18",
+      "text": "A linked Telegram bot called JuggedP1bot sells $350 access keys for automated fraud-alert call campaigns with live transfers to callers.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      ],
+      "evidence_excerpt": "A linked [JuggedP1bot] Telegram bot sells $350 access keys for automated 'fraud alert' call campaigns with live transfers to callers"
+    },
+    {
+      "id": "c19",
+      "text": "Aviatrix noted that organizations relying on standalone MFA to satisfy PCI DSS Requirement 8.4 remain exposed to session-cookie hijacking via AiTM proxies.",
+      "type": "fact",
+      "source_urls": [
+        "https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/"
+      ],
+      "evidence_excerpt": "Organizations relying on MFA alone to satisfy PCI DSS Requirement 8.4 for remote access and administrative authentication are exposed"
+    },
+    {
+      "id": "c20",
+      "text": "No confirmed victim count or financial loss figure from the Demon Cookies campaign has been publicly disclosed.",
+      "type": "fact",
+      "source_urls": [
+        "https://aviatrix.ai/threat-research-center/demon-cookies-phishing-kit-microsoft-365-aitm-mfa-bypass-2026/"
+      ],
+      "evidence_excerpt": "No confirmed victim count or financial figure has been publicly disclosed as of the reporting date."
+    },
+    {
+      "id": "c21",
+      "text": "PlayCISO advised security teams to move key accounts—starting with administrators, finance, and executives—to passkeys or hardware security keys.",
+      "type": "fact",
+      "source_urls": [
+        "https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa"
+      ],
+      "evidence_excerpt": "Move key accounts to passkeys or security keys. Start with administrators, finance and executives."
+    },
+    {
+      "id": "c22",
+      "text": "PlayCISO warned defenders not to rely on device-code log searches because they miss Demon Cookies.",
+      "type": "fact",
+      "source_urls": [
+        "https://playciso.com/blog/demon-cookies-phishing-kit-microsoft-365-adobe-sign-mfa"
+      ],
+      "evidence_excerpt": "Do not rely on device code searches. They miss this kit."
+    },
+    {
+      "id": "c23",
+      "text": "In AiTM phishing, attackers deploy a proxy server between a target user and the legitimate website the user intends to visit.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/"
+      ],
+      "evidence_excerpt": "In AiTM phishing, attackers deploy a proxy server between a target user and the website the user wishes to visit"
+    },
+    {
+      "id": "c24",
+      "text": "Microsoft Threat Intelligence previously found that attackers took as little as five minutes after credential and session theft to launch follow-on payment fraud.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/"
+      ],
+      "evidence_excerpt": "we discovered that it took as little time as five minutes after credential and session theft for an attacker to launch their follow-on payment fraud."
+    },
+    {
+      "id": "c25",
+      "text": "Microsoft recommends making MFA phishing-resistant by deploying solutions that support FIDO v2.0 and certificate-based authentication.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/"
+      ],
+      "evidence_excerpt": "Organizations can thus make their MFA implementation “phish-resistant” by using solutions that support Fast ID Online (FIDO) v2.0 and certificate-based authentication."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "timeline"
+    ],
+    "note": "Combines ZeroBEC's primary technical dissection of Demon Cookies and its DEBULL/JIVS code comparison with parallel PhaaS and banking-vishing context from The Hacker News, regulatory compliance analysis from Aviatrix Threat Research Center, Entra hunting guidance from PlayCISO, and foundational AiTM defense guidance from Microsoft Threat Intelligence."
+  },
+  "commentary": {
+    "en": "Demon Cookies exposes a practical blind spot in phishing detection: attackers no longer need real OAuth device-code flows to make a verification prompt look legitimate. Generating a fake code locally in the browser nudges victims forward without leaving Entra device-grant telemetry, while splitting URLs across iCalendar lines evades naive email scanners. Alongside AI-assisted panel tooling, the kit underscores why standalone MFA cannot stop session hijacking and why phishing-resistant passkeys or FIDO2 keys are becoming essential.",
+    "it": "Demon Cookies mette in luce un punto cieco concreto nel rilevamento del phishing: gli aggressori non hanno più bisogno di avviare un vero flusso OAuth device-code per rendere credibile una verifica. Generare un codice fittizio nel browser guida la vittima senza lasciare tracce di device-grant in Entra, mentre spezzare gli URL nei file calendario aggira i filtri più semplici. Con pannelli sviluppati anche con supporto AI, il kit conferma che l'MFA tradizionale non basta contro il furto di sessione e rende centrali passkey e chiavi FIDO2."
+  },
+  "cover_scene": "A brass padlock and a tangle of dark network patch cables resting on an empty slate-gray metal desk inside a dim windowless server room.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-23T06:33:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
