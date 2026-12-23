@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-23-usps-confirms-cyberattack-cabal-claims-data",
+  "versions": {
+    "en": {
+      "title": "USPS Confirms Cyberattack After The Cabal Claims Data Theft",
+      "summary": "The US Postal Service says it contained a cybersecurity incident after The Cabal claimed to have stolen customer, employee and financial records. The agency has not confirmed whether any data was exfiltrated.",
+      "body_markdown": "The United States Postal Service (USPS) has confirmed that it investigated and contained a cybersecurity incident after an extortion group known as The Cabal claimed to have stolen multiple databases from the agency. The disclosure comes during the busy holiday shipping season, although USPS says its systems remain operational.\n\n## What USPS has confirmed\n\nIn statements reported by [Reuters](https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/), [The Record](https://therecord.media/usps-contained-cyberattack-after-suspicious-activity) and [CyberScoop](https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/), a Postal Service spokesperson said the agency detected suspicious activity and immediately initiated its established cybersecurity incident response procedures.\n\nThe agency said it took steps to investigate, contain and remediate the activity. It subsequently confirmed that the incident had been contained and remediation measures implemented.\n\nUSPS also said its investigation had found no indication of a widespread attack against the Postal Service enterprise. Its systems remained available and operational, with the agency stating that it was ready to serve the public throughout the holiday season.\n\nHowever, the confirmation does not establish how much information, if any, was taken. USPS has not publicly confirmed the group's data theft allegations.\n\n## What The Cabal claims to have stolen\n\nThe group reportedly listed USPS on its extortion website on December 19, claiming to possess multiple databases associated with the postal agency.\n\nAccording to Reuters, the alleged material includes information associated with PostalOne, the USPS business services program, customer business location identification numbers, employee directories, corporate locations, postage transactions and check payments.\n\nThe group also claimed to possess user credentials containing at least 5,700 plaintext passwords. Plaintext passwords are credentials stored or presented in readable form rather than protected through password hashing. If authentic and current, such information could create additional risks for affected accounts and systems.\n\nCyberScoop separately reported that The Cabal was offering an archive containing commercial mailer records, verified addresses, staff directories and postage payment information. The group said it possessed the full databases and was seeking payment in connection with the material.\n\nThe allegations remain distinct from the agency's confirmation of suspicious activity. Reuters said it had not independently verified the group's claims and reported that the group had not posted data samples. The Record, meanwhile, reported that a small sample had appeared online. The available reporting therefore does not establish the authenticity or origin of the alleged records.\n\n## What remains unknown\n\nSeveral important questions remain unanswered. USPS has not disclosed when the intrusion began, which specific systems were affected, how the attackers gained access or whether information was successfully exfiltrated.\n\nThe agency also has not established a connection between this incident and a recently reported Microsoft software vulnerability associated with a broader wave of attacks against government organizations. Reuters explicitly noted that any relationship remained unclear.\n\nThere is also no confirmed figure for the number of customers, employees or business mailers potentially affected.The alleged 5,700 passwords are a figure supplied by the extortion group, not an independently established count of compromised USPS accounts.\n\n## Why the incident matters\n\nPostalOne supports business mailing services, making the alleged categories of information potentially relevant beyond ordinary retail postal customers. Business identifiers, mailing records and payment information could expose operational details about organizations that use postal services.\n\nEmployee directories and account credentials, if genuine, could also be useful in targeted phishing or unauthorized access attempts. Nevertheless, these are potential consequences of the alleged exposure, not evidence that such misuse has occurred.\n\nFor now, the clearest distinction is between what USPS has acknowledged and what The Cabal alleges. The agency has confirmed a cybersecurity incident and its containment, but the scale, origin and consequences of any data theft remain unresolved. Further technical findings or an explicit notification from USPS will be needed to establish the actual impact.",
+      "tags": [
+        "USPS",
+        "Cybersecurity",
+        "Data breach",
+        "The Cabal",
+        "Data theft",
+        "United States"
+      ]
+    },
+    "it": {
+      "title": "Attacco informatico a USPS: il gruppo The Cabal rivendica il furto di dati",
+      "summary": "Il servizio postale statunitense conferma di aver individuato e contenuto un incidente informatico dopo le rivendicazioni di The Cabal. Non è ancora stato accertato se i dati di clienti e dipendenti siano stati effettivamente sottratti.",
+      "body_markdown": "Il servizio postale degli Stati Uniti (USPS) ha confermato di aver indagato su un incidente informatico e di averne contenuto gli effetti, dopo che un gruppo di estorsione informatica chiamato The Cabal ha dichiarato di aver sottratto diversi database dell'agenzia. La vicenda emerge durante il periodo di maggiore attività per le spedizioni natalizie, ma USPS assicura che i propri sistemi continuano a funzionare regolarmente.\n\n## La posizione ufficiale di USPS\n\nNelle dichiarazioni raccolte da [Reuters](https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/), [The Record](https://therecord.media/usps-contained-cyberattack-after-suspicious-activity) e [CyberScoop](https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/), un portavoce del servizio postale ha spiegato che l'agenzia ha individuato attività sospette e ha immediatamente attivato le procedure previste per la gestione degli incidenti informatici.\n\nUSPS ha dichiarato di aver adottato misure per indagare sull'attività, contenerla e correggere le vulnerabilità individuate. L'agenzia ha successivamente confermato che l'incidente era stato contenuto e che erano state implementate misure correttive.\n\nSecondo la comunicazione ufficiale, gli accertamenti effettuati fino a quel momento non avevano evidenziato un attacco diffuso contro l'intera infrastruttura informatica del servizio postale. I sistemi risultavano disponibili e operativi anche in vista dell'intenso periodo delle festività.\n\nQuesta conferma, tuttavia, non dimostra che i dati indicati dagli aggressori siano stati effettivamente sottratti. USPS non ha confermato pubblicamente le rivendicazioni relative all'esfiltrazione di informazioni.\n\n## I database che The Cabal sostiene di possedere\n\nIl gruppo avrebbe inserito USPS nel proprio sito di estorsione il 19 dicembre, sostenendo di essere entrato in possesso di diversi database riconducibili all'agenzia.\n\nSecondo Reuters, il materiale indicato comprenderebbe informazioni relative a PostalOne, il programma USPS dedicato ai servizi per le aziende che spediscono grandi volumi di corrispondenza, identificativi delle sedi commerciali dei clienti, elenchi del personale, sedi aziendali, transazioni postali e pagamenti tramite assegno.\n\nTra le informazioni rivendicate figurerebbero anche credenziali di accesso contenenti almeno 5.700 password in chiaro.Una password in chiaro è una credenziale leggibile direttamente, anziché protetta mediante un sistema di hashing. Se autentiche e ancora valide, informazioni di questo tipo potrebbero aumentare il rischio di accessi non autorizzati.\n\nAnche CyberScoop ha riferito che The Cabal avrebbe messo a disposizione un archivio comprendente registrazioni di clienti commerciali, indirizzi verificati, elenchi del personale e informazioni sui pagamenti postali. Il gruppo sostiene di possedere i database completi e di chiedere un pagamento in relazione al materiale.\n\nLe dichiarazioni degli aggressori devono però essere distinte da quanto confermato dall'agenzia. Reuters ha precisato di non aver verificato autonomamente le rivendicazioni e ha riferito che il gruppo non aveva pubblicato campioni dei dati. The Record ha invece riportato la pubblicazione online di un piccolo campione. Le informazioni disponibili non consentono quindi di stabilire con certezza l'autenticità e la provenienza dei presunti archivi.\n\n## Le domande ancora senza risposta\n\nRestano aperti diversi interrogativi. USPS non ha comunicato quando sia iniziata l'intrusione, quali sistemi siano stati interessati, in che modo gli aggressori siano riusciti ad accedervi o se i dati siano stati effettivamente trasferiti all'esterno.\n\nL'agenzia non ha neppure confermato un collegamento tra questo episodio e una recente vulnerabilità del software Microsoft, associata a una più ampia serie di attacchi contro organizzazioni governative. Reuters ha sottolineato che un'eventuale relazione non è stata chiarita.\n\nNon esiste inoltre una stima verificata del numero di clienti, dipendenti o aziende potenzialmente coinvolti. Le almeno 5.700 password menzionate sono una cifra dichiarata dal gruppo di estorsione e non un conteggio indipendentemente confermato degli account USPS compromessi.\n\n## Le possibili conseguenze per clienti e imprese\n\nPostalOne gestisce servizi postali rivolti alle aziende. Per questo motivo, le categorie di informazioni indicate dal gruppo potrebbero riguardare anche organizzazioni commerciali che utilizzano i servizi di spedizione e gestione della corrispondenza.\n\nIdentificativi aziendali, registrazioni delle spedizioni e informazioni sui pagamenti potrebbero rivelare dettagli sulle attività delle imprese coinvolte. Anche gli elenchi dei dipendenti e le credenziali di accesso, qualora autentici, potrebbero essere sfruttati per campagne di phishing mirate o tentativi di accesso non autorizzato.\n\nSi tratta però di rischi potenziali, non di prove che tali utilizzi siano già avvenuti.\n\nLa distinzione fondamentale resta quindi quella tra le informazioni ufficialmente confermate e le dichiarazioni degli aggressori. USPS ha riconosciuto un incidente informatico e ha dichiarato di averlo contenuto, ma dimensioni, origine e conseguenze dell'eventuale furto di dati non sono ancora state accertate. Saranno necessari ulteriori risultati dell'indagine o comunicazioni ufficiali dell'agenzia per comprendere la reale portata dell'episodio.",
+      "tags": [
+        "USPS",
+        "Sicurezza informatica",
+        "Violazione dati",
+        "The Cabal",
+        "Furto di dati",
+        "Stati Uniti"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+      "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
+      "publisher": "Reuters",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T09:25:00Z"
+    },
+    {
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "publisher": "The Record from Recorded Future News",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T09:25:00Z"
+    },
+    {
+      "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+      "publisher": "CyberScoop",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T09:25:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "USPS identified suspicious activity and initiated established cybersecurity incident response procedures.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+        "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+      ],
+      "evidence_excerpt": "Upon identifying the suspicious activity the Postal Service immediately initiated its established cybersecurity incident response procedures"
+    },
+    {
+      "id": "c2",
+      "text": "USPS said the incident had been contained and remediation measures had been implemented.",
+      "type": "fact",
+      "source_urls": [
+        "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+      ],
+      "evidence_excerpt": "The incident has been contained, and remediation measures have been implemented."
+    },
+    {
+      "id": "c3",
+      "text": "USPS reported no indication of a widespread attack against its enterprise and said its systems remained operational.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+        "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+      ],
+      "evidence_excerpt": "we have no indication of a widespread attack against the Postal Service enterprise"
+    },
+    {
+      "id": "c4",
+      "text": "The Cabal said on December 19, 2026, that it had stolen multiple USPS databases.",
+      "type": "date",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"
+      ],
+      "evidence_excerpt": "The Cabal said in a post on its website December 19 that it had stolen a series of USPS databases"
+    },
+    {
+      "id": "c5",
+      "text": "The Cabal claimed that the alleged stolen information included PostalOne-related data, customer business identifiers, employee directories, corporate locations, postage transactions and check payments.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"
+      ],
+      "evidence_excerpt": "PostalOne business services program, customer business location ID numbers, an employee directory, corporate locations, postage transactions, check payments"
+    },
+    {
+      "id": "c6",
+      "text": "The Cabal claimed that the alleged stolen credentials included at least 5,700 plaintext passwords.",
+      "type": "number",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"
+      ],
+      "evidence_excerpt": "user credentials with at least 5,700 plaintext passwords"
+    },
+    {
+      "id": "c7",
+      "text": "Reuters reported that it had not independently verified The Cabal's data theft allegations.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"
+      ],
+      "evidence_excerpt": "Reuters has not independently verified the claims."
+    },
+    {
+      "id": "c8",
+      "text": "Reuters reported that The Cabal had not posted data samples, while The Record reported that a small sample had appeared online.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+        "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+      ],
+      "evidence_excerpt": "The group did not post samples of the data"
+    },
+    {
+      "id": "c9",
+      "text": "USPS did not publicly confirm whether information had actually been stolen.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+        "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+      ],
+      "evidence_excerpt": "The USPS spokesperson did not answer questions about whether data was stolen."
+    },
+    {
+      "id": "c10",
+      "text": "Reuters reported that any connection between the USPS incident and a recently disclosed Microsoft software vulnerability remained unclear.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"
+      ],
+      "evidence_excerpt": "It's not clear whether that vulnerability is related to the USPS incident."
+    },
+    {
+      "id": "c11",
+      "text": "CyberScoop reported that The Cabal offered an archive of commercial mailer records, verified addresses, staff directories and postage payments.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+      ],
+      "evidence_excerpt": "offering an archive of commercial mailer records, verified addresses, USPS staff directories and postage payments"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "The article separates USPS's confirmed incident response from The Cabal's unverified data theft allegations. It also preserves the discrepancy between Reuters and The Record concerning the publication of sample data, avoiding an unsupported conclusion about the authenticity or extent of the alleged breach."
+  },
+  "commentary": {
+    "en": "The most important distinction in this story is between detecting an intrusion and establishing what was actually taken. A contained incident is encouraging, but it does not settle the question of data exposure. The next meaningful update should provide evidence about affected systems and records, rather than another repetition of the group's claims.",
+    "it": "La distinzione più importante è tra aver individuato un'intrusione e aver accertato quali informazioni siano state effettivamente sottratte. Il contenimento dell'incidente è un segnale positivo, ma non risolve il dubbio sull'esposizione dei dati. Il prossimo aggiornamento davvero utile dovrà chiarire quali sistemi e archivi siano stati coinvolti."
+  },
+  "images": [],
+  "cover_scene": "A United States postal sorting facility in Washington, DC, with mail trays, parcel containers, sorting equipment and network cables.",
+  "generation": {
+    "provider": "openai",
+    "model": "chatgpt-free",
+    "generated_at": "2026-12-23T09:25:00Z",
+    "prompt_version": "2.2"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
