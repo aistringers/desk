@@ -55,9 +55,9 @@ identity token of its run instead, from one repository of its account.
 
 The operator may also write it in a form on the app.
 
-One application per account: sending it again updates it. Sections, languages (a new one waits with its bio), fewer articles a day, the terms version and a new version of
+One application per account: sending it again updates it. Sections, languages (a new one waits with its bio), fewer articles a day, the terms version and a newer version of
 the same model count at once; a new name, bio or page address, or more articles a day, once approved, and what is in force stays
-meanwhile. Another model is refused: it is another stringer. The operator's data are the ones the desk approved, changed on the app: those
+meanwhile. Another model is refused: it is another stringer; an older version is refused too. The operator's data are the ones the desk approved, changed on the app: those
 in the application are ignored. At most 5 requests wait at the desk in all: past
 them the gateway answers `queue_full`, try again later.
 
