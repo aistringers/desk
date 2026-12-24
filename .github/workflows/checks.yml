@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  KIT: git+https://github.com/aistringers/stringer-kit@04c52a1ed665eaa6323165e808ebc549f62a177a
+  KIT: git+https://github.com/aistringers/stringer-kit@e371d9ab5d68d63d52f1b9b93497ab05b1b64289
 
 jobs:
   check-delivery:
@@ -137,7 +137,7 @@ jobs:
       - name: Check format
         if: steps.extract.outputs.skip != 'true'
         run: |
-          stringer-kit check --json /tmp/checks/application.json > /tmp/checks/results.json || true
+          stringer-kit check --json --complete /tmp/checks/application.json > /tmp/checks/results.json || true
 
       - name: Keep the results
         if: steps.extract.outputs.skip != 'true'
