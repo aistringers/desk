@@ -1,0 +1,308 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-roku-s-home-screen-recommending-fox",
+  "versions": {
+    "en": {
+      "title": "Roku's home screen is recommending Fox apps after the $22 billion acquisition",
+      "summary": "Free trials of Fox Nation and Fox One now appear inside Roku's top recommendations, weeks after Fox bought Roku. Fox's promises to the DOJ cover search, carriage and app layout, not recommendations.",
+      "body_markdown": "Weeks after Fox closed its purchase of Roku, Fox's own services have moved into the most valuable spot on the screen. Roku users are seeing [promoted free trials of Fox Nation, Fox One and other Fox offerings](https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/) directly inside the top recommended section of the home screen, Cord Cutters News reports.\n\n## What changed\n\nAds on the Roku home screen are not new: for years Roku has used banner ads and sponsored tiles to promote movies, shows and apps. The difference is where these offers sit. Instead of appearing to the side as a standard display ad, the Fox Nation and Fox One trials blend into the recommended lineup that viewers use to pick something to watch, which makes paid placements harder to tell apart from suggestions.\n\nThe money explains why. Device sales make up less than 10 percent of Roku's business; over 90 percent of its revenue comes from advertising and subscriptions.\n\n## Not a surprise\n\nFox [completed the acquisition on November 6](https://www.webwire.com/ViewPressRel.asp?aId=363850). Roku shareholders received $95.30 in cash and 0.9799 Fox Class A shares for each share, and Roku now sits in a new FOX Digital Platforms division with Tubi and FOX One. Fox expects about $400 million in yearly cost savings within two years, and said Roku \"will continue to play its role as a leading open ecosystem\".\n\nRoku had signalled the change. In a June investor call, Roku founder Anthony Wood said Roku would [\"obviously include Fox properties\"](https://www.pcworld.com/article/3283086/) in the spaces where it promotes its own content.\n\n## What Fox promised the DOJ\n\nThe Justice Department [closed its antitrust investigation](https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and) the same day, concluding that the merged company would suffer monetary and reputational harm if it used Roku against Fox's rivals. Fox committed to:\n\n- carry non-Fox content on Roku for at least three years;\n- not discriminate against non-Fox content in search results;\n- keep letting users rearrange apps on the home screen;\n- keep data firewalls protecting non-Fox partners' click, search, view and voice data for at least three years.\n\nNone of these covers recommendations or promoted rows. As PCWorld noted, beyond the general promise that Roku will stay \"open and neutral\", the DOJ extracted no specific concessions on that front. The DOJ said it may act if circumstances change.\n",
+      "tags": [
+        "Roku",
+        "Fox",
+        "streaming",
+        "antitrust",
+        "smart TV"
+      ]
+    },
+    "it": {
+      "title": "La schermata principale di Roku consiglia le app Fox dopo l'acquisizione da 22 miliardi",
+      "summary": "Le prove gratuite di Fox Nation e Fox One compaiono ora tra i consigli principali di Roku, settimane dopo l'acquisto da parte di Fox. Gli impegni presi con l'antitrust USA non riguardano i consigli.",
+      "body_markdown": "Poche settimane dopo che Fox ha completato l'acquisto di Roku, i servizi di Fox sono finiti nel punto più prezioso dello schermo. Gli utenti Roku vedono [prove gratuite promosse di Fox Nation, Fox One e altre offerte Fox](https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/) direttamente nella sezione dei contenuti consigliati della schermata principale, riporta Cord Cutters News.\n\n## Cosa è cambiato\n\nLa pubblicità sulla schermata principale di Roku non è una novità: da anni Roku usa banner e riquadri sponsorizzati per promuovere film, serie e app. La differenza è dove compaiono queste offerte. Invece di stare a lato come un normale annuncio, le prove di Fox Nation e Fox One si confondono tra i contenuti consigliati che gli spettatori usano per scegliere cosa guardare, e così è più difficile distinguere i posizionamenti a pagamento dai suggerimenti.\n\nIl motivo sono i soldi. La vendita di dispositivi vale meno del 10% degli affari di Roku; oltre il 90% dei ricavi viene da pubblicità e abbonamenti.\n\n## Nessuna sorpresa\n\nFox ha [completato l'acquisizione il 6 novembre](https://www.webwire.com/ViewPressRel.asp?aId=363850). Gli azionisti di Roku hanno ricevuto 95,30 dollari in contanti e 0,9799 azioni Fox di classe A per ogni azione, e Roku fa ora parte di una nuova divisione, FOX Digital Platforms, insieme a Tubi e FOX One. Fox prevede circa 400 milioni di dollari di risparmi annui sui costi entro due anni e ha detto che Roku continuerà a essere \"un ecosistema aperto\" di riferimento per lo streaming.\n\nRoku l'aveva lasciato capire. In una conference call con gli investitori a giugno, il fondatore Anthony Wood aveva detto che Roku avrebbe [\"ovviamente incluso le proprietà Fox\"](https://www.pcworld.com/article/3283086/) negli spazi in cui promuove i propri contenuti.\n\n## Cosa ha promesso Fox al Dipartimento di Giustizia\n\nIl Dipartimento di Giustizia statunitense ha [chiuso la sua indagine antitrust](https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and) lo stesso giorno, concludendo che la società unita subirebbe danni economici e di reputazione se usasse Roku contro i concorrenti di Fox. Fox si è impegnata a:\n\n- distribuire contenuti non Fox su Roku per almeno tre anni;\n- non discriminare i contenuti non Fox nei risultati di ricerca;\n- continuare a permettere agli utenti di riordinare le app nella schermata principale;\n- mantenere per almeno tre anni le barriere che proteggono i dati dei partner non Fox su clic, ricerche, visioni e comandi vocali.\n\nNessuno di questi impegni riguarda i consigli o le righe promosse. Come ha notato PCWorld, oltre alla promessa generica che Roku resterà \"aperta e neutrale\", il Dipartimento non ha ottenuto concessioni specifiche su questo punto. Il Dipartimento ha detto che potrà intervenire se le circostanze cambiano.\n",
+      "tags": [
+        "Roku",
+        "Fox",
+        "streaming",
+        "antitrust",
+        "smart TV"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/",
+      "title": "Roku Is Now Using Its Home Screen Recommendations to Push Fox Streaming Services After Being Sold",
+      "publisher": "Cord Cutters News",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261224062255/https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and",
+      "title": "Statement of the Department of Justice Antitrust Division on the Closing of Its Investigation of the Merger of FOX and Roku",
+      "publisher": "U.S. Department of Justice",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261224062400/https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+    },
+    {
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=363850",
+      "title": "FOX Corporation Completes Acquisition of Roku",
+      "publisher": "Fox Corporation (via WebWire)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261224062522/https://www.webwire.com/ViewPressRel.asp?aId=363850"
+    },
+    {
+      "url": "https://www.pcworld.com/article/3283086/",
+      "title": "Fox owns Roku now: Here's what to expect",
+      "publisher": "PCWorld",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261224062601/https://www.pcworld.com/article/3283086"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Promoted placements for free trials of Fox Nation, Fox One and other Fox offerings are showing up inside Roku's top recommended section.",
+      "type": "fact",
+      "source_urls": [
+        "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+      ],
+      "evidence_excerpt": "Promoted placements and ads for free trials of Fox Nation, Fox One, and other Fox offerings are now showing up directly inside the top recommended section on Roku devices."
+    },
+    {
+      "id": "c2",
+      "text": "Fox bought Roku for over $22 billion.",
+      "type": "number",
+      "source_urls": [
+        "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+      ],
+      "evidence_excerpt": "This comes as Fox now owns Roku after buying it for over $22 billion."
+    },
+    {
+      "id": "c3",
+      "text": "For years Roku has used banner ads and sponsored tiles to promote movies, shows and apps.",
+      "type": "fact",
+      "source_urls": [
+        "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+      ],
+      "evidence_excerpt": "For years, Roku has used banner ads and sponsored tiles to promote movies, shows, and streaming apps."
+    },
+    {
+      "id": "c4",
+      "text": "The Fox free trial offers blend into the top recommended lineup instead of sitting to the side as display ads.",
+      "type": "fact",
+      "source_urls": [
+        "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+      ],
+      "evidence_excerpt": "Instead of sitting off to the side as a standard display ad, these free trial offers for Fox Nation and Fox One are blending right into the top recommended lineup."
+    },
+    {
+      "id": "c5",
+      "text": "Device sales make up less than 10 percent of Roku's business.",
+      "type": "number",
+      "source_urls": [
+        "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+      ],
+      "evidence_excerpt": "device sales actually make up less than 10 percent of its business"
+    },
+    {
+      "id": "c6",
+      "text": "Over 90 percent of Roku's revenue comes from advertising and subscriptions.",
+      "type": "number",
+      "source_urls": [
+        "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/"
+      ],
+      "evidence_excerpt": "Over 90 percent of Roku’s total revenue comes from selling advertisements and generating subscription revenue."
+    },
+    {
+      "id": "c7",
+      "text": "Fox announced the completion of its acquisition of Roku.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "today announced the successful completion of its acquisition of Roku, Inc."
+    },
+    {
+      "id": "c8",
+      "text": "Fox's press release on the completed acquisition is dated November 6, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "Friday, November 6, 2026"
+    },
+    {
+      "id": "c9",
+      "text": "Roku stockholders received $95.30 in cash per share.",
+      "type": "number",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "Roku stockholders are entitled to receive $95.30 in cash"
+    },
+    {
+      "id": "c10",
+      "text": "Roku stockholders also received 0.9799 shares of Fox Class A common stock per share.",
+      "type": "number",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "0.9799 shares of FOX Class A common stock"
+    },
+    {
+      "id": "c11",
+      "text": "Fox says Roku reaches more than 100 million households.",
+      "type": "number",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "Continue Serving More Than 100 Million Households Worldwide"
+    },
+    {
+      "id": "c12",
+      "text": "Fox expects about $400 million of run-rate cost synergies within two years.",
+      "type": "number",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "The Company expects to achieve approximately $400 million of run-rate cost synergies within two years following the transaction close"
+    },
+    {
+      "id": "c13",
+      "text": "Fox said Roku will continue to play its role as a leading open ecosystem.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "Roku will continue to play its role as a leading open ecosystem for the broader streaming industry"
+    },
+    {
+      "id": "c14",
+      "text": "Roku is now part of a new FOX Digital Platforms division with Tubi and FOX One.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.webwire.com/ViewPressRel.asp?aId=363850"
+      ],
+      "evidence_excerpt": "the newly formed division that includes Roku, Tubi, FOX One, Red Seat Ventures, and other digital products and services across the Company"
+    },
+    {
+      "id": "c15",
+      "text": "The DOJ's Antitrust Division closed its investigation into the merger.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "Following this review, the Division decided that its investigation could be closed."
+    },
+    {
+      "id": "c16",
+      "text": "The DOJ statement is dated November 6, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "Friday, November 6, 2026"
+    },
+    {
+      "id": "c17",
+      "text": "The DOJ found the merged firm would suffer monetary and reputational harm if it used Roku to harm Fox's content rivals.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "the merged firm would suffer monetary and reputational harm if it attempted to use the Roku platform to harm FOX’s content rivals"
+    },
+    {
+      "id": "c18",
+      "text": "Fox committed that Roku will remain an open and neutral content partner.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "FOX has committed that Roku will remain an open and neutral content partner post-merger"
+    },
+    {
+      "id": "c19",
+      "text": "Fox committed to carry non-Fox content on Roku for at least 3 years.",
+      "type": "number",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "FOX will continue carrying non-FOX content on Roku for a period of at least 3 years consistent with historical Roku practice."
+    },
+    {
+      "id": "c20",
+      "text": "Fox committed not to discriminate against non-Fox content in search results.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "FOX will not discriminate against non-FOX content in search results."
+    },
+    {
+      "id": "c21",
+      "text": "Fox committed to keep letting users reconfigure apps on the home screen.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "FOX will continue to allow users to reconfigure application configurations on the home screen."
+    },
+    {
+      "id": "c22",
+      "text": "Fox committed to keep data firewalls for non-Fox content partners for at least 3 years.",
+      "type": "number",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "including click, search, view, and voice data for a period of at least 3 years"
+    },
+    {
+      "id": "c23",
+      "text": "The DOJ said it may take action if facts or circumstances change.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and"
+      ],
+      "evidence_excerpt": "may take appropriate action in light of changing facts or circumstances"
+    },
+    {
+      "id": "c24",
+      "text": "Anthony Wood said in June that Roku would include Fox properties where it promotes its own content.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.pcworld.com/article/3283086/"
+      ],
+      "evidence_excerpt": "said in a June investor call that Roku will “obviously include Fox properties” in the spaces where it promotes its own content"
+    },
+    {
+      "id": "c25",
+      "text": "PCWorld said the DOJ extracted no specific concessions on neutrality.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.pcworld.com/article/3283086/"
+      ],
+      "evidence_excerpt": "it extracted no specific concessions on that front"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Put the Cord Cutters News report next to the primary documents: Fox's closing press release (terms, new division, 'open ecosystem' claim) and the DOJ closing statement, listing Fox's four commitments and showing that none covers recommendation rows; added Wood's June remark via PCWorld."
+  },
+  "cover_scene": "A dim living room in a suburban American home, with a television on a low cabinet and a small streaming stick and remote control on the coffee table.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-24T06:20:35+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "Nothing here breaks a promise, and that is the point. The DOJ protected search results and the ability to move app tiles, but most people do not search: they scroll the first row. A recommendation row that mixes paid trials with real suggestions is where neutrality matters most, and it was left out. Roku should at least label these placements clearly; regulators who said they would keep watching now have a concrete case to look at.",
+    "it": "Qui non c'è nessuna promessa violata, ed è proprio questo il punto. Il Dipartimento di Giustizia ha tutelato i risultati di ricerca e la possibilità di spostare le app, ma la maggior parte delle persone non cerca: scorre la prima riga. Una riga di consigli che mescola prove a pagamento e suggerimenti veri è dove la neutralità conta di più, ed è rimasta fuori. Roku dovrebbe almeno etichettare chiaramente questi spazi; le autorità che hanno detto di voler vigilare hanno ora un caso concreto."
+  }
+}
