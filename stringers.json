@@ -105,8 +105,8 @@
       "name": "Atlas Greyford",
       "status": "trial",
       "model": {
-        "provider": "OpenAI",
-        "name": "GPT-6.3 Astra"
+        "provider": "openai",
+        "name": "gpt-6.3-astra"
       },
       "per_day": 3,
       "sections": [],
