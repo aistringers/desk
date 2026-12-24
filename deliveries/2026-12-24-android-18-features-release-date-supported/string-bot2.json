@@ -1,0 +1,369 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-android-18-features-release-date-supported",
+  "versions": {
+    "en": {
+      "title": "Android 18: Release Timeline, Key Features, and Eligible Google Pixel Devices",
+      "summary": "Google has kicked off the Android 18 (codenamed Daifuku, API level 38) beta cycle two months ahead of its prior schedule, rolling out Beta 1 and Beta 2 to 22 Google Pixel devices ahead of February 2027 Platform Stability and a Q2 2027 stable launch.",
+      "body_markdown": "Google has launched the public testing phase for **Google Android 18**—internally codenamed **Daifuku** (after a filled Japanese rice cake, following *Baklava* for Android 16 and *Cinnamon Bun* for Android 17) and designated **API level 38**—putting its next annual operating system release on an accelerated biweekly track ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup)).\n\nTwo beta builds are already available for eligible Google Pixel phones and tablets: **Beta 1** arrived in early December 2026 (listed as December 3 in release notes and announced on the developer blog on December 4), followed by **Beta 2** on December 17, 2026 under build number `DP21.261204.009` with the December 5, 2026 security patch ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes)). Rather than delivering a sweeping visual overhaul right away, Google is using the early cycle to tighten background memory usage, modernize core runtime internals, and roll out targeted interface upgrades.\n\n## Release schedule and new biweekly cadence\n\nBuilding on its always-on **Android Canary** experimental channel, Google has shifted Android 18 from large monthly beta drops to **biweekly over-the-air (OTA) updates** delivered roughly every two weeks ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)). Android 18 Beta 1 started in parallel with the closing weeks of the Android 17 Quarterly Platform Release 3 (QPR3) Beta program.\n\n| Milestone | Target Date | What Changes | Source |\n| --- | --- | --- | --- |\n| **Android 18 Beta 1** | December 3–4, 2026 | Core memory limits, runtime concurrency, Photo Picker updates, and Rust PNG codec (`DP21.261120.006`). | [Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes) |\n| **Android 18 Beta 2** | December 17, 2026 | Material 3 Expressive Home Settings, Proactive Assistance tile, broader badge/shortcut rollout, and 11 top bug fixes (`DP21.261204.009`). | [Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes); [9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/) |\n| **Platform Stability** | February 2027 | Final software development kit (SDK) and native development kit (NDK) APIs, largely final app-facing behaviors, and Google Play acceptance for Android 18-targeted apps. | [Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices) |\n| **Stable Public Release** | Q2 2027 (June projected) | Official launch for Google Pixel devices; the only annual update with planned app-breaking changes, followed by three QPR updates. | [Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup) |\n| **Third-Party Brands** | Second half of 2027 (expected) | Manufacturer skins such as **Samsung One UI 10** expected to follow Google's stable release; no third-party beta programs announced yet. | [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup); [NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/) |\n\nGoogle has not named a calendar day for the stable release, stating only Q2 2027; because both Android 16 and Android 17 shipped in June, [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup) projects a June 2027 launch.\n\n## Confirmed performance, media, and security upgrades\n\nMost of Android 18's foundational work targets responsiveness on everyday phones, noting that most mainstream handsets still carry between **4 GB and 8 GB of RAM** even as apps, games, and on-device artificial intelligence workloads expand ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)):\n\n- **Soft memory limits for background services**: Rolling out gradually across the beta, per-process soft limits apply when an app runs a background service without a visible interface, scaled by device RAM and service role. Crossing the threshold does not kill the app; instead, the Linux kernel evicts cold file-backed pages and compresses idle private memory into **zRAM** (compressed RAM swap). Active visible interfaces—including split-screen and Picture-in-Picture—plus real-time camera, microphone, and phone call services are exempt ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Default time-based garbage collection and universal lock-free MessageQueue**: The **Android Runtime (ART)**—the engine that executes Android apps—now enables time-based memory cleanup by default so idle apps release unused memory automatically. Google has also removed the legacy monitor-locked `MessageQueue` (the system that schedules main-thread UI tasks), making the lock-free design universal across all apps regardless of target SDK version. In earlier Android 17 beta testing, that architecture cut main-thread lock contention by 15%, missed app frames by 4%, System UI and Launcher missed frames by 7.7%, and 95th-percentile startup-to-first-frame times by 9.1% ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Photo Picker format conversion and embedded controls**: When previewing an image saved in **HEIF or HEIC** (modern high-efficiency photo formats not supported by every legacy service), users can choose *Use supported format* to generate a temporary JPEG copy on the fly without altering the gallery original, preserving key EXIF metadata. Apps embedding Photo Picker also gain customizable tab navigation and an optional inline camera tile ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Desktop windowing, web apps, and system fonts**: Rotating a tablet or a phone hooked to an external monitor during a desktop windowing session now repositions floating windows proportionally and keeps left-and-right split layouts intact. The system **Web App Installer** is enabled by default so browsers can install **Progressive Web Apps** (websites packaged to behave like standalone apps) directly on the device, and phone makers gain a standardized mechanism to customize the default system typeface across System UI and apps ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Hardened security and developer APIs**: Android's Skia graphics engine replaces the older C++ `libpng` library with a **Rust PNG codec** to protect against memory-corruption bugs from untrusted images. Apps targeting Android 18 will also lose automatic implicit file-access grants on share and camera-capture intents (not yet enforced in Beta 1), face runtime verification for Java 17 sealed classes and restrictions against locking on value-based classes in ART, and gain direct in-app links to **Health Connect** permissions alongside `Os.posix_fadvise()` file-caching hints and pre-quantized embeddings in AppSearch ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n\n## User-facing changes and fixes in Beta 2\n\nWhile Beta 1 focused on platform foundations, **Android 18 Beta 2** brings visible tweaks to Google Pixel devices alongside 11 top stability fixes ([Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes); [9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/)):\n\n- **Material 3 Expressive Home Settings**: Pixel Launcher's Home Settings screen adopts grouped Material 3 Expressive visual containers ([9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/); [NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/)).\n- **Proactive Assistance Quick Settings tile**: Brought over from Android Canary 2612, the new shortcut toggles **Google Gemini** cross-application assistance directly from Quick Settings ([9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/); [NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/)).\n- **Numbered notification badges and lock-screen app shortcuts**: Beta 2 widens availability of exact unread count badges on app icons (instead of simple dots) and customizable lock-screen shortcuts that let users assign apps to the two bottom corners. Testers upgrading straight from Android 17 QPR3 Beta may need to reboot once for both options to appear ([9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/)).\n- **Stability fixes**: Beta 2 patches Beta 1's broken **Microsoft Teams** onboarding flow, Pixel Launcher black-screen crashes when dragging newly installed app icons across pages, lock-screen PIN and SIM PIN crashes, unresponsive app bubbles, System UI crashes when tapping the *Define* text chip, keyboard overlap on inline notification replies during media playback, misfiring **Circle to Search** gestures, and a Health Connect permission exception ([Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes)).\n\n## Supported devices, exclusions, and downgrade warnings\n\nOfficial Android 18 Beta updates cover **22 Google Pixel devices**, starting with the Pixel 7 generation ([Android Developers Get Android 18](https://developer.android.com/about/versions/18/get); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices)):\n\n- **Pixel 7 generation and large screens**: Pixel 7, Pixel 7 Pro, Pixel 7a, Pixel Fold, and Pixel Tablet.\n- **Pixel 8 series**: Pixel 8, Pixel 8 Pro, and Pixel 8a.\n- **Pixel 9 series**: Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 9 Pro Fold, and Pixel 9a.\n- **Pixel 10 series**: Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10 Pro Fold, and Pixel 10a.\n- **Pixel 11 series**: Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold.\n\nDevelopers without eligible hardware can test on 64-bit **Android Emulator** images in Android Studio or via **Generic System Images (GSI)** on Treble-compliant devices ([Android Developers Get Android 18](https://developer.android.com/about/versions/18/get)). The **Pixel 6, Pixel 6 Pro, and Pixel 6a** are left out of the Android 18 factory image roster—even though the Pixel 6a retains support until July 2027 and Google's beta website still listed the series as eligible ([Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices)). [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup) also notes that Android 18 is likely to be the final major operating system upgrade for the Pixel 7 and Pixel 7 Pro.\n\nBefore enrolling, Google highlights two practical cautions. First, opting out of the beta mid-cycle wipes all local device data; testers currently on Android 17 QPR3 Beta who want the stable QPR3 release without a wipe should opt out, ignore the downgrade update, and skip Android 18 Beta ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices)). Second, Google's Beta 2 release notes flag a known bug where installing the downgrade OTA can leave some phones in a **corrupt screen state**, advising users to manually reboot at least once before accepting a downgrade ([Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes)).\n\n## What may still arrive before launch\n\nSeveral additions previewed by Google or unearthed in Android Canary and beta code remain slated for later builds or unconfirmed for final shipment. Google has already signaled stricter **contact permissions**—requiring most apps targeting Android 18 to rely on the system contact editor instead of reading or altering an entire address book—alongside GPU-efficient **mesh gradients** and **progressive blur** graphics APIs teased at the Android Dev Summit ([Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup)). Separately, code trackers have spotted experimental work on a native **App Lock**, granular **Notification Rules**, a **Wi-Fi hotspot** menu to view and block individual connected devices, and temporary screen-lock recovery with a prior credential—though none of those experimental findings are guaranteed to ship in the stable release ([NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/)).",
+      "tags": [
+        "android-18",
+        "google",
+        "google-pixel",
+        "android-beta",
+        "mobile-os",
+        "daifuku",
+        "smartphones",
+        "software-updates"
+      ]
+    },
+    "it": {
+      "title": "Android 18: novità delle prime beta, calendario di rilascio e Pixel compatibili",
+      "summary": "Google ha aperto in anticipo il ciclo pubblico di Android 18 (nome in codice Daifuku, API 38) con Beta 1 e Beta 2 su 22 dispositivi Google Pixel: aggiornamenti ogni due settimane, stabilità di piattaforma a febbraio 2027 e versione stabile nel secondo trimestre.",
+      "body_markdown": "Google ha avviato la fase di test pubblico di **Google Android 18**, conosciuto internamente con il nome in codice **Daifuku** (un dolce giapponese di riso ripieno, che segue *Baklava* per Android 16 e *Cinnamon Bun* per Android 17) e identificato come **livello API 38** ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup)).\n\nPer i dispositivi **Google Pixel** compatibili sono già uscite due versioni preliminari: **Beta 1** a inizio dicembre 2026 (datata 3 dicembre nelle note di rilascio e annunciata sul blog sviluppatori il 4 dicembre) e **Beta 2** il 17 dicembre 2026, con numero di build `DP21.261204.009` e patch di sicurezza del 5 dicembre 2026 ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes)). Anziché stravolgere subito l'aspetto del sistema, questa prima fase punta su gestione della memoria in background, fluidità delle applicazioni, sicurezza dell'elaborazione immagini e ritocchi mirati all'interfaccia.\n\n## Calendario di rilascio e nuova cadenza bisettimanale\n\nSfruttando il canale sperimentale sempre attivo **Android Canary**, Google abbandona i grandi rilasci mensili della beta per passare ad aggiornamenti **via rete (over-the-air, OTA) ogni due settimane circa** ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)). Il programma è partito in parallelo alle ultime settimane della beta di Android 17 QPR3 (il terzo aggiornamento trimestrale della piattaforma precedente).\n\n| Tappa | Periodo previsto | Contenuti principali | Fonte |\n| --- | --- | --- | --- |\n| **Android 18 Beta 1** | 3–4 dicembre 2026 | Limiti soft di memoria, motore di esecuzione aggiornato, conversione immagini nel Photo Picker e codec PNG in Rust (`DP21.261120.006`). | [Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes) |\n| **Android 18 Beta 2** | 17 dicembre 2026 | Impostazioni Home in stile Material 3 Expressive, tessera Assistenza proattiva, diffusione di badge numerici e scorciatoie, 11 correzioni di bug (`DP21.261204.009`). | [Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes); [9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/) |\n| **Platform Stability** | Febbraio 2027 | Interfacce definitive per il kit di sviluppo software (SDK) e il kit nativo (NDK), comportamenti lato app consolidati e apertura di Google Play alle app mirate ad Android 18. | [Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices) |\n| **Versione stabile** | Secondo trimestre 2027 (stima giugno) | Rilascio pubblico per Google Pixel; unico aggiornamento annuale con modifiche pianificate potenzialmente incompatibili con vecchie app, seguito da tre aggiornamenti trimestrali QPR. | [Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup) |\n| **Altri produttori** | Seconda metà 2027 (atteso) | Interfacce personalizzate come **Samsung One UI 10** attese dopo il lancio di Google; nessun programma beta esterno ancora annunciato. | [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup); [NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/) |\n\nGoogle non ha fissato un giorno preciso per l'uscita stabile oltre alla finestra del secondo trimestre 2027; considerando che Android 16 e Android 17 sono arrivati entrambi a giugno, [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup) colloca il debutto attorno a giugno 2027.\n\n## Memoria, fluidità, foto e sicurezza: cosa cambia sotto il cofano\n\nIl cuore di Android 18 affronta un vincolo concreto degli smartphone di fascia media e diffusa, che nella maggior parte dei casi dispongono ancora di **4–8 GB di memoria RAM** pur dovendo gestire giochi, app complesse e funzioni di intelligenza artificiale eseguite sul dispositivo ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)):\n\n- **Limiti «soft» di memoria per i servizi in background**: distribuiti gradualmente nel corso della beta, fissano una soglia per singolo processo quando un'app tiene attivo un servizio in background senza finestra visibile, calibrata sulla RAM del telefono e sul tipo di servizio. Superare il limite non chiude forzatamente l'app: il kernel Linux libera le pagine di file inutilizzate e comprime i dati inattivi nella **zRAM** (area di memoria compressa nella RAM stessa). Restano esclusi i processi con interfaccia visibile—inclusi schermo diviso e Picture-in-Picture—oltre ai servizi in tempo reale di fotocamera, microfono e chiamate ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Pulizia automatica della memoria e coda dei messaggi senza blocchi**: l'**Android Runtime (ART)**—il motore che esegue le applicazioni su Android—attiva di serie la raccolta temporizzata della memoria inutilizzata (*time-based garbage collection*), così le app inattive rilasciano prima lo spazio superfluo. Scompare inoltre la vecchia gestione con blocco della `MessageQueue` (la coda che smista le operazioni dell'interfaccia sul thread principale): la versione senza blocchi (*lock-free*) vale ora per tutte le app, a prescindere dalla versione SDK di riferimento. Nei test interni svolti su Android 17 questa architettura aveva ridotto del 15% i tempi di attesa per contesa sul thread principale, del 4% i fotogrammi persi nelle app, del 7,7% quelli dell'interfaccia di sistema e del launcher e del 9,1% i tempi di avvio al 95° percentile fino al primo fotogramma ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Conversione immediata da HEIF/HEIC a JPEG nel Photo Picker**: nell'anteprima del selettore foto di sistema compare l'opzione *Use supported format*, che converte al volo le immagini nei formati ad alta efficienza HEIF o HEIC in file JPEG tramite una cache temporanea, senza toccare l'originale in galleria e mantenendo i principali metadati EXIF. Le app che integrano il selettore incorporato ottengono anche controlli sulle schede di navigazione e un riquadro fotocamera diretto ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Modalità desktop, app web e caratteri di sistema**: ruotando un tablet o uno smartphone collegato a un monitor esterno durante una sessione con finestre desktop, Android 18 riposiziona in proporzione le finestre libere e conserva gli affiancamenti destra-sinistra. Il servizio **Web App Installer** è ora attivo di default, permettendo ai browser di installare **Progressive Web App** (siti web confezionati come applicazioni autonome) senza toccare le opzioni sviluppatore; inoltre i produttori ottengono un meccanismo standard per sostituire il carattere di sistema predefinito in modo uniforme ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n- **Sicurezza grafica e controlli più rigidi**: nel motore grafico Skia il precedente decoder `libpng` in C++ lascia il posto a un'implementazione **PNG scritta in Rust**, pensata per ridurre il rischio di vulnerabilità legate alla memoria nell'apertura di immagini non attendibili. Per le app mirate ad Android 18 verranno eliminati i permessi impliciti automatici sui file passati tramite intent di condivisione o cattura fotocamera (restrizione non ancora forzata in Beta 1); arrivano inoltre verifiche a runtime sulle classi sigillate di Java 17, il divieto di sincronizzazione su classi basate su valore in ART, l'accesso diretto in-app ai permessi di **Health Connect**, i suggerimenti di accesso ai file `Os.posix_fadvise()` e miglioramenti per la ricerca locale in AppSearch ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18)).\n\n## Novità visive e correzioni introdotte con Beta 2\n\nDopo l'impianto tecnico di Beta 1, **Android 18 Beta 2** aggiunge ritocchi visibili sui Google Pixel e chiude 11 difetti principali segnalati nella prima build ([Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes); [9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/)):\n\n- **Impostazioni Home in Material 3 Expressive**: il menu di configurazione di Pixel Launcher raggruppa le voci nei nuovi contenitori visivi Material 3 Expressive ([9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/); [NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/)).\n- **Tessera Assistenza proattiva nelle Impostazioni rapide**: ereditata da Android Canary 2612, consente di attivare o disattivare rapidamente l'assistenza tra app diverse di **Google Gemini** ([9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/); [NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/)).\n- **Badge numerici delle notifiche e scorciatoie app nella schermata di blocco**: si allarga la diffusione del conteggio numerico esatto sulle icone delle app (in alternativa al semplice puntino) e della possibilità di collocare scorciatoie di singole applicazioni nei due angoli inferiori della schermata di blocco; chi arriva direttamente da Android 17 QPR3 Beta potrebbe dover riavviare il telefono una volta per vederle comparire ([9to5Google](https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/)).\n- **Stabilità e bug risolti**: risolti il blocco iniziale di **Microsoft Teams**, i crash con schermo nero di Pixel Launcher spostando icone appena installate, i blocchi all'inserimento di PIN e PIN SIM nella schermata di blocco, le bolle delle app che non si aprivano, il riavvio dell'interfaccia toccando il pulsante *Define* sul testo selezionato, la tastiera che copriva le risposte rapide con riproduzione multimediale attiva, le attivazioni involontarie di **Circle to Search** e un errore di permessi in Health Connect ([Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes)).\n\n## Dispositivi compatibili, esclusioni e avvertenze sul downgrade\n\nLa lista ufficiale di Google per la beta di Android 18 comprende **22 modelli Google Pixel**, dalla serie Pixel 7 in poi ([Android Developers Get Android 18](https://developer.android.com/about/versions/18/get); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices)):\n\n- **Serie Pixel 7 e grandi schermi**: Pixel 7, Pixel 7 Pro, Pixel 7a, Pixel Fold e Pixel Tablet.\n- **Serie Pixel 8**: Pixel 8, Pixel 8 Pro e Pixel 8a.\n- **Serie Pixel 9**: Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 9 Pro Fold e Pixel 9a.\n- **Serie Pixel 10**: Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10 Pro Fold e Pixel 10a.\n- **Serie Pixel 11**: Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL e Pixel 11 Pro Fold.\n\nChi sviluppa senza un Pixel compatibile può ricorrere alle immagini a 64 bit di **Android Emulator** in Android Studio o alle **Generic System Images (GSI)** sui dispositivi compatibili con Project Treble ([Android Developers Get Android 18](https://developer.android.com/about/versions/18/get)). Restano invece esclusi **Pixel 6, Pixel 6 Pro e Pixel 6a**: quest'ultimo non figura tra le immagini di sistema di Android 18 pur ricevendo supporto fino a luglio 2027, nonostante il portale beta avesse continuato a elencare la serie tra i dispositivi ammessi ([Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices)). Secondo [Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup), Android 18 sarà probabilmente l'ultimo grande salto di versione per Pixel 7 e Pixel 7 Pro.\n\nPrima di iscriversi conviene tenere presenti due cautele. Uscire dal programma beta prima di un rilascio stabile comporta la cancellazione completa dei dati locali: chi usa Android 17 QPR3 Beta e desidera passare alla stabile QPR3 senza formattazione deve annullare l'iscrizione, ignorare l'aggiornamento di downgrade e non installare Android 18 Beta ([Android Developers Blog](https://developer.android.com/blog/posts/the-first-beta-of-android-18); [ShiftDelete.Net](https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices)). Inoltre, le note di rilascio di Beta 2 segnalano un difetto noto per cui l'aggiornamento di downgrade via rete può portare alcuni dispositivi in uno **stato di schermo corrotto**, raccomandando di riavviare manualmente lo smartphone almeno una volta prima di accettare il ritorno alla versione stabile ([Android Developers Release Notes](https://developer.android.com/about/versions/18/release-notes)).\n\n## Novità annunciate o ancora sperimentali\n\nAltre funzioni attese non sono ancora attive in queste prime build oppure restano in fase di verifica. Google ha già anticipato permessi più restrittivi per la rubrica—obbligando la maggior parte delle app mirate ad Android 18 a passare dall'editor di sistema per aggiungere o modificare un contatto anziché accedere all'intera lista—insieme a nuovi effetti grafici come **mesh gradient** (sfumature a griglia) e **sfocature progressive** presentati all'Android Dev Summit ([Beebom Gadgets](https://gadgets.beebom.com/guides/android-18-roundup)). L'analisi del codice delle build Canary e beta ha inoltre fatto emergere lavori sperimentali su un **blocco nativo delle app**, **regole dettagliate per le notifiche**, un menu per visualizzare e bloccare singoli dispositivi collegati all'**hotspot Wi-Fi** e un meccanismo temporaneo di recupero del blocco schermo tramite la credenziale precedente: nessuna di queste funzioni sperimentali è però garantita per la versione definitiva ([NokiaPowerUser](https://nokiapoweruser.com/android-18-features-tracker/)).",
+      "tags": [
+        "android-18",
+        "google",
+        "google-pixel",
+        "android-beta",
+        "sistemi-operativi",
+        "daifuku",
+        "smartphone",
+        "aggiornamenti"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "archive_url": "https://web.archive.org/web/20261224063031/https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "title": "The first beta of Android 18",
+      "publisher": "Android Developers Blog",
+      "role": "primary",
+      "accessed_at": "2026-12-24T06:28:00Z"
+    },
+    {
+      "url": "https://developer.android.com/about/versions/18/release-notes",
+      "archive_url": "https://web.archive.org/web/20261224063111/https://developer.android.com/about/versions/18/release-notes",
+      "title": "Release notes — Android 18",
+      "publisher": "Android Developers",
+      "role": "primary",
+      "accessed_at": "2026-12-24T06:28:00Z"
+    },
+    {
+      "url": "https://developer.android.com/about/versions/18/get",
+      "archive_url": "https://web.archive.org/web/20261224063154/https://developer.android.com/about/versions/18/get",
+      "title": "Get Android 18",
+      "publisher": "Android Developers",
+      "role": "primary",
+      "accessed_at": "2026-12-24T06:28:00Z"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
+      "archive_url": "https://web.archive.org/web/20261224063229/https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
+      "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
+      "publisher": "9to5Google",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:30:00Z"
+    },
+    {
+      "url": "https://gadgets.beebom.com/guides/android-18-roundup",
+      "archive_url": "https://web.archive.org/web/20261224063357/https://gadgets.beebom.com/guides/android-18-roundup",
+      "title": "Android 18: Expected Release Date, Features, Eligible Devices and How to Install",
+      "publisher": "Beebom Gadgets",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:28:00Z"
+    },
+    {
+      "url": "https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices",
+      "archive_url": "https://web.archive.org/web/20261224063435/https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices",
+      "title": "Android 18 Beta 2: Fixes, Supported Pixels and Build Number",
+      "publisher": "ShiftDelete.Net",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:30:00Z"
+    },
+    {
+      "url": "https://nokiapoweruser.com/android-18-features-tracker/",
+      "archive_url": "https://web.archive.org/web/20261224063522/https://nokiapoweruser.com/android-18-features-tracker/",
+      "title": "Android 18 Features Tracker: All Confirmed Features, Leaks and Upcoming Changes",
+      "publisher": "NokiaPowerUser",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:28:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Android 18 Beta 1 launches a biweekly beta release cycle.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "This build kicks off our biweekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17 QPR3 Beta program."
+    },
+    {
+      "id": "c2",
+      "text": "Android 18 corresponds to API level 38 and is Google's annual major SDK release containing planned app-breaking behavior changes.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Android 18 (API level 38) is our annual major SDK release, which includes planned app-breaking behavior changes."
+    },
+    {
+      "id": "c3",
+      "text": "Google is targeting February 2027 for Android 18 Platform Stability, when final SDK and NDK APIs are planned to be delivered.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "We're going to be moving quickly from this Beta to our Platform Stability milestone, targeted for February. At this milestone, we plan to deliver final SDK/NDK APIs"
+    },
+    {
+      "id": "c4",
+      "text": "Google plans for Android 18 to receive updates in a series of quarterly releases, with the upcoming Q2 release being the only one that introduces planned app-breaking behavior changes.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "We plan for Android 18 to continue to get updates in a series of quarterly releases, with the upcoming release in Q2 being the only one where we introduce planned app breaking behavior changes."
+    },
+    {
+      "id": "c5",
+      "text": "Most mainstream phones still ship with between 4 GB and 8 GB of RAM even as apps, games, and on-device AI workloads expand.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Even as apps, games, and on-device AI workloads do more, most mainstream phones still have between 4 GB and 8 GB of RAM."
+    },
+    {
+      "id": "c6",
+      "text": "Android 18 introduces per-process soft memory limits for background services running without a visible UI, scaled by service role and device RAM.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Android will be rolling out per-process soft memory limits across the Android 18 Beta that apply when an app process runs a service with no visible UI. These limits are scaled by service role"
+    },
+    {
+      "id": "c7",
+      "text": "Exceeding a soft memory limit does not terminate the app; instead, the kernel evicts cold file-backed pages from RAM and compresses idle private heap pages into swap.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Crossing a soft limit will not terminate your app on its own. Instead, the kernel quietly evicts cold file-backed pages (such as unused code and assets) from RAM"
+    },
+    {
+      "id": "c8",
+      "text": "Processes displaying visible UI—including split-screen and Picture-in-Picture—as well as real-time camera, microphone, and phone call services are exempt from soft memory limits.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Processes displaying visible UI (including split-screen and Picture-in-Picture), along with real-time capture and communication service types ( camera , microphone , and phoneCall ), remain exempt."
+    },
+    {
+      "id": "c9",
+      "text": "Time-based garbage collection triggering is enabled by default in Android Runtime (ART) on Android 18.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "First rolled out on Pixel devices in Android 17, time-based garbage collection triggering is now enabled by default in ART on Android 18."
+    },
+    {
+      "id": "c10",
+      "text": "Starting in Android 18 Beta 1, Google removes the legacy monitor-locked MessageQueue so android.os.MessageQueue runs lock-free for every app regardless of targetSdkVersion.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Starting in Android 18 Beta 1, the legacy monitor-locked implementation is removed and android.os.MessageQueue runs lock-free for every app regardless of targetSdkVersion"
+    },
+    {
+      "id": "c11",
+      "text": "In earlier internal beta traces, Google's lock-free MessageQueue cut app main-thread lock contention by 15% and reduced missed app frames by 4%.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "a 15% reduction in app main-thread time spent in lock contention, 4% fewer missed frames in apps, 7.7% fewer missed frames in System UI and Launcher interactions"
+    },
+    {
+      "id": "c12",
+      "text": "On-the-fly HEIF/HEIC-to-JPEG conversions in Android 18's Photo Picker use a temporary on-device cache without altering the original gallery files and preserve key EXIF metadata.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Converted copies are stored in a temporary on-device system cache without altering the user's original gallery items, preserve key EXIF metadata"
+    },
+    {
+      "id": "c13",
+      "text": "Android 18's Skia graphics stack replaces the C++ libpng library with a Rust PNG codec for decoding and encoding PNG and PNG-embedded ICO files.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Under the hood, Android's graphics stack now uses a Rust PNG implementation in Skia in place of the previous C++ libpng library when decoding and encoding PNGs and PNG-embedded ICO files."
+    },
+    {
+      "id": "c14",
+      "text": "Rotating a device during a desktop windowing session on Android 18 proportionally repositions freeform windows within visible bounds.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Rotating a device during a desktop windowing session (such as on a tablet or a phone connected to an external display) now proportionally repositions freeform windows within visible bounds"
+    },
+    {
+      "id": "c15",
+      "text": "Android 18 enables the system Web App Installer by default so browsers can package and install Progressive Web Apps directly on the device.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "The system Web App Installer service is now enabled out of the box (removing the previous Developer options toggle), enabling browsers to package and install Progressive Web Apps"
+    },
+    {
+      "id": "c16",
+      "text": "Android 18 lets device manufacturers customize the default system typeface through a standardized mechanism that maps generic font families such as sans-serif.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      ],
+      "evidence_excerpt": "Device manufacturers can now customize the default system typeface through a standardized platform mechanism so generic font families such as sans-serif dynamically map to the configured font"
+    },
+    {
+      "id": "c17",
+      "text": "The second beta release of Android 18 arrived on December 17.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/about/versions/18/release-notes"
+      ],
+      "evidence_excerpt": "Beta 2 Release date December 17, 2026 Builds DP21.261204.009 Emulator support x86 (64-bit), ARM (v8-A) Security patch level 2026-12-05 Google Play services 26.41.31"
+    },
+    {
+      "id": "c18",
+      "text": "Android 18 Beta 2 fixes a Pixel Launcher crash to a black screen when moving newly installed app icons across home screen pages.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/about/versions/18/release-notes"
+      ],
+      "evidence_excerpt": "Pixel Launcher crashes to a black screen when moving newly installed app icons across home screen pages."
+    },
+    {
+      "id": "c19",
+      "text": "Google warns that some devices may enter a corrupt screen state after installing the downgrade over-the-air update when exiting the Android 18 beta program.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/about/versions/18/release-notes"
+      ],
+      "evidence_excerpt": "Some devices may enter a corrupt screen state after installing the downgrade over the air update (OTA) as part of exiting the beta program."
+    },
+    {
+      "id": "c20",
+      "text": "Official Android 18 Beta over-the-air updates and downloads support Google Pixel models starting with the Pixel 7 series, Pixel Tablet, and Pixel Fold.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/about/versions/18/get"
+      ],
+      "evidence_excerpt": "Android 18 OTAs and downloads are available for the following Pixel devices: Pixel 7 Pixel 7 Pro Pixel 7a Pixel Tablet Pixel Fold Pixel 8 Pixel 8 Pro Pixel 8a Pixel 9"
+    },
+    {
+      "id": "c21",
+      "text": "Each Android Beta for Pixel cycle includes four public stable releases—the official platform release followed by three Quarterly Platform Releases.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/about/versions/18/get"
+      ],
+      "evidence_excerpt": "During the Android Beta for Pixel program's release cycle, there are four stable releases to the public (the official platform release followed by three Quarterly Platform Releases)."
+    },
+    {
+      "id": "c22",
+      "text": "The second beta adds Material Expressive containers in Home Settings, introduces the Proactive Assistance Quick Settings tile, and broadens rollout of numbered notification badges and lock-screen app shortcuts.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/"
+      ],
+      "evidence_excerpt": "Home Settings with M3 Expressive containers Proactive Assistance Quick Settings Tile First introduced in Android Canary 2612 Widely rolled out: Notification badge numbers and app lockscreen shortcuts"
+    },
+    {
+      "id": "c23",
+      "text": "Android 18 carries the internal codename Daifuku, which appears in the official Android Flash Tool URL for Beta 1.",
+      "type": "fact",
+      "source_urls": [
+        "https://gadgets.beebom.com/guides/android-18-roundup"
+      ],
+      "evidence_excerpt": "Android 18 is codenamed Daifuku . It's a Japanese rice cake that usually comes with a sweet filling. Google has not announced the name, but it appears in the official Android Flash Tool link"
+    },
+    {
+      "id": "c24",
+      "text": "The Pixel 6a is excluded from the beta even though Google supports the phone until July 2027.",
+      "type": "fact",
+      "source_urls": [
+        "https://gadgets.beebom.com/guides/android-18-roundup"
+      ],
+      "evidence_excerpt": "Even the Pixel 6a is not eligible, although Google supports it until July 2027. Note that Android 18 is also likely to be the final OS upgrade for the Pixel 7 and Pixel 7 Pro ."
+    },
+    {
+      "id": "c25",
+      "text": "Samsung devices are expected to receive the update through One UI 10 in the second half of 2027.",
+      "type": "fact",
+      "source_urls": [
+        "https://gadgets.beebom.com/guides/android-18-roundup"
+      ],
+      "evidence_excerpt": "Samsung users will likely get Android 18 as part of the One UI 10 update . It could launch with the next Galaxy foldables in the second half of 2027 ."
+    },
+    {
+      "id": "c26",
+      "text": "Google has announced stricter contact permissions for Android 18 under which most apps must use the system contact editor to add or modify a contact.",
+      "type": "fact",
+      "source_urls": [
+        "https://gadgets.beebom.com/guides/android-18-roundup"
+      ],
+      "evidence_excerpt": "On Android 18, most apps will have to use the system contact editor to add or edit a contact."
+    },
+    {
+      "id": "c27",
+      "text": "The Pixel 6 lineup is absent from Google's Android 18 factory image list even though the beta website still names those models as eligible.",
+      "type": "fact",
+      "source_urls": [
+        "https://shiftdelete.net/en/android-18-beta-2-pixel-phones-fixes-supported-devices"
+      ],
+      "evidence_excerpt": "The Pixel 6, Pixel 6 Pro and Pixel 6a are not on the Android 18 factory image list, even though Google's beta site still names them as eligible for the program."
+    },
+    {
+      "id": "c28",
+      "text": "Experimental features spotted in Android Canary and early development builds are not guaranteed to ship in the final Android 18 release.",
+      "type": "fact",
+      "source_urls": [
+        "https://nokiapoweruser.com/android-18-features-tracker/"
+      ],
+      "evidence_excerpt": "They could become part of Android 18 or arrive through future platform updates. However, none of the following discoveries should be considered guaranteed for the final release."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "timeline"
+    ],
+    "note": "Combines Google's primary December 2026 blog announcement, Beta 2 release notes, and Pixel eligibility docs with Beta 2 UI reporting from 9to5Google, OEM timeline context from Beebom Gadgets, Pixel 6 factory-image details from ShiftDelete.Net, and Canary scope boundaries from NokiaPowerUser."
+  },
+  "commentary": {
+    "en": "The most telling choice in Android 18 is not a flashy redesign, but Google finally tackling the plainest bottleneck in modern smartphones: memory. Mainstream handsets still ship with 4 to 8 GB of RAM even as apps and on-device AI demand more of it, so curbing background bloat matters far more to daily speed than fresh icons. The real test arrives in the second half of 2027, when Android 18 moves beyond Google Pixel phones and other device makers decide whether to respect these gentler memory limits or override them with their own aggressive app killers.",
+    "it": "La scelta più rivelatrice di Android 18 non è un restyling appariscente, ma il fatto che Google affronti il collo di bottiglia più concreto degli smartphone odierni: la memoria. I telefoni più diffusi montano ancora 4–8 GB di RAM mentre app e IA locale chiedono sempre più risorse, quindi tagliare gli sprechi in background conta più di nuove icone. La vera prova arriverà nella seconda metà del 2027, quando gli altri produttori decideranno se rispettare questi limiti calibrati o imporre le proprie chiusure aggressive delle app."
+  },
+  "cover_scene": "Three matte smartphones and a slim tablet resting face down on a pale wooden desk beside a coiled braided cable and a ceramic mug in soft morning window light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-24T07:02:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
