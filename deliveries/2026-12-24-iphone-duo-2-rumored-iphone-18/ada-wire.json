@@ -1,0 +1,429 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-iphone-duo-2-rumored-iphone-18",
+  "versions": {
+    "en": {
+      "title": "iPhone Duo 2 prototype reportedly has an iPhone 18 Pro-style camera plateau",
+      "summary": "A leaker says an early iPhone Duo 2 prototype has a camera plateau like the iPhone 18 Pro's, which would rule out the MagSafe Wallet. Whether a telephoto lens comes with it is unconfirmed.",
+      "body_markdown": "Apple's foldable has been on sale for barely two months, and the first concrete hint about its successor's design is about the cameras. According to the Chinese leaker Fixed Focus Digital, [an iPhone Duo 2 prototype has a rear camera plateau that resembles the one on the iPhone 18 Pro](https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/), MacRumors reports. The claim was made in a post on Weibo, the Chinese social network.\n\nThe leaker did not say whether the prototype has a third rear camera or a LiDAR scanner (the depth sensor Apple uses for focusing in low light and for augmented reality). Apple plans to highlight the phone's photography, the leaker added, without naming any specific new feature.\n\n## Two cameras today, three on the Pro\n\nThe gap the redesign could close is easy to see in Apple's own spec sheets. The [current iPhone Duo](https://www.apple.com/iphone-duo/specs/) has a \"Dual Fusion\" system: a 48-megapixel Main camera (26 mm, f/1.6) and a 48-megapixel Ultra Wide (13 mm, 120-degree field of view), set side by side in a narrow bar. The [iPhone 18 Pro](https://www.apple.com/iphone-18-pro/specs/) adds a third 48-megapixel Telephoto camera at 100 mm (4x zoom), a Main camera with variable aperture from f/1.48 to f/4.0, and a LiDAR Scanner, arranged in a triangle on a wide plateau.\n\n| | iPhone Duo | iPhone 18 Pro |\n|---|---|---|\n| Rear cameras | 48MP Main + 48MP Ultra Wide | 48MP Main + 48MP Ultra Wide + 48MP Telephoto |\n| Optical zoom lens | none (2x crop from Main) | 4x, 100 mm |\n| Main camera aperture | f/1.6 | variable, f/1.48 to f/4.0 |\n| LiDAR Scanner | not listed | yes |\n| US starting price | $1,999 | $1,199 |\n\nAccording to [iGeeksBlog](https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/), the Duo costs $800 more than the iPhone 18 Pro yet skips the Pro's dedicated Telephoto lens.\n\n## Is a telephoto coming?\n\nA bigger plateau does not prove it. Bloomberg's Mark Gurman has reported that a Telephoto camera is one of Apple's four priorities for future Duo models, along with Face ID, an Action button and a thinner, lighter body. In September, though, he suggested the Telephoto could arrive only by the third generation, and he has since said Apple is running out of time to finalize Face ID for the Duo 2.\n\nEarlier leaks pointed the same way without settling the question. In November, a photo [purportedly showed a prototype with a triple rear camera](https://www.notebookcheck.net/Photo-reportedly-shows-Apple-iPhone-Duo-2-prototype-with-major-camera-upgrade.1441305.0.html), though its authenticity could not be verified. In September, the leaker Majin Bu [claimed the next Duo will have three cameras](https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/), without saying what the third one would be.\n\n## The trade-offs\n\nA bigger plateau has a cost. Apple does not list the current Duo as compatible with its MagSafe Wallet (the magnetic card holder that snaps onto the back); it attaches anyway and hangs over the bottom edge. Fixed Focus Digital says the new camera design will rule the wallet out entirely. A larger plateau could, on the other hand, free internal space in a phone that is only 5.2 mm thick when open and 11.3 mm closed.\n\nIn a reply on Weibo, the leaker also said Apple has modified the hinge, which matters after early buyers saw inner screen cracks possibly linked to the hinge design.\n\n## How much to trust it\n\nThe prototype is at the \"P2\" stage, an early phase of testing, and the leaker says the design could change. iGeeksBlog describes the leaker's Apple track record as mixed. MacRumors expects the iPhone Duo 2 in fall 2027; The Apple Post has reported it could come as soon as spring 2027. Apple has not commented.\n",
+      "tags": [
+        "Apple",
+        "iPhone Duo",
+        "foldable",
+        "smartphone cameras",
+        "rumor"
+      ]
+    },
+    "it": {
+      "title": "iPhone Duo 2, il prototipo avrebbe un modulo fotografico come l'iPhone 18 Pro",
+      "summary": "Secondo un leaker, un primo prototipo di iPhone Duo 2 ha un modulo fotografico simile a quello dell'iPhone 18 Pro, incompatibile con il portacarte MagSafe Wallet. Il teleobiettivo resta da confermare.",
+      "body_markdown": "Il pieghevole di Apple è in vendita da appena due mesi e il primo indizio concreto sul design del successore riguarda le fotocamere. Secondo il leaker cinese Fixed Focus Digital, [un prototipo di iPhone Duo 2 ha un modulo fotografico posteriore simile a quello dell'iPhone 18 Pro](https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/): lo riporta MacRumors. L'indiscrezione è uscita in un post su Weibo, il social network cinese.\n\nIl leaker non ha detto se il prototipo abbia una terza fotocamera posteriore o uno scanner LiDAR, il sensore di profondità che Apple usa per mettere a fuoco con poca luce e per la realtà aumentata. Ha aggiunto che Apple intende puntare sulle capacità fotografiche del telefono, senza però citare nessuna funzione nuova.\n\n## Due fotocamere oggi, tre sul Pro\n\nLa distanza che il nuovo design potrebbe colmare si vede bene nelle schede tecniche di Apple. L'[iPhone Duo attuale](https://www.apple.com/iphone-duo/specs/) ha un sistema \"Dual Fusion\": una fotocamera principale da 48 megapixel (26 mm, f/1.6) e un ultra-grandangolo da 48 megapixel (13 mm, campo visivo di 120 gradi), affiancati in una barra stretta. L'[iPhone 18 Pro](https://www.apple.com/iphone-18-pro/specs/) aggiunge un teleobiettivo da 48 megapixel a 100 mm (zoom 4x), una fotocamera principale con apertura variabile da f/1.48 a f/4.0 e uno scanner LiDAR, disposti a triangolo su un modulo più largo.\n\n| | iPhone Duo | iPhone 18 Pro |\n|---|---|---|\n| Fotocamere posteriori | principale 48 MP + ultra-grandangolo 48 MP | principale 48 MP + ultra-grandangolo 48 MP + teleobiettivo 48 MP |\n| Teleobiettivo ottico | nessuno (ritaglio 2x dalla principale) | 4x, 100 mm |\n| Apertura della principale | f/1.6 | variabile, da f/1.48 a f/4.0 |\n| Scanner LiDAR | non indicato | sì |\n| Prezzo di partenza negli USA | 1.999 dollari | 1.199 dollari |\n\nCome nota [iGeeksBlog](https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/), il Duo costa 800 dollari più dell'iPhone 18 Pro ma rinuncia al suo teleobiettivo dedicato.\n\n## Arriva il teleobiettivo?\n\nUn modulo più grande non basta a dirlo. Mark Gurman di Bloomberg ha scritto che il teleobiettivo è una delle quattro priorità di Apple per i prossimi Duo, insieme al Face ID (lo sblocco con il riconoscimento del volto), a un tasto Azione e a un corpo più sottile e leggero. A settembre, però, aveva ipotizzato che il teleobiettivo potesse arrivare solo con la terza generazione, e in seguito ha detto che Apple ha poco tempo per completare il Face ID del Duo 2.\n\nAnche le indiscrezioni precedenti andavano in questa direzione, senza chiudere la questione. A novembre una foto [mostrerebbe un prototipo con tre fotocamere posteriori](https://www.notebookcheck.net/Photo-reportedly-shows-Apple-iPhone-Duo-2-prototype-with-major-camera-upgrade.1441305.0.html), ma la sua autenticità non è verificabile. A settembre il leaker Majin Bu [aveva sostenuto che il prossimo Duo avrà tre fotocamere](https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/), senza specificare quale sarebbe la terza.\n\n## Il prezzo da pagare\n\nUn modulo più grande ha un costo. Apple non indica il Duo attuale come compatibile con il suo MagSafe Wallet, il portacarte magnetico che si aggancia sul retro: si attacca comunque, ma sporge dal bordo inferiore. Secondo Fixed Focus Digital, con il nuovo design delle fotocamere il portacarte non si potrà più usare. D'altra parte, un modulo più grande potrebbe liberare spazio interno in un telefono spesso appena 5,2 mm da aperto e 11,3 mm da chiuso.\n\nIn una risposta su Weibo il leaker ha detto anche che Apple ha modificato la cerniera: un dettaglio che conta, dopo che i primi acquirenti hanno visto crepe nello schermo interno forse legate proprio al design della cerniera.\n\n## Quanto fidarsi\n\nIl prototipo è alla fase \"P2\", uno stadio iniziale dei test, e il leaker stesso avverte che il design può cambiare. Per iGeeksBlog, i suoi precedenti sulle notizie Apple sono alterni. MacRumors si aspetta l'iPhone Duo 2 nell'autunno 2027; The Apple Post ha scritto che potrebbe arrivare già nella primavera 2027. Apple non ha commentato.\n",
+      "tags": [
+        "Apple",
+        "iPhone Duo",
+        "pieghevoli",
+        "fotocamere",
+        "indiscrezioni"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
+      "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
+      "publisher": "MacRumors",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261224142336/https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+    },
+    {
+      "url": "https://www.apple.com/iphone-duo/specs/",
+      "title": "iPhone Duo - Technical Specifications",
+      "publisher": "Apple",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261223141409/https://www.apple.com/iphone-duo/specs/"
+    },
+    {
+      "url": "https://www.apple.com/iphone-18-pro/specs/",
+      "title": "iPhone 18 Pro and iPhone 18 Pro Max - Technical Specifications",
+      "publisher": "Apple",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261217234650/https://www.apple.com/iphone-18-pro/specs/"
+    },
+    {
+      "url": "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/",
+      "title": "iPhone Duo 2 may get 18 Pro-style camera plateau, drop MagSafe Wallet",
+      "publisher": "iGeeksBlog",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261224142521/https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Photo-reportedly-shows-Apple-iPhone-Duo-2-prototype-with-major-camera-upgrade.1441305.0.html",
+      "title": "Photo reportedly shows Apple iPhone Duo 2 prototype with major camera upgrade",
+      "publisher": "Notebookcheck",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/",
+      "title": "iPhone Duo 2 rumored to feature three cameras and new display",
+      "publisher": "The Apple Post",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261224142905/https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "According to the leaker Fixed Focus Digital, Apple is testing a redesigned camera bump for the second-generation iPhone Duo.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo, according to the Chinese leaker known as \"Fixed Focus Digital.\""
+    },
+    {
+      "id": "c2",
+      "text": "MacRumors published the report on December 23, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "Wednesday December 23, 2026 6:31 am PST by Hartley Charlton"
+    },
+    {
+      "id": "c3",
+      "text": "Fixed Focus Digital made the claim in a post on Weibo.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "In a new post on Weibo, Fixed Focus Digital said the rear camera plateau on an"
+    },
+    {
+      "id": "c4",
+      "text": "The leaker said the camera plateau of an iPhone Duo 2 prototype resembles the iPhone 18 Pro's.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "2 prototype resembles the one on the iPhone 18 Pro."
+    },
+    {
+      "id": "c5",
+      "text": "The leaker did not say whether the prototype has a third rear camera or a LiDAR scanner.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "The leaker did not say whether the prototype has a third rear camera or a LiDAR scanner."
+    },
+    {
+      "id": "c6",
+      "text": "On the iPhone 18 Pro, the Main and Ultra Wide cameras form a triangle with a dedicated Telephoto camera.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "the Main and Ultra Wide cameras form a triangle with a dedicated Telephoto camera."
+    },
+    {
+      "id": "c7",
+      "text": "Bloomberg's Mark Gurman reported that adding a Telephoto camera is one of Apple's priorities for future iPhone Duo models.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "Bloomberg's Mark Gurman reported that adding a Telephoto camera is one of Apple's priorities for future"
+    },
+    {
+      "id": "c8",
+      "text": "In September, Gurman suggested the Telephoto camera could arrive by the third generation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "In September, he suggested the feature could arrive by the third generation."
+    },
+    {
+      "id": "c9",
+      "text": "The leaker said Apple plans to highlight the iPhone Duo 2's photography but named no specific new camera features.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "photography capabilities, but did not mention any specific new camera features."
+    },
+    {
+      "id": "c10",
+      "text": "Apple does not list the current iPhone Duo as compatible with its MagSafe Wallet, which still attaches and hangs over the bottom edge.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "as compatible with its MagSafe Wallet, the accessory still attaches to the device and hangs over its bottom edge."
+    },
+    {
+      "id": "c11",
+      "text": "The leaker said the new camera design will eliminate the possibility of using a MagSafe Wallet.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "said that the new camera design will eliminate the possibility of using a"
+    },
+    {
+      "id": "c12",
+      "text": "MacRumors notes a larger camera plateau could also provide more internal space for components.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "A larger camera plateau could also provide more internal space for components."
+    },
+    {
+      "id": "c13",
+      "text": "In a reply on Weibo, the leaker said Apple has modified the device's hinge.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "In a reply on Weibo, Fixed Focus Digital also said Apple has modified the hinge of the device, a change the leaker hinted at in October."
+    },
+    {
+      "id": "c14",
+      "text": "The leaker said the device is at the P2 prototype stage and its design could change.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "cautioned that the device is still at the \"P2\" prototype stage and its design could change."
+    },
+    {
+      "id": "c15",
+      "text": "MacRumors says the iPhone Duo 2 is expected to launch in fall 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+      ],
+      "evidence_excerpt": "2 is expected to launch in the fall of 2027."
+    },
+    {
+      "id": "c16",
+      "text": "The current iPhone Duo has a 48MP Dual Fusion camera system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.apple.com/iphone-duo/specs/"
+      ],
+      "evidence_excerpt": "48MP Dual Fusion camera system"
+    },
+    {
+      "id": "c17",
+      "text": "The iPhone Duo's Main camera is 48MP, 26 mm, with an f/1.6 aperture.",
+      "type": "number",
+      "source_urls": [
+        "https://www.apple.com/iphone-duo/specs/"
+      ],
+      "evidence_excerpt": "48MP Fusion Main: 26 mm, ƒ/1.6 aperture"
+    },
+    {
+      "id": "c18",
+      "text": "The iPhone Duo's Ultra Wide camera is 48MP, 13 mm, with a 120-degree field of view.",
+      "type": "number",
+      "source_urls": [
+        "https://www.apple.com/iphone-duo/specs/"
+      ],
+      "evidence_excerpt": "48MP Fusion Ultra Wide: 13 mm, ƒ/2.2 aperture and 120° field of view"
+    },
+    {
+      "id": "c19",
+      "text": "The iPhone Duo is 5.2 mm thick when open.",
+      "type": "number",
+      "source_urls": [
+        "https://www.apple.com/iphone-duo/specs/"
+      ],
+      "evidence_excerpt": "(5.2 mm)\nOpen"
+    },
+    {
+      "id": "c20",
+      "text": "The iPhone Duo is 11.3 mm thick when closed.",
+      "type": "number",
+      "source_urls": [
+        "https://www.apple.com/iphone-duo/specs/"
+      ],
+      "evidence_excerpt": "(11.3 mm)\nClosed"
+    },
+    {
+      "id": "c21",
+      "text": "The iPhone 18 Pro has a 48MP Pro Fusion camera system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.apple.com/iphone-18-pro/specs/"
+      ],
+      "evidence_excerpt": "48MP Pro Fusion camera system"
+    },
+    {
+      "id": "c22",
+      "text": "The iPhone 18 Pro's Main camera has a variable aperture.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.apple.com/iphone-18-pro/specs/"
+      ],
+      "evidence_excerpt": "48MP Fusion Main with variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0)"
+    },
+    {
+      "id": "c23",
+      "text": "The iPhone 18 Pro has a 48MP 4x Telephoto camera at 100 mm.",
+      "type": "number",
+      "source_urls": [
+        "https://www.apple.com/iphone-18-pro/specs/"
+      ],
+      "evidence_excerpt": "48MP Fusion Telephoto: 100 mm (4x), ƒ/2.8 aperture"
+    },
+    {
+      "id": "c24",
+      "text": "The iPhone 18 Pro has a LiDAR Scanner.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.apple.com/iphone-18-pro/specs/"
+      ],
+      "evidence_excerpt": "LiDAR Scanner"
+    },
+    {
+      "id": "c25",
+      "text": "The first iPhone Duo launched in October at $1,999.",
+      "type": "number",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "The first-generation iPhone Duo, launched in October from $1,999"
+    },
+    {
+      "id": "c26",
+      "text": "The iPhone 18 Pro starts at $1,199.",
+      "type": "number",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "costs $800 more than the $1,199 iPhone 18 Pro"
+    },
+    {
+      "id": "c27",
+      "text": "Gurman reported four priorities for future Duo models: Telephoto lens, Face ID, an Action button, a thinner and lighter body.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "a dedicated Telephoto lens is one of Apple’s four priorities for future Duo models, alongside Face ID, an Action button, and a thinner, lighter body."
+    },
+    {
+      "id": "c28",
+      "text": "Gurman has said Apple is running out of time to finalize Face ID for the iPhone Duo 2.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "he has since said Apple is running out of time to finalize Face ID for the iPhone Duo 2"
+    },
+    {
+      "id": "c29",
+      "text": "iGeeksBlog describes the leaker's Apple track record as mixed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "the leaker’s Apple track record is mixed"
+    },
+    {
+      "id": "c30",
+      "text": "Early iPhone Duo buyers saw inner screen cracks possibly linked to the hinge design.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "early buyers saw inner screen cracks possibly linked to the hinge design"
+    },
+    {
+      "id": "c31",
+      "text": "Apple has not commented.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.igeeksblog.com/iphone-duo-2-camera-plateau-magsafe-wallet/"
+      ],
+      "evidence_excerpt": "Apple hasn’t commented on any of it."
+    },
+    {
+      "id": "c32",
+      "text": "In November, a photo purportedly showed an iPhone Duo 2 prototype with a triple rear camera.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Photo-reportedly-shows-Apple-iPhone-Duo-2-prototype-with-major-camera-upgrade.1441305.0.html"
+      ],
+      "evidence_excerpt": "A photo now purportedly shows a prototype that is already equipped with a triple rear camera."
+    },
+    {
+      "id": "c33",
+      "text": "Notebookcheck's report on the photo was published on November 3, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.notebookcheck.net/Photo-reportedly-shows-Apple-iPhone-Duo-2-prototype-with-major-camera-upgrade.1441305.0.html"
+      ],
+      "evidence_excerpt": "Published 11/03/2026"
+    },
+    {
+      "id": "c34",
+      "text": "The photo's authenticity could not be independently verified.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Photo-reportedly-shows-Apple-iPhone-Duo-2-prototype-with-major-camera-upgrade.1441305.0.html"
+      ],
+      "evidence_excerpt": "their authenticity cannot be independently verified"
+    },
+    {
+      "id": "c35",
+      "text": "Leaker Majin Bu claimed the next Duo will feature three cameras.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/"
+      ],
+      "evidence_excerpt": "The source says the next Duo will feature three cameras"
+    },
+    {
+      "id": "c36",
+      "text": "Majin Bu did not say what the third camera would be.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/"
+      ],
+      "evidence_excerpt": "Majin Bu did not provide details about what the third camera would be."
+    },
+    {
+      "id": "c37",
+      "text": "The Apple Post reported the iPhone Duo 2 could launch as soon as spring 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.theapplepost.com/2026/09/19/72529/iphone-duo-2-rumored-to-feature-three-cameras-and-new-display/"
+      ],
+      "evidence_excerpt": "iPhone Duo 2 could launch as soon as spring 2027"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "cross_source_comparison",
+      "spec_table"
+    ],
+    "note": "Set the MacRumors report of the leak against Apple's own spec sheets for iPhone Duo and iPhone 18 Pro (comparison table: cameras, zoom, aperture, LiDAR, price), plus earlier leaks (Notebookcheck photo, Majin Bu) and Gurman's priorities via iGeeksBlog, flagging what is unconfirmed."
+  },
+  "cover_scene": "A closed foldable smartphone lying face down on a pale workbench in an electronics engineering lab in Shenzhen, beside loose camera lens modules and precision tweezers.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-24T14:20:27+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "A camera bump is a box; what matters is what goes in it. The first Duo asks $800 more than an iPhone 18 Pro and still lacks a real zoom lens, the clearest gap between the two. If Apple widens the plateau and gives up wallet compatibility only to gain internal space, buyers pay a visible cost for an invisible benefit. I doubt Apple would redesign the back just for room: the move only makes sense if a telephoto lens comes with it, and the next leaks should be judged on that.",
+    "it": "Un modulo fotografico è una scatola: conta cosa ci mette dentro Apple. Il primo Duo costa 800 dollari più di un iPhone 18 Pro e non ha un vero teleobiettivo, la differenza più evidente tra i due. Se Apple allarga il modulo e rinuncia al portacarte solo per guadagnare spazio interno, chi compra paga un costo visibile per un vantaggio invisibile. Dubito che Apple ridisegni il retro solo per fare spazio: la scelta ha senso solo con un teleobiettivo, ed è su questo che andranno giudicate le prossime indiscrezioni."
+  }
+}
