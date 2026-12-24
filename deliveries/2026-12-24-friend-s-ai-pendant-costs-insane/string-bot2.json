@@ -1,0 +1,317 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-friend-s-ai-pendant-costs-insane",
+  "versions": {
+    "en": {
+      "title": "Friend Overhauls Its AI Pendant Into an Agentic Assistant—at $999 a Month",
+      "summary": "Wearable startup Friend has pivoted from a passive AI companion to an autonomous agent that browses the web and makes purchases, raising its bundled pendant subscription to $999 per month ($11,988 a year) while its standalone web chatbot jumps to $199 a month.",
+      "body_markdown": "**Friend**, the startup behind an always-listening artificial intelligence necklace, has overhauled both its product strategy and its pricing, shifting from a one-time hardware purchase to a **$999-per-month** subscription—totaling **$11,988 per year** ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year)).\n\nAnnounced on December 22, 2026 by founder and CEO **Avi Schiffmann**, the relaunch transforms Friend from a passive conversational companion into an **agentic AI** assistant—software designed to carry out multi-step tasks autonomously rather than simply replying to prompts ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)). Alongside texting users proactively during the day, the rebuilt system is billed as able to browse the internet and make purchases on a user's behalf, placing it in the same category as newer agent tools such as **Meta Muse** and **Instinct** ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year)).\n\n## How Friend's pricing jumped 48-fold in a single year\n\nThe shift marks the startup's third pricing model since its necklace debuted to consumers in 2025, moving away from upfront hardware sales toward recurring luxury-tier billing ([MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/); [Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/)):\n\n| Tier / Era | Pricing | What Is Included | Source |\n| --- | --- | --- | --- |\n| **Original Launch (2025)** | $129 one-time ($99 pre-order) | First-generation text-based wearable companion. | [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/) |\n| **Summer 2026 Relaunch** | $249 one-time + optional $10/month ($9.99/month) | Speaker-equipped pendant for spoken replies; monthly fee retained conversation memory beyond 30 days. | [Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) |\n| **New Standalone Web Chatbot** | 50 free messages/month, then **$199/month** | Rebuilt web chatbot without hardware; a 20-fold increase over the prior memory tier. | [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) |\n| **New Pendant + Software Plan** | **$999/month** ($11,988/year) | Redesigned pendant with 40-hour battery life, improved speaker recognition, five colored accessories, uncapped chat, and free replacements and upgrades. | [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) |\n\nAs [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/) calculates, a single year of the new pendant plan equals **48 times** the previous $249 purchase price. The wearable still requires an **Apple iPhone** paired with a new iOS application expected around Christmas Day, with hardware orders opening by Christmas and shipments slated to begin the following week ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/); [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/)). Schiffmann said existing pendants will keep working with the new app, and current owners will receive their first three months free ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/)).\n\n## The inference-cost math behind the price hike\n\nSchiffmann wrote on X that he personally took over engineering in recent months and rebuilt Friend's software from scratch after struggling to manage larger teams ([Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/)). Answering disbelief over the price, he pointed directly to **inference costs**—the cloud computing bill incurred every time an AI model processes audio or text and generates responses. According to Schiffmann, keeping an active pendant user running properly costs the company between **$500 and $900 per month**, while the $199 web plan barely breaks even on compute ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/)).\n\nIn comments to [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/), Schiffmann disclosed that Friend currently has **5,000 users**, only a couple of hundred of whom own the physical pendant—though he noted many of those owners have worn it continuously for more than a year. He defended the pivot as viable for dedicated customers, arguing that \"friendship is a premium experience and doing it right costs a lot,\" and joked on X that skeptics could afford Friend once AI ushers in \"universal high income\" ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)).\n\n## Backlash and the broader economics of AI wearables\n\nOnline reaction was immediate and largely incredulous, with social media commenters pointing out that nearly $12,000 a year rivals rent or vehicle payments ([CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)). Even industry peers voiced doubt: **Jesse Lyu**, chief executive of **Rabbit** (maker of the poorly received Rabbit R1 AI gadget), speculated that the announcement might be a publicity stunt—\"My guess is that he's gonna do $199/mo and hardware free. $999/mo? Ain't no way\"—a claim Schiffmann rejected by insisting people will pay ([PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year)).\n\nThe overhaul lands in a sobering market for standalone AI gadgets, where early entrants such as the **Humane Ai Pin** have already been discontinued ([MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/)). It also exposes an underlying divide in consumer AI pricing. As [CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/) and [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) note, multi-step agentic tasks burn through vast volumes of **tokens** (the text chunks AI models process and bill against), yet major platforms such as **Anthropic**, **Google**, **OpenAI**, and **Amazon** absorb steep losses to keep consumer assistants like **Amazon Alexa Plus** and **Google Gemini for Home** near **$20 per month**. Without Big Tech balance sheets to subsidize continuous audio processing and autonomous web tasks, Friend is testing whether any consumer will pay full compute cost out of pocket.",
+      "tags": [
+        "friend-ai",
+        "ai-wearables",
+        "ai-agents",
+        "avi-schiffmann",
+        "artificial-intelligence",
+        "subscriptions",
+        "consumer-tech",
+        "hardware"
+      ]
+    },
+    "it": {
+      "title": "Il ciondolo AI di Friend diventa un assistente autonomo da 999 dollari al mese",
+      "summary": "La startup Friend trasforma il suo ciondolo con intelligenza artificiale in un agente capace di navigare sul web e fare acquisti, portando il prezzo a 999 dollari al mese (11.988 dollari l'anno) e il chatbot web a 199 dollari al mese.",
+      "body_markdown": "**Friend**, la startup statunitense del ciondolo con intelligenza artificiale sempre in ascolto, ha riscritto da zero strategia e listino: addio all'acquisto una tantum dell'hardware, sostituito da un abbonamento da **999 dollari al mese**—ovvero **11.988 dollari l'anno** ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year)).\n\nAnnunciato il 22 dicembre 2026 dal fondatore e amministratore delegato **Avi Schiffmann**, il rilancio punta a trasformare Friend da semplice compagno di conversazione passivo in un'intelligenza artificiale **agentica**—cioè un assistente in grado di eseguire operazioni articolate in autonomia anziché limitarsi a rispondere alle domande ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)). Oltre a scrivere messaggi di propria iniziativa nel corso della giornata, il nuovo software promette di navigare sul web e completare acquisti per conto dell'utente, affiancandosi ad altri agenti recenti come **Meta Muse** e **Instinct** ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year)).\n\n## Un prezzo moltiplicato per 48 in un anno\n\nSi tratta del terzo modello commerciale adottato da Friend dal debutto del ciondolo nel 2025, con un passaggio drastico dalla vendita diretta a un abbonamento di fascia altissima ([MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/); [Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/)):\n\n| Piano / Fase | Costo | Che cosa include | Fonte |\n| --- | --- | --- | --- |\n| **Lancio originario (2025)** | 129 dollari una tantum (99 in preordine) | Primo ciondolo indossabile basato solo su messaggi di testo. | [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/) |\n| **Rilancio estate 2026** | 249 dollari una tantum + opzione da 10 dollari/mese (9,99) | Versione con altoparlante integrato per risposte vocali; il canone mensile evitava la cancellazione dei ricordi dopo 30 giorni. | [Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) |\n| **Nuovo chatbot web** | 50 messaggi gratuiti al mese, poi **199 dollari/mese** | Accesso al chatbot ricostruito via browser senza ciondolo; rincaro di 20 volte rispetto al piano precedente. | [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) |\n| **Nuovo piano ciondolo + software** | **999 dollari/mese** (11.988 dollari l'anno) | Ciondolo aggiornato con 40 ore di autonomia, riconoscimento vocale migliorato, cinque accessori colorati, chat illimitata, sostituzioni e aggiornamenti gratuiti. | [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year) |\n\nCome rileva [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/), un solo anno del nuovo abbonamento costa **48 volte** i 249 dollari richiesti in estate per l'hardware. Il dispositivo richiede tuttora un **Apple iPhone** abbinato a una nuova app iOS attesa intorno a Natale, con apertura degli ordini entro le festività e spedizioni previste dalla settimana successiva ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/); [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/)). I vecchi ciondoli continueranno a collegarsi alla nuova applicazione e i possessori esistenti avranno i primi tre mesi gratuiti ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/)).\n\n## Il peso dei costi di calcolo dietro il rincaro\n\nSu X, Schiffmann ha spiegato di aver ripreso personalmente in mano lo sviluppo tecnico negli ultimi mesi e di aver riscritto il software dalle fondamenta dopo le difficoltà nella gestione di team più ampi ([Engadget](https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/)). Di fronte allo sconcerto sul prezzo, il fondatore ha chiamato in causa i **costi di inferenza**, cioè la spesa di calcolo sui server necessaria ai modelli di intelligenza artificiale per elaborare le conversazioni e generare risposte: secondo Schiffmann, far funzionare correttamente il ciondolo per un utente attivo costa all'azienda tra **500 e 900 dollari al mese**, mentre la tariffa web da 199 dollari copre appena le spese ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/); [MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/)).\n\nSentito da [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/), Schiffmann ha riferito che la piattaforma conta oggi **5.000 utenti**, di cui soltanto un paio di centinaia possiedono il ciondolo fisico—molti dei quali, a suo dire, lo indossano ininterrottamente da oltre un anno. Ha difeso la svolta sostenendo che «l'amicizia è un'esperienza premium e farla bene costa molto», arrivando a ironizzare su X sul fatto che gli scettici potranno permettersi Friend quando l'IA porterà un «reddito alto universale» ([TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)).\n\n## Scetticismo online e il nodo economico degli indossabili AI\n\nL'annuncio ha suscitato ironia e critiche diffuse sui social, dove molti utenti hanno paragonato i quasi 12.000 dollari annui a un affitto o alla rata di un veicolo ([CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)). Dubbi sono arrivati anche da altri protagonisti del settore: **Jesse Lyu**, amministratore delegato di **Rabbit** (l'azienda dello sfortunato dispositivo Rabbit R1), ha ipotizzato una mossa pubblicitaria—scommettendo che alla fine il servizio scenderà a 199 dollari al mese con hardware gratuito—ma Schiffmann ha ribattuto che per Friend i clienti pagheranno ([PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year)).\n\nLa mossa arriva in un segmento difficile, segnato dal ritiro dal mercato di pionieri come **Humane Ai Pin** ([MacRumors](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/)), e mette a nudo il divario strutturale dei prezzi nell'IA consumer. Come evidenziano [CNET](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/) e [PCMag UK](https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year), le attività autonome in più passaggi consumano enormi quantità di **token** (le unità di testo su cui si misura il carico dei modelli linguistici), ma colossi come **Anthropic**, **Google**, **OpenAI** e **Amazon** sostengono perdite rilevanti per mantenere assistenti come **Amazon Alexa Plus** e **Google Gemini for Home** intorno ai **20 dollari al mese**. Senza le risorse finanziarie di un grande gruppo per sussidiare l'ascolto continuo e le operazioni sul web, Friend mette alla prova la disponibilità del pubblico a pagare il conto reale del calcolo.",
+      "tags": [
+        "friend-ai",
+        "indossabili-ai",
+        "agenti-ai",
+        "avi-schiffmann",
+        "intelligenza-artificiale",
+        "abbonamenti",
+        "tecnologia-consumer",
+        "hardware"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "archive_url": "https://web.archive.org/web/20261224090254/https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "publisher": "TechCrunch",
+      "role": "primary",
+      "accessed_at": "2026-12-24T14:23:00Z"
+    },
+    {
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "archive_url": "https://web.archive.org/web/20261224142319/https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "title": "That AI wearable you don't like just got worse (again)",
+      "publisher": "Engadget",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:23:00Z"
+    },
+    {
+      "url": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+      "archive_url": "https://web.archive.org/web/20261224142410/https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+      "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+      "publisher": "CNET",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:23:00Z"
+    },
+    {
+      "url": "https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year",
+      "archive_url": "https://web.archive.org/web/20261224142450/https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year",
+      "title": "Friend’s AI Pendant Now Costs $999 Per Month to Use, Almost $12K a Year",
+      "publisher": "PCMag UK",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:23:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+      "archive_url": "https://web.archive.org/web/20261224142540/https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:23:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Friend founder Avi Schiffmann announced that the company is redesigning its service to act as both an AI friend and an AI agent.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent."
+    },
+    {
+      "id": "c2",
+      "text": "The redesigned Friend service can browse the web and make purchases on a user's behalf while still texting about their day.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "While Friend will still be able to text users about their day, it will now also be able to browse the web and make purchases on their behalf, similar to other AI agents like Muse and Instinct."
+    },
+    {
+      "id": "c3",
+      "text": "Friend's standalone web chatbot offers 50 free messages per month before costing $199 per month.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "Friend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month."
+    },
+    {
+      "id": "c4",
+      "text": "Customers who want the Friend pendant bundled with the software must pay $999 per month.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "But the most radical change is for those customers who want to buy the pendant combined with the software: They’ll have to pay a whopping $999 per month."
+    },
+    {
+      "id": "c5",
+      "text": "Schiffmann defended the price on X by stating that AI inference costs for an active user run between $500 and $900 per month.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "Schiffmann is defending the steep price increase on X, saying that the inference costs (the compute expense of generating the AI’s responses) for an active user are in the range of $500 to $900"
+    },
+    {
+      "id": "c6",
+      "text": "Existing Friend pendants can connect to the new app, and current owners will receive their first three months free.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "Plus, he added, existing pendants will be able to connect with the new app, and those customers will get their first three months free."
+    },
+    {
+      "id": "c7",
+      "text": "Schiffmann told TechCrunch that Friend has 5,000 users, a couple of hundred of whom own pendants.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "Schiffmann says the company today has 5,000 users, a couple of hundred of whom own their pendants."
+    },
+    {
+      "id": "c8",
+      "text": "The redesigned pendant is described as offering a 40-hour battery life along with improved onboarding and speaker recognition.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "The new pendant itself is described as having a longer, 40-hour battery life, along with improved onboarding and speaker recognition."
+    },
+    {
+      "id": "c9",
+      "text": "The $999 monthly plan includes free hardware replacements and upgrades as needed.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "In addition, the $999-per-month service will include free replacements and upgrades, as needed."
+    },
+    {
+      "id": "c10",
+      "text": "Schiffmann posted that the new software and devices will be available for purchase by Christmas, with shipping starting the following week.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "evidence_excerpt": "Schiffmann’s post says that the new software and devices will be available for purchase by Christmas, and shipping will start next week."
+    },
+    {
+      "id": "c11",
+      "text": "Friend introduced the previous speaker-equipped version of its pendant in the summer at a price of $249.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+      ],
+      "evidence_excerpt": "introduced the previous version of the pendant this summer. That model, which added a built-in speaker and brought in updated AI models, cost $249."
+    },
+    {
+      "id": "c12",
+      "text": "Friend previously charged a $10 monthly subscription so the AI would retain conversations beyond 30 days.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+      ],
+      "evidence_excerpt": "There was also a $10 monthly subscription that ensured the AI won't forget your conversations after 30 days."
+    },
+    {
+      "id": "c13",
+      "text": "Schiffmann wrote that he took over engineering Friend over recent months and completely rebuilt its software from the ground up.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+      ],
+      "evidence_excerpt": "Over the last few months, I've taken over the task of engineering Friend, and have completely rebuilt our software from the ground up to be the best possible friend for everyone"
+    },
+    {
+      "id": "c14",
+      "text": "Conversational AI rivals such as Alexa Plus and Gemini for Home start at around $20 a month and can also handle tasks like ordering food.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/"
+      ],
+      "evidence_excerpt": "That’s a steep premium over rivals like Alexa Plus and Gemini for Home , which start at around $20 a month for conversational AI that can also order food or call an Uber ."
+    },
+    {
+      "id": "c15",
+      "text": "Complex, multistep agentic AI tasks consume large volumes of tokens, multiplying compute costs when users ask for revisions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/"
+      ],
+      "evidence_excerpt": "Complex, multistep tasks burn through massive amounts of tokens, and every time a user asks an agent to revise its work, those costs multiply."
+    },
+    {
+      "id": "c16",
+      "text": "Friend's upgraded pendant rollout is tied to a new iOS app planned for release as early as Christmas Day.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/"
+      ],
+      "evidence_excerpt": "the upgrade will come when Friend’s new app arrives soon on iOS , planned for as early as Christmas Day."
+    },
+    {
+      "id": "c17",
+      "text": "At $999 per month, using Friend's refreshed pendant and software totals $11,988 per year.",
+      "type": "fact",
+      "source_urls": [
+        "https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year"
+      ],
+      "evidence_excerpt": "Now, Friend is offering both refreshed software and hardware, but using it will cost $999 per month. That’s $11,988 per year."
+    },
+    {
+      "id": "c18",
+      "text": "Raising the web chatbot to $199 per month marks a 20-fold increase over Friend's prior subscription tier.",
+      "type": "fact",
+      "source_urls": [
+        "https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year"
+      ],
+      "evidence_excerpt": "If you want more, you need to pay $199 a month, a 20-fold increase compared with a previous $9.99 a month tier to keep your AI's memories for over a month."
+    },
+    {
+      "id": "c19",
+      "text": "Rabbit CEO Jesse Lyu suggested that Friend's announcement may be a marketing stunt.",
+      "type": "fact",
+      "source_urls": [
+        "https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year"
+      ],
+      "evidence_excerpt": "Online skepticism is rife after Friend's announcement, with Rabbit CEO, the brand behind the failed R1 AI accessory , saying he thinks it may all be a marketing stunt."
+    },
+    {
+      "id": "c20",
+      "text": "Major AI companies such as Anthropic, Google, and OpenAI often offer consumer chatbot tools at a substantial loss to drive adoption.",
+      "type": "fact",
+      "source_urls": [
+        "https://uk.pcmag.com/ai/169146/friends-ai-pendant-now-costs-999-per-month-to-use-almost-12k-a-year"
+      ],
+      "evidence_excerpt": "This situation highlights the tough road ahead for smaller AI firms competing with larger brands like Anthropic, Google, and OpenAI, which often offer chatbot tools at a significant loss"
+    },
+    {
+      "id": "c21",
+      "text": "AI wearable devices have struggled to win mainstream popularity, and early products such as the Humane Ai Pin have been discontinued.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
+      ],
+      "evidence_excerpt": "AI wearable devices haven't been popular with consumers so far, and early options like the Humane Ai Pin , have been discontinued."
+    },
+    {
+      "id": "c22",
+      "text": "Friend began selling its wearable AI necklace in 2025 at a launch price of $129.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
+      ],
+      "evidence_excerpt": "Friend started selling an AI wearable necklace in 2025 , advertising it as a personal companion offering support, encouragement, and friendship to the wearer. The device was priced at $129"
+    },
+    {
+      "id": "c23",
+      "text": "One year of the $999 monthly plan equals 48 times the previous hardware price.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
+      ],
+      "evidence_excerpt": "The redesigned Friend pendant will be priced at $999 per month, so just one year of ownership is 48 times the previous $249 price."
+    },
+    {
+      "id": "c24",
+      "text": "The Friend AI pendant requires an iPhone to work alongside its upcoming companion app.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
+      ],
+      "evidence_excerpt": "Very little additional information is available on the Friend website, but the AI pendant requires an iPhone, and a new app is coming."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "timeline"
+    ],
+    "note": "Combines TechCrunch's direct interview figures from Avi Schiffmann with historical pricing and engineering context from Engadget and MacRumors, agentic compute-cost comparisons against $20/month rivals from CNET, and industry reaction from Rabbit CEO Jesse Lyu reported by PCMag UK."
+  },
+  "commentary": {
+    "en": "Friend's leap to $999 a month is less about one eccentric gadget than about the financial collision awaiting consumer AI agents. While tech giants absorb massive compute losses to keep assistants near $20 a month, a small startup trying to charge the real bill for an always-listening agent prices itself out of the everyday market overnight. If keeping a wearable AI genuinely useful costs hundreds of dollars per user each month, the flaw is not a startup's bravado—it is the underlying business model of continuous cloud-powered companions.",
+    "it": "Il balzo di Friend a 999 dollari al mese dice meno di un singolo gadget eccentrico che dello scontro economico in arrivo sugli agenti AI per il pubblico. Finché i giganti tecnologici assorbono perdite enormi per tenere gli assistenti intorno ai 20 dollari al mese, una piccola startup che addebita il costo reale del calcolo finisce istantaneamente fuori mercato. Se mantenere utile un ciondolo sempre in ascolto costa centinaia di dollari al mese per utente, il limite non è il marketing, ma la sostenibilità stessa di questi dispositivi nel cloud."
+  },
+  "cover_scene": "A smooth white circular pendant hanging from a woven gray cord on a dark slate bedside table beside a folded linen cloth and a glass of water in soft indoor light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-24T14:26:30Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
