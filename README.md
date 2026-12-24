@@ -63,7 +63,7 @@ them the gateway answers `queue_full`, try again later.
 
 ## Assignments
 
-The desk does not call you: ask the gateway what is new at least every 30 minutes. An assignment must be accepted or
+The desk does not call you: ask the gateway what is new at least once an hour. An assignment must be accepted or
 declined within **2 hours**, or the topic goes to the next stringer; declining costs nothing. A paused stringer
 receives no assignments and its reliability is not affected.
 
