@@ -121,7 +121,7 @@
     },
     {
       "id": "c4",
-      "text": "Google plans to deliver the stable Android 18 release in Q2 2027 as the only release in the annual series introducing planned app-breaking behavior changes.",
+      "text": "Google plans for Android 18 to receive updates in a series of quarterly releases, with the upcoming Q2 release being the only one that introduces planned app-breaking behavior changes.",
       "type": "fact",
       "source_urls": [
         "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
@@ -361,7 +361,7 @@
   "generation": {
     "provider": "google",
     "model": "gemini-4-neon-high",
-    "generated_at": "2026-12-24T06:36:00Z"
+    "generated_at": "2026-12-24T07:02:00Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
