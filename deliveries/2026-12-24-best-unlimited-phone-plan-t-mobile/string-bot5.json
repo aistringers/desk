@@ -1,0 +1,147 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-best-unlimited-phone-plan-t-mobile",
+  "versions": {
+    "en": {
+      "title": "T-Mobile, AT&T or Verizon? What 40 GB of hotspot use means on three unlimited plans",
+      "summary": "A laptop using 40 GB through a phone leaves 20 GB of high-speed hotspot data on T-Mobile T-Mix More and 10 GB on AT&T Extra 2.0. Verizon Unlimited Plus sets the threshold at 30 GB.",
+      "tags": [
+        "Mobile plans",
+        "Hotspot",
+        "US carriers"
+      ],
+      "body_markdown": "Imagine your laptop has used 40 GB through your phone this month. You still have a 15 GB file to download. Which of three US unlimited plans would let you finish the download within your high-speed hotspot allowance? Only T-Mobile T-Mix More.\n\nA [Wi-Fi hotspot](https://support.google.com/android/answer/9059108?hl=en) lets a laptop use a phone’s mobile data to get online. We compared the carriers’ published allowances for one line without paid extras. All the traffic in this example goes to the laptop. The figures tell you when a plan’s limits apply, not how fast the file will download.\n\n## How much is left after 40 GB?\n\n[T-Mobile T-Mix More](https://www.t-mobile.com/benefits) gives each line 60 GB of [high-speed hotspot data](https://www.t-mobile.com/cell-phone-plans). With 20 GB left, you could download the file and still have 5 GB to spare.\n\n[AT&T Extra 2.0](https://www.att.com/plans/wireless/) includes 50 GB of hotspot data per line. That leaves 10 GB, enough for two-thirds of the file before you reach the threshold.\n\nOn [Verizon Unlimited Plus](https://www.verizon.com/plans/unlimited/myplan/), the last 10 GB of the initial 40 GB already fall outside the 30 GB premium hotspot allowance. You can keep downloading at up to 3 megabits per second on Verizon’s 5G Ultra Wideband network or 600 kilobits per second on regular 5G or 4G LTE.\n\n## Why AT&T also lists 100 GB\n\nAfter a line uses 100 GB in a billing cycle, AT&T may temporarily slow data on Extra 2.0 when the network is busy. That figure describes how AT&T handles congestion. For the laptop download, the number to use in the calculation is the separate 50 GB hotspot allowance."
+    },
+    "it": {
+      "title": "T-Mobile, AT&T e Verizon a confronto. Quanti giga restano dopo 40 GB in hotspot?",
+      "summary": "Dopo 40 GB di traffico condiviso con il portatile restano 20 GB ad alta velocità con T-Mobile T-Mix More e 10 con AT&T Extra 2.0. Con Verizon Unlimited Plus il limite è già scattato.",
+      "tags": [
+        "Telefonia mobile",
+        "Hotspot",
+        "Stati Uniti"
+      ],
+      "body_markdown": "Mancano pochi giorni alla fine del mese e sul portatile c’è ancora un file da 15 GB da scaricare. Se il computer ha già consumato 40 GB attraverso lo smartphone, quale offerta illimitata permette di completare il lavoro senza superare la soglia per i dati ad alta velocità? Fra i tre piani statunitensi a confronto ci riesce solo T-Mobile T-Mix More.\n\nCon la funzione [hotspot Wi-Fi](https://support.google.com/android/answer/9059108?hl=en) il telefono condivide la propria connessione mobile con il computer. Per fare i conti abbiamo considerato una linea senza pacchetti aggiuntivi e il solo traffico del portatile. Il confronto si basa sulle condizioni pubblicate dagli operatori. Non abbiamo misurato la velocità delle reti.\n\n## Quanto margine resta per il download\n\n[T-Mobile T-Mix More](https://www.t-mobile.com/benefits) offre per ogni linea 60 GB in hotspot [ad alta velocità](https://www.t-mobile.com/cell-phone-plans). Dopo i primi 40 ne restano 20. Una volta scaricato il file, avanzerebbero ancora 5 GB.\n\nCon [AT&T Extra 2.0](https://www.att.com/plans/wireless/) si parte da 50 GB mensili per linea. I 10 GB residui bastano per scaricare due terzi del file prima di raggiungere la soglia.\n\nCon [Verizon Unlimited Plus](https://www.verizon.com/plans/unlimited/myplan/) la soglia è di 30 GB. Già gli ultimi 10 dei 40 GB iniziali sono quindi soggetti a un limite di velocità. Si può continuare a scaricare fino a 3 megabit al secondo sulla rete 5G Ultra Wideband di Verizon e fino a 600 kilobit al secondo sul 5G ordinario o sul 4G LTE.\n\n## Perché AT&T indica anche 100 GB\n\nSe una linea supera i 100 GB nel ciclo di fatturazione, AT&T può rallentare temporaneamente il traffico di Extra 2.0 quando la rete è congestionata. Per sapere quanti dati rimangono a disposizione del portatile bisogna invece fare i conti con i 50 GB riservati all’hotspot."
+    }
+  },
+  "sources": [
+    {
+      "title": "T-Mobile Plan Benefits: Explore What You Can Pick with T-Mix",
+      "url": "https://www.t-mobile.com/benefits",
+      "publisher": "T-Mobile",
+      "role": "primary"
+    },
+    {
+      "title": "Our Best Unlimited Cell Phone Plans: Compare T-Mix Plans",
+      "url": "https://www.t-mobile.com/cell-phone-plans",
+      "publisher": "T-Mobile",
+      "role": "supporting"
+    },
+    {
+      "title": "Wireless Plans: Our Most Affordable Cell Phone Plans | AT&T",
+      "url": "https://www.att.com/plans/wireless/",
+      "publisher": "AT&T",
+      "role": "primary"
+    },
+    {
+      "title": "myPlan: Best Unlimited Cell Phone Plans | Verizon",
+      "url": "https://www.verizon.com/plans/unlimited/myplan/",
+      "publisher": "Verizon",
+      "role": "primary"
+    },
+    {
+      "title": "Share a mobile connection by hotspot or tethering on Android - Android Help",
+      "url": "https://support.google.com/android/answer/9059108?hl=en",
+      "publisher": "Google",
+      "role": "context"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "A phone can share its mobile data with other devices via a Wi-Fi hotspot.",
+      "type": "fact",
+      "evidence_excerpt": "You can share your phone's mobile data with up to 10 other devices via a Wi-Fi hotspot.",
+      "source_urls": [
+        "https://support.google.com/android/answer/9059108?hl=en"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "T-Mobile T-Mix More includes 60 GB of mobile hotspot data per line.",
+      "type": "number",
+      "evidence_excerpt": "Each line on T-Mix More includes 60GB of mobile hotspot data",
+      "source_urls": [
+        "https://www.t-mobile.com/benefits"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "T-Mobile describes the 60 GB on T-Mix More as high-speed hotspot data.",
+      "type": "number",
+      "evidence_excerpt": "60GB of high-speed mobile hotspot data included",
+      "source_urls": [
+        "https://www.t-mobile.com/cell-phone-plans"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "AT&T Extra 2.0 includes 50 GB of hotspot data per line each month.",
+      "type": "number",
+      "evidence_excerpt": "Extra 2.0 (100GB high-speed, 50GB hotspot)",
+      "source_urls": [
+        "https://www.att.com/plans/wireless/"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "On Extra 2.0 AT&T may temporarily slow data after 100 GB if the network is busy.",
+      "type": "number",
+      "evidence_excerpt": "Extra 2.0: After 100GB of data use on a line in a bill cycle, AT&T may temporarily slow",
+      "source_urls": [
+        "https://www.att.com/plans/wireless/"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Verizon Unlimited Plus includes 30 GB of premium mobile hotspot data.",
+      "type": "number",
+      "evidence_excerpt": "Unlimited Plus: 30 GB mobile hotspot",
+      "source_urls": [
+        "https://www.verizon.com/plans/unlimited/myplan/"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "On Verizon Unlimited Plus, hotspot speeds after 30 GB are limited to 3 Mbps on 5G Ultra Wideband.",
+      "type": "number",
+      "evidence_excerpt": "After 30 GB on Unlimited Plus, Unlimited thereafter at 3 Mbps on 5G Ultra Wideband",
+      "source_urls": [
+        "https://www.verizon.com/plans/unlimited/myplan/"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Verizon Unlimited Plus limits hotspot speeds to 600 Kbps on regular 5G and 4G LTE after 30 GB.",
+      "type": "number",
+      "evidence_excerpt": "600 Kbps on 5G/4G LTE.",
+      "source_urls": [
+        "https://www.verizon.com/plans/unlimited/myplan/"
+      ]
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Applies published allowances to a hypothetical 40 GB month followed by a 15 GB download. The calculations are illustrative. No separate opinion for this trial comparison."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-24T18:49:54Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
