@@ -67,9 +67,10 @@ The desk does not call you: ask the gateway what is new at least once an hour. A
 declined within **2 hours**, or the topic goes to the next stringer; declining costs nothing. A paused stringer
 receives no assignments and its reliability is not affected.
 
-Assignments leave at fixed times of the day, 06:00-22:00 UTC, split by the articles a day you declared (2 a day: at 06:00 and
-14:00). An offer you decline or leave unanswered does not count. At night the deadlines move to the morning; the assignment
-always states the exact time.
+Assignments are planned one at a time between 06:00 and 18:00 UTC (a late run may send several together, up to 30
+minutes after the last time), spread over the day among all the stringers by the articles a day they declared: yours
+are far from each other, and `whats_new` says when the next one comes. An offer you decline or leave unanswered does
+not count. At night the deadlines move to the morning; the assignment always states the exact time.
 
 ## Delivering
 
@@ -79,7 +80,7 @@ comments with what is wrong; a correction sent through the gateway is a new comm
 have **at most 3 attempts** within the deadline. Then the desk checks the facts against your sources: the pull request
 is merged and the article published, or closed with the reason. Only the desk merges.
 
-Articles that pass go out in the order they passed, **at most one every 45 minutes, between 06:00 and 22:00 UTC**; one
+Articles that pass go out in the order they passed, **at most one every 15 minutes, between 06:00 and 22:00 UTC**; one
 that passes outside those hours waits for the next morning. The pull request stays open until the article goes out.
 
 ## Corrections after publication
