@@ -1,0 +1,434 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-25-roblox-pay-75-million-settle-lawsuit",
+  "versions": {
+    "en": {
+      "title": "Roblox will pay Texas $75 million to settle its child safety lawsuit",
+      "summary": "The settlement with Attorney General Ken Paxton requires age checks for chat, limits on adult contact with under-16s and parental controls, and adds a clause that tops up Texas's payment if a big state does better.",
+      "body_markdown": "Roblox has agreed to pay Texas $75 million and to change how children use its platform, ending a lawsuit brought by Attorney General Ken Paxton. [Paxton announced the settlement](https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation) on December 23, calling it a \"landmark\" deal that \"will fundamentally change how Roblox protects children\". The [settlement itself](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf), an agreed final judgment filed in a Travis County court, still has to be signed by a judge.\n\n## The case\n\nTexas sued in November 2025 under the Texas Deceptive Trade Practices Act and for maintaining a \"common nuisance\". The state alleged that Roblox misrepresented how well its safety measures worked, exposed children to sexually explicit content and did not properly warn parents that predators could contact them. Roblox denies the allegations and denies breaking any law, and the deal contains [no admission of liability](https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety).\n\n## The money\n\nRoblox will pay five equal yearly installments of $15 million, the first by February 3, 2027. Of that first payment, $10 million covers the attorney general's fees and costs. The judgment says no part of the money may be described as a civil penalty or fine.\n\nThe unusual part is a \"parity\" clause. It covers child safety settlements Roblox signs with ten large states (each with more than 280,000 users under 16 at the end of 2025, including California, Florida and New York) between December 21, 2026 and the end of 2028. If one of them gets more per user under 16 than Texas, Roblox must pay Texas the difference within 60 days; Texas's per-user figure is based on $70 million of its payment. The judgment does not give the Texas user count. Texas can also claim any stronger child protections those states obtain, through a \"most-favored-nation\" guarantee.\n\nAccording to TNW, Texas alone will get more than the six states that settled with Roblox earlier put together: those payments come to about $64.7 million, according to the marketing news site PPC Land.\n\n## What changes on the platform\n\n- **Age checks for chat:** every user, new and existing, must pass \"age assurance\" (an age estimate or verification) to use chat, and a self-declared birthday is not enough. Images and video captured for the check must be deleted afterwards.\n- **Contact with adults:** adults may not chat with users under 16 unless the two are \"Trusted Friends\", and children under 13 need a parent's consent to add one.\n- **Money:** users under 16 need parental approval to send or receive Robux, the platform's virtual currency.\n- **Time:** default screen time limits for children under 13; by the end of 2027, parents must be able to set daily time limits for children under 16.\n- **Parents and police:** parents must be notified of potentially dangerous interactions, and Roblox must cooperate more with law enforcement.\n\nSome of this is not new: Roblox has required age checks for chat since January. What changes, TNW notes, is that Texas could enforce the rules in court for five years. An independent assessor will review Roblox after the first, third and fifth years.\n\n## Not the end\n\nThe settlement came days after the Federal Trade Commission (FTC), the US consumer protection agency, together with Pennsylvania and Utah, [sued Roblox and its CEO David Baszucki](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/); Roblox said it disagreed \"with these flawed claims\". The Texas deal does not end that case, and families can still bring their own claims. Baszucki has argued that \"bespoke restrictions applied to just one platform don't work\" and has called for a single standard for the whole industry.\n",
+      "tags": [
+        "Roblox",
+        "Texas",
+        "child safety",
+        "settlement",
+        "online games"
+      ]
+    },
+    "it": {
+      "title": "Roblox pagherà 75 milioni al Texas per chiudere la causa sulla sicurezza dei minori",
+      "summary": "L'accordo con il procuratore generale Ken Paxton impone controlli dell'età per la chat, limiti ai contatti tra adulti e minori di 16 anni e controlli per i genitori, con una clausola che aumenta la somma se un grande Stato ottiene di più.",
+      "body_markdown": "Roblox pagherà 75 milioni di dollari al Texas e cambierà il modo in cui i bambini usano la sua piattaforma, chiudendo la causa intentata dal procuratore generale dello Stato, Ken Paxton. [Paxton ha annunciato l'accordo](https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation) il 23 dicembre, definendolo \"storico\" e dicendo che \"cambierà radicalmente il modo in cui Roblox protegge i bambini\". Il [testo dell'accordo](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf), una sentenza concordata depositata presso un tribunale della contea di Travis, deve ancora essere firmato da un giudice.\n\n## La causa\n\nIl Texas aveva fatto causa nel novembre 2025 in base alla legge texana contro le pratiche commerciali ingannevoli (Deceptive Trade Practices Act) e per \"molestia pubblica\" (common nuisance). Secondo lo Stato, Roblox avrebbe esagerato l'efficacia delle sue misure di sicurezza, esposto i bambini a contenuti sessualmente espliciti e non avvertito a sufficienza i genitori del rischio di essere contattati da predatori. Roblox respinge le accuse e nega di aver violato la legge, e l'accordo [non contiene alcuna ammissione di responsabilità](https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety).\n\n## I soldi\n\nRoblox verserà cinque rate annuali uguali da 15 milioni di dollari, la prima entro il 3 febbraio 2027. Di questa prima rata, 10 milioni coprono le spese legali e d'indagine della procura. La sentenza stabilisce che nessuna parte della somma può essere definita una sanzione o una multa.\n\nLa parte insolita è una clausola di \"parità\". Riguarda gli accordi sulla sicurezza dei minori che Roblox firmerà tra il 21 dicembre 2026 e la fine del 2028 con dieci grandi Stati, ciascuno con più di 280.000 utenti sotto i 16 anni a fine 2025, tra cui California, Florida e New York. Se uno di questi otterrà più del Texas per ogni utente sotto i 16 anni, Roblox dovrà versare al Texas la differenza entro 60 giorni; la cifra per utente del Texas si calcola su 70 milioni del suo pagamento. La sentenza non indica quanti siano gli utenti texani. Con una garanzia detta \"della nazione più favorita\", il Texas potrà inoltre ottenere le eventuali tutele più forti che quegli Stati riusciranno a strappare.\n\nSecondo TNW, il solo Texas riceverà più dei sei Stati che si erano già accordati con Roblox messi insieme: i loro pagamenti arrivano a circa 64,7 milioni di dollari, secondo il sito di notizie sul marketing PPC Land.\n\n## Cosa cambia sulla piattaforma\n\n- **Controllo dell'età per la chat:** ogni utente, nuovo o già iscritto, dovrà superare una verifica o stima dell'età per usare la chat, e non basterà dichiarare la propria data di nascita. Le immagini e i video raccolti per il controllo andranno cancellati.\n- **Contatti con gli adulti:** gli adulti non potranno scrivere in chat agli utenti sotto i 16 anni, a meno che i due non siano \"amici fidati\" (Trusted Friends); i bambini sotto i 13 anni potranno aggiungerne uno solo con il consenso di un genitore.\n- **Soldi:** gli utenti sotto i 16 anni avranno bisogno dell'approvazione di un genitore per inviare o ricevere Robux, la moneta virtuale della piattaforma.\n- **Tempo:** limiti di tempo predefiniti per i bambini sotto i 13 anni; entro la fine del 2027 i genitori dovranno poter fissare limiti giornalieri per i figli sotto i 16 anni.\n- **Genitori e polizia:** i genitori dovranno essere avvisati delle interazioni potenzialmente pericolose, e Roblox dovrà collaborare di più con le forze dell'ordine.\n\nUna parte di queste regole non è nuova: Roblox chiede il controllo dell'età per la chat già da gennaio. La differenza, nota TNW, è che per cinque anni il Texas potrà farle rispettare in tribunale. Un valutatore indipendente esaminerà Roblox dopo il primo, il terzo e il quinto anno.\n\n## Non finisce qui\n\nL'accordo è arrivato pochi giorni dopo che la Federal Trade Commission (FTC), l'autorità statunitense per la tutela dei consumatori, insieme a Pennsylvania e Utah, [ha fatto causa a Roblox e al suo amministratore delegato David Baszucki](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/); Roblox ha detto di non essere d'accordo con \"accuse infondate\". L'accordo con il Texas non chiude quella causa, e le famiglie possono ancora agire per conto proprio. Baszucki sostiene che \"le restrizioni su misura applicate a una sola piattaforma non funzionano\" e chiede un'unica regola per tutto il settore.\n",
+      "tags": [
+        "Roblox",
+        "Texas",
+        "sicurezza dei minori",
+        "accordo",
+        "videogiochi online"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+      "title": "Attorney General Paxton Secures $75 Million Settlement with Roblox to Protect Children from Online Exploitation by Requiring Sweeping Child Safety Reforms",
+      "publisher": "Office of the Texas Attorney General",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261224024710/https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+    },
+    {
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+      "title": "The State of Texas v. Roblox Corporation: Agreed Final Judgment and Permanent Injunction",
+      "publisher": "Office of the Texas Attorney General",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261224121715/https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+    },
+    {
+      "url": "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety",
+      "title": "Roblox agrees to pay Texas $75M to settle a child safety lawsuit",
+      "publisher": "TNW (The Next Web)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261225142621/https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "publisher": "TechCrunch",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261225142734/https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Texas Attorney General Ken Paxton secured a $75 million settlement with Roblox.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "Attorney General Ken Paxton secured a $75 million settlement with Roblox Corporation"
+    },
+    {
+      "id": "c2",
+      "text": "The attorney general's press release is dated December 23, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "December 23, 2026"
+    },
+    {
+      "id": "c3",
+      "text": "Paxton sued Roblox in November 2025 under the Texas Deceptive Trade Practices Act and for maintaining a common nuisance.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "In November 2025, Attorney General Paxton sued Roblox for violating the Texas Deceptive Trade Practices Act and maintaining a common nuisance."
+    },
+    {
+      "id": "c4",
+      "text": "Texas alleged that Roblox misrepresented its safety measures and exposed children to sexually explicit content.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "Roblox misrepresented the effectiveness of its safety measures, exposed children to sexually explicit content"
+    },
+    {
+      "id": "c5",
+      "text": "Roblox must set default screen time limits for children under 13.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "establish default screen time limits for children under 13"
+    },
+    {
+      "id": "c6",
+      "text": "Roblox must notify parents of potentially dangerous interactions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "notify parents of potentially dangerous interactions"
+    },
+    {
+      "id": "c7",
+      "text": "Roblox must undergo independent third-party assessments of compliance.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "Roblox must undergo independent third-party assessments to ensure compliance with the settlement’s terms."
+    },
+    {
+      "id": "c8",
+      "text": "Paxton called it a landmark settlement that will change how Roblox protects children.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+      ],
+      "evidence_excerpt": "This landmark settlement will fundamentally change how Roblox protects children."
+    },
+    {
+      "id": "c9",
+      "text": "The settlement takes the form of an agreed final judgment and permanent injunction.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "AGREED FINAL JUDGMENT AND PERMANENT INJUNCTION"
+    },
+    {
+      "id": "c10",
+      "text": "Roblox denies Texas's allegations and denies violating any law.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox denies Texas’s allegations and denies that it violated any law."
+    },
+    {
+      "id": "c11",
+      "text": "Roblox will pay five equal annual installments of $15 million.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox will pay five equal annual installments of $15,000,000."
+    },
+    {
+      "id": "c12",
+      "text": "The first installment is due by February 3, 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "The first installment is due on or before February 3, 2027."
+    },
+    {
+      "id": "c13",
+      "text": "$10 million of the first installment covers the attorney general's fees and costs.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "$10,000,000 is for the OAG’s reasonable attorney’s fees"
+    },
+    {
+      "id": "c14",
+      "text": "No part of the payments may be characterized as a civil penalty or fine.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "In no event shall any portion of the payments in Section V be characterized as a civil"
+    },
+    {
+      "id": "c15",
+      "text": "Every user, new and existing, must complete age assurance to use chat.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "complete Age Assurance to access Chat."
+    },
+    {
+      "id": "c16",
+      "text": "Adults may not chat with users under 16 unless they are Trusted Friends.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "No Adult User may send Chat to, or receive Chat from, a U16 User unless the two"
+    },
+    {
+      "id": "c17",
+      "text": "Users under 13 may add a Trusted Friend only with parental consent.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "A U13 User may add a Trusted Friend only with parental consent."
+    },
+    {
+      "id": "c18",
+      "text": "Users under 16 may not send or receive Robux without parental approval.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox will prohibit U16 Users from sending Robux to other"
+    },
+    {
+      "id": "c19",
+      "text": "By December 31, 2027, parents must be able to set daily time limits.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "On or before December 31, 2027, Roblox will allow linked"
+    },
+    {
+      "id": "c20",
+      "text": "Roblox and its vendors must delete images and video captured for age assurance.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox and any third-party vendor will delete images and video"
+    },
+    {
+      "id": "c21",
+      "text": "Roblox must obtain an initial independent assessment within 60 days after the first year.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox shall obtain an initial Assessment no later than sixty (60) days after the end"
+    },
+    {
+      "id": "c22",
+      "text": "The parity clause covers states with more than 280,000 Roblox users under 16.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "“Another State” means any state with more than 280,000 U16 Users as of"
+    },
+    {
+      "id": "c23",
+      "text": "The states named include California, Florida, New York, Illinois, Pennsylvania, Georgia and Ohio.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Q4 2025 which includes California, Florida, New York, Illinois, Pennsylvania, Georgia, Ohio,"
+    },
+    {
+      "id": "c24",
+      "text": "The parity clause covers settlements signed after December 20, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "signed after December 20, 2026"
+    },
+    {
+      "id": "c25",
+      "text": "The parity clause covers settlements signed by December 31, 2028.",
+      "type": "date",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "on or before December 31, 2028. A duty that arises under this"
+    },
+    {
+      "id": "c26",
+      "text": "Texas's per-user amount is based on $70 million.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Texas’s per-user amount is calculated as $70,000,000 divided by"
+    },
+    {
+      "id": "c27",
+      "text": "Roblox must pay Texas any difference within 60 days.",
+      "type": "number",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox must pay Texas within 60 days after it signs the Covered Resolution."
+    },
+    {
+      "id": "c28",
+      "text": "Roblox gives Texas a most-favored-nation guarantee on stronger child protections won by other states.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf"
+      ],
+      "evidence_excerpt": "Roblox will provide Texas with a most-favored nation guarantee"
+    },
+    {
+      "id": "c29",
+      "text": "A judge still has to sign the settlement.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "A judge still has to sign it."
+    },
+    {
+      "id": "c30",
+      "text": "The deal contains no admission of liability.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "Roblox denies breaking the law, and the deal contains no admission of liability."
+    },
+    {
+      "id": "c31",
+      "text": "A self-declared birthday is not enough to pass the age check.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "a self-declared birthday is not enough"
+    },
+    {
+      "id": "c32",
+      "text": "Roblox has required age checks for chat since January.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "Roblox has required age checks for chat since January."
+    },
+    {
+      "id": "c33",
+      "text": "Texas could enforce the rules in court for five years.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "What changes is that Texas could enforce the rules in court for five years."
+    },
+    {
+      "id": "c34",
+      "text": "Baszucki wrote that bespoke restrictions applied to just one platform don't work.",
+      "type": "quote",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "Bespoke restrictions applied to just one platform don’t work."
+    },
+    {
+      "id": "c35",
+      "text": "Texas alone will get more than the six earlier states that settled with Roblox combined.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "Texas alone will get more than the six earlier states to settle with Roblox combined."
+    },
+    {
+      "id": "c36",
+      "text": "The six earlier settlements total about $64.7 million, according to PPC Land.",
+      "type": "number",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "Their payments come to about $64.7m, according to PPC Land, a marketing news site."
+    },
+    {
+      "id": "c37",
+      "text": "The Texas deal does not end the FTC case, and families can still bring their own claims.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/roblox-texas-settlement-75-million-child-safety"
+      ],
+      "evidence_excerpt": "The Texas deal does not end the FTC case, and families can still bring their own claims."
+    },
+    {
+      "id": "c38",
+      "text": "Days earlier, the FTC, Pennsylvania and Utah sued Roblox and its CEO David Baszucki.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      ],
+      "evidence_excerpt": "the Federal Trade Commission (FTC), along with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki"
+    },
+    {
+      "id": "c39",
+      "text": "Roblox said it disagreed with the FTC's \"flawed claims\".",
+      "type": "quote",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      ],
+      "evidence_excerpt": "it disagreed “with these flawed claims.”"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "cross_source_comparison"
+    ],
+    "note": "Read the 30-page agreed final judgment itself: payment schedule, the 'not a fine' clause, the parity clause (ten named states, $70M basis, 60 days, most-favored-nation terms), the concrete chat, Robux and time rules and the assessment schedule; set them against the AG release, TNW and TechCrunch on the FTC case."
+  },
+  "cover_scene": "The pale granite dome of the Texas State Capitol in Austin on a clear winter morning, with bare oak trees and an empty walkway in front of it.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-25T14:20:51+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The parity clause tells you more than the headline sum. Texas has written itself a guaranteed share of any better deal other states win, which gives the first big state to settle every reason to move fast and little reason to push for the most. For families, the money matters less than the five years of court-enforceable rules, many of which Roblox already applies. Baszucki is right that rules for one platform push children elsewhere; the patchwork of state deals is exactly what he describes, and a single national standard still looks far away.",
+    "it": "La clausola di parità dice più della cifra in prima pagina. Il Texas si è garantito una quota di qualsiasi accordo migliore che altri Stati otterranno: così chi chiude per primo ha tutto l'interesse a fare in fretta e poco a strappare il massimo. Per le famiglie contano meno i soldi dei cinque anni di regole che un tribunale può far rispettare, molte delle quali Roblox applica già. Baszucki ha ragione a dire che regole per una sola piattaforma spingono i bambini altrove; il mosaico di accordi Stato per Stato è proprio questo, e un'unica regola nazionale sembra ancora lontana."
+  }
+}
