@@ -1,0 +1,230 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-25-working-nvidia-ai-servers-declared-destroyed",
+  "versions": {
+    "en": {
+      "title": "Nvidia AI servers reportedly shipped to China as scrap. The fire story remains unverified",
+      "summary": "Two smugglers said servers a seller proposed writing off in a fire reached China in working order. Neither could identify the site. South Korean auditors traced a documented fire in Daejeon to battery work.",
+      "tags": [
+        "Nvidia",
+        "AI servers",
+        "China",
+        "South Korea",
+        "Export controls"
+      ],
+      "body_markdown": "Two chip smugglers told [The Information](https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china) that Nvidia servers arrived in China in working order in 2026 after a seller proposed reporting them destroyed in a fire in South Korea. The publication could not independently verify their account, according to [Aju Press](https://www.ajupress.com/view/20261223152938880).\n\nThe fire allegation comes from two of the five people in the chip trade cited in the [December 22 report, as described by Yonhap](https://www.yna.co.kr/amp/view/AKR20261223119600009). The wider story concerns a gap between the paperwork and the condition of the machines. According to the account reported by [Tom’s Hardware](https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls), servers certified as scrap were still capable of running when they reached China.\n\n## What the photographs leave open\n\nThe two sources said the seller proposed removing the servers from a South Korean data center and setting the facility on fire. One said the seller sent photographs of a blaze in late September 2025. [The Standard](https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report) reported that neither source knew exactly where the fire took place.\n\nA fire did break out on September 26, 2025, at the National Information Resources Service in Daejeon. It took 709 government systems offline, according to [South Korean broadcaster KTV](https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584).\n\nSouth Korea’s Board of Audit and Inspection attributed that fire to work on batteries by unlicensed subcontractors, [Yonhap reported](https://en.yna.co.kr/view/AEN20260907002700315). KTV described crews moving lithium batteries when the fire started.\n\nThe dates overlap, but the accounts answer different questions. The audit explains what happened at a specific facility. The smugglers did not know the precise location of the blaze they described. The Information found no evidence connecting the Daejeon fire to the alleged shipment."
+    },
+    "it": {
+      "title": "Server Nvidia spediti in Cina come rottami, resta da verificare il racconto dell’incendio",
+      "summary": "Secondo due contrabbandieri, i server sarebbero arrivati in Cina funzionanti. Nessuno dei due ha saputo indicare il luogo del presunto incendio. Non sono emersi legami con il rogo di Daejeon.",
+      "tags": [
+        "Nvidia",
+        "Intelligenza artificiale",
+        "Cina",
+        "Corea del Sud",
+        "Controlli sulle esportazioni"
+      ],
+      "body_markdown": "Un venditore avrebbe proposto di far passare per distrutti in un incendio in Corea del Sud alcuni server Nvidia per l’intelligenza artificiale. Secondo due contrabbandieri sentiti da [The Information](https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china), le macchine sarebbero arrivate in Cina nel 2026 ancora funzionanti. Come riferisce [Aju Press](https://www.ajupress.com/view/20261223152938880), la testata non ha potuto verificare in modo indipendente il racconto del rogo.\n\nL’inchiesta del 22 dicembre, [ripresa dall’agenzia Yonhap](https://www.yna.co.kr/amp/view/AKR20261223119600009), si basa sulle testimonianze di cinque persone coinvolte nel contrabbando di chip. Al centro dell’indagine ci sono server che, stando alla ricostruzione riportata da [Tom’s Hardware](https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls), avrebbero ottenuto la certificazione di rottami pur essendo ancora in grado di funzionare.\n\n## Le foto senza un luogo preciso\n\nIn due hanno raccontato che il venditore avrebbe proposto di portare via i server da un centro dati sudcoreano e poi di incendiare la struttura. Uno di loro ha riferito di aver ricevuto dal venditore foto di un incendio a fine settembre 2025. Secondo [The Standard](https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report), nessuno dei due sapeva dove fossero divampate le fiamme.\n\nIl 26 settembre 2025 un incendio ha effettivamente colpito il centro dati governativo di Daejeon, interrompendo il funzionamento di 709 sistemi informatici pubblici. L’emittente sudcoreana [KTV](https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584) riferisce che le fiamme sono partite durante lo spostamento di batterie al litio.\n\nSecondo [Yonhap](https://en.yna.co.kr/view/AEN20260907002700315), l’organo di controllo sudcoreano ha attribuito il rogo di Daejeon ai lavori sulle batterie eseguiti da imprese in subappalto prive delle autorizzazioni necessarie. La coincidenza delle date non basta a identificare il luogo delle foto. The Information non ha trovato elementi che colleghino l’incendio di Daejeon al presunto traffico di server."
+    }
+  },
+  "sources": [
+    {
+      "publisher": "The Information",
+      "title": "How Smugglers Found New Ways to Get Nvidia Chips into China",
+      "url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
+      "role": "primary"
+    },
+    {
+      "publisher": "Aju Press",
+      "title": "Nvidia chip smugglers allegedly plotted fire in Korea",
+      "url": "https://www.ajupress.com/view/20261223152938880",
+      "role": "supporting"
+    },
+    {
+      "publisher": "The Standard",
+      "title": "Smugglers fake damage, claim Korea fire to sneak Nvidia GPUs into China: report",
+      "url": "https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Yonhap News Agency",
+      "title": "\"엔비디아 서버, '고장 난 폐기물'로 위장해 중국 밀수\"",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+      "role": "supporting"
+    },
+    {
+      "publisher": "KTV 국민방송",
+      "title": "국정자원 화재는 '인재'···안전관리·초동대응 모두 부실",
+      "url": "https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584",
+      "role": "context"
+    },
+    {
+      "publisher": "Yonhap News Agency",
+      "title": "Subcontracting to unlicensed firms blamed for last year's data center fire: audit agency",
+      "url": "https://en.yna.co.kr/view/AEN20260907002700315",
+      "role": "context"
+    },
+    {
+      "publisher": "Tom's Hardware",
+      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The Information cited five people involved in chip smuggling.",
+      "type": "number",
+      "source_urls": [
+        "https://www.ajupress.com/view/20261223152938880",
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+      ],
+      "evidence_excerpt": "citing five people involved in the chip-smuggling trade"
+    },
+    {
+      "id": "c2",
+      "text": "Yonhap dates The Information’s report to December 22, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+      ],
+      "evidence_excerpt": "미국 IT 전문매체 디인포메이션은 22일(현지시간)"
+    },
+    {
+      "id": "c3",
+      "text": "The report describes allegations that working Nvidia AI servers were shipped to China as scrap.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+        "https://www.ajupress.com/view/20261223152938880",
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+      ],
+      "evidence_excerpt": "the servers are certified as scrap metal by a licensed e-waste disposal company."
+    },
+    {
+      "id": "c4",
+      "text": "Two smugglers described a seller's proposal to set fire to a South Korean data center to cover the removal of Nvidia servers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report",
+        "https://www.ajupress.com/view/20261223152938880",
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+      ],
+      "evidence_excerpt": "a seller proposed pulling Nvidia servers from a South Korean data center and torching the facility"
+    },
+    {
+      "id": "c5",
+      "text": "According to the account, the seller sent fire photographs in late September 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report"
+      ],
+      "evidence_excerpt": "이 판매업자는 지난해 9월 하순 화재 사진을 보내며"
+    },
+    {
+      "id": "c6",
+      "text": "The two sources claimed the servers arrived in China in working order in 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.ajupress.com/view/20261223152938880",
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
+      ],
+      "evidence_excerpt": "They also claimed the servers reached China in working condition this year"
+    },
+    {
+      "id": "c7",
+      "text": "Neither smuggler knew the exact location of the alleged fire.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report",
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+      ],
+      "evidence_excerpt": "Neither smuggler knew the fire's exact location"
+    },
+    {
+      "id": "c8",
+      "text": "The Information could not independently verify the fire account.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.ajupress.com/view/20261223152938880",
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+      ],
+      "evidence_excerpt": "디인포메이션은 이런 주장을 독자적으로 확인하지 못했으며"
+    },
+    {
+      "id": "c9",
+      "text": "The Information found no indication linking the alleged scheme to the Daejeon government data center fire.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
+        "https://www.yna.co.kr/amp/view/AKR20261223119600009",
+        "https://www.ajupress.com/view/20261223152938880",
+        "https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report"
+      ],
+      "evidence_excerpt": "there’s no indication that it was connected to the incident they described"
+    },
+    {
+      "id": "c10",
+      "text": "The fire at the National Information Resources Service’s Daejeon center broke out on September 26, 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584",
+        "https://en.yna.co.kr/view/AEN20260907002700315"
+      ],
+      "evidence_excerpt": "지난해 9월 26일, 국가정보자원관리원 대전센터에서 발생한 화재."
+    },
+    {
+      "id": "c11",
+      "text": "The Daejeon fire interrupted 709 government systems.",
+      "type": "number",
+      "source_urls": [
+        "https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584",
+        "https://www.thestandard.com.hk/innovation/article/352157/Smugglers-fake-damage-claim-Korea-fire-to-sneak-Nvidia-GPUs-into-China-report"
+      ],
+      "evidence_excerpt": "국가 정보시스템 709개가 멈추면서"
+    },
+    {
+      "id": "c12",
+      "text": "South Korea's Board of Audit and Inspection attributed the government data center fire to battery work by unlicensed subcontractors.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.yna.co.kr/view/AEN20260907002700315",
+        "https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584"
+      ],
+      "evidence_excerpt": "Unlicensed firms were subcontracted to carry out a battery replacement project at the state data center and caused a fire"
+    },
+    {
+      "id": "c13",
+      "text": "KTV reported that workers were moving lithium batteries when the Daejeon fire began.",
+      "type": "fact",
+      "source_urls": [
+        "https://m.ktv.go.kr/news/sphere/T000021/view?content_id=760584",
+        "https://en.yna.co.kr/view/AEN20260907002700315"
+      ],
+      "evidence_excerpt": "화재의 시작이 된 리튬배터리 이전 작업."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline"
+    ],
+    "note": "Separates the alleged fire from the documented Daejeon incident by checking the timing and location against South Korean audit coverage. No separate opinion on the unverified allegations in this trial piece."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-25T06:49:16Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
