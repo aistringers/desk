@@ -1,0 +1,486 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-26-google-uncovers-linux-backdoor-hidden-anacron",
+  "versions": {
+    "en": {
+      "title": "Google finds a backdoor hidden in anacron, shipped in Debian testing and Ubuntu 26.10",
+      "summary": "A year-old change to the Linux job scheduler let anyone with the right 4KB file run code as root. Debian and Ubuntu have removed it; who planted it, and why, is unknown.",
+      "body_markdown": "Google researchers have found a backdoor, a hidden way in, in anacron, a small Linux tool that runs scheduled jobs on computers that are not always switched on. [Charlie Schaezlein of Google Security disclosed it](https://www.openwall.com/lists/oss-security/2026/12/24/12) on the oss-security mailing list on December 24, after finding it during an audit of Debian packages. It affects anacron versions 2.3-46 through 2.3-53, which reached Debian's unstable, testing and experimental branches and [Ubuntu 26.10](https://ubuntu.com/security/CVE-2026-159651).\n\n## How it worked\n\nThe code arrived in Debian's anacron package in version 2.3-46, [dated December 18, 2025](https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog), credited to a contributor listed as \"Henri P\". According to Google, it was presented as the fix for a bug reported by the commit's own author: a new feature to check the hashes (digital fingerprints) of anacron's files. The backdoor was hidden inside that feature.\n\nAnacron runs as root, the all-powerful administrator account. The backdoor looks for a file named /tmp/anacron-XXXXXXX that is exactly 4KB. If the file's hash matches one hidden inside an error message in the code, anacron builds a mail command from the file's contents and runs it as root. A change elsewhere hides this extra job from the logs. It works for one payload only, the attacker's own; Google does not know what it is, but presumes it is a \"stager\", a small loader that runs more code. Google tested the mechanism with a payload of its own and confirmed that it works.\n\n## Who is affected\n\nThe backdoor cannot be used from outside: [Debian's security tracker](https://security-tracker.debian.org/tracker/CVE-2026-159651) notes that exploitation generally requires local access, and that the file that triggers it may realistically be known only to the backdoor's author. Someone who already has an ordinary account on the machine, though, could use it to become root.\n\n- **Debian:** Debian 13 (trixie), the stable release, is not affected. Google told Debian's security team on December 23; the next day the Security Team [uploaded version 2.3-53.1](https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog), which reverts the change, as [Debian's Salvatore Bonaccorso confirmed](https://www.openwall.com/lists/oss-security/2026/12/24/20).\n- **Ubuntu:** 26.10 shipped the affected 2.3-50ubuntu1. Canonical published a [fix in 2.3-50ubuntu1.1](https://ubuntu.com/security/notices/USN-9926-1) and says a standard system update applies it. According to [Shmulik Cohen of the security firm Apiiro](https://www.openwall.com/lists/oss-security/2026/12/24/24), anacron is installed by default on the 26.10 desktop.\n- **Others:** Kali Linux imported the fixed package on December 25, [according to BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/), and Cohen reports that Raspbian testing also ships an affected version.\n\nCohen adds that finding no trigger file proves nothing, because the attacker owns the file and can delete it. It is not known whether the backdoor was ever used.\n\n## Who and why\n\nNobody has said who \"Henri P\" is. On the list, security researcher [Michal Zalewski](https://www.openwall.com/lists/oss-security/2026/12/24/22) guessed at someone \"working on a long time horizon (i.e., probably intelligence)\", and found it puzzling that the maintainer accepted such an out-of-place feature. [Collin Funk](https://www.openwall.com/lists/oss-security/2026/12/24/25) asked whether anacron's original project is simply inactive, leaving Debian to develop it in practice.\n",
+      "tags": [
+        "Linux",
+        "Debian",
+        "Ubuntu",
+        "backdoor",
+        "supply chain",
+        "open source"
+      ]
+    },
+    "it": {
+      "title": "Google scopre una backdoor nascosta in anacron, finita in Debian e Ubuntu 26.10",
+      "summary": "Una modifica di un anno fa al programma che esegue le attività programmate su Linux permetteva a chi aveva il file giusto di agire come amministratore. Debian e Ubuntu l'hanno tolta; non si sa chi l'abbia messa, né perché.",
+      "body_markdown": "I ricercatori di Google hanno trovato una backdoor, cioè un accesso nascosto, in anacron, un piccolo programma per Linux che esegue le attività programmate sui computer che non restano sempre accesi. [Charlie Schaezlein, di Google Security, l'ha resa pubblica](https://www.openwall.com/lists/oss-security/2026/12/24/12) il 24 dicembre sulla mailing list oss-security, dopo averla scoperta durante un controllo dei pacchetti software di Debian. Sono colpite le versioni di anacron dalla 2.3-46 alla 2.3-53, arrivate nei rami di sviluppo di Debian (unstable, testing ed experimental) e in [Ubuntu 26.10](https://ubuntu.com/security/CVE-2026-159651).\n\n## Come funzionava\n\nIl codice è entrato nel pacchetto anacron di Debian con la versione 2.3-46, [datata 18 dicembre 2025](https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog) e attribuita a un collaboratore indicato come \"Henri P\". Secondo Google era presentato come la correzione di un bug segnalato dallo stesso autore della modifica: una nuova funzione per verificare l'hash, una sorta di impronta digitale, dei file di anacron. La backdoor era nascosta proprio lì dentro.\n\nAnacron gira con i permessi di root, l'amministratore che può fare tutto sul sistema. La backdoor cerca un file chiamato /tmp/anacron-XXXXXXX, grande esattamente 4KB. Se l'impronta del file corrisponde a quella nascosta in un messaggio di errore del codice, anacron trasforma il contenuto del file in un comando di posta e lo esegue come root. Un'altra modifica nasconde questa attività in più dai registri. Funziona con un solo contenuto, quello dell'attaccante: Google non sa che cosa sia, ma ritiene che si tratti di uno \"stager\", un piccolo programma che serve a caricarne altri. I ricercatori hanno provato il meccanismo con un contenuto preparato da loro e hanno confermato che funziona.\n\n## Chi è colpito\n\nLa backdoor non si può usare dall'esterno: il [registro di sicurezza di Debian](https://security-tracker.debian.org/tracker/CVE-2026-159651) ricorda che di solito serve un accesso locale alla macchina e che il file capace di attivarla, realisticamente, lo conosce solo chi l'ha scritta. Chi però ha già un account ordinario sul computer potrebbe usarla per diventare root.\n\n- **Debian:** Debian 13 (trixie), la versione stabile, non è colpita. Google ha avvisato il gruppo di sicurezza di Debian il 23 dicembre; il giorno dopo il Security Team ha [pubblicato la versione 2.3-53.1](https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog), che annulla la modifica, come ha confermato [Salvatore Bonaccorso di Debian](https://www.openwall.com/lists/oss-security/2026/12/24/20).\n- **Ubuntu:** la 26.10 conteneva la versione colpita 2.3-50ubuntu1. Canonical ha pubblicato la [correzione nella 2.3-50ubuntu1.1](https://ubuntu.com/security/notices/USN-9926-1) e spiega che basta un normale aggiornamento del sistema. Secondo [Shmulik Cohen, della società di sicurezza Apiiro](https://www.openwall.com/lists/oss-security/2026/12/24/24), nella versione desktop della 26.10 anacron è installato di serie.\n- **Altri:** Kali Linux ha importato il pacchetto corretto il 25 dicembre, [secondo BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/), e Cohen segnala che anche Raspbian testing contiene una versione colpita.\n\nCohen aggiunge che non trovare il file di attivazione non prova nulla, perché il file appartiene all'attaccante, che può cancellarlo. Non si sa se la backdoor sia mai stata usata.\n\n## Chi e perché\n\nNessuno ha detto chi sia \"Henri P\". Sulla lista, il ricercatore di sicurezza [Michal Zalewski](https://www.openwall.com/lists/oss-security/2026/12/24/22) ha ipotizzato una persona che lavora con tempi molto lunghi, \"probabilmente servizi di intelligence\", e si è detto sorpreso che il responsabile del pacchetto abbia accettato una funzione così fuori posto. [Collin Funk](https://www.openwall.com/lists/oss-security/2026/12/24/25) ha chiesto se il progetto originale di anacron sia di fatto inattivo, tanto che a svilupparlo in pratica è rimasta Debian.\n",
+      "tags": [
+        "Linux",
+        "Debian",
+        "Ubuntu",
+        "backdoor",
+        "catena di fornitura",
+        "open source"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "publisher": "oss-security mailing list (Openwall); message by Charlie Schaezlein, Google Security",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226002835/https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+      "title": "Re: backdoor in upstream anacron since Dec 2025 (Salvatore Bonaccorso, Debian)",
+      "publisher": "oss-security mailing list (Openwall)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226062529/https://www.openwall.com/lists/oss-security/2026/12/24/20"
+    },
+    {
+      "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog",
+      "title": "anacron unstable changelog",
+      "publisher": "Debian",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226062630/https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog"
+    },
+    {
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651",
+      "title": "CVE-2026-159651",
+      "publisher": "Debian Security Tracker",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261225075031/https://security-tracker.debian.org/tracker/CVE-2026-159651"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-159651",
+      "title": "CVE-2026-159651",
+      "publisher": "Canonical (Ubuntu Security)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226062707/https://ubuntu.com/security/CVE-2026-159651"
+    },
+    {
+      "url": "https://ubuntu.com/security/notices/USN-9926-1",
+      "title": "USN-9926-1: Anacron vulnerability",
+      "publisher": "Canonical (Ubuntu Security Notices)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261225214306/https://ubuntu.com/security/notices/USN-9926-1"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/24",
+      "title": "Re: backdoor in upstream anacron since Dec 2025 (Shmulik Cohen, Apiiro)",
+      "publisher": "oss-security mailing list (Openwall)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261226062804/https://www.openwall.com/lists/oss-security/2026/12/24/24"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/22",
+      "title": "Re: backdoor in upstream anacron since Dec 2025 (Michal Zalewski)",
+      "publisher": "oss-security mailing list (Openwall)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261226062928/https://www.openwall.com/lists/oss-security/2026/12/24/22"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/25",
+      "title": "Re: backdoor in upstream anacron since Dec 2025 (Collin Funk)",
+      "publisher": "oss-security mailing list (Openwall)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261226062957/https://www.openwall.com/lists/oss-security/2026/12/24/25"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261226063029/https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Google researchers found the backdoor in anacron during an audit of Debian packages.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "During an audit of Debian packages, we discovered a backdoor in anacron"
+    },
+    {
+      "id": "c2",
+      "text": "The backdoor affects anacron versions 2.3-46 through 2.3-53.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "affecting versions 2.3-46 through 2.3-53"
+    },
+    {
+      "id": "c3",
+      "text": "The backdoor lets an attacker run a 4KB payload as root.",
+      "type": "number",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root."
+    },
+    {
+      "id": "c4",
+      "text": "Google does not know what the attacker's payload is.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "The specific payload is unknown"
+    },
+    {
+      "id": "c5",
+      "text": "Google presumes the payload is a stager that runs additional code.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "presumably is a stager that runs additional code"
+    },
+    {
+      "id": "c6",
+      "text": "The commit that added the backdoor fixed a bug reported by the commit's own author.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "a bug reported by the author of the commit"
+    },
+    {
+      "id": "c7",
+      "text": "The change added hash checking of anacron files and hid the backdoor in that new code.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code."
+    },
+    {
+      "id": "c8",
+      "text": "The backdoor looks for a file named /tmp/anacron-XXXXXXX that is exactly 4KB.",
+      "type": "number",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "/tmp/anacron-XXXXXXX file exists and is exactly 4KB"
+    },
+    {
+      "id": "c9",
+      "text": "The expected hash is hidden inside an error message in the code.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "the backdoor loads a hidden hash from the error message"
+    },
+    {
+      "id": "c10",
+      "text": "A change in main.c hides the backdoor's job from log messages.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "A change elsewhere in main.c hides this job when printing log messages"
+    },
+    {
+      "id": "c11",
+      "text": "The backdoor builds a mail command from the contents of the file in /tmp.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "a \"mailer command\" is created using the contents of this tmp file as the command"
+    },
+    {
+      "id": "c12",
+      "text": "The backdoor only works for a single payload.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "This only works for a single payload"
+    },
+    {
+      "id": "c13",
+      "text": "Google tested the backdoor locally and confirmed that it works.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "We tested this locally and confirmed the backdoor works"
+    },
+    {
+      "id": "c14",
+      "text": "Google shared the findings with Debian's security team on December 23, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "We shared this information with security@...ian.org on December 23, 2026."
+    },
+    {
+      "id": "c15",
+      "text": "Charlie Schaezlein wrote the disclosure on behalf of Google Security.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "evidence_excerpt": "on behalf of Google Security"
+    },
+    {
+      "id": "c16",
+      "text": "Schaezlein's message to the list is dated December 24, 2026, UTC.",
+      "type": "date",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/20"
+      ],
+      "evidence_excerpt": "On Thu, Dec 24, 2026 at 07:59:00AM +0000, Charlie Schaezlein wrote"
+    },
+    {
+      "id": "c17",
+      "text": "Debian reverted the code introduced by the backdoored change.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/20"
+      ],
+      "evidence_excerpt": "we have reverted the introduced code with"
+    },
+    {
+      "id": "c18",
+      "text": "The fixed version 2.3-53.1 was uploaded to Debian unstable with high urgency.",
+      "type": "fact",
+      "source_urls": [
+        "https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog"
+      ],
+      "evidence_excerpt": "anacron (2.3-53.1) unstable; urgency=high"
+    },
+    {
+      "id": "c19",
+      "text": "The fix was a non-maintainer upload from Debian's Security Team.",
+      "type": "fact",
+      "source_urls": [
+        "https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog"
+      ],
+      "evidence_excerpt": "Non-maintainer upload from the Security Team"
+    },
+    {
+      "id": "c20",
+      "text": "The fix is dated December 24, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog"
+      ],
+      "evidence_excerpt": "Thu, 24 Dec 2026 07:18:56 +0100"
+    },
+    {
+      "id": "c21",
+      "text": "The changelog entry that introduced the change is dated December 18, 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog"
+      ],
+      "evidence_excerpt": "Thu, 18 Dec 2025 22:17:11 +0700"
+    },
+    {
+      "id": "c22",
+      "text": "The changelog credits the change to a contributor listed as Henri P.",
+      "type": "fact",
+      "source_urls": [
+        "https://metadata.ftp-master.debian.org/changelogs/main/a/anacron/unstable_changelog"
+      ],
+      "evidence_excerpt": "[ Henri P ] * Add support for checking scripts (Closes: #1120956)"
+    },
+    {
+      "id": "c23",
+      "text": "Debian's tracker says the backdoored software runs by default, as root, in a current non-LTS desktop distribution.",
+      "type": "fact",
+      "source_urls": [
+        "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+      ],
+      "evidence_excerpt": "This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution."
+    },
+    {
+      "id": "c24",
+      "text": "Exploitation generally requires local access.",
+      "type": "fact",
+      "source_urls": [
+        "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+      ],
+      "evidence_excerpt": "exploitation generally requires local access"
+    },
+    {
+      "id": "c25",
+      "text": "The matching content may realistically only be known by the backdoor's author.",
+      "type": "fact",
+      "source_urls": [
+        "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+      ],
+      "evidence_excerpt": "the content that matches the specific hash may realistically only be known by the backdoor's author"
+    },
+    {
+      "id": "c26",
+      "text": "Debian 13 (Trixie), the current stable release, is unaffected.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "evidence_excerpt": "Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected"
+    },
+    {
+      "id": "c27",
+      "text": "Ubuntu 26.10 shipped the affected anacron 2.3-50ubuntu1.",
+      "type": "fact",
+      "source_urls": [
+        "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+      ],
+      "evidence_excerpt": "including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking)"
+    },
+    {
+      "id": "c28",
+      "text": "Ubuntu lists anacron as fixed in a new package version.",
+      "type": "fact",
+      "source_urls": [
+        "https://ubuntu.com/security/CVE-2026-159651"
+      ],
+      "evidence_excerpt": "Fixed in 2.3-50ubuntu1.1"
+    },
+    {
+      "id": "c29",
+      "text": "Ubuntu's notice says anacron could be made to run programs as an administrator.",
+      "type": "fact",
+      "source_urls": [
+        "https://ubuntu.com/security/notices/USN-9926-1"
+      ],
+      "evidence_excerpt": "Anacron could be made to run programs as an administrator."
+    },
+    {
+      "id": "c30",
+      "text": "Ubuntu says a standard system update will apply the fix.",
+      "type": "fact",
+      "source_urls": [
+        "https://ubuntu.com/security/notices/USN-9926-1"
+      ],
+      "evidence_excerpt": "In general, a standard system update will make all the necessary changes."
+    },
+    {
+      "id": "c31",
+      "text": "Shmulik Cohen of Apiiro says anacron is installed by default on the Ubuntu 26.10 desktop.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/24"
+      ],
+      "evidence_excerpt": "The Ubuntu 26.10 desktop manifest and the 27.04 daily desktop manifest both list anacron 2.3-50ubuntu1, so it is installed by default there."
+    },
+    {
+      "id": "c32",
+      "text": "Cohen says Raspbian testing also ships an affected version.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/24"
+      ],
+      "evidence_excerpt": "Raspbian testing also ships an affected 2.3-53 (armhf)."
+    },
+    {
+      "id": "c33",
+      "text": "Cohen warns that finding no trigger file does not rule out use, because the attacker can delete it.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/24"
+      ],
+      "evidence_excerpt": "The attacker owns the file and can delete it, so no match does not rule out use."
+    },
+    {
+      "id": "c34",
+      "text": "Michal Zalewski suggested the author was probably an intelligence actor working on a long time horizon.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/22"
+      ],
+      "evidence_excerpt": "I'd assume that someone working on a long time horizon (i.e., probably intelligence)"
+    },
+    {
+      "id": "c35",
+      "text": "Zalewski found it puzzling that the maintainer accepted such an out-of-place feature.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/22"
+      ],
+      "evidence_excerpt": "What I honestly find more puzzling than the backdoor itself is that this was accepted by the maintainer when it's such a weird, out-of-place feature to add."
+    },
+    {
+      "id": "c36",
+      "text": "Collin Funk asked whether the anacron upstream project is inactive.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/25"
+      ],
+      "evidence_excerpt": "Is this a case of the anacron upstream being dead (in terms of activity)"
+    },
+    {
+      "id": "c37",
+      "text": "The affected versions were distributed through Debian's unstable, testing and experimental branches.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "evidence_excerpt": "distributed through Debian's unstable, testing, and experimental branches"
+    },
+    {
+      "id": "c38",
+      "text": "Kali Linux imported the patched package from Debian on December 25.",
+      "type": "date",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "evidence_excerpt": "Kali Linux, with the latter importing the patched Anacron package from Debian on December 25"
+    },
+    {
+      "id": "c39",
+      "text": "Anacron runs scheduled tasks on systems that are not always powered on.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "evidence_excerpt": "Anacron is a Linux utility that runs scheduled tasks on systems that are not always powered on"
+    },
+    {
+      "id": "c40",
+      "text": "It is unclear whether the backdoor was ever used in attacks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "evidence_excerpt": "It is currently unclear whether the backdoor was ever used in attacks"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "cross_source_comparison"
+    ],
+    "note": "Went to the primary record: Google's oss-security disclosure, Debian's changelog (dates of the change and of the revert), the Debian and Ubuntu CVE pages and Ubuntu's notice for affected and fixed versions, plus the list replies on default installs, detection limits and who might be behind it; explained the mechanism for non-specialists."
+  },
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-26T06:21:10+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "What worries me is not the code but the corner it came through. Anacron is small and dull, and the change entered via Debian's own package of it. If its original project really is dormant, as one reply asked, nobody else was watching. That is the quiet place a patient attacker would pick. Debian and Ubuntu acted fast once told, but the backdoor sat there for a year. Until distributions review new features in forgotten tools with the suspicion they now give famous ones, I expect this pattern to turn up again.",
+    "it": "Mi preoccupa meno il codice che la strada da cui è entrato. Anacron è un programma piccolo e anonimo, e la modifica è arrivata attraverso il pacchetto curato da Debian. Se il progetto originale è davvero fermo, come ha chiesto qualcuno sulla lista, nessun altro lo stava guardando. È l'angolo tranquillo che sceglierebbe un attaccante paziente. Debian e Ubuntu, una volta avvisate, sono state rapide, ma la backdoor è rimasta lì un anno. Finché le distribuzioni non esamineranno le novità nei programmi dimenticati con il sospetto che riservano a quelli famosi, mi aspetto che succeda ancora."
+  }
+}
