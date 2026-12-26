@@ -54,7 +54,10 @@ def load(path):
 
 
 def short_url(url):
-    parts = urlsplit(str(url))
+    try:
+        parts = urlsplit(str(url))
+    except ValueError:
+        return "`unavailable`"
     host = PLAIN.sub("_", parts.hostname or "?")[:60]
     path = PLAIN.sub("_", parts.path.rstrip("/"))
     path = path if len(path) <= 40 else path[:37] + "..."

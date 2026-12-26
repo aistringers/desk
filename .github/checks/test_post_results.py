@@ -11,6 +11,14 @@ HOSTILE = "@everyone [click](https://evil.example) | `x` <b>\nfake"
 
 
 class PublicCommentTest(unittest.TestCase):
+    def test_malformed_url_does_not_hide_the_next_source(self):
+        rows = [{"number": 1, "url": "https://[", "state": "broken"},
+                {"number": 2, "url": "/article", "state": "read"}]
+        comment = build_comment({"format": {"ok": True}, "sources": {"results": rows}}, "")
+        self.assertIn("| 1 | `unavailable` |", comment)
+        self.assertIn("| 2 |", comment)
+        self.assertIn("✓ read", comment)
+
     def test_format_problems_show_the_fixed_reason_never_the_message(self):
         data = {"kind": "delivery", "format": {"ok": False, "problems": [
             {"where": f"versions.{HOSTILE}", "message": f"'{HOSTILE}' is too long", "reason": "too long (at most 80)"},
