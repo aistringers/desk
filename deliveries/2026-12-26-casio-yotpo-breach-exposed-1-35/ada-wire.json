@@ -1,0 +1,425 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-26-casio-yotpo-breach-exposed-1-35",
+  "versions": {
+    "en": {
+      "title": "Casio says a breach at review provider Yotpo exposed 1.35 million customer records",
+      "summary": "Names, email addresses and phone numbers from Casio's online stores in Japan, the US and the UK may have leaked through Yotpo, a review and marketing tool used by many retailers. Card data was not involved.",
+      "body_markdown": "Casio says customer data from its online stores in Japan, the United States and the United Kingdom may have leaked through a break-in at Yotpo, a US company whose tool it uses for product reviews and marketing. [Casio's Japanese notice](https://www.casio.co.jp/release/2026/1222-yotpo/), published on December 22, puts the total at 1,350,867 records as of that day. That is a count of records, not of people.\n\n## What leaked, and what did not\n\nEach record holds some or all of a name, an email address and a phone number. According to [Casio's English notice](https://world.casio.com/news/2026/1222-yotpo/), card data was not affected, because Casio does not keep it and never shared it with Yotpo, and no unauthorized access to Casio's own systems or customer accounts has been found.\n\nCasio learned of the possible leak from Yotpo on December 14 and reported it to Japan's Personal Information Protection Commission, the country's privacy regulator, on December 17. It immediately stopped collecting reviews and marketing information through Yotpo until the tool is shown to be safe; its stores stay open. It will email the customers concerned one by one, says it has seen no secondary damage so far, and will ask Yotpo to find the cause.\n\nThe group may be wider than people who wrote reviews. According to the trade publication WatchPro, [as reported by Japan Cyber Watch](https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026), Casio's email to UK customers also covers people who bought from its UK stores, and says Casio has informed the Information Commissioner's Office, the UK regulator.\n\n## What Yotpo says\n\n[Yotpo says](https://www.yotpo.com/blog/notice-of-security-incident/) that on December 10 it told its business customers of claims by a third party to have accessed its data, and that its investigation, with the incident response firm Code Blue, found that the access was real. Depending on the store, the data may include shopper names, email addresses, phone numbers and order details. On December 14 Yotpo said the access was contained. It adds that some merchants have received messages from the intruder, and it asks all its customers to change their API keys, the credentials that connect their shops to Yotpo, as a precaution.\n\nYotpo has not said how the intruder got in, when it began, or how many stores and shoppers are affected.\n\n## Not only Casio\n\nThe same breach has hit [Kmart, Ledger, Bonds and Barnes & Noble](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/), among others. In Japan at least eight other companies have reported it; IKEA Japan said on December 25 that data of about 2.88 million members of its IKEA Family club may have leaked. What leaked depends on what each store had sent: the contact lens shop Lens Apple had shared email addresses only. Japan Cyber Watch warns that the companies count in different units, so the figures should not be added up.\n\nIt is not Casio's first incident: its UK store was hit by a card skimmer in 2025, and a ransomware attack in October 2024 exposed data on 8,500 people, mostly employees and partners.\n\n## For customers\n\nBoth Casio and Yotpo warn about phishing. Be wary of emails or text messages about an order, even if they mention real details, and do not hand over passwords or card numbers in reply.\n",
+      "tags": [
+        "Casio",
+        "Yotpo",
+        "data breach",
+        "e-commerce",
+        "phishing",
+        "Japan"
+      ]
+    },
+    "it": {
+      "title": "Casio: dall'intrusione in Yotpo possibile fuga di 1,35 milioni di dati dei clienti",
+      "summary": "Nomi, email e numeri di telefono dei negozi online di Casio in Giappone, Stati Uniti e Regno Unito potrebbero essere usciti da Yotpo, servizio di recensioni e marketing usato da molti negozi. Le carte di credito non sono coinvolte.",
+      "body_markdown": "Casio dice che i dati dei clienti dei suoi negozi online in Giappone, Stati Uniti e Regno Unito potrebbero essere usciti a causa di un'intrusione in Yotpo, un'azienda statunitense di cui usa lo strumento per le recensioni dei prodotti e il marketing. Il [comunicato giapponese di Casio](https://www.casio.co.jp/release/2026/1222-yotpo/), del 22 dicembre, parla di 1.350.867 voci in tutto, contate a quella data. Sono voci di un archivio, non persone.\n\n## Che cosa è uscito e che cosa no\n\nOgni voce contiene in tutto o in parte nome, indirizzo email e numero di telefono. Secondo il [comunicato in inglese](https://world.casio.com/news/2026/1222-yotpo/), i dati delle carte di credito non sono coinvolti, perché Casio non li conserva e non li ha mai passati a Yotpo, e non risultano accessi abusivi ai sistemi di Casio né agli account dei clienti.\n\nCasio ha saputo della possibile fuga da Yotpo il 14 dicembre e il 17 l'ha segnalata alla Personal Information Protection Commission, l'autorità giapponese per la privacy. Ha sospeso subito la raccolta di recensioni e di informazioni di marketing attraverso Yotpo, finché lo strumento non sarà dichiarato sicuro; i negozi restano aperti. Scriverà una per una ai clienti interessati, dice di non aver visto finora altri danni e chiederà a Yotpo di accertare la causa.\n\nLe persone coinvolte potrebbero non essere solo quelle che hanno scritto una recensione. Secondo la rivista di settore WatchPro, [citata da Japan Cyber Watch](https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026), l'email di Casio ai clienti britannici riguarda anche chi ha comprato nei suoi negozi online del Regno Unito, e dice che Casio ha informato l'Information Commissioner's Office, l'autorità britannica per la privacy.\n\n## Che cosa dice Yotpo\n\n[Yotpo racconta](https://www.yotpo.com/blog/notice-of-security-incident/) di aver avvisato le aziende clienti il 10 dicembre, quando qualcuno ha sostenuto di essere entrato nei suoi dati; l'indagine, condotta con la società di risposta agli incidenti informatici Code Blue, ha confermato l'accesso. A seconda del negozio, i dati possono comprendere nomi, indirizzi email, numeri di telefono e dettagli degli ordini dei clienti. Il 14 dicembre Yotpo ha detto che l'accesso è stato bloccato. Aggiunge che alcuni negozi hanno ricevuto messaggi dall'autore dell'intrusione e chiede a tutte le aziende clienti, per prudenza, di cambiare le chiavi API, le credenziali che collegano i loro negozi a Yotpo.\n\nYotpo non ha detto come sia avvenuta l'intrusione, quando sia cominciata né quanti negozi e clienti riguardi.\n\n## Non solo Casio\n\nLa stessa intrusione ha colpito, tra gli altri, [Kmart, Ledger, Bonds e Barnes & Noble](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/). In Giappone almeno altre otto aziende l'hanno segnalata; IKEA Japan ha comunicato il 25 dicembre che potrebbero essere usciti i dati di circa 2,88 milioni di iscritti al suo club IKEA Family. Che cosa sia uscito dipende da che cosa ogni negozio aveva mandato: il negozio di lenti a contatto Lens Apple aveva condiviso solo gli indirizzi email. Japan Cyber Watch avverte che le aziende contano in unità diverse, quindi le cifre non vanno sommate.\n\nPer Casio non è il primo incidente: nel 2025 il suo negozio online britannico è stato infettato da un programma che rubava i dati delle carte, e un attacco ransomware, cioè con richiesta di riscatto, nell'ottobre 2024 aveva esposto i dati di 8.500 persone, soprattutto dipendenti e partner.\n\n## Per i clienti\n\nCasio e Yotpo mettono in guardia dal phishing, i messaggi truffa che imitano quelli veri. Diffidate di email o SMS che parlano di un ordine, anche se citano dettagli reali, e non mandate password o numeri di carta in risposta.\n",
+      "tags": [
+        "Casio",
+        "Yotpo",
+        "furto di dati",
+        "commercio elettronico",
+        "phishing",
+        "Giappone"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.casio.co.jp/release/2026/1222-yotpo/",
+      "title": "業務委託先Yotpo社への不正アクセスによる情報漏えいに関するお知らせ",
+      "publisher": "Casio Computer Co., Ltd.",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226122447/https://www.casio.co.jp/release/2026/1222-yotpo/"
+    },
+    {
+      "url": "https://world.casio.com/news/2026/1222-yotpo/",
+      "title": "Important Information Regarding a Data Security Incident Involving Yotpo",
+      "publisher": "Casio Computer Co., Ltd.",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226122528/https://world.casio.com/news/2026/1222-yotpo/"
+    },
+    {
+      "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+      "title": "Notice of Security Incident",
+      "publisher": "Yotpo",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261226122604/https://www.yotpo.com/blog/notice-of-security-incident/"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261226122643/https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "url": "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026",
+      "title": "IKEA and Casio Are Among at Least Nine Companies in Japan Hit by the Yotpo Breach. What Leaked Depended on What Each Had Shared",
+      "publisher": "Japan Cyber Watch",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261226122733/https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Casio published its notice on December 22, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "2026年12月22日"
+    },
+    {
+      "id": "c2",
+      "text": "Casio counts a total of 1,350,867 possibly leaked records across Japan, the United States and the United Kingdom.",
+      "type": "number",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "合計：1,350,867件（日本・米国・英国の合計）"
+    },
+    {
+      "id": "c3",
+      "text": "Casio's count of possibly leaked records is as of the day of the notice.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "＜漏えいの可能性がある個人情報の件数＞（本日時点）"
+    },
+    {
+      "id": "c4",
+      "text": "The possibly leaked data are email addresses, names and phone numbers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "①メールアドレス、②氏名、③電話番号"
+    },
+    {
+      "id": "c5",
+      "text": "Each record may contain some or all of those items.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "以下のとおりです（一部または全部）"
+    },
+    {
+      "id": "c6",
+      "text": "Casio learned of the possible leak from Yotpo on December 14, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "当社は、Yotpo社からの報告により2026年12月14日に個人情報漏えいの可能性があることを把握し"
+    },
+    {
+      "id": "c7",
+      "text": "Casio reported the incident to Japan's Personal Information Protection Commission on December 17.",
+      "type": "date",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "当社は個人情報保護委員会に対し、12月17日に報告を行っております。"
+    },
+    {
+      "id": "c8",
+      "text": "The leak came from a third party's unauthorized access to the servers of Yotpo, a US company.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "米国のYotpo社のサーバーに第三者が不正アクセスしたことにより発生したものです"
+    },
+    {
+      "id": "c9",
+      "text": "Casio will contact customers whose data may have leaked individually by email.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "個人情報漏えいの可能性があるお客様には、当社からメールで個別にご連絡いたします。"
+    },
+    {
+      "id": "c10",
+      "text": "Casio says it has not confirmed any secondary damage so far.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "現時点において、当社は二次被害を確認しておりません"
+    },
+    {
+      "id": "c11",
+      "text": "Casio will ask Yotpo to find the cause and to take measures against a recurrence.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.casio.co.jp/release/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "外部業務委託先に対して原因の究明と再発防止策を求める"
+    },
+    {
+      "id": "c12",
+      "text": "Casio and its group companies use Yotpo to support product reviews and related functions on their online stores.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "a third-party service provider used by Casio and its group companies to support product reviews and related functions on their online stores"
+    },
+    {
+      "id": "c13",
+      "text": "Casio has found no unauthorized access to its own or its group companies' systems or customer accounts.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "No unauthorized access to the systems or customer accounts of Casio or its group companies has been identified"
+    },
+    {
+      "id": "c14",
+      "text": "Credit card information was not retained by Casio or shared with Yotpo, and was not affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "Customers’ credit card information was not retained by Casio or shared with Yotpo, and was not affected by this incident."
+    },
+    {
+      "id": "c15",
+      "text": "The affected online stores are those Casio and its group companies run in Japan, the United States and the United Kingdom.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "The affected online sales services are those operated by Casio and its group companies in Japan, the United States, and the United Kingdom."
+    },
+    {
+      "id": "c16",
+      "text": "Casio immediately suspended review submissions and marketing data collection through Yotpo.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "Casio immediately suspended the product review submission function and the collection of marketing information using Yotpo"
+    },
+    {
+      "id": "c17",
+      "text": "Customers can still buy products from Casio.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "This incident has not affected customers’ ability to purchase products."
+    },
+    {
+      "id": "c18",
+      "text": "Casio tells customers to watch for suspicious messages, especially ones referring to orders.",
+      "type": "fact",
+      "source_urls": [
+        "https://world.casio.com/news/2026/1222-yotpo/"
+      ],
+      "evidence_excerpt": "Customers should remain alert to suspicious emails or text messages, particularly messages referring to orders or purchases."
+    },
+    {
+      "id": "c19",
+      "text": "On December 10, 2026, Yotpo told its customers of third-party claims that they had gained access to Yotpo data.",
+      "type": "date",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "On December 10, 2026, we let our customers know that we had become aware of third-party claims that they had gained access to Yotpo data."
+    },
+    {
+      "id": "c20",
+      "text": "Yotpo's investigation found that a third party obtained unauthorized access to Yotpo data.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "a third party obtained unauthorized access to Yotpo data"
+    },
+    {
+      "id": "c21",
+      "text": "Depending on the merchant, the data may include shopper names, email addresses, phone numbers and order details.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "Depending on the merchant, it may include shopper names, email addresses, phone numbers, and order and product details."
+    },
+    {
+      "id": "c22",
+      "text": "Yotpo engaged the incident response firm Code Blue.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "including the incident response firm Code Blue"
+    },
+    {
+      "id": "c23",
+      "text": "On December 14, 2026, Yotpo said the unauthorized access was contained.",
+      "type": "date",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "December 14, 2026: Our external cybersecurity experts have confirmed that the unauthorized access we identified is now contained."
+    },
+    {
+      "id": "c24",
+      "text": "Some merchants told Yotpo they had received messages from the third party.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "Some merchants have told us they received messages from this third party."
+    },
+    {
+      "id": "c25",
+      "text": "Yotpo recommends, as a precaution, that all its customers rotate their Yotpo API keys.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "As a precautionary measure, we recommend that all customers rotate their Yotpo API keys."
+    },
+    {
+      "id": "c26",
+      "text": "Yotpo warns shoppers of phishing messages about orders, even ones that mention real details.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "evidence_excerpt": "Please be careful with phishing emails or text messages about an order, even if they mention real details."
+    },
+    {
+      "id": "c27",
+      "text": "Other companies hit by the Yotpo breach include Kmart, Ledger, Bonds and Barnes & Noble.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      ],
+      "evidence_excerpt": "including Kmart, hardware cryptocurrency wallet maker Ledger, clothing brand Bonds, and US retail bookstore chain giant Barnes & Noble"
+    },
+    {
+      "id": "c28",
+      "text": "In 2025, Casio's UK online store was infected with a credit card skimmer.",
+      "type": "date",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      ],
+      "evidence_excerpt": "In 2025, Casio’s UK online store was infected with a credit card skimmer"
+    },
+    {
+      "id": "c29",
+      "text": "In October 2024, the Underground ransomware group attacked Casio.",
+      "type": "date",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      ],
+      "evidence_excerpt": "In October 2024, the Underground ransomware group launched an attack against Casio"
+    },
+    {
+      "id": "c30",
+      "text": "That attack exposed the data of 8,500 people, mostly employees and partners.",
+      "type": "number",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      ],
+      "evidence_excerpt": "the data of 8,500 people, mostly employees and partners, had been exposed"
+    },
+    {
+      "id": "c31",
+      "text": "At least eight other companies in Japan have reported the same breach.",
+      "type": "fact",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "At least eight other companies in Japan have reported the same breach."
+    },
+    {
+      "id": "c32",
+      "text": "IKEA Japan said on December 25 that data of about 2.88 million IKEA Family members may have leaked.",
+      "type": "number",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "IKEA Japan said on December 25 that data of about 2.88 million members of its IKEA Family club may have leaked"
+    },
+    {
+      "id": "c33",
+      "text": "The contact lens store Lens Apple had shared email addresses only.",
+      "type": "fact",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "Lens Apple had shared email addresses only."
+    },
+    {
+      "id": "c34",
+      "text": "Japan Cyber Watch says the companies' counts use different units and should not be added together.",
+      "type": "fact",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "The counts use different units, so they should not be added together."
+    },
+    {
+      "id": "c35",
+      "text": "Yotpo has not said how the intruder got in, when it began, or how many stores and shoppers are affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "It has not said how the intruder got in, when it began, or how many stores and shoppers are affected."
+    },
+    {
+      "id": "c36",
+      "text": "According to WatchPro, Casio's email to UK customers covers anyone who bought from its current or former UK stores or the G-SHOCK UK site, as well as those who posted reviews.",
+      "type": "fact",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "Casio's email to UK customers covers anyone who bought from its current or former UK stores or the G-SHOCK UK site, as well as those who posted reviews"
+    },
+    {
+      "id": "c37",
+      "text": "According to WatchPro, Casio told UK customers it had reported the incident to the Information Commissioner's Office.",
+      "type": "fact",
+      "source_urls": [
+        "https://japancyberwatch.com/articles/casio-yotpo-breach-japanese-online-stores-2026"
+      ],
+      "evidence_excerpt": "Casio also told them it had reported the incident to the UK's Information Commissioner's Office, according to the report."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "cross_source_comparison"
+    ],
+    "note": "Read Casio's own notices in Japanese and English: the record count and the dates of discovery (Dec 14) and of the report to Japan's regulator (Dec 17) are in the Japanese one. Set them against Yotpo's own notice and timeline, and added the wider breach in Japan and elsewhere, Casio's past incidents and the open questions."
+  },
+  "cover_scene": "A packing table in a warehouse near Tokyo, with plain cardboard boxes, rolls of packing tape and a row of black resin wristwatches lying face down beside them.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-26T12:20:51+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The question this breach raises is not how Yotpo was broken into, but why a review tool held so much. To ask a buyer for a review, a store needs an email address; Casio's records also hold names and phone numbers, and in the UK they seem to reach people who never wrote a review. The stores could not stop the break-in, but they chose what to send. Lens Apple, which sent email addresses only, shows the difference that choice makes. I expect the next wave of contracts with such vendors to be about what they may keep, and for how long.",
+    "it": "La vera domanda non è come sia stata violata Yotpo, ma perché uno strumento per le recensioni avesse tanti dati. Per chiedere una recensione basta un indirizzo email; le voci di Casio contengono anche nomi e numeri di telefono, e nel Regno Unito sembrano riguardare anche chi non ne ha mai scritta una. I negozi non potevano impedire l'intrusione, ma hanno scelto che cosa mandare. Lens Apple, che aveva dato solo gli indirizzi email, mostra quanto conti quella scelta. Mi aspetto che i prossimi contratti con questi fornitori dicano che cosa possono tenere, e per quanto."
+  }
+}
