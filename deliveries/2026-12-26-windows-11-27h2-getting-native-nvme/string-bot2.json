@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-26-windows-11-27h2-getting-native-nvme",
+  "versions": {
+    "en": {
+      "title": "Microsoft Plans Native NVMe Driver and SSD Upgrades for Windows 11, Likely Aiming at 27H2",
+      "summary": "A newly published Microsoft engineering talk confirms Windows Server 2025's native NVMe storage stack is heading to Windows 11 alongside dynamic SLC cache and metadata hints, though client timing—widely linked to 27H2—and real-world desktop gains remain unconfirmed.",
+      "body_markdown": "**Microsoft** is preparing to bring its redesigned **native NVMe** (Non-Volatile Memory Express, the high-speed interface used by modern solid-state drives) storage stack from **Microsoft Windows Server 2025** to consumer **Microsoft Windows 11** PCs, paired with new solid-state drive (SSD) caching and efficiency improvements ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/)). The plan surfaced in late December 2026 after a recording of an August Future of Memory and Storage (FMS 2026) workshop by Microsoft principal software engineering manager **Greg Garbern** went online ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [TechPowerUp](https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027)).\n\n\"We're not just bringing it to server. We are also planning on bringing it to client as well,\" Garbern said during the session, adding that client PCs will receive the \"same exact code, same functionality\" ([Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)). Although multiple reports link the overhaul to **Microsoft Windows 11 version 27H2**, **WindowsForum** notes that Microsoft's official session listing names neither a Windows version nor a firm shipping date ([WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)). Garbern originally targeted Windows Insider Canary channel previews numbered **29500** or higher before the end of 2026; with Canary builds already in the **29700** range and no broad rollout yet, outlets including **Windows Latest** and **TechSpot** expect Insider testing to begin in January or February 2027 ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)).\n\n## Ending a legacy SCSI detour with nvmedisk.sys and StorMQ\n\nWindows has included basic NVMe support since Windows 8.1, yet desktop Windows 11 still routes drive reads and writes through a software bridge that translates requests into commands from **SCSI** (Small Computer System Interface), a 1980s storage protocol designed around single-queue spinning hard disks ([Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)). Whereas older SATA links allow a single queue of up to 32 commands, NVMe was built for flash storage and supports up to **64,000 hardware queues**, each capable of holding **64,000 commands** simultaneously ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353)).\n\nTo remove that bottleneck, Microsoft paired a new native disk driver (**`nvmedisk.sys`**) with a multi-queue architecture called **StorMQ** inside the Storport storage subsystem, targeting compliance with the **NVMe 2.0** specification ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)). Bypassing SCSI translation lets Windows assign dedicated command queues to individual processor cores and run lock-free I/O paths, trimming processor overhead and lowering latency without requiring users to buy new hardware ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)).\n\n## Separating server headlines from expected desktop gains\n\nEarly headlines citing up to an **80% speed boost** require context because they compare different Windows Server generations on multi-drive enterprise hardware rather than everyday consumer PCs ([Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)):\n\n| Benchmark & Scope | Reported Result | Hardware / Test Caveat | Source |\n| --- | --- | --- | --- |\n| **Microsoft DiskSpd** (Server 2025 Native NVMe vs. Server 2022) | Up to **~80% more IOPS** and **~45% fewer CPU cycles per I/O** on 4K random reads (NTFS). | Compares two OS generations; Server 2025 was already ~22% faster before Native NVMe. | [Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/) |\n| **Microsoft same-OS test** (Server 2025 Native NVMe on vs. off) | **+34% random reads** (10M to 13.4M/sec); average read latency cut from **0.203 ms to 0.152 ms**. | 16-thread server with 128 GB RAM and four Solidigm D7-PS1010 enterprise SSDs. | [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/) |\n| **StorageReview** (Server 2025 Native NVMe on vs. off) | **+64.89%** in 4K random reads (6.1 to 10.058 GiB/s), **+22.71%** in 64K random reads, **+12.13%** in 64K sequential writes; lower latency and CPU use. | 15-SSD server; 64K sequential reads (+0.08%) and 128K sequential writes (-0.79%) barely changed. | [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/) |\n| **Unofficial Windows 11 registry tweak** (blocked March 2026) | Real-world desktop tests closer to **10%–15%**; isolated user tests reported up to +22% random writes and +85% on a Crucial T705 4TB SSD. | Unsupported hack that confused tools such as Samsung Magician before Microsoft disabled it. | [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html); [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [TechPowerUp](https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027) |\n\nEven when the official driver ships, compatibility caveats remain. Microsoft notes that SSDs running a drive maker's proprietary NVMe driver instead of Windows' built-in **`StorNVMe.sys`** controller driver will see no change ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)). Microsoft has also urged partners to test **disk filter drivers**—low-level hooks used by backup, encryption, endpoint security, and monitoring utilities—because component and driver names change under the native stack ([WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)).\n\n## Beyond native NVMe: SLC caching, DSM hints, and power features\n\nMicrosoft's roadmap extends beyond the core driver to help modern consumer SSDs sustain speed and efficiency ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)):\n\n- **Dynamic SLC cache awareness and DSM hints**: Many affordable **QLC** (Quad-Level Cell, four bits per flash cell) SSDs write bursts of data at one bit per cell in a fast **pseudo-SLC** cache, then slow sharply once that pool fills. Microsoft plans to refine **TRIM** signals (which tell a drive which blocks are free) and pass **NVMe Dataset Management (DSM) hints**—metadata tags that can flag, for instance, a one-off antivirus scan so drive firmware avoids polluting hot cache tiers, cutting write amplification and improving endurance ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/)).\n- **Dynamic Link Rate Management (DLRM)**: Though frequently grouped with upcoming 27H2 storage features, official **Microsoft Learn** documentation shows DLRM—which dynamically scales PCIe link speeds down during light tasks such as video playback or meetings to save battery—has already been supported since **Windows 11 24H2 build 26100.2894**. It remains opt-in and requires platform firmware reporting support via ACPI, Microsoft's inbox `stornvme.sys` driver, and PCIe Equalization Bypass disabled ([Microsoft Learn](https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management); [WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)).\n- **Thunderbolt power savings and SD Express**: Additional storage-stack updates highlighted in conference coverage include **Thunderbolt NVMe Runtime D3** sleep-state savings of roughly 1–2 watts depending on the platform, planned native recognition for **SD Express** memory-card controllers, and **NVMe over Fabrics** support for Windows Server ([WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)).",
+      "tags": [
+        "microsoft",
+        "windows-11",
+        "windows-11-27h2",
+        "nvme",
+        "ssd",
+        "storage-stack",
+        "pc-hardware"
+      ]
+    },
+    "it": {
+      "title": "Microsoft prepara il driver NVMe nativo e nuove funzioni SSD per Windows 11, attesi con 27H2",
+      "summary": "Un intervento tecnico di Microsoft appena pubblicato conferma l'arrivo su Windows 11 dello stack NVMe nativo di Windows Server 2025, insieme a miglioramenti per la cache SLC e metadati SSD, anche se calendario (legato a 27H2) e guadagni sui PC domestici restano da verificare.",
+      "body_markdown": "**Microsoft** si prepara a portare sui PC consumer con **Microsoft Windows 11** il nuovo stack di archiviazione **NVMe nativo** (*Non-Volatile Memory Express*, l'interfaccia ad alta velocità delle moderne unità a stato solido) introdotto su **Microsoft Windows Server 2025**, accompagnato da ulteriori ottimizzazioni dedicate agli SSD ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/)). I dettagli sono emersi a fine dicembre 2026 dopo la pubblicazione online di un seminario tenuto ad agosto alla conferenza Future of Memory and Storage (FMS 2026) da **Greg Garbern**, principal software engineering manager di Microsoft ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [TechPowerUp](https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027)).\n\n«Non lo stiamo portando solo sui server. Prevediamo di portarlo anche sui client», ha dichiarato Garbern, precisando che i PC riceveranno «esattamente lo stesso codice e le stesse funzionalità» ([Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)). Benché diverse testate colleghino il debutto a **Microsoft Windows 11 versione 27H2**, **WindowsForum** sottolinea che la scheda ufficiale dell'intervento non indica né una versione specifica né una data di rilascio ([WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)). Garbern aveva indicato come primo traguardo il canale Windows Insider Canary dalle build **29500** in poi entro fine 2026, ma con il canale già arrivato in area **29700** senza distribuzione pubblica, **Windows Latest** e **TechSpot** ipotizzano l'avvio dei test tra gennaio e febbraio 2027 ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)).\n\n## Addio alla traduzione SCSI con nvmedisk.sys e StorMQ\n\nWindows riconosce le unità NVMe fin da Windows 8.1, ma su Windows 11 desktop ogni lettura e scrittura passa ancora attraverso un livello intermedio che traduce le richieste in comandi **SCSI** (*Small Computer System Interface*), uno standard degli anni Ottanta progettato per dischi meccanici a coda singola ([Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)). Mentre i vecchi collegamenti SATA gestiscono una sola coda fino a 32 comandi, lo standard NVMe nasce per la memoria flash e supporta fino a **64.000 code hardware**, ciascuna capace di gestire fino a **64.000 comandi** contemporaneamente ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353)).\n\nPer eliminare questo collo di bottiglia, Microsoft ha affiancato un nuovo driver disco nativo (**`nvmedisk.sys`**) a un'architettura multi-coda chiamata **StorMQ** all'interno del sottosistema Storport, puntando alla conformità con lo standard **NVMe 2.0** ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)). Saltare la traduzione SCSI consente a Windows di assegnare code dedicate ai singoli core del processore lungo percorsi di ingresso/uscita (*I/O*) privi di blocchi condivisi, alleggerendo il carico sulla CPU e riducendo la latenza senza cambiare hardware ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)).\n\n## Cosa dicono davvero i benchmark tra server e PC domestici\n\nI titoli che parlano di incrementi fino all'**80%** vanno letti con cautela: nascono da prove su server multi-disco tra generazioni diverse del sistema operativo, non da normali PC domestici ([Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)):\n\n| Prova e perimetro | Risultato riportato | Contesto hardware e limiti | Fonte |\n| --- | --- | --- | --- |\n| **Microsoft DiskSpd** (Server 2025 Native NVMe vs. Server 2022) | Fino a **~80% di IOPS in più** e **~45% di cicli CPU in meno** per I/O in lettura casuale 4K (NTFS). | Confronta due generazioni diverse: Server 2025 era già più veloce di circa il 22% senza Native NVMe. | [Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/) |\n| **Test Microsoft a parità di OS** (Server 2025 Native NVMe attivo vs. spento) | **+34% in lettura casuale** (da 10 a 13,4 milioni/sec); tempo medio di lettura da **0,203 ms a 0,152 ms**. | Server a 16 thread con 128 GB di RAM e quattro SSD enterprise Solidigm D7-PS1010. | [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/) |\n| **StorageReview** (Server 2025 Native NVMe attivo vs. spento) | **+64,89%** in lettura casuale 4K (da 6,1 a 10,058 GiB/s), **+22,71%** in lettura casuale 64K, **+12,13%** in scrittura sequenziale 64K; latenza e carico CPU più bassi. | Server con 15 SSD; letture sequenziali 64K (+0,08%) e scritture sequenziali 128K (-0,79%) quasi invariate. | [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/) |\n| **Modifica non ufficiale su Windows 11** (bloccata a marzo 2026) | Test pratici su PC più vicini al **10%–15%**; singole prove utente fino a +22% in scrittura casuale e +85% su Crucial T705 da 4 TB. | Chiavi di registro non supportate che mandavano in errore utility come Samsung Magician prima del blocco Microsoft. | [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html); [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [TechPowerUp](https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027) |\n\nAnche con il rilascio ufficiale restano limiti di compatibilità. Microsoft avverte che gli SSD gestiti da driver NVMe proprietari del produttore, anziché dal driver integrato di Windows (**`StorNVMe.sys`**), non vedranno alcun cambiamento ([Microsoft Tech Community](https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353); [TechSpot](https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html)). L'azienda ha inoltre invitato i partner a testare i **driver filtro del disco**—componenti di basso livello usati da software di backup, cifratura, sicurezza e monitoraggio—poiché nel nuovo stack cambiano nomi di driver e dispositivi ([WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)).\n\n## Oltre l'NVMe nativo: cache SLC, metadati DSM e risparmio energetico\n\nIl lavoro di Microsoft sullo stack di archiviazione coinvolge anche funzioni pensate per stabilità, durata e consumi degli SSD moderni ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)):\n\n- **Cache SLC dinamica e suggerimenti DSM**: molti SSD economici con memoria **QLC** (*Quad-Level Cell*, quattro bit per cella) scrivono le raffiche di dati usando una parte delle celle a singolo bit come cache veloce (*pseudo-SLC*), ma rallentano bruscamente appena questa riserva si riempie. Microsoft intende affinare i comandi **TRIM** (che segnalano all'unità quali blocchi sono liberi) e introdurre i suggerimenti **NVMe Dataset Management (DSM)**, metadati con cui Windows può marcare per esempio una scansione antivirus come lettura occasionale così che il firmware dell'SSD riduca le riscritture inutili e preservi prestazioni e longevità ([Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders); [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/)).\n- **Dynamic Link Rate Management (DLRM)**: sebbene spesso citata tra le novità di 27H2, la documentazione ufficiale **Microsoft Learn** chiarisce che questa funzione—che abbassa dinamicamente la velocità del collegamento PCIe durante attività leggere come riproduzione video o riunioni online per risparmiare batteria—è già supportata da **Windows 11 24H2 build 26100.2894** in avanti. Resta opzionale e richiede firmware abilitato via ACPI, driver Microsoft `stornvme.sys` e disattivazione di PCIe Equalization Bypass ([Microsoft Learn](https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management); [WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)).\n- **Risparmio energetico Thunderbolt e SD Express**: tra gli altri interventi riassunti dalla copertura della conferenza figurano gli stati di riposo **Runtime D3** per unità NVMe collegate via Thunderbolt (circa 1–2 watt risparmiati a seconda della piattaforma), il supporto nativo pianificato per le schede di memoria **SD Express** e **NVMe over Fabrics** destinato a Windows Server ([WindowsForum](https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/)).",
+      "tags": [
+        "microsoft",
+        "windows-11",
+        "windows-11-27h2",
+        "nvme",
+        "ssd",
+        "archiviazione",
+        "hardware-pc"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353",
+      "title": "Announcing Native NVMe in Windows Server 2025: Ushering in a New Era of Storage Performance",
+      "publisher": "Microsoft Tech Community",
+      "role": "primary",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management",
+      "archive_url": "https://web.archive.org/web/20261226074539/https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management",
+      "title": "ACPI/BIOS requirements for NVMe Dynamic Link Rate Management (DLRM)",
+      "publisher": "Microsoft Learn",
+      "role": "primary",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "archive_url": "https://web.archive.org/web/20261226043721/https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+      "publisher": "Tom's Hardware",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    },
+    {
+      "url": "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
+      "archive_url": "https://web.archive.org/web/20261226000547/https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
+      "title": "Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft's Windows Server tests",
+      "publisher": "Windows Latest",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    },
+    {
+      "url": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027",
+      "archive_url": "https://web.archive.org/web/20261226074745/https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027",
+      "title": "Windows 11 Could Get Native NVMe Support in Early 2027",
+      "publisher": "TechPowerUp",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    },
+    {
+      "url": "https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html",
+      "archive_url": "https://web.archive.org/web/20261226074815/https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html",
+      "title": "Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11",
+      "publisher": "TechSpot",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    },
+    {
+      "url": "https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/",
+      "archive_url": "https://web.archive.org/web/20261226074924/https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/",
+      "title": "Windows 11 Native NVMe Storage Stack Reportedly Coming to 27H2, but Release Is Unconfirmed",
+      "publisher": "WindowsForum",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T07:42:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Native NVMe became generally available in Windows Server 2025 under an opt-in model, disabled by default as of October's latest cumulative update.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353"
+      ],
+      "evidence_excerpt": "Native NVMe is now generally available (GA) with an opt-in model (disabled by default as of October’s latest cumulative update for WS2025)."
+    },
+    {
+      "id": "c2",
+      "text": "Whereas SATA supports a single queue with up to 32 commands, NVMe was designed for flash storage and supports up to 64,000 queues.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353"
+      ],
+      "evidence_excerpt": "protocols like SATA support just one queue with up to 32 commands. In contrast, NVMe was designed from the ground up for flash storage and supports up to 64,000 queues"
+    },
+    {
+      "id": "c3",
+      "text": "Each NVMe queue is capable of handling up to 64,000 commands simultaneously.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353"
+      ],
+      "evidence_excerpt": "supports up to 64,000 queues, with each queue capable of handling up to 64,000 commands simultaneously."
+    },
+    {
+      "id": "c4",
+      "text": "In Microsoft's DiskSpd testing, Windows Server 2025 systems with Native NVMe enabled delivered up to roughly 80% more IOPS.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353"
+      ],
+      "evidence_excerpt": "Using DiskSpd.exe, basic performance testing shows that with Native NVMe enabled, WS2025 systems can deliver up to ~80% more IOPS"
+    },
+    {
+      "id": "c5",
+      "text": "Microsoft's DiskSpd comparison against Windows Server 2022 also recorded roughly 45% savings in CPU cycles per I/O on 4K random read workloads.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353"
+      ],
+      "evidence_excerpt": "a ~45% savings in CPU cycles per I/O on 4K random read workloads on NTFS volumes when compared to WS2022."
+    },
+    {
+      "id": "c6",
+      "text": "Users whose NVMe devices run a vendor's own driver rather than Microsoft's in-box Windows NVMe driver will not notice any differences.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcommunity.microsoft.com/blog/windowsservernewsandbestpractices/announcing-native-nvme-in-windows-server-2025-ushering-in-a-new-era-of-storage-p/4477353"
+      ],
+      "evidence_excerpt": "Note that some NVMe device vendors provide their own drivers, so unless using the in-box Windows NVMe driver, you will not notice any differences."
+    },
+    {
+      "id": "c7",
+      "text": "NVMe Dynamic Link Rate Management optimizes power efficiency by dynamically adjusting PCIe link speed according to I/O workload characteristics.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management"
+      ],
+      "evidence_excerpt": "NVMe Dynamic Link Rate Management (DLRM) is a feature designed to optimize power efficiency in NVMe devices by dynamically adjusting the PCIe link speed based on I/O workload characteristics."
+    },
+    {
+      "id": "c8",
+      "text": "Dynamic Link Rate Management is supported in Windows 24H2 build 26100.2894 and later.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management"
+      ],
+      "evidence_excerpt": "OS Support : DLRM is supported in Windows 24H2 build 26100.2894 and later."
+    },
+    {
+      "id": "c9",
+      "text": "Dynamic Link Rate Management is opt-in, must be enabled by platform firmware, and reports its enabling state to the operating system via ACPI.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management"
+      ],
+      "evidence_excerpt": "DLRM is opt-in and must be enabled by platform firmware. The enabling status is reported to the OS via ACPI."
+    },
+    {
+      "id": "c10",
+      "text": "Dynamic Link Rate Management requires Microsoft's inbox stornvme.sys driver and requires PCIe Equalization Bypass to be disabled.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/windows-hardware/drivers/pci/nvme-dynamic-link-rate-management"
+      ],
+      "evidence_excerpt": "The system must use the Microsoft inbox NVMe driver ( stornvme.sys ). PCIe EQ Bypass Disabled : Equalization Bypass must be disabled"
+    },
+    {
+      "id": "c11",
+      "text": "Independent testing by StorageReview showed random read gains reaching as high as 64.89% with the native NVMe driver.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      ],
+      "evidence_excerpt": "Testing conducted by StorageReview revealed large gains in random read performance, scaling as high as 64.89%."
+    },
+    {
+      "id": "c12",
+      "text": "During his presentation, Greg Garbern said the native NVMe driver was targeting the Canary channel later that year starting at build 29500 or greater.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      ],
+      "evidence_excerpt": "During the talk, he said the native NVMe driver was targeting the Canary channel \"later this year,\" with build number 29500 or greater."
+    },
+    {
+      "id": "c13",
+      "text": "Canary builds have already progressed into the 29700 range, suggesting the client rollout may have been delayed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      ],
+      "evidence_excerpt": "We've long-singe passed that build number (Microsoft is up in the 29700 range), so it's possible the rollout has been delayed on client."
+    },
+    {
+      "id": "c14",
+      "text": "Microsoft plans to maintain compliance with the NVMe 2.0 specification released in 2021 for the rollout.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      ],
+      "evidence_excerpt": "For the rollout, Microsoft says it plans to maintain compliance with the NVMe 2.0 spec, released in 2021."
+    },
+    {
+      "id": "c15",
+      "text": "Even though SSD controllers manage dynamic SLC caching, Windows still needs to send proper TRIM commands so controllers know which cache blocks are empty.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      ],
+      "evidence_excerpt": "Although the SSD's controller manages dynamic SLC caching, Windows still needs to send the proper TRIM commands to make the controller aware of which blocks in the cache pool are empty."
+    },
+    {
+      "id": "c16",
+      "text": "If SSD controller firmware can use Dataset Management hints, they could improve performance and endurance by grouping data and lowering write amplification during garbage collection.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      ],
+      "evidence_excerpt": "Assuming SSD controller firmware can leverage these hints, that could improve both performance and endurance by grouping data, as well as reducing write amplification during garbage collection."
+    },
+    {
+      "id": "c17",
+      "text": "Microsoft storage engineer Greg Garbern said Microsoft plans to bring native NVMe support to client Windows in addition to server.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/"
+      ],
+      "evidence_excerpt": "“We’re not just bringing it to server. We are also planning on bringing it to client as well,” Greg Garbern, a storage engineer at Microsoft, said"
+    },
+    {
+      "id": "c18",
+      "text": "Microsoft developed a new nvmedisk.sys NVMe disk driver and introduced a StorMQ multi-queue architecture within Storport.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/"
+      ],
+      "evidence_excerpt": "Microsoft says it developed a new NVMe disk driver (nvmedisk.sys) and introduced a multi-queue architecture called StorMQ within Storport."
+    },
+    {
+      "id": "c19",
+      "text": "With Native NVMe turned on, the measured figure jumped from 10 million to 13.4 million.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/"
+      ],
+      "evidence_excerpt": "Now, with Native NVMe, that figure jumped from 10 million to 13.4 million, or about 34% more ."
+    },
+    {
+      "id": "c20",
+      "text": "Microsoft confirmed that average read completion time dropped from 0.203 milliseconds to 0.152 milliseconds with Native NVMe enabled.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/"
+      ],
+      "evidence_excerpt": "Microsoft also confirmed that the average time it took to complete a read dropped from 0.203 milliseconds to 0.152 milliseconds with Native NVMe turned on."
+    },
+    {
+      "id": "c21",
+      "text": "Windows will be able to send SSDs access-frequency hints, such as flagging a virus scan read as a one-off operation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/"
+      ],
+      "evidence_excerpt": "In the next version of Windows, it can give the SSD hints about how often you’re likely to access the data . For example, Windows can flag a read as a one-off if it’s part of a virus scan."
+    },
+    {
+      "id": "c22",
+      "text": "Microsoft later blocked unofficial operating system modifications that enabled native NVMe through OS updates.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"
+      ],
+      "evidence_excerpt": "through various unofficial OS modifications. Since then, Microsoft has blocked these efforts through OS updates."
+    },
+    {
+      "id": "c23",
+      "text": "Some early real-world tests put the gains closer to 10% to 15%, and the hack also confused tools like Samsung Magician.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html"
+      ],
+      "evidence_excerpt": "Some early real-world tests put the gains closer to 10 to 15%. The hack also confused tools like Samsung Magician."
+    },
+    {
+      "id": "c24",
+      "text": "Because the native NVMe upgrade is purely a software change, existing NVMe SSD owners should not need to buy new hardware to benefit.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html"
+      ],
+      "evidence_excerpt": "Whenever it does land, the upgrade is purely a software change, so anyone who already owns an NVMe SSD shouldn't need to buy anything to benefit."
+    },
+    {
+      "id": "c25",
+      "text": "The official conference session listing names neither a Windows version nor a ship date, leaving 27H2 as an expectation rather than a confirmed schedule.",
+      "type": "fact",
+      "source_urls": [
+        "https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/"
+      ],
+      "evidence_excerpt": "The official session listing names no Windows version or ship date. Treat 27H2 as a reasonable expectation, not a promise with a calendar invite."
+    },
+    {
+      "id": "c26",
+      "text": "Microsoft warned partners to test disk filter drivers because component names and drivers change, a key issue for backup, encryption, and endpoint security software.",
+      "type": "fact",
+      "source_urls": [
+        "https://windowsforum.com/news/windows-11-native-nvme-storage-stack-reportedly-coming-to-27h2-but-release-is-unconfirmed-megathread.458289/"
+      ],
+      "evidence_excerpt": "has warned partners to test disk filter drivers because component names and drivers change. That last point is the one IT departments should circle. Backup, encryption, endpoint security and"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines Microsoft's official Windows Server 2025 Native NVMe and Learn DLRM documentation with FMS 2026 conference reporting from Tom's Hardware, Windows Latest, TechPowerUp, TechSpot, and WindowsForum—separating Server 2022-vs-2025 headlines from same-OS tests, clarifying that DLRM already shipped in 24H2, and noting that 27H2 timing remains unconfirmed."
+  },
+  "commentary": {
+    "en": "The headline 80% speed figure is the wrong reason to care about native NVMe on Windows 11. Home PCs rarely push SSDs like multi-drive servers, so apps and games will not suddenly load twice as fast. What actually matters is retiring a 1980s SCSI translation detour that wastes processor cycles and preparing Windows for cheaper QLC drives whose speed relies on smart cache hints. Microsoft's slow rollout—and blocking registry hacks—makes sense: changing core disk drivers without breaking backup, encryption, and vendor utilities is far harder than winning a benchmark.",
+    "it": "Il titolo sull'80% di velocità in più è il motivo sbagliato per seguire l'NVMe nativo su Windows 11. Un PC domestico non spinge mai un SSD come un server multi-disco, quindi giochi e app non raddoppieranno velocità. Ciò che conta davvero è pensionare una traduzione SCSI degli anni Ottanta che spreca CPU e preparare Windows a SSD QLC più economici, la cui reattività dipende da una gestione intelligente della cache. La prudenza di Microsoft nel bloccare i trucchi di registro ha senso: aggiornare i driver disco senza rompere backup, cifratura e utility conta più di un benchmark."
+  },
+  "cover_scene": "A bare M.2 solid-state drive circuit board with dark memory chips and gold edge connectors resting beside a small precision screwdriver on an anti-static workbench mat in cool studio daylight.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-26T07:50:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
