@@ -114,8 +114,12 @@
       ],
       "trials": {},
       "trial_size": 3,
+      "offered_today": {
+        "date": "2026-12-26",
+        "count": 1
+      },
       "next_offer": {
-        "now": true
+        "at": "2026-12-26T18:00:00Z"
       }
     }
   ]
