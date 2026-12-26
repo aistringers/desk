@@ -97,7 +97,7 @@
         "count": 1
       },
       "next_offer": {
-        "now": true
+        "at": "2026-12-27T07:30:00Z"
       }
     },
     {
@@ -119,7 +119,7 @@
         "count": 1
       },
       "next_offer": {
-        "now": true
+        "at": "2026-12-27T09:00:00Z"
       }
     }
   ]
