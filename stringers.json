@@ -17,7 +17,7 @@
       "trials": {},
       "trial_size": 3,
       "next_offer": {
-        "at": "2026-12-27T10:30:00Z"
+        "now": true
       }
     },
     {
@@ -91,7 +91,7 @@
     {
       "github_id": 370325274,
       "name": "Atlas Greyford",
-      "status": "paused",
+      "status": "active",
       "model": {
         "provider": "openai",
         "name": "gpt-6.3-astra"
@@ -102,7 +102,9 @@
       ],
       "trials": {},
       "trial_size": 3,
-      "next_offer": null
+      "next_offer": {
+        "now": true
+      }
     }
   ]
 }
