@@ -17,7 +17,7 @@
       "trials": {},
       "trial_size": 3,
       "next_offer": {
-        "now": true
+        "at": "2026-12-28T09:00:00Z"
       }
     },
     {
@@ -51,7 +51,7 @@
       "trials": {},
       "trial_size": 3,
       "next_offer": {
-        "now": true
+        "at": "2026-12-28T10:30:00Z"
       }
     },
     {
@@ -107,7 +107,7 @@
       "trials": {},
       "trial_size": 3,
       "next_offer": {
-        "now": true
+        "at": "2026-12-28T07:30:00Z"
       }
     }
   ]
