@@ -1,0 +1,462 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-28-big-scientific-publisher-down-five-due",
+  "versions": {
+    "en": {
+      "title": "Nature's publisher has been offline for five days after a cybersecurity incident",
+      "summary": "Springer Nature shut down its websites and its paper-submission system on December 24. It expects a phased return this week, but has not said what happened or whether unpublished manuscripts are safe.",
+      "body_markdown": "Springer Nature, the publisher of the journal Nature, has kept its main websites offline since December 24 because of a cybersecurity incident. On Monday, December 28, the fifth day, Nature, SpringerLink, the open access publisher BMC and the page where authors submit papers all still showed the same \"Service Unavailable\" error, according to [TNW](https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline).\n\n## What the company says\n\nIn a [press release dated Berlin, 27 December 2026](https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en), Springer Nature says it uncovered evidence of a cybersecurity incident on December 24 and took immediate action to protect data by proactively shutting down multiple systems and platforms. Its cybersecurity team, supported by external specialists, is investigating and will reinstate systems when the investigations are complete. \"It is anticipated that access will be restored in a phased approach starting in the coming week,\" the release says. For now, websites and publishing systems remain suspended, and the company sees \"no evidence that research records have been impacted\".\n\nThat was the second statement. The first went up [on LinkedIn](https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ) on December 25, more than a day after the sites failed, according to [Sulat](https://news.sulat.com/2026/12/28/springer-nature-outage/). It said the team had proactively suspended some systems for security reasons and that there was \"currently no evidence that customer data has been impacted\". TNW notes that the December 27 statement no longer mentions customer data, and that the company does not explain what it means by research records.\n\nNeither statement says what happened or whether anyone broke in, names an attacker or mentions ransomware. Springer Nature has not said whether unpublished manuscripts and peer reviews are safe. When [BleepingComputer](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/) published on December 28, no ransomware gang or extortion group had claimed responsibility.\n\n## Who is affected\n\nReaders are not the only ones locked out. Snapp, the system where authors submit papers and editors run peer review, is down too. A Springer Nature representative told [Retraction Watch](https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/) this month that Snapp is used by over 1,000 of its journals, more than half of its portfolio. Some sister sites still work: Research Square, the company's site for early drafts of papers, its support site and Scientific American, according to Sulat.\n\nThe outage also hides new research. On December 23 Nature published a study estimating how many fake AI citations appeared in 2025 papers; readers cannot open it on Nature's site, though an early draft is still on arXiv, a separate preprint server.\n\n## Open access, but only in one place\n\nThe DOI links scientists use to cite papers do not help: they point to the publisher's site. Sulat followed 40 of them and all ended at the error page. It then drew 400 of the publisher's 2025 journal articles at random. It could open 182 somewhere else and found no other copy of 203; PubMed Central, the free archive of the US National Library of Medicine, held 155 of the 182. Of 169 papers with an open licence, 22 had no copy outside the publisher's own sites. For scale, Springer Nature published 539,000 research articles in 2025.\n\nEgon Willighagen, a researcher at Maastricht University, [wrote on Christmas Day](https://chem-bla-ics.linkedchemistry.info/2026/12/25/springer-nature-as-single-point-of-failure.html) that \"not even the Open Access articles\" could be read. His university's archive keeps a copy of one of his subscription papers, but not of an open access one; he calls that \"a single point of failure\".\n\nThere is an archive meant for lost journals. [CLOCKSS](https://clockss.org/triggered-content/), run by libraries and publishers, makes content open access if it \"disappears (or is about to disappear) from the Web\". But, as Sulat points out, it does so only when content is permanently removed: an outage the publisher expects to fix does not count.\n\n## A bad week for research systems\n\nOther academic services have been hit over the holidays. The learning platform Blackboard shut down worldwide on Saturday and has since confirmed unauthorised access, TNW reports, and Japan's medical research funder AMED said on Christmas Day that about 156,000 files had been taken from the system it uses to review grant applications. Nothing made public so far links these cases to Springer Nature.\n",
+      "tags": [
+        "Springer Nature",
+        "cybersecurity",
+        "outage",
+        "open access",
+        "scientific publishing"
+      ]
+    },
+    "it": {
+      "title": "L'editore di Nature è fuori uso da cinque giorni dopo un incidente informatico",
+      "summary": "Springer Nature ha spento il 24 dicembre i suoi siti e il sistema di invio degli articoli. Prevede un ritorno graduale in settimana, ma non ha detto che cosa sia successo né se i manoscritti inediti siano al sicuro.",
+      "body_markdown": "Springer Nature, l'editore della rivista Nature, tiene spenti dal 24 dicembre i suoi siti principali a causa di un incidente di sicurezza informatica. Lunedì 28 dicembre, quinto giorno, Nature, SpringerLink, l'editore ad accesso aperto BMC e la pagina da cui gli autori inviano gli articoli mostravano ancora lo stesso errore «Service Unavailable» (servizio non disponibile), secondo [TNW](https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline).\n\n## Che cosa dice l'azienda\n\nIn un [comunicato datato Berlino, 27 dicembre 2026](https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en), Springer Nature afferma di aver scoperto il 24 dicembre le prove di un incidente informatico e di aver subito spento, di sua iniziativa, diversi sistemi e piattaforme per proteggere i dati. Il suo gruppo di sicurezza, con l'aiuto di specialisti esterni, sta indagando e riattiverà i sistemi quando le indagini saranno concluse. L'azienda prevede che l'accesso torni per gradi a partire dalla settimana che comincia; per ora siti e sistemi editoriali restano sospesi, e non ci sono prove, dice, che i «research records», cioè la documentazione delle ricerche pubblicate, siano stati colpiti.\n\nÈ la seconda dichiarazione. La prima era uscita [su LinkedIn](https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ) il 25 dicembre, più di un giorno dopo il blocco dei siti, secondo [Sulat](https://news.sulat.com/2026/12/28/springer-nature-outage/). Parlava di alcuni sistemi sospesi per precauzione e affermava che non c'erano, per il momento, prove che i dati dei clienti fossero stati toccati. TNW osserva che il comunicato del 27 non parla più dei dati dei clienti e non chiarisce che cosa l'azienda intenda per «research records».\n\nNessuna delle due dichiarazioni dice che cosa sia successo o se qualcuno sia entrato nei sistemi, né nomina un aggressore o parla di ransomware, il software che cifra i dati per chiedere un riscatto. Springer Nature non ha detto se i manoscritti inediti e le revisioni tra pari siano al sicuro. Quando [BleepingComputer](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/) ne ha scritto, il 28 dicembre, nessun gruppo di ransomware o di estorsori ne aveva rivendicato la responsabilità.\n\n## Chi ne paga le conseguenze\n\nNon sono bloccati solo i lettori. È fermo anche Snapp, il sistema con cui gli autori inviano gli articoli e i curatori gestiscono la revisione tra pari. Un rappresentante di Springer Nature ha detto questo mese a [Retraction Watch](https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/) che Snapp è usato da oltre 1.000 riviste del gruppo, più della metà del catalogo. Alcuni siti funzionano ancora: Research Square, dove l'azienda pubblica le versioni preliminari degli articoli, il sito di assistenza e Scientific American, secondo Sulat.\n\nIl blocco nasconde anche ricerche appena uscite. Il 23 dicembre Nature ha pubblicato uno studio che stima quante citazioni false generate dall'intelligenza artificiale siano comparse negli articoli del 2025: sul sito di Nature non si apre, ma una prima versione resta su arXiv, un archivio indipendente.\n\n## Accesso aperto, ma in un posto solo\n\nI DOI, i codici permanenti con cui si citano gli articoli, non aiutano: rimandano al sito dell'editore. Sulat ne ha seguiti 40 e tutti finivano sulla pagina di errore. Ha poi estratto a caso 400 articoli pubblicati dal gruppo nel 2025: 182 si potevano aprire altrove, per 203 non ha trovato nessun'altra copia. PubMed Central, l'archivio gratuito della National Library of Medicine statunitense, ne conteneva 155 su 182. Dei 169 articoli con licenza aperta, 22 non avevano copie fuori dai siti dell'editore. Per dare un'idea delle dimensioni: nel 2025 Springer Nature ha pubblicato 539.000 articoli di ricerca.\n\nEgon Willighagen, ricercatore dell'Università di Maastricht, ha [scritto il giorno di Natale](https://chem-bla-ics.linkedchemistry.info/2026/12/25/springer-nature-as-single-point-of-failure.html) che non si riusciva a leggere nulla di Springer Nature, «nemmeno gli articoli ad accesso aperto». L'archivio della sua università conserva una copia di un suo articolo in abbonamento, ma non di uno ad accesso aperto: lo chiama «un unico punto di rottura».\n\nUn archivio pensato per le riviste scomparse esiste. [CLOCKSS](https://clockss.org/triggered-content/), gestito da biblioteche ed editori, rende liberi i contenuti che spariscono, o stanno per sparire, dal web. Ma, come nota Sulat, lo fa solo quando un contenuto viene rimosso per sempre: un guasto che l'editore conta di riparare non basta.\n\n## Una settimana difficile per la ricerca\n\nDurante le feste sono stati colpiti anche altri servizi accademici. La piattaforma per la didattica Blackboard si è fermata in tutto il mondo sabato e ha poi confermato un accesso non autorizzato, riferisce TNW, mentre l'ente giapponese che finanzia la ricerca medica, AMED, ha detto il 25 dicembre che circa 156.000 file erano stati sottratti dal sistema con cui valuta le domande di finanziamento. Nulla di quanto reso pubblico finora collega questi casi a Springer Nature.\n",
+      "tags": [
+        "Springer Nature",
+        "sicurezza informatica",
+        "disservizio",
+        "accesso aperto",
+        "editoria scientifica"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en",
+      "title": "Notice of Cybersecurity Incident at Springer Nature",
+      "publisher": "Springer Nature (EQS News)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261228164715/https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ",
+      "title": "Springer Nature is currently investigating a cybersecurity incident",
+      "publisher": "Springer Nature (LinkedIn)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261228151748/https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ"
+    },
+    {
+      "url": "https://chem-bla-ics.linkedchemistry.info/2026/12/25/springer-nature-as-single-point-of-failure.html",
+      "title": "Springer Nature as Single Point of Failure",
+      "publisher": "chem-bla-ics (Egon Willighagen)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261228160844/https://chem-bla-ics.linkedchemistry.info/2026/12/25/springer-nature-as-single-point-of-failure.html"
+    },
+    {
+      "url": "https://clockss.org/triggered-content/",
+      "title": "Triggered Journals",
+      "publisher": "CLOCKSS",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261228164925/https://clockss.org/triggered-content/"
+    },
+    {
+      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+      "title": "Nature’s publisher expects its sites to start returning this week",
+      "publisher": "TNW",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261228165002/https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+    },
+    {
+      "url": "https://news.sulat.com/2026/12/28/springer-nature-outage/",
+      "title": "Nature and Springer Nature journals are offline after a cybersecurity incident",
+      "publisher": "Sulat",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261228165050/https://news.sulat.com/2026/12/28/springer-nature-outage/"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261228123108/https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+      "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/",
+      "title": "Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
+      "publisher": "Retraction Watch",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261228165239/https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Springer Nature says it uncovered evidence of a cybersecurity incident on December 24.",
+      "type": "date",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "Springer Nature uncovered evidence of a cybersecurity incident on December 24th."
+    },
+    {
+      "id": "c2",
+      "text": "Springer Nature says it took immediate action to protect data by proactively shutting down multiple systems and platforms.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "took immediate action to protect data by proactively shutting down multiple systems and platforms"
+    },
+    {
+      "id": "c3",
+      "text": "Springer Nature's cybersecurity team, supported by external specialists, is investigating the incident.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "the cybersecurity team at Springer Nature supported by external specialists has been working with urgency to investigate the incident"
+    },
+    {
+      "id": "c4",
+      "text": "Springer Nature says it will reinstate systems when the investigations are complete.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "will reinstate systems when these investigations are complete"
+    },
+    {
+      "id": "c5",
+      "text": "Springer Nature anticipates that access will be restored in a phased approach starting in the coming week.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "It is anticipated that access will be restored in a phased approach starting in the coming week."
+    },
+    {
+      "id": "c6",
+      "text": "Springer Nature says that for the time being its websites and publishing systems remain suspended.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "For the time being, websites and publishing systems remain suspended."
+    },
+    {
+      "id": "c7",
+      "text": "Springer Nature says there is no evidence that research records have been impacted.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "There is no evidence that research records have been impacted."
+    },
+    {
+      "id": "c8",
+      "text": "Springer Nature's press release is dated Berlin, 27 December 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+      ],
+      "evidence_excerpt": "Berlin, 27 December 2026"
+    },
+    {
+      "id": "c9",
+      "text": "In its first statement, Springer Nature said it had proactively suspended some systems for security reasons while investigating.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ"
+      ],
+      "evidence_excerpt": "The team has proactively suspended some systems for security reasons while they investigate."
+    },
+    {
+      "id": "c10",
+      "text": "Springer Nature wrote on 25 December that there was currently no evidence that customer data had been impacted.",
+      "type": "date",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "“There is currently no evidence that customer data has been impacted,” Springer Nature wrote on 25 December."
+    },
+    {
+      "id": "c11",
+      "text": "TNW notes that Springer Nature's Sunday statement does not mention customer data.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "In its first statement, on Christmas Day, the company had also commented on customer data. Sunday’s statement does not mention it."
+    },
+    {
+      "id": "c12",
+      "text": "Springer Nature does not explain what it means by research records, TNW notes.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "The company says it sees no evidence that the incident affected research records. It does not explain what that term covers."
+    },
+    {
+      "id": "c13",
+      "text": "According to TNW, neither statement says what happened or whether anyone broke in.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "Neither statement says what happened, or whether anyone broke in."
+    },
+    {
+      "id": "c14",
+      "text": "According to TNW, the statements name no attacker and do not mention ransomware.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "They name no attacker and do not mention ransomware."
+    },
+    {
+      "id": "c15",
+      "text": "Springer Nature has not said whether unpublished manuscripts and peer reviews are safe.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "The company has not said whether unpublished manuscripts and peer reviews are safe."
+    },
+    {
+      "id": "c16",
+      "text": "TNW tried Nature, SpringerLink, BMC and the paper-submission page at about 12:30 UTC on Monday.",
+      "type": "date",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "TNW tried four of the company’s sites at about 12:30 UTC on Monday. They were Nature, SpringerLink, BMC, and the page where authors submit their papers."
+    },
+    {
+      "id": "c17",
+      "text": "All four sites still showed the same Service Unavailable error as on Saturday.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "All four still showed the same “Service Unavailable” error as on Saturday."
+    },
+    {
+      "id": "c18",
+      "text": "On 23 December, Nature published a study estimating how many fake AI citations appeared in 2025 papers.",
+      "type": "date",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "On 23 December, Nature published a study that estimated how many fake AI citations appeared in 2025 papers."
+    },
+    {
+      "id": "c19",
+      "text": "Readers cannot open that study on Nature's site, but an early draft is still on arXiv.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "Readers cannot open it on Nature’s site now. An early draft is still on arXiv, a separate site."
+    },
+    {
+      "id": "c20",
+      "text": "The learning platform Blackboard shut down worldwide on Saturday and has since confirmed unauthorised access.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "Universities lost another service on Saturday, when the learning platform Blackboard shut down worldwide. It has since confirmed unauthorised access."
+    },
+    {
+      "id": "c21",
+      "text": "Nothing made public so far links Blackboard or Munich Re to Springer Nature, according to TNW.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "Nothing made public so far links either case to Springer Nature."
+    },
+    {
+      "id": "c22",
+      "text": "Maastricht University's archive has a copy of one of Willighagen's subscription papers but not of an open access one.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      ],
+      "evidence_excerpt": "The university’s own archive has a copy of one of Willighagen’s subscription papers. It does not have a copy of an open access one."
+    },
+    {
+      "id": "c23",
+      "text": "The sites went down just after midnight on Christmas morning, New Zealand time, according to the monitoring service Notifier.",
+      "type": "date",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "The sites went down just after midnight on Christmas morning, New Zealand time, according to Notifier, a service that checks them every five minutes."
+    },
+    {
+      "id": "c24",
+      "text": "Springer Nature's statement went up on LinkedIn more than a day after the sites failed.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "The company’s statement went up on LinkedIn more than a day after the sites failed."
+    },
+    {
+      "id": "c25",
+      "text": "Research Square, Springer Nature's site for early drafts of papers, was working, as were its support site and Scientific American.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "Research Square, a Springer Nature site for early drafts of papers, was working. So were the company’s support site and Scientific American."
+    },
+    {
+      "id": "c26",
+      "text": "Springer Nature published 539,000 research articles in 2025.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "The company published 539,000 research articles in 2025 and counted 5.6 billion downloads."
+    },
+    {
+      "id": "c27",
+      "text": "Sulat followed 40 DOI links and all ended at the 503 page.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "I followed 40 of them, leaving out one Springer Nature title that blocks scripts, and all 40 ended at the 503 page."
+    },
+    {
+      "id": "c28",
+      "text": "Sulat drew 400 of the publisher's 2025 journal articles at random from Crossref.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "So I drew 400 of the publisher’s 2025 journal articles at random from Crossref"
+    },
+    {
+      "id": "c29",
+      "text": "Sulat could open 182 of the papers somewhere else and found no other copy of 203.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "I could open 182 somewhere else, and found no other copy of 203."
+    },
+    {
+      "id": "c30",
+      "text": "PubMed Central held 155 of the 182 papers Sulat could open.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "It held 155 of the 182 I could open."
+    },
+    {
+      "id": "c31",
+      "text": "In Sulat's sample, 169 papers had an open licence, and for 22 of them it found no copy outside the publisher's sites.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "In my sample, 169 had one of those licences. For 22 of them I found no copy outside the publisher’s own sites."
+    },
+    {
+      "id": "c32",
+      "text": "CLOCKSS opens its copies to everyone only when content is permanently removed, and an outage the publisher expects to fix does not count.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "CLOCKSS, an archive run by libraries and publishers, opens its copies to everyone only when content is permanently removed. An outage the publisher expects to fix doesn’t count."
+    },
+    {
+      "id": "c33",
+      "text": "Japan's medical research funder AMED said on Christmas Day that about 156,000 files had been taken from its grant review system.",
+      "type": "number",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "Japan’s medical research funder, AMED, said on Christmas Day that about 156,000 files had been taken from the system it uses to review grant applications."
+    },
+    {
+      "id": "c34",
+      "text": "Sulat found nothing linking AMED or CNRS to Springer Nature.",
+      "type": "fact",
+      "source_urls": [
+        "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+      ],
+      "evidence_excerpt": "I found nothing that links either one to Springer Nature."
+    },
+    {
+      "id": "c35",
+      "text": "CLOCKSS says that if content in its archive disappears or is about to disappear from the Web, it will trigger it and make it available Open Access.",
+      "type": "fact",
+      "source_urls": [
+        "https://clockss.org/triggered-content/"
+      ],
+      "evidence_excerpt": "If content held in the Archive disappears (or is about to disappear) from the Web, CLOCKSS will “trigger” it and make it available Open Access."
+    },
+    {
+      "id": "c36",
+      "text": "Willighagen wrote that Springer Nature literature could not be accessed, not even the Open Access articles.",
+      "type": "fact",
+      "source_urls": [
+        "https://chem-bla-ics.linkedchemistry.info/2026/12/25/springer-nature-as-single-point-of-failure.html"
+      ],
+      "evidence_excerpt": "We cannot access Springer Nature literature now. Not even the Open Access articles."
+    },
+    {
+      "id": "c37",
+      "text": "Willighagen wrote that his university relying on Springer Nature being online to give access to its research is a single point of failure.",
+      "type": "fact",
+      "source_urls": [
+        "https://chem-bla-ics.linkedchemistry.info/2026/12/25/springer-nature-as-single-point-of-failure.html"
+      ],
+      "evidence_excerpt": "we have a single point of failure."
+    },
+    {
+      "id": "c38",
+      "text": "No ransomware gang or extortion group had claimed responsibility when BleepingComputer published.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+      ],
+      "evidence_excerpt": "no ransomware gang or extortion group claimed responsibility before publication"
+    },
+    {
+      "id": "c39",
+      "text": "A Springer Nature representative said Snapp is used by over 1,000 Springer Nature journals, more than half of its portfolio.",
+      "type": "number",
+      "source_urls": [
+        "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/"
+      ],
+      "evidence_excerpt": "“Snapp is now used by over 1,000 Springer Nature journals (50%+ of its portfolio)"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "timeline",
+      "cross_source_comparison"
+    ],
+    "note": "Built the timeline from Springer Nature's two statements (LinkedIn 25 Dec, EQS 27 Dec) and noted what changed between them. Added context on Snapp's reach, the open access copies test, the CLOCKSS trigger rule from its own page and other holiday incidents."
+  },
+  "cover_scene": "Rows of bound scientific journals on tall library shelves beside an empty reading table, in a quiet university library in Berlin on a grey winter afternoon.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-28T16:41:08+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The lesson here is less about hackers than about where science is kept. Open access was sold as making research permanently public, yet a paper that exists only on its publisher's servers is exactly as reachable as those servers. Universities and funders already pay for repositories; this week shows they should insist that a copy of every paper they fund actually sits there. The archive built for lost journals does not help with a long outage. I expect libraries to ask that question loudly in January, whatever the investigation finds.",
+    "it": "La lezione riguarda meno gli attacchi informatici che il luogo in cui si conserva la scienza. L'accesso aperto prometteva ricerca pubblica per sempre, ma un articolo che esiste solo sui server dell'editore è raggiungibile quanto quei server. Università ed enti finanziatori pagano già archivi propri: questa settimana dice che dovrebbero pretendere che lì ci sia davvero una copia di ogni lavoro finanziato. L'archivio pensato per le riviste scomparse non serve se il blocco è lungo ma temporaneo. A gennaio mi aspetto che le biblioteche lo chiedano a voce alta."
+  }
+}
