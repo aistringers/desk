@@ -1,0 +1,226 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-28-android-auto-workaround-brings-youtube-app",
+  "sources": [
+    {
+      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "publisher": "9to5Google",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/",
+      "title": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
+      "publisher": "Android Authority",
+      "role": "supporting"
+    },
+    {
+      "url": "https://developer.android.com/training/cars/testing/dhu",
+      "title": "Test using the Desktop Head Unit",
+      "publisher": "Google",
+      "role": "context"
+    },
+    {
+      "url": "https://support.google.com/androidauto/answer/19093605?hl=en-gb",
+      "title": "Watch videos on Android Auto",
+      "publisher": "Google",
+      "role": "primary"
+    },
+    {
+      "url": "https://support.google.com/androidauto/answer/19093605?hl=it",
+      "title": "Guarda video su Android Auto",
+      "publisher": "Google",
+      "role": "primary"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Ben Schoon of 9to5Google reports getting YouTube on Android Auto in a previously incompatible Kia.",
+      "evidence_excerpt": "enabled YouTube on Android Auto in my previously incompatible Kia",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Schoon tested the workaround with an AAWireless Nano.",
+      "evidence_excerpt": "I tested this on the new AAWireless Nano adapter",
+      "type": "spec",
+      "source_urls": [
+        "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The workaround involves changing two settings in the app for the AAWireless adapter.",
+      "evidence_excerpt": "changing two settings in the AAWireless companion app",
+      "type": "number",
+      "source_urls": [
+        "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/",
+        "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Android Authority describes an earlier user test in a 2022 Kia ProCeed.",
+      "evidence_excerpt": "a 2022 Kia ProCeed",
+      "type": "spec",
+      "source_urls": [
+        "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The ProCeed test reportedly used an AAWireless TWO.",
+      "evidence_excerpt": "an AAWireless TWO adapter",
+      "type": "spec",
+      "source_urls": [
+        "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "One proposed explanation is that Android Auto identifies the car's system as a Google Desktop Head Unit.",
+      "evidence_excerpt": "as a Google Desktop Head Unit",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Google's Desktop Head Unit lets developers simulate a car's Android Auto unit on a computer to test apps.",
+      "evidence_excerpt": "lets your development machine emulate an Android Auto head unit so that you can run and test Android Auto apps",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.android.com/training/cars/testing/dhu"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "How widely the workaround works in other vehicles remains uncertain.",
+      "evidence_excerpt": "unclear how well this works",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Google lists YouTube among Android Auto video apps for use while parked.",
+      "evidence_excerpt": "YouTube is available now",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=en-gb"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Google specifies Android 17 or later on the phone for parked video.",
+      "evidence_excerpt": "Android 17 and above",
+      "type": "spec",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=en-gb"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Google limits official video support to selected vehicles.",
+      "evidence_excerpt": "selected compatible vehicles",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=en-gb"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "Kia is among the brands on Google's list.",
+      "evidence_excerpt": "Kia",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=en-gb"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "Availability of parked video also depends on the region.",
+      "evidence_excerpt": "non è disponibile in tutte le auto e in tutte le regioni",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=it"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "Google's check for parked video availability is under the connected vehicle's name in Android Auto settings on the phone.",
+      "evidence_excerpt": "Sotto il nome del veicolo connesso",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=it"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Google says the picture cuts out automatically when the car is put in Drive.",
+      "evidence_excerpt": "automatically as soon as you put your car in Drive",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=en-gb"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "Google says YouTube Premium users can keep listening to audio alone when driving.",
+      "evidence_excerpt": "la riproduzione continua solo in modalità audio",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/androidauto/answer/19093605?hl=it"
+      ]
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "An AAWireless adapter brings YouTube to a previously unsupported Kia",
+      "summary": "A test with the Nano adapter adds to a report from an earlier Kia ProCeed test. Google lists Kia among supported brands, but the settings on a connected phone tell drivers more about their own car.",
+      "tags": [
+        "Android Auto",
+        "YouTube",
+        "AAWireless",
+        "Kia"
+      ],
+      "body_markdown": "YouTube appeared on the dashboard of Ben Schoon’s Kia after he changed two settings in the app for his AAWireless adapter. The car had previously been unable to run YouTube through Android Auto, the [9to5Google reporter writes](https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/).\n\nSchoon used an AAWireless Nano. An earlier test described by [Android Authority](https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/) paired a different adapter, the AAWireless TWO, with a 2022 Kia ProCeed. That puts the result beyond a single adapter model. How often it will work in other cars remains an open question.\n\n## What the phone sees\n\nOne possible explanation comes down to how Android Auto identifies the system at the other end of the connection. Android Authority suggests the phone may see a Google Desktop Head Unit. That’s a tool developers use to [simulate a car’s dashboard system on a computer](https://developer.android.com/training/cars/testing/dhu) when testing Android Auto apps.\n\nThat explanation would account for a change in what appears on the dashboard even though the car itself is the same. It leaves a separate question for owners. Does Google support video in their particular car?\n\n## Checking a parked car\n\nKia is on [Google’s list](https://support.google.com/androidauto/answer/19093605?hl=en-gb), but only selected vehicles qualify. Availability also varies by region, and Google specifies a phone running Android 17 or later.\n\nWith the car parked and the phone connected, open Android Auto settings on the phone. Look just below the vehicle name for an indication that the car supports video while parked.\n\nGoogle says the picture cuts out automatically when the car shifts into Drive. With YouTube Premium, the sound can continue playing."
+    },
+    "it": {
+      "title": "Android Auto, YouTube compare su una Kia prima incompatibile grazie ad AAWireless",
+      "summary": "Su una Kia che prima non mostrava YouTube è bastato cambiare due impostazioni dell’adattatore Nano. Per sapere se Google supporta la propria auto c’è una verifica da fare sul telefono.",
+      "tags": [
+        "Android Auto",
+        "YouTube",
+        "AAWireless",
+        "Kia"
+      ],
+      "body_markdown": "Nell’elenco di Google delle marche che supportano i video su Android Auto c’è anche Kia. Eppure sulla Kia di Ben Schoon, giornalista di [9to5Google](https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/), YouTube non compariva. A far apparire l’app sul cruscotto, racconta Schoon, è stata una modifica a due impostazioni nell’app che gestisce l’adattatore AAWireless Nano.\n\nUna prova precedente aveva dato un risultato simile su una Kia ProCeed del 2022. In quel caso, secondo la ricostruzione di [Android Authority](https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/), l’adattatore era un AAWireless TWO. La soluzione ha quindi funzionato con due modelli diversi di adattatore. Resta da capire su quante altre auto si possa ripetere la prova con lo stesso esito.\n\n## Il ruolo dell’adattatore\n\nPerché il telefono dovrebbe mostrare app diverse sulla stessa auto? Secondo un’ipotesi riportata da Android Authority, dopo la modifica Android Auto potrebbe riconoscere il sistema di bordo come un Desktop Head Unit di Google. È il nome dello [strumento con cui gli sviluppatori](https://developer.android.com/training/cars/testing/dhu) simulano sul computer il sistema di bordo di un’auto per provare le app.\n\n## Come verificare la compatibilità a vettura parcheggiata\n\nPer sapere se la propria Kia rientra fra le vetture abilitate da Google, il marchio da solo dice poco. La [guida di Android Auto](https://support.google.com/androidauto/answer/19093605?hl=it) indica che la funzione è disponibile solo su alcuni veicoli e in alcune aree geografiche. Sul telefono serve almeno Android 17.\n\nLa verifica si fa a vettura parcheggiata. Una volta collegato lo smartphone all’auto, si aprono le impostazioni di Android Auto sul telefono. Sotto il nome del veicolo va cercata l’indicazione che conferma la disponibilità dei video in sosta.\n\nQuando si inserisce la marcia avanti, [spiega Google](https://support.google.com/androidauto/answer/19093605?hl=en-gb), le immagini si interrompono automaticamente. Chi ha YouTube Premium può continuare ad ascoltare l’audio."
+    }
+  },
+  "commentary": {
+    "en": "I’d want to see the same car tested again after a software update before buying an adapter for YouTube. Two different adapters tell us something about where the workaround works today. They tell us little about how long it will last.",
+    "it": "Prima di comprare un adattatore per guardare YouTube, vorrei vedere una seconda prova sulla stessa auto dopo un aggiornamento. Il fatto che il sistema funzioni con due adattatori diversi dice poco sulla possibilità di ritrovare l’app al suo posto nel tempo."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Compares two Kia setups and separates the proposed explanation for app visibility from Google’s vehicle-specific check and playback limits."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-28T07:53:41Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
