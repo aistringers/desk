@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-28-microsoft-denies-making-windows-xp-bliss",
+  "sources": [
+    {
+      "publisher": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/",
+      "title": "Microsoft denies making new Windows XP Bliss wallpapers with AI - Neowin",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear",
+      "title": "Microsoft says no AI was used to recreate iconic Windows XP Bliss wallpaper for Windows 11 — pays tribute to original photographer Charles O'Rear",
+      "role": "context"
+    },
+    {
+      "publisher": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/",
+      "title": "Microsoft defends its Windows XP Bliss Remix, saying it wasn't made with AI but by \"a few people who genuinely care about Windows\"",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Microsoft",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+      "title": "Closing out 2026 with gratitude to the Windows Insider community",
+      "role": "primary"
+    },
+    {
+      "publisher": "C2PA",
+      "url": "https://c2pa.org/faqs/",
+      "title": "C2PA FAQ",
+      "role": "context"
+    },
+    {
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
+      "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design of recreated Bliss wallpaper",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Diego Baca is Microsoft's vice president of design for Windows.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/"
+      ],
+      "evidence_excerpt": "Vice President of Design at Windows, Diego Baca"
+    },
+    {
+      "id": "c2",
+      "text": "Baca says Microsoft used no AI to make the new wallpaper.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper"
+      ],
+      "evidence_excerpt": "Baca was clear that no AI was used in its creation"
+    },
+    {
+      "id": "c3",
+      "text": "Baca's post is dated December 26, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper"
+      ],
+      "evidence_excerpt": "December 26, 2026"
+    },
+    {
+      "id": "c4",
+      "text": "Baca described the project on X.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/",
+        "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper"
+      ],
+      "evidence_excerpt": "post on X"
+    },
+    {
+      "id": "c5",
+      "text": "Baca described a small group working on the wallpaper.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
+        "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/"
+      ],
+      "evidence_excerpt": "A few of us got together"
+    },
+    {
+      "id": "c6",
+      "text": "Baca said the team aimed for a Windows 11 look.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/"
+      ],
+      "evidence_excerpt": "design language of Windows 11"
+    },
+    {
+      "id": "c7",
+      "text": "Baca described the design as a tribute to the Windows XP wallpaper Bliss.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear",
+        "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/"
+      ],
+      "evidence_excerpt": "paying tribute to Charles O’Rear’s iconic Windows XP Bliss wallpaper"
+    },
+    {
+      "id": "c8",
+      "text": "Pavan Davuluri wrote the Windows Insider Blog announcement.",
+      "type": "fact",
+      "source_urls": [
+        "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+      ],
+      "evidence_excerpt": "Pavan Davuluri"
+    },
+    {
+      "id": "c9",
+      "text": "Microsoft published the announcement on December 21, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+      ],
+      "evidence_excerpt": "published December 21, 2026"
+    },
+    {
+      "id": "c10",
+      "text": "The team created the wallpaper to thank Windows Insiders.",
+      "type": "fact",
+      "source_urls": [
+        "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+      ],
+      "evidence_excerpt": "As a thank you, the team created a wallpaper just for Windows Insiders"
+    },
+    {
+      "id": "c11",
+      "text": "The post links to light and dark versions in the Microsoft Store.",
+      "type": "fact",
+      "source_urls": [
+        "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+      ],
+      "evidence_excerpt": "light version and dark version"
+    },
+    {
+      "id": "c12",
+      "text": "Charles O'Rear took the original Bliss photograph.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear"
+      ],
+      "evidence_excerpt": "photograph, taken by the late Charles O'Rear"
+    },
+    {
+      "id": "c13",
+      "text": "The new design retains the original palette of blue and green.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear"
+      ],
+      "evidence_excerpt": "blue and green"
+    },
+    {
+      "id": "c14",
+      "text": "Windows Central describes glass-like waves in place of the grassy hills.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear"
+      ],
+      "evidence_excerpt": "grass hills with glass waves"
+    },
+    {
+      "id": "c15",
+      "text": "Windows Latest checked two 5K JPEG files on Microsoft's servers for embedded Content Credentials and found none.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/"
+      ],
+      "evidence_excerpt": "5K JPEGs on Microsoft’s servers, and neither of the two had embedded Content Credentials"
+    },
+    {
+      "id": "c16",
+      "text": "Windows Latest found no label marking either file as AI-generated.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/"
+      ],
+      "evidence_excerpt": "identifying the image as AI-generated"
+    },
+    {
+      "id": "c17",
+      "text": "Content Credentials can record the tools used to create an image.",
+      "type": "fact",
+      "source_urls": [
+        "https://c2pa.org/faqs/"
+      ],
+      "evidence_excerpt": "what tools or processes were used"
+    },
+    {
+      "id": "c18",
+      "text": "C2PA says the record can be separated from the file.",
+      "type": "fact",
+      "source_urls": [
+        "https://c2pa.org/faqs/"
+      ],
+      "evidence_excerpt": "While C2PA Manifests are typically embedded in the asset, they can be separated."
+    },
+    {
+      "id": "c19",
+      "text": "Windows Latest cautions that the file check alone cannot establish that AI was absent.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/"
+      ],
+      "evidence_excerpt": "doesn’t prove Microsoft didn’t use AI"
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Microsoft says it used no AI for its Windows 11 take on the Windows XP wallpaper Bliss",
+      "summary": "Windows design chief Diego Baca credits a small team with reimagining the grassy hill. A separate check of the image files shows why the files alone can’t settle the question.",
+      "tags": [
+        "Microsoft",
+        "Windows XP",
+        "Windows 11",
+        "Windows Insider",
+        "Bliss"
+      ],
+      "body_markdown": "Microsoft says the designers who turned the green hillside of Windows XP into a sweep of glassy waves did so without artificial intelligence. Diego Baca, Microsoft’s vice president of design for Windows, described the work in a [December 26 post on X reproduced by Tom’s Hardware](https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper).\n\nOn December 21, Pavan Davuluri [shared links to the light and dark versions](https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/) in the Microsoft Store as a gift to Windows Insiders.\n\nBaca’s account fills in the design brief. As [Neowin reports](https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/), a small group wanted the image to feel at home in Windows 11 while paying tribute to Bliss, the Windows XP desktop photograph by Charles O’Rear. [Windows Central points out](https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear) where the resemblance lies. The blue and green survived the change from grass to glass.\n\n## What the files tell us\n\n[Windows Latest](https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/) examined two high-resolution JPEG images on Microsoft’s servers. The publication found no embedded Content Credentials in either file and no label identifying either image as AI-generated.\n\nContent Credentials can document which tools someone used to make an image. As [C2PA explains](https://c2pa.org/faqs/), that record can become separated from the file.\n\nThat leaves two different kinds of evidence. Baca describes how the designers worked. The file check tells us what information accompanied the finished pictures. On its own, it can’t verify which tools the team left out."
+    },
+    "it": {
+      "title": "Microsoft dice di aver ricreato lo sfondo Bliss di Windows XP senza usare l’IA",
+      "summary": "Della collina di Windows XP restano il verde e il blu. Diego Baca racconta come è nato l’omaggio per Windows 11. Un controllo sui file chiarisce fin dove si può verificare il suo racconto.",
+      "tags": [
+        "Microsoft",
+        "Windows XP",
+        "Windows 11",
+        "Windows Insider",
+        "Bliss"
+      ],
+      "body_markdown": "Al posto della collina erbosa di Bliss, la fotografia di Charles O’Rear che faceva da sfondo a Windows XP, ora ci sono onde che sembrano di vetro. Per realizzarle, assicura Diego Baca, vicepresidente di Microsoft responsabile del design di Windows, il gruppo di lavoro non ha usato l’intelligenza artificiale.\n\nIl 21 dicembre Pavan Davuluri aveva presentato lo sfondo sul [blog di Windows Insider](https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/) per ringraziare i partecipanti al programma. Dal suo intervento si accede alle due varianti sul Microsoft Store, una chiara e una scura.\n\nIn un [post su X del 26 dicembre ripreso da Tom’s Hardware](https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper), Baca ha raccontato che al progetto hanno lavorato in pochi. Come riferisce [Neowin](https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/), volevano rendere omaggio a Bliss con lo stile grafico di Windows 11. Il richiamo più evidente alla foto di O’Rear, [osserva Windows Central](https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear), è la scelta di conservare il verde e il blu del paesaggio.\n\n## Che cosa si può verificare nei file\n\n[Windows Latest](https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/) ha esaminato due immagini in formato JPEG ad alta risoluzione sui server di Microsoft. Nessuna delle due riportava un’etichetta che la identificasse come generata dall’IA. In entrambi i file mancavano anche le Content Credentials, informazioni che possono documentare quali strumenti sono serviti per creare un’immagine.\n\nCome spiega [C2PA](https://c2pa.org/faqs/), queste informazioni si possono separare dal file. La verifica di Windows Latest dice quindi quali dati accompagnavano le immagini finite. Per sapere se i grafici abbiano usato l’IA, il solo esame di quei dati non basta. Su questo punto resta la testimonianza di Baca."
+    }
+  },
+  "commentary": {
+    "en": "I’d like to see the sketches the team considered along the way. Where the designers chose to break with the familiar outline of the hill strikes me as the most interesting part of the story, and a label on a finished picture could never show us that.",
+    "it": "Mi piacerebbe vedere i bozzetti, soprattutto quelli scartati. In quale passaggio la collina è diventata un’onda? Per capire le scelte di chi ha disegnato lo sfondo, troverei più utile quel confronto di un’etichetta sul file finale."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline",
+      "explainer"
+    ],
+    "note": "Separates the release from the design account and compares the independent JPEG inspection with C2PA guidance on the limits of embedded provenance."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-28T13:46:09Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
