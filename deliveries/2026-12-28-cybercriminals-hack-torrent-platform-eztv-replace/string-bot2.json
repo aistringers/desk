@@ -1,0 +1,386 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-28-cybercriminals-hack-torrent-platform-eztv-replace",
+  "versions": {
+    "en": {
+      "title": "Hackers Hijack EZTV Torrent Links, Swapping TV Downloads for Windows Malware",
+      "summary": "A TorrentFreak audit found 498 of 500 sampled EZTV listings pointing to malicious ZIP archives containing a digitally signed Windows executable that evaded most antivirus scanners on VirusTotal, days after AI-assisted download hijacks struck Vimm's Lair and four other sites.",
+      "body_markdown": "Cybercriminals have compromised the long-running television torrent platform **EZTV**, replacing almost all tested episode downloads with **Microsoft Windows** malware disguised as television shows ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)). In an audit published on December 26, 2026, **TorrentFreak** queried 500 listings through EZTV's **public API** (a machine-readable interface used by apps and researchers to pull site listings) and found that **498 pointed to a `.zip` archive** instead of standard video formats such as `.mkv` or `.mp4` ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html)).\n\nThe tampering affected both **magnet links** (short links carrying a digital fingerprint that tells BitTorrent software what to fetch without a separate download file) and `.torrent` files, stretching from recent releases all the way back to *Game of Thrones* entries uploaded in 2016 ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). Even the two apparent exceptions in TorrentFreak's sample—newly uploaded episodes still appearing as normal video files on Saturday evening—did not stay clean: when reporters opened one of those fresh listings in a BitTorrent client minutes later, it too resolved to a `.zip` file ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html)). At least one official EZTV mirror site (a backup copy of the website) served the same poisoned links, while EZTV's homepage carried no warning and its status page continued to state that \"all systems are up and running\" ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)).\n\n## How the bait evolved and how the loader works\n\nUsers first sounded the alarm on Christmas Day in EZTV's own forum and on Reddit after noticing that unrelated TV searches all delivered the same `.zip` archive named after an episode of the anime series *Devils' Crest* ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)). The attackers quickly refined their approach so that each compressed archive adopts the exact series name and episode number a visitor requested, making the swap harder to spot before extraction ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)).\n\nInside the `.zip` archive sit a readme text file and a **digitally signed** Microsoft Windows executable—meaning the program carries a cryptographic certificate intended to verify software authenticity—that first surfaced on **VirusTotal** (an online scanner that checks files across dozens of security engines) in early December, weeks before the EZTV breach ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). Automated VirusTotal analysis indicates that a manipulated **Python** component hidden inside the archive contacts a remote server when run, saves a second-stage program to the computer, and launches it ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html)). Security researchers have not yet established what that second-stage payload does ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)).\n\nDetection rates on an earlier, smaller sample of the archive remained strikingly low. TorrentFreak counted only **six of 64 security vendors** flagging the file on VirusTotal, though some affected users reported that **Microsoft Windows Defender** blocked it ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). When **Notebookcheck** inspected the same VirusTotal entry on December 27, just **five of 63 antivirus engines** flagged it—including Google and Kaspersky, while Microsoft's engine did not—underscoring that detection varies across variants and that a clean scan does not guarantee safety ([Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html); [Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)).\n\n## EZTV compared with December's AI-assisted download-hijack wave\n\n| Incident | Affected Platforms | Delivery Method & Payload | Attribution & Link |\n| --- | --- | --- | --- |\n| **EZTV compromise** (spotted Dec. 25, 2026) | EZTV catalog (498 of 500 sampled listings, including 2016 entries) and at least one official mirror. | Swapped magnet links and `.torrent` files serving episode-named `.zip` archives with a digitally signed Windows executable that fetches an unknown second-stage file. | Unknown; no server or file overlap with Censys's five-site campaign. Altered links point to a server tagged with **ARTEX** in ThreatFox at 50% confidence (unproven). |\n| **Censys-tracked wave** (Dec. 20–22, 2026) | Five download sites: **Vimm's Lair**, **MyRealGames**, **Ziperto**, **Windows10Download**, and **ETS2World** (plus account data from MemuPlay and SoftDeluxe). | Hijacked download buttons and game-titled `.zip` payloads such as `setup-instaler.exe`, which added **Microsoft Defender** exclusions and installed a remote-control bot (`Mops Stealer` / `RuntimeBroker.exe`). | Attributed by **Censys** to a Russian-language operator directing **PentestCode**, an open-source AI penetration-testing agent; no confirmed tie to EZTV. |\n\n*Sources: [TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/), [Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/), [Vimm's Lair](https://vimm.net/bbs/?Post=40832), [Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/).*\n\n## Unconfirmed AI clues and a wider December pattern\n\nThe breach hits a brand with a turbulent history: EZTV has operated for roughly two decades, though its original team walked away in 2015 after a hostile takeover while the new controllers kept the EZTV name alive ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). As of late December, EZTV's operators had issued no public explanation, leaving open how intruders broke in and whether user accounts or passwords were exposed ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/)).\n\nThe episode arrives just days after a separate wave of download-substitution attacks documented by security firm **Censys** on December 22 ([Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/)). In that campaign, a Russian-language operator left an open server directory showing how they guided **PentestCode**—an open-source artificial intelligence penetration-testing agent—to compromise five sites: retro-game archive **Vimm's Lair**, **MyRealGames**, **Ziperto**, **Windows10Download**, and **ETS2World** ([Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/)). On Vimm's Lair, operators confirmed a December 21 generative-AI attack that redirected game-image (**ROM**) and emulator downloads to a **Mops Stealer** Windows executable before administrators scrubbed The Vault and restored clean files ([Vimm's Lair](https://vimm.net/bbs/?Post=40832)). Censys found that the `setup-instaler.exe` loader used in that wave added Microsoft Defender folder exclusions before installing a remote-control bot ([Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/)).\n\nDespite the parallel tactic of disguising Windows executables inside `.zip` archives named after requested titles, **no link between the two breaches has been established**. Censys's report does not include EZTV, and TorrentFreak found no shared servers or files ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). TorrentFreak did note that EZTV's modified magnet links point to a server listed in **ThreatFox** (a public malware-indicator database) with a tag for **ARTEX**, a different AI hacking tool—but that entry carries only a 50% confidence rating and does not prove ARTEX was used against EZTV ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)).\n\n## Guidance for affected users and automated setups\n\nSecurity reporters emphasized that the incident stems from a third-party website compromise rather than a vulnerability in Microsoft Windows itself, with no Microsoft security alert or patch tied to EZTV ([Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/)). Because the payload targets Windows, Linux and macOS users may be unaffected, though **Tom's Hardware** noted that researchers have not independently verified that assumption ([Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)).\n\nPeople who rely on **automatic download tools**—including self-hosted media automation pipelines commonly called an **\"arr stack\"**—risk pulling the malicious archives unattended and have been urged to pause EZTV feeds until the breach is resolved ([Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html); [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)). Anyone who downloaded a `.zip` file from EZTV should delete it without extracting or running its contents; anyone who already executed the program on a Windows PC is advised to treat the machine as compromised—disconnecting it from the internet, changing important passwords from a separate clean device, and performing a thorough antivirus scan or clean operating-system reinstall ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/)).",
+      "tags": [
+        "cybersecurity",
+        "malware",
+        "windows",
+        "eztv",
+        "torrent",
+        "virustotal",
+        "vimms-lair",
+        "ai-security"
+      ]
+    },
+    "it": {
+      "title": "Hacker violano la piattaforma torrent EZTV e sostituiscono le serie TV con malware per Windows",
+      "summary": "Un'analisi di TorrentFreak ha rilevato che 498 collegamenti su 500 su EZTV portano ad archivi ZIP con un eseguibile Windows dotato di firma digitale, quasi invisibile agli antivirus su VirusTotal, pochi giorni dopo gli attacchi con IA contro Vimm's Lair e altri quattro siti.",
+      "body_markdown": "Un gruppo di criminali informatici ha compromesso la storica piattaforma torrent dedicata alle serie televisive **EZTV**, sostituendo quasi tutti i download verificati con software malevolo per **Microsoft Windows** camuffato da episodi TV ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)). In un'indagine pubblicata il 26 dicembre 2026, **TorrentFreak** ha controllato 500 schede tramite l'**API pubblica** del sito (l'interfaccia usata da applicazioni e ricercatori per interrogare automaticamente il catalogo) scoprendo che **498 indirizzavano a un archivio compresso `.zip`** anziché a un normale file video come `.mkv` o `.mp4` ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html)).\n\nLa manomissione riguarda sia i **collegamenti magnet** (link testuali che identificano un file sulla rete BitTorrent senza scaricare un file separato) sia i file `.torrent`, colpendo non solo le uscite recenti ma anche voci di archivio vecchie di dieci anni, tra cui episodi di *Game of Thrones* risalenti al 2016 ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). Nemmeno le due eccezioni emerse nel campione—caricamenti appena pubblicati che sabato sera figuravano ancora come video regolari—sono rimaste al sicuro: pochi minuti dopo, aprendo uno di quei torrent in un programma BitTorrent (*client*), anche quel collegamento si era trasformato in un file `.zip` ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html)). Almeno uno dei siti copia (*mirror*) ufficiali di EZTV distribuiva gli stessi collegamenti compromessi, mentre la pagina principale non riportava alcun avviso e la pagina di stato continuava a indicare che tutti i sistemi erano pienamente operativi ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)).\n\n## Come cambia l'esca e come agisce il programma malevolo\n\nIl problema è emerso il giorno di Natale, quando un utente del forum ufficiale di EZTV—seguito subito da altre segnalazioni su Reddit—ha notato che ricerche diverse rimandavano tutte allo stesso archivio `.zip` intitolato a un episodio dell'anime *Devils' Crest* ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)). Gli aggressori hanno però corretto il tiro in fretta, facendo sì che ogni archivio assuma esattamente il titolo della serie e il numero dell'episodio cercati dall'utente, così da ridurre i sospetti prima dell'apertura ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)).\n\nDentro l'archivio compresso si trovano un file di istruzioni (*readme*) e un eseguibile per Microsoft Windows dotato di **firma digitale**—un certificato crittografico usato di norma per attestare l'identità di chi pubblica un programma—comparso per la prima volta su **VirusTotal** (il portale che analizza i file sospetti con decine di motori antivirus) all'inizio di dicembre, settimane prima della violazione di EZTV ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). Secondo l'analisi automatizzata di VirusTotal, un componente **Python** manipolato all'interno del pacchetto contatta un server remoto all'avvio, scarica sul computer un secondo programma e lo esegue ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html)). Le funzioni precise di questo file di seconda fase non sono state ancora chiarite ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)).\n\nIl tasso di rilevamento su una versione iniziale e più piccola dell'archivio è apparso molto basso. TorrentFreak ha registrato appena **6 segnalazioni su 64 motori antivirus** su VirusTotal, sebbene alcuni utenti abbiano riferito un blocco da parte di **Microsoft Windows Defender** ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). Quando **Notebookcheck** ha ricontrollato la scheda su VirusTotal il 27 dicembre, solo **5 motori su 63** segnalavano il file—tra cui quelli di Google e Kaspersky, ma non quello di Microsoft—a conferma che il rilevamento varia tra le varianti e che una scansione negativa non equivale a una garanzia di sicurezza ([Notebookcheck](https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html); [Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)).\n\n## EZTV a confronto con l'ondata di attacchi con IA di dicembre\n\n| Episodio | Piattaforme colpite | Tecnica e file malevolo | Attribuzione e possibili legami |\n| --- | --- | --- | --- |\n| **Violazione di EZTV** (emersa il 25 dicembre 2026) | Catalogo EZTV (498 schede su 500 esaminate, fino al 2016) e almeno un mirror ufficiale. | Collegamenti magnet e file `.torrent` sostituiti con archivi `.zip` dal nome dell'episodio, contenenti un eseguibile Windows firmato che scarica un secondo file ignoto. | Ignota; nessuna sovrapposizione di server o file con la campagna rilevata da Censys. I link puntano a un server etichettato **ARTEX** su ThreatFox con confidenza al 50% (non provato). |\n| **Ondata documentata da Censys** (20–22 dicembre 2026) | Cinque siti di download: **Vimm's Lair**, **MyRealGames**, **Ziperto**, **Windows10Download** ed **ETS2World** (più dati account da MemuPlay e SoftDeluxe). | Pulsanti di download alterati e archivi `.zip` con il nome del gioco, incluso il caricatore `setup-instaler.exe` che aggiungeva esclusioni in **Microsoft Defender** e installava un bot di controllo remoto (`Mops Stealer` / `RuntimeBroker.exe`). | Attribuita da **Censys** a un operatore russofono che guidava **PentestCode**, agente IA open source per test di intrusione; nessun legame confermato con EZTV. |\n\n*Fonti: [TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/), [Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/), [Vimm's Lair](https://vimm.net/bbs/?Post=40832), [Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/).*\n\n## Indizi non confermati sull'uso dell'IA e contesto di dicembre\n\nL'incidente colpisce un nome storico ma già segnato da un passaggio travagliato: attivo da circa vent'anni, il gruppo originario di EZTV si era ritirato nel 2015 dopo un'acquisizione ostile, mentre chi aveva preso il controllo aveva mantenuto vivo il marchio ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). Alla fine di dicembre i gestori attuali non avevano ancora diffuso comunicazioni pubbliche, lasciando senza risposta come gli aggressori siano entrati nei sistemi e se abbiano avuto accesso ad account o password degli utenti ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/)).\n\nL'attacco segue di pochi giorni una distinta ondata di sostituzioni malevole analizzata dalla società di sicurezza **Censys** il 22 dicembre ([Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/)). In quel caso, una cartella lasciata esposta sul server dell'aggressore ha mostrato un operatore di lingua russa mentre impartiva istruzioni a **PentestCode**—un agente open source di intelligenza artificiale per test di penetrazione—per manomettere i download di cinque portali: l'archivio di videogiochi retrò **Vimm's Lair**, **MyRealGames**, **Ziperto**, **Windows10Download** ed **ETS2World** ([Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/)). Gli amministratori di Vimm's Lair hanno confermato un attacco con IA generativa avvenuto il 21 dicembre, durante il quale i download di immagini di gioco (*ROM*) ed emulatori sono stati dirottati verso l'eseguibile **Mops Stealer** prima della bonifica e del ripristino dei file ([Vimm's Lair](https://vimm.net/bbs/?Post=40832)). Secondo Censys, il programma `setup-instaler.exe` usato in quella campagna aggiungeva eccezioni in Microsoft Defender prima di installare un bot di controllo remoto ([Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/)).\n\nNonostante la somiglianza del metodo—eseguibili Windows nascosti in archivi `.zip` con il titolo cercato dall'utente—**non esiste alcuna prova che colleghi le due campagne**. Il rapporto di Censys non cita EZTV e TorrentFreak non ha riscontrato server o file in comune ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)). I nuovi collegamenti magnet di EZTV rimandano tuttavia a un server censito nel database pubblico di indicatori di minaccia **ThreatFox** con l'etichetta **ARTEX**, un diverso strumento di intrusione basato su IA, ma con un livello di confidenza fermo al 50% che non dimostra il suo impiego contro EZTV ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)).\n\n## Cosa fare per gli utenti Windows e i sistemi automatici\n\nLe testate specializzate chiariscono che si tratta della compromissione di un sito di terze parti e non di una vulnerabilità di Microsoft Windows: non risultano infatti avvisi di sicurezza né aggiornamenti correttivi di Microsoft legati a EZTV ([Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/)). Poiché l'eseguibile è pensato per Windows, gli utenti Linux e macOS potrebbero non essere coinvolti, ma **Tom's Hardware** precisa che i ricercatori non hanno ancora verificato ufficialmente questo aspetto ([Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)).\n\nUn rischio aggiuntivo riguarda chi utilizza **strumenti di scaricamento automatico**—come gli stack software dedicati alla gestione automatizzata dei torrent (noti come *arr stack*)—che possono scaricare gli archivi infetti senza intervento umano e andrebbero temporaneamente sospesi rispetto alle fonti EZTV ([Security Affairs](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html); [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it)). Chi ha soltanto scaricato un archivio `.zip` da EZTV deve eliminarlo senza estrarlo né aprirlo; chi invece ha già avviato l'eseguibile su un PC Windows dovrebbe considerare la macchina compromessa, scollegarla subito da Internet, cambiare le password importanti da un altro dispositivo pulito e procedere con una scansione approfondita o una reinstallazione completa del sistema operativo ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/); [Help Desk Geek](https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/)).",
+      "tags": [
+        "sicurezza-informatica",
+        "malware",
+        "windows",
+        "eztv",
+        "torrent",
+        "virustotal",
+        "vimms-lair",
+        "sicurezza-ia"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+      "title": "Popular Torrent Site EZTV Hacked, TV Shows Replaced With Windows Malware",
+      "publisher": "TorrentFreak",
+      "role": "primary",
+      "accessed_at": "2026-12-28T15:02:00Z"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html",
+      "archive_url": "https://web.archive.org/web/20261228150911/https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html",
+      "title": "Torrent site EZTV hacked to deliver Windows malware instead of TV show episodes",
+      "publisher": "Notebookcheck",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T15:02:00Z"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "archive_url": "https://web.archive.org/web/20261228101744/https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "title": "Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it",
+      "publisher": "Tom's Hardware",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T15:02:00Z"
+    },
+    {
+      "url": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+      "archive_url": "https://web.archive.org/web/20261228141138/https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+      "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
+      "publisher": "Security Affairs",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T15:02:00Z"
+    },
+    {
+      "url": "https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/",
+      "archive_url": "https://web.archive.org/web/20261228151057/https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/",
+      "title": "EZTV reportedly compromised to distribute Windows malware through download links",
+      "publisher": "Help Desk Geek",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T15:02:00Z"
+    },
+    {
+      "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+      "archive_url": "https://web.archive.org/web/20261228151319/https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+      "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
+      "publisher": "Censys",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T15:04:00Z"
+    },
+    {
+      "url": "https://vimm.net/bbs/?Post=40832",
+      "archive_url": "https://web.archive.org/web/20261228151130/https://vimm.net/bbs/?Post=40832",
+      "title": "News: December 23, 2026",
+      "publisher": "Vimm's Lair",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T15:02:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "TorrentFreak checked 500 listings through EZTV's public API and found that 498 pointed to a .zip file.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "TorrentFreak checked 500 listings through EZTV’s public API, and 498 of them pointed to a .zip file."
+    },
+    {
+      "id": "c2",
+      "text": "The compromised EZTV sample included Game of Thrones torrents dating back to 2016 as well as recent listings.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "Most were added over the past weeks, but the sample also included Game of Thrones torrents dating back to 2016."
+    },
+    {
+      "id": "c3",
+      "text": "EZTV's magnet links were swapped to point to a malicious .zip file instead of a TV show, with users reporting the same for .torrent files.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "The site’s magnet links were swapped and now lead to a malicious .zip file instead of a TV show. Users report the same for the .torrent files."
+    },
+    {
+      "id": "c4",
+      "text": "The EZTV compromise became apparent on Christmas Day after a user on EZTV's forum noticed something was wrong.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "The trouble became apparent on Christmas Day, when a user on EZTV’s own forum noticed that something was off."
+    },
+    {
+      "id": "c5",
+      "text": "Initially, many altered EZTV links led to the same .zip file named after an episode of the anime series Devils' Crest.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "At first, many of the links led to the same .zip file, named after an episode of the anime series Devils’ Crest."
+    },
+    {
+      "id": "c6",
+      "text": "The malicious .zip archives later adopted the name of the specific episode users were searching for.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "That has since changed, and the malicious files now use the name of the episode that people are looking for."
+    },
+    {
+      "id": "c7",
+      "text": "The two exceptions in the sampled listings were fresh uploads that still appeared as regular video files on Saturday evening.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "The two exceptions were fresh uploads, which were still listed as regular video files on Saturday evening."
+    },
+    {
+      "id": "c8",
+      "text": "When TorrentFreak opened one of those fresh uploads in a torrent client a few minutes later, it had also turned into a .zip file.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "When we opened one of these in a torrent client a few minutes later, it had turned into a .zip as well."
+    },
+    {
+      "id": "c9",
+      "text": "At least one of EZTV's official mirror sites was serving the same malicious links.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "At least one of EZTV’s official mirrors serves the same malicious links."
+    },
+    {
+      "id": "c10",
+      "text": "EZTV's homepage did not mention the breach, and its status page reported that all systems were up and running.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "Meanwhile, the site’s homepage doesn’t mention the problem, and its status page simply reports that “all systems are up and running.”"
+    },
+    {
+      "id": "c11",
+      "text": "The .zip archive contains a readme file and a digitally signed Windows program that first appeared on VirusTotal in early December.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "The .zip file contains a Windows program and a readme file. The program itself is digitally signed and first appeared on VirusTotal in early December, weeks before the EZTV hack."
+    },
+    {
+      "id": "c12",
+      "text": "Automated VirusTotal analysis found that hidden code in the .zip downloads and runs a second file of unknown purpose from a remote server.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "According to an automated analysis by VirusTotal, hidden code in the .zip downloads a second file from a remote server and runs it. It’s not clear what the second file does."
+    },
+    {
+      "id": "c13",
+      "text": "Only six of 64 security vendors on VirusTotal flagged the tested sample, though some users reported detection by Windows Defender.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "Only six of the 64 security vendors on VirusTotal flagged the file , although some users report that Windows Defender did catch it."
+    },
+    {
+      "id": "c14",
+      "text": "The original EZTV group stopped operating in 2015 after a hostile takeover, while the new operators kept the EZTV brand alive.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "The original group threw in the towel in 2015 after a hostile takeover , but those behind it kept the EZTV brand alive."
+    },
+    {
+      "id": "c15",
+      "text": "Censys's report does not mention EZTV, and TorrentFreak found no overlap in the servers or files used.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "The Censys report doesn’t mention the site, and we found no overlap in the servers or files that were used."
+    },
+    {
+      "id": "c16",
+      "text": "EZTV's altered magnet links point to a server listed in the ThreatFox malware database and tagged with the AI hacking tool ARTEX.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "That said, the new magnet links do point to a server that’s listed in the ThreatFox malware database, where it’s tagged with ARTEX, a different AI hacking tool."
+    },
+    {
+      "id": "c17",
+      "text": "The ThreatFox listing carries a 50% confidence level and does not prove that ARTEX was used against EZTV.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "That listing comes with a 50% confidence level, and doesn’t prove that the tool was used against EZTV."
+    },
+    {
+      "id": "c18",
+      "text": "It remains unclear how attackers breached EZTV and whether user accounts and passwords were accessed.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "How the attackers breached the site, and whether they accessed user accounts and passwords, is also unclear."
+    },
+    {
+      "id": "c19",
+      "text": "An EZTV forum user who examined the malware warned that anyone who ran the executable on a Windows PC should disconnect it, change important passwords from another device, and scan or reinstall the system.",
+      "type": "fact",
+      "source_urls": [
+        "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      ],
+      "evidence_excerpt": "If it was already launched on a Windows PC, treat that PC as compromised: disconnect it, change important passwords from a different device, and scan or reinstall it"
+    },
+    {
+      "id": "c20",
+      "text": "Automated analysis on VirusTotal showed a manipulated Python component in the ZIP file contacting a server to save and launch another program.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html"
+      ],
+      "evidence_excerpt": "According to the automated analysis on VirusTotal , a manipulated Python component in the ZIP file contacts a server once it is loaded, saves another program on the PC, and starts it."
+    },
+    {
+      "id": "c21",
+      "text": "On December 27, only five of 63 antivirus engines on VirusTotal—including Google and Kaspersky, but not Microsoft—flagged the earlier sample checked by Notebookcheck.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html"
+      ],
+      "evidence_excerpt": "When Notebookcheck opened the VirusTotal page on December 27, only five of 63 antivirus engines flagged the file, including those of Google and Kaspersky. Microsoft's engine did not."
+    },
+    {
+      "id": "c22",
+      "text": "Linux and macOS users may not be affected, though security researchers have not verified this.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
+      ],
+      "evidence_excerpt": "Linux and macOS users may be in the clear, though this hasn't been verified by security researchers."
+    },
+    {
+      "id": "c23",
+      "text": "Tom's Hardware advised users who automate torrent downloads with an arr stack to consider pausing their setup.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
+      ],
+      "evidence_excerpt": "Those who automate torrents with an arr stack should also consider pausing their setup."
+    },
+    {
+      "id": "c24",
+      "text": "Users who rely on automatic download tools may receive the malicious EZTV files without manual interaction.",
+      "type": "fact",
+      "source_urls": [
+        "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html"
+      ],
+      "evidence_excerpt": "Users who rely on automatic download tools may receive these files without doing anything themselves."
+    },
+    {
+      "id": "c25",
+      "text": "Reporting characterizes the EZTV breach as a third-party website compromise rather than a Windows operating-system flaw, with no related Microsoft security alert or patch.",
+      "type": "fact",
+      "source_urls": [
+        "https://helpdeskgeek.com/eztv-reportedly-compromised-windows-malware-download-links/"
+      ],
+      "evidence_excerpt": "Current reporting describes this as a third-party website compromise rather than a Windows operating-system flaw; the cited reports mention no Microsoft security alert, patch, or rollback"
+    },
+    {
+      "id": "c26",
+      "text": "Censys documented swapped downloads across five sites in late December: Vimm's Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World.",
+      "type": "fact",
+      "source_urls": [
+        "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+      ],
+      "evidence_excerpt": "The files record swapped downloads on five sites. The sites are Vimm’s Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World."
+    },
+    {
+      "id": "c27",
+      "text": "The earlier five-site campaign was carried out by a Russian-language operator directing PentestCode, an open-source AI penetration-testing agent.",
+      "type": "fact",
+      "source_urls": [
+        "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+      ],
+      "evidence_excerpt": "It ran the attacks through PentestCode, an open-source AI penetration-testing agent, and directed the agent with short instructions in Russian."
+    },
+    {
+      "id": "c28",
+      "text": "In the campaign analyzed by Censys, the setup-instaler.exe loader added Microsoft Defender exclusions before installing a remote-control bot.",
+      "type": "fact",
+      "source_urls": [
+        "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+      ],
+      "evidence_excerpt": "One payload is a loader that installs a remote-control bot. setup-instaler.exe adds Microsoft Defender exclusions, then installs a bot."
+    },
+    {
+      "id": "c29",
+      "text": "Vimm's Lair disclosed that on December 21 a cyberattack using generative AI placed malware on its server and redirected downloads in Emulation Lair and The Vault.",
+      "type": "fact",
+      "source_urls": [
+        "https://vimm.net/bbs/?Post=40832"
+      ],
+      "evidence_excerpt": "On December 21 Vimm's Lair was targeted by a cyberattack using generative AI. The attacker placed a virus on the server and redirected all downloads in the Emulation Lair and The Vault to serve it."
+    },
+    {
+      "id": "c30",
+      "text": "Vimm's Lair later confirmed that The Vault had been scrubbed and all files were back online.",
+      "type": "fact",
+      "source_urls": [
+        "https://vimm.net/bbs/?Post=40832"
+      ],
+      "evidence_excerpt": "Update: The Vault has been scrubbed and all files are back online."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines TorrentFreak's primary audit of 500 EZTV listings with Notebookcheck's December 27 VirusTotal check, Tom's Hardware and Security Affairs warnings for automated download pipelines, Help Desk Geek's Windows-scope clarification, and primary technical disclosures from Censys and Vimm's Lair to separate confirmed facts from unverified AI-attribution links."
+  },
+  "commentary": {
+    "en": "What stands out in the EZTV hijack is how quickly familiar safety cues break down once a trusted download catalog is compromised. Even fresh uploads flipped to malicious archives within minutes, the executable carried a digital signature, and most scanners on VirusTotal missed an early sample. For ordinary users, neither a clean antivirus check nor a green status page offered protection. The one dependable warning sign was basic file hygiene: a television episode arrives as a video file, never as a program tucked inside a compressed archive.",
+    "it": "Il dato più istruttivo della violazione di EZTV è quanto in fretta saltino i consueti segnali di fiducia quando viene compromesso un catalogo molto frequentato. Anche i nuovi caricamenti sono stati sostituiti in pochi minuti, l'eseguibile aveva una firma digitale e quasi tutti gli antivirus su VirusTotal non hanno rilevato il primo campione. Né una scansione pulita né una pagina di stato rassicurante hanno protetto gli utenti. L'unico campanello d'allarme affidabile restava il formato del file: un episodio televisivo è un video, mai un programma chiuso in un archivio compresso."
+  },
+  "cover_scene": "A dark metal television antenna resting beside a tangled spool of coaxial cable and a rusted steel padlock on a concrete workbench under dim workshop light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-28T15:14:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
