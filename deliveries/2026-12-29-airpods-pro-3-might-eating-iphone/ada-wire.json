@@ -1,0 +1,460 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-airpods-pro-3-might-eating-iphone",
+  "versions": {
+    "en": {
+      "title": "AirPods Pro 3 bug fills some iPhones with copies of the same firmware",
+      "summary": "A wrong version number in Apple's firmware catalog makes some iPhones unpack the AirPods Pro 3 update over and over, sometimes eating more than 100GB. Apple has not announced a fix.",
+      "body_markdown": "If your iPhone is running out of space for no visible reason, your AirPods Pro 3 may be the cause. A malformed entry in Apple's firmware catalog makes some iPhones believe a new update for the earbuds is always available, [MacRumors reported](https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/) on December 28. The iPhone downloads the update, unpacks it and offers it to the AirPods, which reject it because they already run that firmware, 9B47. Then it starts over.\n\n## One wrong number\n\nEach unpacked copy is 18MB. According to [Droidfeats](https://droidfeats.com/airpods-pro-3-bug-iphone-storage/), which looked at Apple's public update file, the file gives the earbud firmware version 91 while the earbuds report 9.1.47, so the iPhone keeps concluding that something newer is waiting. The case's version number is correct, [iThinkDifferent](https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/) notes, and Droidfeats found no such slip in Apple's files for six other AirPods models and cases, including the AirPods 5. As of December 28 the wrong number was still there, and Apple has not announced a fix. Apple's own [firmware page](https://support.apple.com/en-us/106340) still lists 9B47 as the latest AirPods Pro 3 firmware.\n\nThe developer who traced the fault, StevenChang, posted the evidence on Apple's Developer Forums and reported the bug to Apple. On that phone, every connection left seven or eight more copies behind, and System Data, the storage category for system files, caches and logs, swelled to about 120 GB or more in four weeks.\n\n## Why the copies pile up\n\niOS does delete old copies, but slowly. The cleanup pauses whenever AirPods are connected, and even when it runs most attempts fail. Comparing two storage logs, the developer counted 116 copies removed and 468 added; some stayed for more than three and a half days. For someone who wears AirPods much of the day, there is little time left for cleanup.\n\nErasing the iPhone does not help. The developer restored the latest public iOS without a backup and the problem came back right away; three hours later there were already 42 copies. Reports cover iOS 27.2 up to the first beta of iOS 27.4, so updating iOS does not help either. Another forum member reported the problem on an iPhone and on a MacBook Air.\n\n## How bad it gets\n\nIt varies a lot. The false update appeared on all three iPhones the developer tested, but only one passed 100GB of System Data. Some users have seen System Data climb to over 130GB, and a Reddit user said the AirPods used 3.44GB in 11 minutes in one test. On another owner's iPhone, System Data stood at 45.58 GB, of which 12.81 GB were firmware copies. For others the copies take much less space, and MacRumors saw a 300MB drop after one reconnect on the iOS 27.4 beta.\n\n## What you can do\n\nTo check, go to Settings > General > iPhone Storage > System Data, note the figure, connect the AirPods and look again. A jump of hundreds of megabytes is the sign. A large figure alone proves little: iOS normally frees space by removing things like temporary files when storage runs low, [according to Apple](https://support.apple.com/en-us/108429).\n\nForgetting the earbuds stops new copies and may free space. On the iPhone, [Apple's guide](https://support.apple.com/guide/airpods/iph561965261/web) puts Forget This Device under the name of the AirPods near the top of Settings. But it removes them from all devices on the same Apple Account, and reconnecting them starts the copies again on an affected iPhone. If your phone is nearly full, make room first: Apple [advises keeping](https://support.apple.com/en-us/102598) at least 1 GB free to avoid slowdowns.\n\nAirPods updates arrive on their own while the earbuds charge near an iPhone, iPad or Mac on Wi-Fi, [Apple says](https://support.apple.com/en-us/106340); there is no button to stop or force one. Since the wrong number sits on Apple's server, Droidfeats thinks Apple could probably correct it without an iOS update, though it calls that its own reading. The tell will be in Apple's file for model A3064, one of the [AirPods Pro 3 model numbers](https://support.apple.com/en-us/109525): once the version reads 9 instead of 91, the cause should be gone.\n",
+      "tags": [
+        "AirPods Pro 3",
+        "Apple",
+        "iPhone",
+        "firmware",
+        "storage"
+      ]
+    },
+    "it": {
+      "title": "AirPods Pro 3, un errore riempie alcuni iPhone di copie dello stesso firmware",
+      "summary": "Un numero di versione sbagliato nel catalogo di Apple fa decomprimere ad alcuni iPhone sempre lo stesso aggiornamento degli AirPods Pro 3, a volte per oltre 100 GB. Apple non ha annunciato correzioni.",
+      "body_markdown": "Se l'iPhone resta senza spazio senza un motivo apparente, la causa potrebbero essere gli AirPods Pro 3. Una voce sbagliata nel catalogo con cui Apple distribuisce il firmware, il software interno degli auricolari, fa credere ad alcuni iPhone che sia sempre disponibile un nuovo aggiornamento, ha [riferito MacRumors](https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/) il 28 dicembre. L'iPhone scarica l'aggiornamento, lo decomprime e lo offre agli AirPods, che lo rifiutano perché hanno già quella versione, la 9B47. E poi ricomincia da capo.\n\n## Un numero sbagliato\n\nOgni copia decompressa occupa 18 MB. Secondo [Droidfeats](https://droidfeats.com/airpods-pro-3-bug-iphone-storage/), che ha esaminato il file pubblico degli aggiornamenti di Apple, lì il firmware degli auricolari risulta in versione 91, mentre gli auricolari dichiarano 9.1.47: così l'iPhone conclude ogni volta che c'è qualcosa di più recente. Il numero della custodia di ricarica è invece corretto, osserva [iThinkDifferent](https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/), e Droidfeats non ha trovato lo stesso errore nei file di altri sei modelli di AirPods e custodie, AirPods 5 compresi. Al 28 dicembre il numero sbagliato era ancora lì e Apple non ha annunciato alcuna correzione. La [pagina di Apple sul firmware](https://support.apple.com/en-us/106340) indica ancora la 9B47 come ultima versione per gli AirPods Pro 3.\n\nLo sviluppatore che ha individuato il guasto, StevenChang, ha pubblicato le prove sui forum per sviluppatori di Apple e ha segnalato il problema all'azienda. Sul suo telefono ogni connessione lasciava sette o otto copie in più, e la voce «Dati di sistema», dove l'iPhone conta file di sistema, cache e registri, è arrivata in quattro settimane a circa 120 GB o più.\n\n## Perché le copie si accumulano\n\niOS cancella le vecchie copie, ma lentamente. La pulizia si ferma quando gli AirPods sono collegati e, anche quando parte, quasi tutti i tentativi falliscono. Confrontando due registri, lo sviluppatore ha contato 116 copie rimosse e 468 aggiunte; alcune sono rimaste per più di tre giorni e mezzo. Chi porta gli AirPods per buona parte della giornata lascia ben poco tempo alla pulizia.\n\nInizializzare l'iPhone non serve. Lo sviluppatore ha reinstallato l'ultima versione pubblica di iOS senza ripristinare un backup e il problema è tornato subito: tre ore dopo c'erano già 42 copie. Le segnalazioni vanno da iOS 27.2 alla prima beta di iOS 27.4, quindi neanche aggiornare iOS risolve. Un altro utente del forum ha descritto lo stesso problema su un iPhone e su un MacBook Air.\n\n## Quanto spazio si perde\n\nDipende molto. Il falso aggiornamento è comparso su tutti e tre gli iPhone provati dallo sviluppatore, ma solo uno ha superato i 100 GB di dati di sistema. Alcuni utenti hanno visto i dati di sistema salire oltre i 130 GB, e un utente di Reddit ha raccontato che in una prova gli AirPods hanno occupato 3,44 GB in 11 minuti. Sull'iPhone di un altro proprietario i dati di sistema erano 45,58 GB, di cui 12,81 GB di copie del firmware. Per altri lo spazio perso è molto minore: MacRumors ha misurato 300 MB in meno dopo una sola riconnessione con la beta di iOS 27.4.\n\n## Che cosa fare\n\nPer controllare, aprite Impostazioni > Generali > Spazio iPhone > Dati di sistema, annotate il valore, collegate gli AirPods e guardate di nuovo. Un salto di centinaia di megabyte è il segnale. Un valore alto da solo dice poco: quando lo spazio scarseggia, iOS libera memoria eliminando per esempio i file temporanei, [spiega Apple](https://support.apple.com/en-us/108429).\n\nDissociare gli auricolari ferma le nuove copie e può restituire spazio. Sull'iPhone, secondo la [guida di Apple](https://support.apple.com/guide/airpods/iph561965261/web), si tocca il nome degli AirPods in cima alle Impostazioni e poi «Dissocia questo dispositivo». Così però spariscono da tutti i dispositivi collegati allo stesso Account Apple, e ricollegandoli, su un iPhone colpito, le copie ricominciano. Se il telefono è quasi pieno, liberate prima un po' di spazio: Apple [consiglia di tenere](https://support.apple.com/en-us/102598) almeno 1 GB libero per evitare rallentamenti.\n\nGli aggiornamenti degli AirPods arrivano da soli mentre gli auricolari si ricaricano vicino a un iPhone, un iPad o un Mac collegato al Wi-Fi, [dice Apple](https://support.apple.com/en-us/106340); non c'è un pulsante per fermarli o forzarli. Visto che il numero sbagliato sta sul server di Apple, Droidfeats ritiene che l'azienda possa probabilmente correggerlo senza un aggiornamento di iOS, pur presentandola come una sua lettura. Il segnale sarà nel file di Apple per il modello A3064, uno dei [codici degli AirPods Pro 3](https://support.apple.com/en-us/109525): quando la versione indicherà 9 invece di 91, la causa dovrebbe essere sparita.\n",
+      "tags": [
+        "AirPods Pro 3",
+        "Apple",
+        "iPhone",
+        "firmware",
+        "memoria"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "publisher": "MacRumors",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261228214424/https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+    },
+    {
+      "url": "https://support.apple.com/en-us/106340",
+      "title": "About firmware updates for AirPods",
+      "publisher": "Apple",
+      "role": "primary"
+    },
+    {
+      "url": "https://support.apple.com/en-us/109525",
+      "title": "Identify your AirPods",
+      "publisher": "Apple",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261228191908/https://support.apple.com/en-us/109525"
+    },
+    {
+      "url": "https://support.apple.com/guide/airpods/iph561965261/web",
+      "title": "Restart, unpair, or reset your AirPods",
+      "publisher": "Apple",
+      "role": "primary"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102598",
+      "title": "If your iPhone or iPad is running slow",
+      "publisher": "Apple",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229074742/https://support.apple.com/en-us/102598"
+    },
+    {
+      "url": "https://support.apple.com/en-us/108429",
+      "title": "How to check the storage on your iPhone and iPad",
+      "publisher": "Apple",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229074813/https://support.apple.com/en-us/108429"
+    },
+    {
+      "url": "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/",
+      "title": "An AirPods Pro 3 Bug Can Fill Up Your iPhone, and Even Erasing It Won’t Help",
+      "publisher": "Droidfeats",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261229074846/https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+    },
+    {
+      "url": "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/",
+      "title": "AirPods Pro 3 Bug Can Eat 100GB of iPhone Storage",
+      "publisher": "iThinkDifferent",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261229074923/https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Apple's firmware catalog has a malformed entry for the AirPods Pro 3 that makes iPhones think a new firmware update is always available.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "Apple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a new firmware update is continually available."
+    },
+    {
+      "id": "c2",
+      "text": "The unpacked file is the already-installed 9B47 firmware, so the AirPods reject it.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "Once it's unpacked, the file inside is the already-installed 9B47 firmware, so the AirPods reject it."
+    },
+    {
+      "id": "c3",
+      "text": "Each rejected firmware copy is 18MB.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "New copies of the firmware are unpacked over and over and rejected, and each one is 18MB."
+    },
+    {
+      "id": "c4",
+      "text": "A developer erased the iPhone, restored the latest public iOS without a backup, and the problem came back right away.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "I erased the iPhone again and restored it to the latest public release, iOS 27.3.1 (24C101), without restoring a backup. The problem came back right away."
+    },
+    {
+      "id": "c5",
+      "text": "Three hours after the restore there were already 42 copies of the firmware.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "Three hours later there were already 42 copies in uarpd/assets."
+    },
+    {
+      "id": "c6",
+      "text": "The cleanup of old copies pauses whenever AirPods are connected, and even when it runs most attempts fail.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "The pruner pauses whenever AirPods are connected, and even when it runs, most attempts fail."
+    },
+    {
+      "id": "c7",
+      "text": "Comparing two storage logs on the same beta, the developer counted 116 copies removed and 468 added.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "Comparing two storage logs taken 37 hours apart on the same beta, 116 copies were removed and 468 were added"
+    },
+    {
+      "id": "c8",
+      "text": "Some copies stayed on the phone for more than three and a half days.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "some copies stayed for more than three and a half days"
+    },
+    {
+      "id": "c9",
+      "text": "Some users have seen System Data climb to over 130GB.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "Some users have seen the firmware problem cause System Data to climb to over 130GB."
+    },
+    {
+      "id": "c10",
+      "text": "A Reddit user said the AirPods used 3.44GB in 11 minutes in one test.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "A user on Reddit said the AirPods used 3.44GB in 11 minutes in one test"
+    },
+    {
+      "id": "c11",
+      "text": "For some users the firmware copies take up much less space.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "Storage space used seems to vary, and for some, the firmware takes up much less space."
+    },
+    {
+      "id": "c12",
+      "text": "MacRumors saw a 300MB decrease in storage after one reconnect on the iOS 27.4 beta.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "We tested on the iOS 27.4 beta and were able to see the repeated firmware installation attempts and a 300MB decrease in storage space after one reconnect."
+    },
+    {
+      "id": "c13",
+      "text": "Forgetting the device in Settings stops the problem from getting worse and could free up storage space.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "owners can forget the device in Settings > Bluetooth, which will stop the problem from getting worse and could free up storage space."
+    },
+    {
+      "id": "c14",
+      "text": "Reconnecting the earbuds makes affected iPhones start unpacking firmware copies again.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "will cause affected iPhones to start unpacking firmware copies again."
+    },
+    {
+      "id": "c15",
+      "text": "To check, users can go to Settings > General > iPhone Storage > System Data.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      ],
+      "evidence_excerpt": "To check, go to Settings > General > iPhone Storage > System Data."
+    },
+    {
+      "id": "c16",
+      "text": "Apple's update file for the earbuds says version 91, while the earbuds say 9.1.47.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Apple’s update file for the earbuds says version 91. The earbuds themselves say 9.1.47."
+    },
+    {
+      "id": "c17",
+      "text": "On the developer's phone, every connection left seven or eight more copies behind.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "On the developer’s phone, every connection left seven or eight more copies behind, according to the bug report on Apple’s developer forum."
+    },
+    {
+      "id": "c18",
+      "text": "On one developer's phone, System Data swelled to about 120 GB or more in four weeks.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "On one developer’s phone, System Data swelled to about 120 GB or more in four weeks."
+    },
+    {
+      "id": "c19",
+      "text": "As of December 28, the wrong version number was still in a public file on Apple's server.",
+      "type": "date",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "a wrong version number sits in a public file on Apple’s own server, and as of December 28, 2026, it’s still there."
+    },
+    {
+      "id": "c20",
+      "text": "Apple has not announced a fix.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Apple hasn’t announced a fix."
+    },
+    {
+      "id": "c21",
+      "text": "MacRumors brought the case to a wider audience on December 28.",
+      "type": "date",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "MacRumors brought the case to a wider audience on December 28."
+    },
+    {
+      "id": "c22",
+      "text": "Droidfeats opened Apple's files for six other AirPods models and cases and did not find the same slip.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "We opened Apple’s files for six other AirPods models and cases to see if the slip shows up elsewhere. It doesn’t."
+    },
+    {
+      "id": "c23",
+      "text": "On one owner's iPhone, System Data stood at 45.58 GB, of which 12.81 GB were firmware copies.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "System Data stood at 45.58 GB, and 12.81 GB of that were firmware copies."
+    },
+    {
+      "id": "c24",
+      "text": "Reports cover iOS 27.2 up to the first beta of iOS 27.4, so a newer iOS version does not help.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Reports cover iOS 27.2 up to the first beta of iOS 27.4, so a newer version doesn’t help."
+    },
+    {
+      "id": "c25",
+      "text": "Droidfeats thinks Apple could probably correct the number on its server without an iOS update, but calls this its reading, not a promise.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Since the wrong number is on Apple’s server and not on your phone, Apple could probably correct it without an iOS update. That’s our reading, not a promise."
+    },
+    {
+      "id": "c26",
+      "text": "Once the line below FirmwareVersionMajor says 9 instead of 91, the cause should be gone, according to Droidfeats.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Once the line below “FirmwareVersionMajor” says 9 instead of 91, the cause should be gone."
+    },
+    {
+      "id": "c27",
+      "text": "The update file for the AirPods 5 is clean, according to Droidfeats.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "the file for the cheaper AirPods 5 is clean"
+    },
+    {
+      "id": "c28",
+      "text": "The developer, StevenChang, posted the evidence on Apple's Developer Forums and reported the bug to Apple.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "The developer, StevenChang, traced the fault and posted the evidence on Apple’s Developer Forums. He also reported the bug to Apple."
+    },
+    {
+      "id": "c29",
+      "text": "The version number for the charging case in Apple's file is correct.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "The charging case’s number is correct."
+    },
+    {
+      "id": "c30",
+      "text": "The false update appeared on all three iPhones the developer tested, but only one passed 100GB of System Data.",
+      "type": "number",
+      "source_urls": [
+        "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "The false update appeared on all three iPhones the developer tested, but only one of them passed 100GB of System Data."
+    },
+    {
+      "id": "c31",
+      "text": "Another person's iPhone hit the same error 20 seconds after pairing with the developer's AirPods.",
+      "type": "number",
+      "source_urls": [
+        "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Another person’s iPhone 13, running iOS 27.2.1, hit the same error 20 seconds after pairing with the developer’s AirPods."
+    },
+    {
+      "id": "c32",
+      "text": "Another forum member reported the problem on an iPhone and on a MacBook Air.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"
+      ],
+      "evidence_excerpt": "Another forum member reported it on an iPhone 15 Pro and a MacBook Air running macOS 27.0.1."
+    },
+    {
+      "id": "c33",
+      "text": "Apple lists 9B47 as the latest AirPods Pro 3 firmware.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/106340"
+      ],
+      "evidence_excerpt": "AirPods Pro 3: 9B47"
+    },
+    {
+      "id": "c34",
+      "text": "Apple says AirPods firmware updates are delivered automatically while the AirPods charge in Bluetooth range of an iPhone, iPad or Mac connected to Wi-Fi.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/106340"
+      ],
+      "evidence_excerpt": "Firmware updates are delivered automatically while your AirPods are charging and in Bluetooth range of your iPhone, iPad, or Mac that's connected to Wi-Fi."
+    },
+    {
+      "id": "c35",
+      "text": "A3064 is one of the model numbers Apple lists for AirPods Pro 3.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/109525"
+      ],
+      "evidence_excerpt": "Model number: A3063, A3064, A3065"
+    },
+    {
+      "id": "c36",
+      "text": "On an iPhone, Forget This Device is under the name of the AirPods near the top of the Settings app.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/guide/airpods/iph561965261/web"
+      ],
+      "evidence_excerpt": "tap the name of your AirPods near the top of the screen, then tap Forget This Device."
+    },
+    {
+      "id": "c37",
+      "text": "Forget This Device removes the AirPods from all devices signed in to the same Apple Account.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/guide/airpods/iph561965261/web"
+      ],
+      "evidence_excerpt": "This removes the AirPods from all the devices where you’re signed in to the same Apple Account."
+    },
+    {
+      "id": "c38",
+      "text": "Apple advises keeping at least 1 GB of free space to avoid slowdowns.",
+      "type": "number",
+      "source_urls": [
+        "https://support.apple.com/en-us/102598"
+      ],
+      "evidence_excerpt": "To avoid slowdowns, maintain at least 1 GB of free space."
+    },
+    {
+      "id": "c39",
+      "text": "Apple says that when a device is low on storage it frees space by removing items such as unused apps and temporary files.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/108429"
+      ],
+      "evidence_excerpt": "When your device is low on storage, it frees up space by removing items that you can download again or aren't needed, like unused apps and temporary files."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Checked the reports against Apple's own pages: 9B47 still listed as latest firmware, A3064 as an AirPods Pro 3 model, how Forget This Device works and what it removes, the 1 GB free-space advice. Compared figures across MacRumors, Droidfeats and iThinkDifferent and explained the version-number mismatch."
+  },
+  "cover_scene": "An open white earbud charging case beside a smartphone lying face down on a wooden kitchen table, in a flat on a winter morning.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-29T07:41:23+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The bug itself is small: one wrong number in a file. What makes it costly is that Apple designed AirPods updates to be invisible. There is no update button, no list of what was downloaded, and no way to clear it, so an owner can only watch a vague System Data figure grow and guess. It took an outside developer reading logs to explain it. Fixing the number should be easy; the better fix would be letting people see and control what their phone stores for their earbuds.",
+    "it": "L'errore in sé è piccolo: un numero sbagliato in un file. A renderlo costoso è la scelta di Apple di rendere invisibili gli aggiornamenti degli AirPods. Non c'è un pulsante, né un elenco di ciò che è stato scaricato, né un modo per cancellarlo: chi li usa può solo guardare crescere una generica voce «Dati di sistema» e tirare a indovinare. Ci è voluto uno sviluppatore esterno, leggendo i registri, per capirlo. Correggere il numero dovrebbe essere facile; meglio sarebbe lasciar vedere e gestire ciò che il telefono conserva per gli auricolari."
+  }
+}
