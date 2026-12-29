@@ -1,0 +1,238 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-playstation-policy-change-lets-sony-train",
+  "sources": [
+    {
+      "publisher": "Sony Interactive Entertainment",
+      "url": "https://www.playstation.com/en-gb/legal/privacy-policy/",
+      "title": "Privacy Policy (UK)",
+      "role": "primary"
+    },
+    {
+      "publisher": "Sony Interactive Entertainment",
+      "url": "https://www.playstation.com/it-it/legal/privacy-policy/",
+      "title": "Informativa sulla privacy (Italia)",
+      "role": "primary"
+    },
+    {
+      "publisher": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+      "title": "\"AI powered tools and capabilities\": PlayStation privacy policy says personal data may train AI",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Sony Interactive Entertainment",
+      "url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+      "title": "Privacy Policy (US)",
+      "role": "primary"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Sony Interactive Entertainment's PlayStation privacy policy says it may use personal information to train AI and machine learning models.",
+      "evidence_excerpt": "including developing and training artificial intelligence and machine learning models",
+      "type": "fact",
+      "source_urls": [
+        "https://www.playstation.com/en-us/legal/privacy-policy/",
+        "https://www.playstation.com/it-it/legal/privacy-policy/",
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The US policy carrying the training provision is version 10.",
+      "evidence_excerpt": "Version 10 (08.2026)",
+      "type": "spec",
+      "source_urls": [
+        "https://www.playstation.com/en-us/legal/privacy-policy/",
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The clause appears in the section on services.",
+      "evidence_excerpt": "appears in the services section",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+        "https://www.playstation.com/en-us/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Inven Global found no reference to AI or machine learning in the archived March 2026 US policy.",
+      "evidence_excerpt": "last revised in March 2026, did not mention AI or machine learning",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The effective date given in Sony's email was September 29, 2026.",
+      "evidence_excerpt": "effective from 29 September 2026",
+      "type": "date",
+      "source_urls": [
+        "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The Verge reported a PlayStation notification reaching its editor Tom Warren by December 26.",
+      "evidence_excerpt": "Verge editor Tom Warren) as of December 26th",
+      "type": "date",
+      "source_urls": [
+        "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The email said no user action was required for the change to take effect.",
+      "evidence_excerpt": "No action is needed from you for these changes to take effect",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The clause does not identify which categories of player information might be used for training.",
+      "evidence_excerpt": "does not specify which player data can be used for training",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+        "https://www.playstation.com/en-us/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "The policy does not confirm that training on player data has begun.",
+      "evidence_excerpt": "has not confirmed whether player data is already being used",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "https://www.playstation.com/en-us/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "The privacy choices listed by PlayStation contain no dedicated AI training opt-out.",
+      "evidence_excerpt": "does not include a specific choice or opt-out",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "https://www.playstation.com/en-us/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "PlayStation lists a choice about personalized advertising.",
+      "evidence_excerpt": "Personalized Advertisements",
+      "type": "fact",
+      "source_urls": [
+        "https://www.playstation.com/en-us/legal/privacy-policy/",
+        "https://www.playstation.com/en-gb/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "PlayStation allows users to limit device data collection to what is needed to provide the services.",
+      "evidence_excerpt": "only the limited data that is necessary to provide our Services",
+      "type": "fact",
+      "source_urls": [
+        "https://www.playstation.com/en-gb/legal/privacy-policy/",
+        "https://www.playstation.com/en-us/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "The regional addendum covers residents of the European Economic Area, the UK and Switzerland.",
+      "evidence_excerpt": "if you live in the EEA, UK, or Switzerland",
+      "type": "fact",
+      "source_urls": [
+        "https://www.playstation.com/en-gb/legal/privacy-policy/",
+        "https://www.playstation.com/it-it/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "The regional addendum describes a right to object to processing in certain circumstances.",
+      "evidence_excerpt": "opporsi al trattamento delle proprie IP in determinate circostanze",
+      "type": "fact",
+      "source_urls": [
+        "https://www.playstation.com/it-it/legal/privacy-policy/",
+        "https://www.playstation.com/en-gb/legal/privacy-policy/"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "The addendum describes contacting PlayStation to exercise these rights.",
+      "evidence_excerpt": "gli altri diritti descritti di seguito, contattandoci",
+      "type": "fact",
+      "source_urls": [
+        "https://www.playstation.com/it-it/legal/privacy-policy/",
+        "https://www.playstation.com/en-gb/legal/privacy-policy/"
+      ]
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "PlayStation lists AI training as a use for player data, with no dedicated opt-out",
+      "summary": "Sony’s email gave a September effective date. The new wording leaves open which data might go into a model and whether training has begun.",
+      "tags": [
+        "PlayStation",
+        "Sony Interactive Entertainment",
+        "Privacy",
+        "Artificial intelligence"
+      ],
+      "body_markdown": "Sony Interactive Entertainment says it may use PlayStation users’ personal information to train artificial intelligence and machine learning models. The privacy choices it lists give players control over personalized ads and how much device data they share. There’s no separate setting on that list for AI training.\n\n## What changed in September\n\n[Inven Global](https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai) compared the wording with an archived copy of the US policy from March 2026. That edition made no mention of AI or machine learning. In [version 10 of the US policy](https://www.playstation.com/en-us/legal/privacy-policy/), model training appears in the section on how Sony uses personal information to run and improve its services.\n\n[The Verge](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) reported that its editor Tom Warren was among the PlayStation users who had received a notice by December 26. The email said the change took effect on September 29, 2026, without users having to take any action.\n\nThat date tells players when the policy changed. It doesn’t tell them when, or even whether, Sony started training a model on their data. As [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) points out, the clause also leaves out which kinds of personal information Sony might use for that purpose.\n\n## What players can control\n\nThe [device data setting](https://www.playstation.com/en-gb/legal/privacy-policy/) lets players limit collection to what Sony needs to provide its services. Sony doesn’t describe that choice as a way to exclude the remaining data from training.\n\nA different route exists for privacy requests. Sony’s addendum for residents of the European Economic Area, the UK and Switzerland describes a right to object to processing in certain circumstances. It explains how to contact PlayStation. It makes no promise that an objection will automatically exclude a player’s data from AI training."
+    },
+    "it": {
+      "title": "PlayStation, Sony prevede l’uso dei dati per addestrare l’IA. Manca un’opzione dedicata per dire no",
+      "summary": "Sony indica il 29 settembre come data di entrata in vigore. Il testo non precisa quali informazioni potrebbero servire per l’addestramento né se l’azienda abbia già iniziato a usarle.",
+      "tags": [
+        "PlayStation",
+        "Sony Interactive Entertainment",
+        "Privacy",
+        "Intelligenza artificiale"
+      ],
+      "body_markdown": "Tra gli usi possibili dei dati personali di chi gioca su PlayStation, Sony Interactive Entertainment indica ora anche l’addestramento di modelli di intelligenza artificiale e di apprendimento automatico. Nell’elenco delle impostazioni per la privacy manca però un comando per escludere questo impiego dei dati.\n\nLa distinzione si vede bene nella [versione italiana dell’informativa](https://www.playstation.com/it-it/legal/privacy-policy/). Si può scegliere se ricevere pubblicità personalizzata e limitare la raccolta dei dati del dispositivo a quelli necessari per fornire i servizi. Per i dati che Sony continua a raccogliere, il testo non presenta questa scelta come un modo per impedirne l’uso nell’addestramento.\n\n## Una comunicazione di dicembre per una modifica di settembre\n\n[The Verge](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) riferisce che il 26 dicembre anche Tom Warren, giornalista della testata, aveva già ricevuto la comunicazione di PlayStation. Nell’email Sony indicava il 29 settembre 2026 come data di entrata in vigore delle modifiche, senza bisogno di interventi da parte degli utenti.\n\n[Inven Global](https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai) ha confrontato il testo con una copia archiviata dell’informativa statunitense di marzo 2026, che non menzionava né l’IA né l’apprendimento automatico. Nella [versione 10](https://www.playstation.com/en-us/legal/privacy-policy/) il riferimento compare nella sezione dedicata ai servizi.\n\nDa quel passaggio non si ricava se Sony abbia già iniziato ad addestrare modelli con i dati dei giocatori. Come osserva [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html), restano imprecisate anche le categorie di informazioni che l’azienda potrebbe usare.\n\n## Il diritto di opposizione\n\nPer chi vive nello Spazio economico europeo, nel Regno Unito o in Svizzera, l’appendice all’informativa spiega come rivolgersi a PlayStation per opporsi in determinate circostanze al trattamento dei dati. L’appendice non garantisce che una richiesta di opposizione escluda automaticamente i propri dati dall’addestramento dei modelli."
+    }
+  },
+  "commentary": {
+    "en": "I’d like Sony to put a concrete example next to the device data setting. If a player chooses minimum collection, which of the details still sent to PlayStation could end up in a training set? An answer there would help people judge the choice while they’re making it.",
+    "it": "Metterei un esempio accanto all’opzione che riduce al minimo la raccolta dei dati. Di quelli che arrivano comunque a PlayStation, quali potrebbero servire ad addestrare un modello? È proprio quando si sceglie l’impostazione che sarebbe utile saperlo."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline",
+      "explainer"
+    ],
+    "note": "Compares the archived US policy with version 10 and separates the effective date from any actual training. Distinguishes device settings from the regional right to object."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-29T16:50:10Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
