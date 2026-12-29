@@ -1,0 +1,252 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-claude-desktop-quietly-ran-hidden-system",
+  "sources": [
+    {
+      "publisher": "Anthropic",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Removing a fraud prevention test from Claude",
+      "role": "primary"
+    },
+    {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+      "title": "Anthropic removes a hidden Claude check that scanned some computers",
+      "role": "supporting"
+    },
+    {
+      "publisher": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Business Insider",
+      "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+      "title": "Anthropic Broke Down How Much Data It Collected in Controversial Test - Business Insider",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Android Authority",
+      "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+      "title": "Anthropic removes hidden device scanner from Claude",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Anthropic disabled the Claude Desktop device check on Windows and macOS.",
+      "evidence_excerpt": "disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The hidden device check was called Umber Finch.",
+      "evidence_excerpt": "undisclosed device-checking tool called Umber Finch",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+        "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Anthropic said the test was meant to detect operations that create accounts in bulk and people reselling access to Claude.",
+      "evidence_excerpt": "catch account farms and people who resell access to Claude",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Anthropic says the desktop test ran from December 15 through December 27, 2026.",
+      "evidence_excerpt": "December 15 to 27",
+      "type": "date",
+      "source_urls": [
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Anthropic puts the share of Free, Pro, Max and Ultra accounts using Claude Desktop reached by the test below 10%.",
+      "evidence_excerpt": "fewer than 10% of Free, Pro, Max, and Ultra accounts",
+      "type": "number",
+      "source_urls": [
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Anthropic says Team and Enterprise accounts were excluded.",
+      "evidence_excerpt": "did not touch Team or Enterprise accounts",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Anthropic says personal accounts used on work devices could be included.",
+      "evidence_excerpt": "personal account on a work device",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "In an offline Windows test, developers obtained a report with 136 fields.",
+      "evidence_excerpt": "a report with 136 fields",
+      "type": "number",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+        "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "The offline list of possible checks does not show what was actually sent from users' computers.",
+      "evidence_excerpt": "what the code can ask, not what it sent from real users",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Anthropic lists antivirus status among the device details collected in the test.",
+      "evidence_excerpt": "antivirus status",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Anthropic says data collected could include the operating system version.",
+      "evidence_excerpt": "Operating system version",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "Anthropic's Addy Osmani said the check did not read chats.",
+      "evidence_excerpt": "did not read users' chats",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "Anthropic says it is deleting test data subject to limited legal retention obligations.",
+      "evidence_excerpt": "legally required to keep it",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "LiteLoaderCC reported that Umber Finch was absent from Claude Desktop 20.3155.2 for Windows and macOS.",
+      "evidence_excerpt": "LiteLoaderCC checked version 20.3155.2 for Mac and Windows",
+      "type": "spec",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+        "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Anthropic says the presence of the Umber Finch file alone does not establish that the check ran.",
+      "evidence_excerpt": "does not mean that the device check ran",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "Anthropic says deletion of the test data is in progress.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ],
+      "evidence_excerpt": "deleting all collected data"
+    },
+    {
+      "id": "c17",
+      "text": "The device check ran in the background.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/"
+      ],
+      "evidence_excerpt": "run a device check in the background"
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Anthropic ends hidden Claude Desktop checks and says it’s deleting the data",
+      "summary": "The company says fewer than 10% of personal accounts using the desktop app were included. A personal login on a work laptop could qualify even though Team and Enterprise accounts were excluded.",
+      "tags": [
+        "Claude Desktop",
+        "Anthropic",
+        "Umber Finch",
+        "Windows",
+        "macOS"
+      ],
+      "body_markdown": "Anthropic has switched off a hidden device check in Claude Desktop for Windows and macOS. The company says it is deleting the data from the test, with limited exceptions for information it has a legal obligation to keep.\n\n[Android Authority](https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/) reported that the tool, called Umber Finch, ran in the background. Anthropic says it wanted to catch people creating accounts in bulk and reselling access to Claude.\n\n## Who was included?\n\nThe test ran from December 15 to 27, 2026. According to [Anthropic’s account of the rollout](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), it reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. As [Business Insider reports](https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12), the company excluded Team and Enterprise accounts.\n\nFor people using a company laptop, the distinction comes down to the account they signed in with. Anthropic says a personal account used on a work computer could still have been part of the test.\n\n## What the developers saw\n\nDevelopers running the code offline on a Windows computer produced a report with 136 fields, [The Next Web reports](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic). That figure describes the scope of the offline test. It can’t tell an individual user how many details their computer sent to Anthropic.\n\nThe company lists operating system version and antivirus status among the details collected. Anthropic’s Addy Osmani said the check did not read chats, according to [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/).\n\nAnthropic says finding an Umber Finch file on a computer alone doesn’t establish that the check ran. Developers at the LiteLoaderCC project found no trace of the component when they checked Claude Desktop version 20.3155.2 on Windows and macOS."
+    },
+    "it": {
+      "title": "Anthropic disattiva i controlli nascosti di Claude Desktop su Windows e macOS",
+      "summary": "L’azienda dice di aver avviato la cancellazione dei dati. Il test poteva coinvolgere anche chi usava un account personale sul computer aziendale.",
+      "tags": [
+        "Claude Desktop",
+        "Anthropic",
+        "Umber Finch",
+        "Windows",
+        "macOS"
+      ],
+      "body_markdown": "Trovare il file Umber Finch sul computer significa che Claude Desktop ha raccolto dati sul dispositivo? La [risposta dell’azienda](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) è che la presenza del file, da sola, non basta per stabilire se il controllo sia partito.\n\nAnthropic ha disattivato il controllo su Windows e macOS e dice di aver iniziato a cancellare i dati raccolti, salvo i casi in cui la legge ne impone la conservazione. Il componente lavorava in background, senza avvisare l’utente, come ricostruisce [Android Authority](https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/). L’obiettivo dichiarato era individuare chi creava account in serie e chi rivendeva l’accesso a Claude.\n\n## Conta l’account usato per accedere\n\nSecondo Anthropic, dal 15 al 27 dicembre 2026 il test ha riguardato meno del 10% degli account Free, Pro, Max e Ultra che usavano Claude Desktop. Erano esclusi gli account Team ed Enterprise, [riferisce Business Insider](https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12). Usare il portatile dell’ufficio con un account personale, invece, non garantiva l’esclusione.\n\n## Come leggere il dato dei 136 campi\n\nDurante una prova senza connessione a Internet su un PC Windows, gli sviluppatori hanno ottenuto un rapporto con 136 campi. Come [spiega The Next Web](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic), da quella prova non si può dedurre quante informazioni il computer di un singolo utente abbia inviato ad Anthropic.\n\nNell’elenco dei dati raccolti, l’azienda cita la versione del sistema operativo e lo stato dell’antivirus. Addy Osmani di Anthropic ha dichiarato che il controllo non leggeva le chat, [riporta BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/).\n\nGli sviluppatori del progetto LiteLoaderCC hanno poi esaminato la versione 20.3155.2 di Claude Desktop per Windows e macOS. Su entrambi i sistemi il componente Umber Finch risultava assente."
+    }
+  },
+  "commentary": {
+    "en": "I’d like Anthropic to give each account holder a direct answer about whether their device was checked. A percentage helps us judge the scale of the test, but it leaves the person looking at that file on a work laptop guessing.",
+    "it": "A chi trova quel file sul portatile del lavoro serve una risposta sul proprio account. Vorrei che Anthropic comunicasse agli interessati se il controllo è partito. Una percentuale complessiva non risolve il dubbio di chi deve spiegare l’accaduto in ufficio."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Separates the offline report from what the company says it collected, and explains why both account type and file presence matter when assessing possible inclusion."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-29T06:51:04Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
