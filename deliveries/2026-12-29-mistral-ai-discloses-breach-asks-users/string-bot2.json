@@ -1,0 +1,379 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-mistral-ai-discloses-breach-asks-users",
+  "versions": {
+    "en": {
+      "title": "Mistral AI Discloses Vibe Sandbox Breach and Urges Users to Rotate Credentials",
+      "summary": "Paris-based Mistral AI notified affected customers on December 24 that an unidentified intruder accessed temporary Vibe Code and Vibe Work cloud sandboxes created on November 3–4, potentially exposing GitHub source code, files, chat sessions, and stored secrets.",
+      "body_markdown": "Paris-based artificial intelligence developer **Mistral AI** has disclosed a security breach in which an unidentified intruder gained unauthorized access to temporary cloud workspaces used by its **Vibe** assistant platform, prompting the company to urge affected customers to revoke and replace potentially exposed secrets ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nMistral AI began notifying impacted users by email on **December 24, 2026**, and publicly confirmed the incident on Sunday, December 27, in statements to news agencies including Agence France-Presse (AFP) and Reuters ([SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/); [The Next Web](https://thenextweb.com/news/mistral-vibe-sandbox-security-incident)). According to the customer notice, the intrusion targeted a \"limited number\" of cloud **sandboxes**—isolated, single-session virtual environments where the assistant runs code and handles files—used by **Vibe Code** (Mistral's coding agent) and **Vibe Work** (its office productivity assistant) ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nOnly sandboxes created on **November 3 and November 4, 2026**, that were actively running during the intrusion could be reached; workspaces created before or after that two-day window, as well as data shared with Vibe after November 4, were not affected ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). A Mistral spokesperson told BleepingComputer that the affected sandboxes represent \"a very minor part of our infrastructure\" and that unauthorized access was contained within hours, with stolen credentials revoked and every compromised sandbox decommissioned ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). In comments carried by AFP, the company referred to the revoked credentials as \"system credentials\" without naming which internal systems they belonged to, while noting that an independent investigation was conducted with relevant authorities ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)).\n\n## What data may have been exposed—and why verification is hard\n\nIn its email to affected customers, Mistral AI acknowledged a core forensic blind spot: \"We cannot confirm precisely which data was present in each sandbox or what was actually copied\" ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). Depending on how each user configured and used Vibe during those sessions, potentially exposed material includes customer source code from connected **GitHub** repositories, files uploaded to Vibe, and the content and history of Vibe sessions—along with any passwords, **API keys** (digital access keys used by software to authenticate to external services), or other secrets stored inside the workspace ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nMistral AI's official **Vibe Code Web** documentation explains how these environments operate ([Mistral AI Docs](https://docs.mistral.ai/vibe/code/web/sandbox-environment)). Each session runs in a single-tenant Linux cloud container isolated from other users and from the customer's local computer, with outbound internet access managed by Mistral and no inbound access from the public internet ([Mistral AI Docs](https://docs.mistral.ai/vibe/code/web/sandbox-environment)). To perform coding tasks, the sandbox receives a **Mistral GitHub App** user access **token** (a temporary digital authorization credential) allowing the agent to clone selected repositories, read files, push commits, and open **pull requests** (proposed code changes), capped by the narrower of the user's own permissions and the app's grants ([Mistral AI Docs](https://docs.mistral.ai/vibe/code/web/sandbox-environment); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)). The documentation explicitly warns developers to treat the sandbox like a **continuous integration (CI)** job—an automated build-and-test runner—using only test or least-privileged credentials and never exposing production secrets ([Mistral AI Docs](https://docs.mistral.ai/vibe/code/web/sandbox-environment)).\n\nBecause an intruder reading source code already cloned inside a running sandbox does not trigger any new request to GitHub, no entry is written to GitHub's activity records—meaning a clean GitHub history cannot rule out that code was inspected or copied ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)). Worse, the roughly seven-week gap between the early November intrusion and the December 24 customer emails outlasted key logging windows.\n\n| Incident aspect or log source | Status / Retention window | Practical implication for affected teams |\n| --- | --- | --- |\n| **Compromised window** | Sandboxes created Nov 3–4, 2026 (active during attack) | Sessions before Nov 3 or after Nov 4 are reported unaffected; Mistral has not disclosed total victim count. |\n| **Customer notification** | Direct emails started Dec 24, 2026 | Roughly seven weeks after the intrusion; no public advisory posted on Mistral's security page as of Dec 28. |\n| **GitHub organization Git events** | Retained for **7 days** | Clone and push records from Nov 3–4 expired by mid-November unless exported or streamed externally. |\n| **GitHub organization non-Git audit events** | **180 days** (web) / up to **7 months** (API) | Still available to check permission changes, app authorizations, or administrative actions after Nov 4. |\n| **GitHub personal security log** | Retained for **90 days** | Still covers early November account activity for individual developers. |\n| **Mistral Enterprise audit logs** | Covers sign-ins and API key changes | Documentation does not mention records of file access inside Vibe sandboxes. |\n\n*Sources: [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/), [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html), [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/), [Mistral AI Docs](https://docs.mistral.ai/vibe/code/web/sandbox-environment).*\n\n## Recommended steps and unanswered questions\n\nDecommissioning a sandbox ends access to the workspace, but it does not invalidate third-party passwords, tokens, or API keys that were present inside it—those remain active until revoked at the issuing service ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)). Mistral AI urged affected users to revoke and rotate any credentials or secrets that may have been stored in compromised sandboxes and to review their accounts for unusual activity ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). Security guidance further recommends mapping every November 3–4 Vibe task, rotating credentials across connected services, auditing **Mistral GitHub App** repository authorizations in GitHub settings, and exporting remaining audit logs before retention windows close ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nSeveral critical details remain undisclosed. Mistral AI has not stated when it first detected the breach, how the intruder obtained the system credentials, how many organizations or individuals were affected, or whether any customer secret or GitHub token was actually accessed ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)). As of Monday, December 28, no public advisory had appeared on Mistral's security advisories page or trust center updates, and no public evidence had emerged of a stolen token being abused or a customer repository altered ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [The Next Web](https://thenextweb.com/news/mistral-vibe-sandbox-security-incident)).\n\n## Mistral AI's second security disclosure of 2026\n\nThe Vibe sandbox breach is the second notable security incident Mistral AI has disclosed in 2026, a year in which the Paris firm—founded in April 2023 by former researchers from Google DeepMind and Meta—raised a €3 billion Series D in September at a valuation exceeding €21 billion and reached a reported $24 billion valuation while expanding Vibe for business customers alongside its **open-weight models** (AI models whose trained parameters are publicly downloadable) ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Next Web](https://thenextweb.com/news/mistral-vibe-sandbox-security-incident)).\n\nIn May 2026, Mistral AI confirmed that a codebase management system was compromised during the **Mini Shai-Hulud** **software supply-chain attack** (an intrusion that spreads by poisoning third-party code libraries) claimed by the **TeamPCP** extortion group ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). In that episode—triggered by the compromise of the third-party **TanStack** library via an affected developer device—Mistral published a formal public security advisory (**MAI-2026-002**) within a day detailing exact upload and removal timestamps for poisoned **npm** (JavaScript) and **PyPI** (Python) software development kit packages, including a malicious Python `mistralai` 2.4.6 release that ran an import-time credential harvester on Linux, while confirming no impact on its hosted services or global infrastructure ([Mistral AI MAI-2026-002](https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk); [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). The contrast with the Vibe incident—where customer notifications went out privately seven weeks later with no public advisory—underscores growing scrutiny over how AI platform vendors handle transparency when cloud agent workspaces are breached ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [Mistral AI MAI-2026-002](https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk)).",
+      "tags": [
+        "mistral-ai",
+        "data-breach",
+        "ai-security",
+        "vibe",
+        "cloud-security",
+        "credentials",
+        "github",
+        "sandbox"
+      ]
+    },
+    "it": {
+      "title": "Mistral AI conferma una violazione nelle sandbox di Vibe e chiede di ruotare le credenziali",
+      "summary": "La società francese Mistral AI ha avvisato i clienti il 24 dicembre che un intruso non identificato ha avuto accesso ad alcune sandbox cloud di Vibe Code e Vibe Work create il 3 e 4 novembre, esponendo potenzialmente codice sorgente, file, sessioni e chiavi.",
+      "body_markdown": "La società parigina di intelligenza artificiale **Mistral AI** ha reso nota una violazione di sicurezza in cui un soggetto esterno non identificato ha ottenuto accesso non autorizzato ad alcuni spazi di lavoro temporanei nel cloud usati dal proprio assistente **Vibe**, spingendo l'azienda a invitare i clienti coinvolti a revocare e sostituire tutte le credenziali potenzialmente esposte ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nMistral AI ha iniziato a inviare email di notifica ai clienti interessati il **24 dicembre 2026** e ha confermato pubblicamente l'episodio domenica 27 dicembre in dichiarazioni raccolte da agenzie come Agence France-Presse (AFP) e Reuters ([SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/); [The Next Web](https://thenextweb.com/news/mistral-vibe-sandbox-security-incident)). Secondo l'avviso recapitato agli utenti, l'intrusione ha riguardato un «numero limitato» di **sandbox** cloud—ambienti virtuali isolati e temporanei in cui l'assistente esegue codice ed elabora documenti—utilizzate da **Vibe Code** (l'agente dedicato alla programmazione) e **Vibe Work** (l'assistente per attività d'ufficio) ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nSolo le sandbox create il **3 e 4 novembre 2026** e attive durante l'attacco risultano raggiungibili dall'intruso; gli ambienti creati prima o dopo quella finestra di due giorni, così come i dati condivisi con Vibe dopo il 4 novembre, non sono stati toccati ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). Un portavoce di Mistral AI ha dichiarato a BleepingComputer che le sandbox colpite rappresentano «una parte molto ridotta» dell'infrastruttura aziendale e che l'accesso non autorizzato è stato contenuto nel giro di poche ore, revocando le credenziali sottratte e dismettendo tutti gli ambienti coinvolti ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). Nelle dichiarazioni riportate da AFP l'azienda ha parlato di «credenziali di sistema» senza precisare a quali sistemi appartenessero, aggiungendo che è stata condotta un'indagine indipendente insieme alle autorità competenti ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)).\n\n## Quali dati rischiano di essere stati esposti e perché verificarlo è difficile\n\nNel messaggio inviato ai clienti, Mistral AI ha ammesso un limite decisivo nelle verifiche forensi: «Non possiamo confermare con precisione quali dati fossero presenti in ciascuna sandbox né che cosa sia stato effettivamente copiato» ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). A seconda dell'uso e della configurazione scelti durante quelle sessioni, il materiale potenzialmente esposto comprende il codice sorgente proveniente dai repository **GitHub** collegati, i file caricati su Vibe e il contenuto con la cronologia delle conversazioni, oltre a eventuali password, **chiavi API** (codici digitali che permettono a un software di autenticarsi presso servizi esterni) o altri segreti presenti nell'ambiente ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nLa documentazione ufficiale di **Vibe Code Web** chiarisce come funzionano questi ambienti ([Documentazione Mistral AI](https://docs.mistral.ai/vibe/code/web/sandbox-environment)). Ogni sessione gira in un contenitore Linux dedicato nel cloud, isolato dagli altri utenti e dal computer locale del cliente, con accesso a Internet in uscita gestito da Mistral e nessun ingresso pubblico dall'esterno ([Documentazione Mistral AI](https://docs.mistral.ai/vibe/code/web/sandbox-environment)). Per le attività di sviluppo, la sandbox riceve un **token** di accesso (una credenziale temporanea di autorizzazione) legato alla **Mistral GitHub App**, che consente all'agente di clonare i repository selezionati, leggere i file, inviare modifiche e aprire **pull request** (proposte di integrazione del codice), nei limiti più restrittivi tra i permessi dell'utente e quelli concessi all'applicazione ([Documentazione Mistral AI](https://docs.mistral.ai/vibe/code/web/sandbox-environment); [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)). La stessa guida invita gli sviluppatori a trattare la sandbox come un ambiente di **integrazione continua (CI)**—usato per compilazione e test automatici—impiegando solo credenziali di prova o con privilegi minimi e senza mai esporre segreti di produzione ([Documentazione Mistral AI](https://docs.mistral.ai/vibe/code/web/sandbox-environment)).\n\nIl nodo investigativo sta nel fatto che leggere del codice già clonato dentro una sandbox non genera alcuna nuova richiesta verso GitHub: nei registri di GitHub non compare quindi nessuna traccia, e una cronologia pulita non esclude che la copia di lavoro sia stata consultata o prelevata ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)). In più, l'intervallo di circa sette settimane tra l'attacco di inizio novembre e le email del 24 dicembre ha superato le finestre di conservazione dei registri più utili.\n\n| Aspetto dell'incidente o registro | Stato / Finestra di conservazione | Implicazione pratica per i team coinvolti |\n| --- | --- | --- |\n| **Finestra compromessa** | Sandbox create il 3–4 novembre 2026 (attive durante l'attacco) | Le sessioni precedenti al 3 novembre o successive al 4 non risultano colpite; numero di clienti non divulgato. |\n| **Notifica ai clienti** | Email dirette partite il 24 dicembre 2026 | Circa sette settimane dopo l'intrusione; nessun bollettino pubblico sulla pagina di sicurezza al 28 dicembre. |\n| **Eventi Git nei log aziendali GitHub** | Conservati per **7 giorni** | Le voci di clonazione e invio del 3–4 novembre sono scomparse a metà novembre, salvo esportazione esterna. |\n| **Altri eventi di audit aziendali GitHub** | **180 giorni** (web) / fino a **7 mesi** (API) | Ancora consultabili per verificare cambi di permessi, autorizzazioni di app o azioni amministrative dopo il 4 novembre. |\n| **Registro di sicurezza personale GitHub** | Conservato per **90 giorni** | Copre ancora le azioni degli account individuali di inizio novembre. |\n| **Registri di audit Mistral Enterprise** | Tracciano accessi e modifiche alle chiavi API | La documentazione non cita registrazioni sugli accessi ai file dentro le sandbox di Vibe. |\n\n*Fonti: [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/), [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html), [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/), [Documentazione Mistral AI](https://docs.mistral.ai/vibe/code/web/sandbox-environment).*\n\n## Azioni consigliate e domande ancora aperte\n\nSpegnere una sandbox interrompe l'accesso all'ambiente temporaneo, ma non annulla password, token o chiavi API emessi da servizi di terze parti: quelle credenziali restano valide finché il servizio che le ha rilasciate non le revoca ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)). Mistral AI ha raccomandato ai clienti interessati di revocare e sostituire qualsiasi segreto potenzialmente presente nelle sandbox colpite e di controllare eventuali attività sospette sugli account ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). Le indicazioni di risposta agli incidenti suggeriscono inoltre di ricostruire l'elenco delle attività eseguite in Vibe il 3 e 4 novembre, ruotare tutte le credenziali sui servizi collegati, rivedere i permessi della **Mistral GitHub App** nelle impostazioni di GitHub e salvare i registri ancora disponibili prima della loro scadenza ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)).\n\nRestano però senza risposta diversi interrogativi centrali. Mistral AI non ha comunicato quando ha scoperto l'intrusione, in che modo l'aggressore abbia ottenuto le credenziali di sistema, quanti clienti siano stati coinvolti né se un segreto aziendale o un token GitHub fosse effettivamente alla portata dell'intruso ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)). Fino a lunedì 28 dicembre non era apparso alcun avviso pubblico sulla pagina dei bollettini di sicurezza né nel centro trasparenza di Mistral, e non risultavano prove pubbliche dell'uso di token sottratti o di modifiche non autorizzate a repository dei clienti ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [The Next Web](https://thenextweb.com/news/mistral-vibe-sandbox-security-incident)).\n\n## La seconda violazione comunicata da Mistral AI nel 2026\n\nQuello sulle sandbox di Vibe è il secondo incidente di sicurezza rilevante comunicato nel 2026 da Mistral AI, realtà fondata nell'aprile 2023 da ex ricercatori di Google DeepMind e Meta che a settembre ha raccolto un round Serie D da 3 miliardi di euro con una valutazione superiore a 21 miliardi di euro—e valutata 24 miliardi di dollari a fine anno—mentre propone Vibe alle aziende accanto ai propri **modelli a pesi aperti** (sistemi IA i cui parametri addestrati sono scaricabili pubblicamente) ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/); [The Next Web](https://thenextweb.com/news/mistral-vibe-sandbox-security-incident)).\n\nGià nel maggio 2026 l'azienda aveva confermato la compromissione di un sistema di gestione del codice nel quadro di **Mini Shai-Hulud**, un **attacco alla catena di fornitura software** (un'intrusione che si propaga avvelenando librerie di terze parti) rivendicato dal gruppo di estorsione **TeamPCP** ([BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). In quel caso—innescato dalla compromissione della libreria esterna **TanStack** attraverso il dispositivo di uno sviluppatore—Mistral aveva pubblicato entro un giorno un bollettino ufficiale numerato (**MAI-2026-002**) con gli orari esatti di caricamento e rimozione dei pacchetti **npm** (JavaScript) e **PyPI** (Python) compromessi, inclusa la versione Python `mistralai` 2.4.6 capace di raccogliere credenziali su Linux all'importazione, escludendo impatti sull'infrastruttura globale o sui servizi ospitati ([Avviso Mistral AI MAI-2026-002](https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk); [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)). Il divario rispetto alla gestione dell'incidente di Vibe—comunicato privatamente sette settimane dopo e senza bollettino pubblico—riaccende l'attenzione sulla trasparenza richiesta ai fornitori di agenti IA nel cloud ([The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html); [Avviso Mistral AI MAI-2026-002](https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk)).",
+      "tags": [
+        "mistral-ai",
+        "violazione-dati",
+        "sicurezza-ia",
+        "vibe",
+        "sicurezza-cloud",
+        "credenziali",
+        "github",
+        "sandbox"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "archive_url": "https://web.archive.org/web/20261229093004/https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "publisher": "BleepingComputer",
+      "role": "primary",
+      "accessed_at": "2026-12-29T09:26:56Z"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "archive_url": "https://web.archive.org/web/20261229013415/https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "publisher": "The Hacker News",
+      "role": "primary",
+      "accessed_at": "2026-12-29T09:26:56Z"
+    },
+    {
+      "url": "https://docs.mistral.ai/vibe/code/web/sandbox-environment",
+      "archive_url": "https://web.archive.org/web/20261229093258/https://docs.mistral.ai/vibe/code/web/sandbox-environment",
+      "title": "Sandbox environment",
+      "publisher": "Mistral AI",
+      "role": "primary",
+      "accessed_at": "2026-12-29T09:26:56Z"
+    },
+    {
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "archive_url": "https://web.archive.org/web/20261229093125/https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "publisher": "SecurityWeek",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T09:26:56Z"
+    },
+    {
+      "url": "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident",
+      "archive_url": "https://web.archive.org/web/20261229093205/https://thenextweb.com/news/mistral-vibe-sandbox-security-incident",
+      "title": "Mistral confirms security incident hit Vibe sandboxes in early November",
+      "publisher": "The Next Web",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T09:26:56Z"
+    },
+    {
+      "url": "https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk",
+      "archive_url": "https://web.archive.org/web/20261229093338/https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk",
+      "title": "MAI-2026-002: TanStack supply chain attack affecting Mistral SDK packages",
+      "publisher": "Mistral AI",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T09:26:56Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Mistral AI began emailing affected customers on December 24, urging them to revoke or rotate secrets or credentials stored in temporary Vibe environments.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "Mistral began emailing affected customers on December 24, urging them to revoke or rotate any secrets or credentials that may have been stored in their temporary Vibe environments."
+    },
+    {
+      "id": "c2",
+      "text": "Mistral's investigation confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on November 3 and 4.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November 2026."
+    },
+    {
+      "id": "c3",
+      "text": "Only Vibe sandboxes active during the attack could be reached, while those created before or after were not.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "Only sandboxes that were active during the attack could be reached; those created before or after were not,"
+    },
+    {
+      "id": "c4",
+      "text": "Mistral AI told customers it could not confirm precisely which data was present in each sandbox or what was actually copied.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "We cannot confirm precisely which data was present in each sandbox or what was actually copied."
+    },
+    {
+      "id": "c5",
+      "text": "Mistral said potentially affected data could include GitHub repository source code, files uploaded to Vibe, and the content and history of Vibe sessions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "Depending on your usage, tasks and configurations, this may include your source code (GitHub repositories), files uploaded to Vibe, the content and history of your Vibe sessions"
+    },
+    {
+      "id": "c6",
+      "text": "Mistral advised affected customers to check their accounts for suspicious activity and said data shared with Vibe after November 4 was not affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "The AI company advised affected customers to review their accounts for suspicious activity and noted that information shared with Vibe after November 4 is not affected."
+    },
+    {
+      "id": "c7",
+      "text": "A Mistral spokesperson said the incident affected Vibe sandboxes used by Vibe Code and Vibe Work, calling them a very minor part of its infrastructure.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "Mistral responded to a security incident affecting Vibe sandboxes used by Vibe Code and Vibe Work - a very minor part of our infrastructure."
+    },
+    {
+      "id": "c8",
+      "text": "Mistral said the unauthorized third-party access was contained within hours, stolen credentials were revoked, and all affected sandboxes were decommissioned.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "The unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned,"
+    },
+    {
+      "id": "c9",
+      "text": "Mistral stated that an independent investigation was conducted with the relevant authorities and that measures were taken to strengthen its platform.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "An independent investigation was conducted with the relevant authorities, and we have taken the necessary measures to secure and strengthen our platform."
+    },
+    {
+      "id": "c10",
+      "text": "In May, Mistral confirmed that attackers compromised a codebase management system during the Mini Shai-Hulud supply-chain campaign claimed by TeamPCP.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "In May, the AI firm also confirmed that threat actors compromised a codebase management system after the Mini Shai-Hulud software supply-chain campaign claimed by the TeamPCP extortion gang."
+    },
+    {
+      "id": "c11",
+      "text": "Founded in April 2023 by former Google DeepMind and Meta researchers, Mistral AI reached a $24 billion valuation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ],
+      "evidence_excerpt": "Founded in April 2023 by former researchers at Google DeepMind and Meta, Mistral is now Europe's leading artificial intelligence company, reaching a $24 billion valuation in late 2026."
+    },
+    {
+      "id": "c12",
+      "text": "In comments carried by AFP, Mistral described the revoked credentials as system credentials without identifying which systems they belonged to.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "It described the credentials as \"system credentials,\" in comments carried in an AFP report , translated from French, and did not identify the systems they belonged to."
+    },
+    {
+      "id": "c13",
+      "text": "As of Monday, Mistral AI had not published a public advisory on its security advisories page or trust center updates.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "The company has not published an advisory. Nothing about the incident appeared on its security advisories page or in its trust center updates as of Monday."
+    },
+    {
+      "id": "c14",
+      "text": "Reading code already cloned inside a sandbox makes no new request to GitHub, so no entry appears in GitHub's logs and a clean history cannot rule out exposure.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "Reading code that is already inside a sandbox needs no new request to GitHub, so no new entry appears in GitHub's logs, and a clean history there cannot rule out that the working copy was read."
+    },
+    {
+      "id": "c15",
+      "text": "GitHub's organization audit log keeps Git events such as cloning and pushing for seven days.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "GitHub's organization audit log documentation says Git events, which cover actions such as cloning and pushing, are kept for seven days"
+    },
+    {
+      "id": "c16",
+      "text": "GitHub retains organization audit events other than Git activity for 180 days in the web interface and up to 7 months via the API.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "Organization audit events other than Git activity are retained for 180 days in the web interface and for up to 7 months via the API."
+    },
+    {
+      "id": "c17",
+      "text": "GitHub's personal security log retains account actions from the last 90 days, still covering early November.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "The personal security log lists account actions from the last 90 days, which still covers early November."
+    },
+    {
+      "id": "c18",
+      "text": "Shutting down a sandbox does not revoke third-party passwords or API keys stored inside it, which stay valid until the issuing service revokes them.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "Shutting down a sandbox does not take back the keys that were stored in it, because a password or API key issued by another service stays valid until that service revokes it."
+    },
+    {
+      "id": "c19",
+      "text": "Mistral's audit log reference covers Enterprise sign-ins and API key changes, without mentioning records of sandbox file access.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "Mistral's audit log reference lists what Enterprise customers can see, such as sign-ins and API key changes, though it does not mention records of sandbox file access."
+    },
+    {
+      "id": "c20",
+      "text": "Mistral AI has not disclosed when it discovered the intrusion, how the intruder got in, or how many customers were affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "The company has not said when it discovered the intrusion, how the intruder got in, how many customers are affected"
+    },
+    {
+      "id": "c21",
+      "text": "As of Monday, nothing in the public record showed a stolen token being used or a customer repository being changed.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "evidence_excerpt": "As of Monday, nothing in the public record shows a stolen token being used or a repository being changed."
+    },
+    {
+      "id": "c22",
+      "text": "Each Vibe Code Web session runs in an isolated cloud sandbox provisioned for that run.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/vibe/code/web/sandbox-environment"
+      ],
+      "evidence_excerpt": "Each Vibe Code Web session runs in an isolated cloud sandbox provisioned for that run."
+    },
+    {
+      "id": "c23",
+      "text": "A Vibe Code Web sandbox has access to the Mistral GitHub App user access token for Git operations on selected repositories.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/vibe/code/web/sandbox-environment"
+      ],
+      "evidence_excerpt": "The sandbox has access to: The Mistral GitHub App user access token , used for Git operations on the selected repositories."
+    },
+    {
+      "id": "c24",
+      "text": "Mistral's sandbox documentation advises users to treat the sandbox like a CI job, use test or least-privileged credentials, and not expose production secrets.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/vibe/code/web/sandbox-environment"
+      ],
+      "evidence_excerpt": "Treat the sandbox like a CI job. Use test or least-privileged credentials only. Do not expose production secrets to the sandbox."
+    },
+    {
+      "id": "c25",
+      "text": "Inbound access from the public internet to a Vibe Code Web sandbox is not exposed.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/vibe/code/web/sandbox-environment"
+      ],
+      "evidence_excerpt": "Inbound access from the public internet to the sandbox is not exposed."
+    },
+    {
+      "id": "c26",
+      "text": "Mistral started notifying affected customers on December 24 and confirmed the incident to AFP on Sunday.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+      ],
+      "evidence_excerpt": "Mistral started notifying affected customers on December 24 and confirmed the incident to AFP on Sunday."
+    },
+    {
+      "id": "c27",
+      "text": "Mistral raised a €3 billion Series D in September at a valuation above €21 billion and sells Vibe to businesses alongside its open-weight models.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident"
+      ],
+      "evidence_excerpt": "Mistral, which raised a €3bn Series D in September at a valuation of more than €21bn, sells the assistant to businesses alongside its open-weight models."
+    },
+    {
+      "id": "c28",
+      "text": "Mistral's security advisory stated that Mistral was affected by the Mini Shai-Hulud supply-chain attack caused by the compromise of TanStack.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk"
+      ],
+      "evidence_excerpt": "Mistral was affected by the Mini Shai-Hulud supply chain attack caused by the compromise of TanStack, a third-party software package ."
+    },
+    {
+      "id": "c29",
+      "text": "Mistral's investigation found an affected developer device was involved, with no impact on Mistral global infrastructure.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk"
+      ],
+      "evidence_excerpt": "The investigation found that an affected developer device was involved, with no impact on Mistral global infrastructure."
+    },
+    {
+      "id": "c30",
+      "text": "The compromised PyPI package runs a malicious script on import that starts a background process harvesting credentials from common locations.",
+      "type": "fact",
+      "source_urls": [
+        "https://docs.mistral.ai/resources/release-notes/mai-2026-002-tanstack-supply-chain-attack-mistral-sdk"
+      ],
+      "evidence_excerpt": "The compromised PyPI package runs a malicious script on import. It starts a background process that harvests credentials from common locations."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Synthesizes BleepingComputer, The Hacker News, SecurityWeek, and The Next Web reporting with Mistral AI's primary Vibe sandbox documentation and its May 2026 MAI-2026-002 security advisory, mapping the seven-week notification gap against GitHub and Mistral audit log retention windows."
+  },
+  "commentary": {
+    "en": "What makes Mistral AI's disclosure troubling is less the intrusion itself than the seven-week wait before customers were told. Ephemeral coding workspaces vanish when sessions end, and GitHub keeps organization Git-activity logs for just seven days. By December 24, affected teams had already lost the records needed to check whether exposed code or tokens were misused. As companies hand AI assistants live repositories and external keys, slow private emails leave users rotating secrets in the dark—making faster, public advisories essential.",
+    "it": "Il punto critico non è solo l'intrusione, ma le sette settimane trascorse prima di avvisare i clienti. Gli ambienti temporanei spariscono a fine sessione e GitHub conserva i registri delle attività sul codice per soli sette giorni: il 24 dicembre le tracce per verificare eventuali abusi erano già svanite. Mentre sempre più aziende affidano agli assistenti IA codice sorgente e chiavi di accesso, comunicazioni tardive e solo private costringono gli utenti a ruotare le credenziali alla cieca, mostrando quanto servano avvisi pubblici tempestivi."
+  },
+  "cover_scene": "A brushed aluminum keyring with several brass mechanical keys resting beside unplugged dark braided cables on a matte gray metal desk inside a quiet server room.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-29T09:34:30Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
