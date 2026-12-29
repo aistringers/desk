@@ -1,0 +1,448 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-asrock-shows-intel-z990-motherboards-pc",
+  "versions": {
+    "en": {
+      "title": "ASRock shows 12 Intel Z990 motherboards and more ahead of CES 2027",
+      "summary": "ASRock's CES 2027 lineup covers a dozen boards for Intel's Nova Lake chips, coolers, a 520 Hz monitor, a 3000 W power supply and a SteamOS mini PC. There are no prices or dates yet.",
+      "body_markdown": "ASRock has shown the motherboards it will bring to CES 2027 for Intel's next desktop processors, the Core Ultra Series 4, codenamed Nova Lake-S. The boards use Intel's new Z990 chipset and LGA1954 socket. VideoCardz counts 12 of them. [ASRock's press release](https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027), published on December 28, also covers liquid coolers, two gaming monitors, four high-wattage power supplies and a small SteamOS PC. It gives no prices, no shipping dates and few specifications.\n\nCES runs [January 6-9 in Las Vegas](https://www.ces.tech/). Intel's own [Global Flagship Event](https://www.intel.com/content/www/us/en/events/ces.html) is livestreamed the day before, on Tuesday, January 5, from 3:00 to 5:30 pm PT.\n\n## Twelve boards, from overclocking to Mini-ITX\n\nAt the top is the Taichi family. The Z990 Taichi OCF is for extreme overclocking and, according to [VideoCardz](https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus), has only two DDR5 memory slots. The Taichi Creator is aimed at workstations and AI applications, which ASRock links to its networking capability. The Z990 Taichi, Taichi White and Taichi Lite are, in ASRock's words, essentially three flagship boards in different outfits; the company has not yet detailed how they differ.\n\nFor gaming, the Z990 Nova WiFi puts most of its fast M.2 slots for solid-state drives above the graphics card. ASRock says this is for better cooling. The Steel Legend WiFi has a similar layout in silvery gray and white. ASRock promises faster Ethernet and higher Wi-Fi bandwidth, without numbers. Below them sit the Challenger WiFi and Challenger WiFi White, with a single-color look and large aluminium heatsinks; the Pro RS WiFi and Pro-A WiFi as mainstream boards; and the Z990I WiFi, a budget Mini-ITX board for small cases.\n\nNone of this is new to watchers of shipping data: ASRock Z990 boards appeared in shipping records in September.\n\n## Coolers, monitors, power\n\nThe Taichi AQUA 360 LCD is an all-in-one liquid cooler with two pumps and expansion ports, so it can be extended into a custom water loop. The Taichi 360 HOLO uses an Asetek cooling platform and shows floating 3D visuals. ASRock says its whole cooler range fits Intel's LGA1954 socket.\n\nThe Taichi TCO32USB is a 32-inch monitor with a fourth-generation Tandem WOLED panel, a type of OLED with stacked light-emitting layers for more brightness. It switches between 4K at 240 Hz and Full HD at 480 Hz and reaches up to 1,500 nits in HDR. The Phantom Gaming PG27QSDH, a 27-inch IPS screen, is ASRock's first monitor with three modes; its headline 520 Hz applies only at HD resolution.\n\nThe power supplies are the WS-T3000P, SL-1650P, PRO-M1650G and PRO-M1350G. All comply with ATX 3.1 and PCIe 5.1 and have three native EPS 8-pin CPU connectors. The WS-T3000P delivers 3000 W in a standard ATX size and supports up to four 12V-2x6 graphics card connectors.\n\nFinally, the DeskMeet X600 is an 8-liter SteamOS system shown with a Radeon RX 9060 XT PRO graphics card, which ASRock also pitches for running AI models locally with compatible software.\n\n## What is still missing\n\nASRock has yet to announce full specifications, pricing or availability, and Intel has not launched the processors. [HWBusters](https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor/) notes that the announcement gives no price or shipping date for any product.\n\nThe timing matters for buyers. According to [Guru3D](https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/), Nova Lake brings the first large motherboard launch in several years, because AMD stays on its AM5 socket for its next Ryzen chips, and many LGA 1954 boards are expected in the coming weeks, possibly before the CPUs. Rumors put the desktop launch of Core Ultra 4000 at the end of February 2027. MSI, Gigabyte and Asus will also be at CES, so ASRock's list is only the first of several.\n",
+      "tags": [
+        "ASRock",
+        "CES 2027",
+        "Intel Z990",
+        "motherboards",
+        "Nova Lake"
+      ]
+    },
+    "it": {
+      "title": "ASRock mostra 12 schede madri Intel Z990 e altro in vista del CES 2027",
+      "summary": "La gamma di ASRock per il CES 2027 comprende una dozzina di schede per i processori Nova Lake di Intel, raffreddamento a liquido, un monitor a 520 Hz, un alimentatore da 3000 W e un mini PC con SteamOS. Mancano prezzi e date.",
+      "body_markdown": "ASRock ha mostrato le schede madri che porterà al CES 2027 per i prossimi processori desktop di Intel, i Core Ultra Series 4, nome in codice Nova Lake-S. Le schede usano il nuovo chipset Z990 di Intel, cioè l'insieme di circuiti che collega il processore al resto del computer, e il nuovo socket LGA1954, l'alloggiamento del processore. Secondo VideoCardz sono 12 modelli. Il [comunicato di ASRock](https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027), pubblicato il 28 dicembre, presenta anche sistemi di raffreddamento a liquido, due monitor da gioco, quattro alimentatori ad alta potenza e un piccolo PC con SteamOS, ma non indica prezzi, date di vendita e quasi nessuna specifica.\n\nIl CES si tiene [dal 6 al 9 gennaio a Las Vegas](https://www.ces.tech/). L'evento principale di Intel, il [Global Flagship Event](https://www.intel.com/content/www/us/en/events/ces.html), sarà trasmesso in diretta il giorno prima, martedì 5 gennaio, dalle 15 alle 17.30 ora del Pacifico, cioè da mezzanotte alle 2.30 del 6 gennaio in Italia.\n\n## Dodici schede, dall'overclock al Mini-ITX\n\nIn cima c'è la famiglia Taichi. La Z990 Taichi OCF è pensata per l'overclock estremo, cioè per spingere i componenti oltre le frequenze di fabbrica, e secondo [VideoCardz](https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus) ha solo due slot per la memoria DDR5. La Taichi Creator è destinata a workstation e applicazioni di intelligenza artificiale, e ASRock la lega alle sue capacità di rete. Z990 Taichi, Taichi White e Taichi Lite sono, secondo ASRock, in sostanza tre schede di punta con vesti diverse; l'azienda non ha ancora spiegato in che cosa differiscano.\n\nPer il gioco, la Z990 Nova WiFi mette sopra la scheda video la maggior parte degli slot M.2 veloci, quelli per le unità a stato solido: ASRock dice che serve a raffreddarle meglio. La Steel Legend WiFi ha una disposizione simile, in grigio argento e bianco. ASRock promette Ethernet più veloce e più banda Wi-Fi, senza cifre. Seguono la Challenger WiFi e la Challenger WiFi White, a tinta unita e con grandi dissipatori in alluminio; la Pro RS WiFi e la Pro-A WiFi come modelli di fascia media; e la Z990I WiFi, una scheda Mini-ITX economica per case piccoli.\n\nPer chi segue i registri delle spedizioni non è una sorpresa: schede Z990 di ASRock erano comparse nei registri di spedizione già a settembre.\n\n## Raffreddamento, monitor, alimentatori\n\nLa Taichi AQUA 360 LCD è un sistema di raffreddamento a liquido «tutto in uno» con due pompe e raccordi di espansione, che permettono di allargarlo a un circuito personalizzato. La Taichi 360 HOLO usa una piattaforma di raffreddamento Asetek e mostra immagini 3D che sembrano fluttuare. ASRock assicura che tutta la gamma è compatibile con il socket LGA1954.\n\nIl Taichi TCO32USB è un monitor da 32 pollici con pannello Tandem WOLED di quarta generazione, un tipo di OLED a strati luminosi sovrapposti che aumenta la luminosità. Passa dal 4K a 240 Hz al Full HD a 480 Hz e arriva a 1.500 nit in HDR. Il Phantom Gaming PG27QSDH, uno schermo IPS da 27 pollici, è il primo monitor di ASRock con tre modalità; i 520 Hz del titolo valgono però solo alla risoluzione HD.\n\nGli alimentatori sono WS-T3000P, SL-1650P, PRO-M1650G e PRO-M1350G. Tutti rispettano gli standard ATX 3.1 e PCIe 5.1 e hanno tre connettori EPS a 8 pin per il processore. Il WS-T3000P eroga 3000 W nelle dimensioni di un normale alimentatore ATX e supporta fino a quattro connettori 12V-2x6 per schede video.\n\nInfine il DeskMeet X600 è un PC da 8 litri con SteamOS, mostrato con una scheda video Radeon RX 9060 XT PRO, che ASRock propone anche per far girare in locale modelli di intelligenza artificiale con il software adatto.\n\n## Che cosa manca\n\nASRock non ha ancora annunciato specifiche complete, prezzi e disponibilità, e Intel non ha ancora lanciato i processori. [HWBusters](https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor/) sottolinea che l'annuncio non dà né prezzo né data di vendita per alcun prodotto.\n\nI tempi contano per chi deve comprare. Secondo [Guru3D](https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/), Nova Lake porta il primo grande rinnovo delle schede madri da diversi anni, perché AMD resta sul socket AM5 anche per i prossimi Ryzen, e molte schede LGA 1954 sono attese nelle prossime settimane, forse prima dei processori. Le voci collocano il lancio desktop dei Core Ultra 4000 a fine febbraio 2027. Al CES ci saranno anche MSI, Gigabyte e Asus: quella di ASRock è solo la prima di diverse liste.\n",
+      "tags": [
+        "ASRock",
+        "CES 2027",
+        "Intel Z990",
+        "schede madri",
+        "Nova Lake"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
+      "title": "ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027",
+      "publisher": "ASRock press release (TechPowerUp)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229134457/https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/events/ces.html",
+      "title": "Intel at CES",
+      "publisher": "Intel",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229134531/https://www.intel.com/content/www/us/en/events/ces.html"
+    },
+    {
+      "url": "https://www.ces.tech/",
+      "title": "CES",
+      "publisher": "Consumer Technology Association",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229134652/https://www.ces.tech/"
+    },
+    {
+      "url": "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus",
+      "title": "ASRock unveils five Z990 Taichi motherboards for Intel Nova Lake CPUs",
+      "publisher": "VideoCardz",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261229134724/https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus"
+    },
+    {
+      "url": "https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor/",
+      "title": "ASRock’s CES 2027 Lineup: Z990 Boards, Taichi AIOs, a 520Hz Monitor and a 3000W PSU",
+      "publisher": "HWBusters",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261229134749/https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor/"
+    },
+    {
+      "url": "https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/",
+      "title": "Intel announces Global Flagship Event at CES 2027 on Jan 5 (expectations for Core Ultra 4000)",
+      "publisher": "Guru3D",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261229134839/https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "ASRock will present its latest products at CES 2027, led by motherboards for Intel's upcoming Z990 platform.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "This year, ASRock will highlight its new generation of motherboards, featuring the upcoming Intel Z990 platform, alongside a diverse lineup of products spanning multiple categories."
+    },
+    {
+      "id": "c2",
+      "text": "The Taichi OCF is meant for extreme overclocking.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the Z990 Taichi OCF for extreme overclocking"
+    },
+    {
+      "id": "c3",
+      "text": "ASRock pitches the Taichi Creator for workstation and AI applications, citing its networking capability.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the Z990 Taichi Creator for workstation and AI applications thanks to its immense networking capability"
+    },
+    {
+      "id": "c4",
+      "text": "ASRock describes the Z990 Taichi, Taichi White and Taichi Lite as essentially three flagship boards in different outfits.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the Z990 Taichi along with two variants, the Z990 Taichi White and Z990 Taichi Lite, which are essentially three magnificent flagship motherboards in different outfits"
+    },
+    {
+      "id": "c5",
+      "text": "The Nova WiFi puts most of its high-speed M.2 slots above the graphics card, which ASRock says is for better cooling.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the Z990 Nova WiFi with a clever design to allocate most of its high-speed M.2 slots above the graphics card for better cooling"
+    },
+    {
+      "id": "c6",
+      "text": "The Steel Legend WiFi has a similar layout in a silvery gray and white color scheme.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "The Z990 Steel Legend WiFi also receives a similar design but in a silvery gray and white color scheme."
+    },
+    {
+      "id": "c7",
+      "text": "ASRock promises faster Ethernet and higher Wi-Fi bandwidth on the gaming boards, without giving figures.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "With faster Ethernet and higher Wi-Fi bandwidth, ASRock is ready to configure for next-gen gaming."
+    },
+    {
+      "id": "c8",
+      "text": "The Challenger WiFi and Challenger WiFi White use a single-color scheme with large aluminium heatsinks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "The Z990 Challenger WiFi and the Z990 Challenger WiFi White take the pure, single-color scheme to another level. Both products are given massive aluminium heatsinks"
+    },
+    {
+      "id": "c9",
+      "text": "The Pro RS WiFi and Pro-A WiFi are ASRock's mainstream boards, and the Z990I is a budget Mini-ITX board.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "Lastly, we have Z990 Pro RS WiFi and the Z990 Pro-A WiFi as our mainstream selections, and the Z990I Wi-Fi for those who are looking for a budget-friendly yet feature-filled Mini-ITX solution."
+    },
+    {
+      "id": "c10",
+      "text": "The Taichi AQUA 360 LCD cooler has a dual-pump design and expansion ports for a custom loop.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "dual-pump architecture for enhanced flow and redundancy, and G1/4\" expansion ports, the Taichi AQUA 360 LCD combines AIO convenience with the freedom to customize your own cooling loop"
+    },
+    {
+      "id": "c11",
+      "text": "The Taichi 360 HOLO uses an Asetek cooling solution and adds floating 3D visuals.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "The Taichi 360 HOLO adds a new dimension to PC builds with immersive floating 3D visuals, backed by the Asetek Emma V3 [Gen10] Cooling Solution"
+    },
+    {
+      "id": "c12",
+      "text": "ASRock says its whole AIO liquid cooling lineup is compatible with Intel's upcoming LGA1954 socket.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "ASRock's entire AIO liquid cooling lineup is compatible with the upcoming Intel LGA1954 socket"
+    },
+    {
+      "id": "c13",
+      "text": "The Taichi TCO32USB monitor can switch between 4K at 240 Hz and Full HD at 480 Hz.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "Dual Mode allows users to switch between 4K UHD at 240 Hz and FHD at 480 Hz."
+    },
+    {
+      "id": "c14",
+      "text": "The TCO32USB reaches a peak HDR brightness of up to 1,500 nits.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "delivering peak HDR brightness of up to 1,500 nits"
+    },
+    {
+      "id": "c15",
+      "text": "The TCO32USB uses a fourth-generation Tandem WOLED panel.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "The TCO32USB features a fourth-generation Tandem WOLED panel"
+    },
+    {
+      "id": "c16",
+      "text": "The Phantom Gaming PG27QSDH reaches 520 Hz only at HD resolution.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "QHD at 275 Hz, FHD at 360 Hz, and HD at 520 Hz"
+    },
+    {
+      "id": "c17",
+      "text": "The PG27QSDH is ASRock's first gaming monitor with three display modes, on a 27-inch IPS panel.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "The PG27QSDH is ASRock's first gaming monitor to feature Triple Mode, offering three display modes on a 27-inch IPS panel"
+    },
+    {
+      "id": "c18",
+      "text": "ASRock's new power supplies are the WS-T3000P, SL-1650P, PRO-M1650G and PRO-M1350G.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the WS-T3000P, SL-1650P, PRO-M1650G, and PRO-M1350G"
+    },
+    {
+      "id": "c19",
+      "text": "All the new power supplies comply with the ATX 3.1 and PCIe 5.1 standards.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the entire lineup complies with ATX 3.1 and PCIe 5.1 standards"
+    },
+    {
+      "id": "c20",
+      "text": "All the new power supplies have three native EPS 8-pin CPU connectors.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "features three native EPS 8-pin CPU connectors"
+    },
+    {
+      "id": "c21",
+      "text": "The flagship WS-T3000P delivers 3000 W in a standard ATX footprint.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "WS-T3000P: A 3000 W Flagship Beast in a Standard ATX Footprint"
+    },
+    {
+      "id": "c22",
+      "text": "The WS-T3000P supports up to four native PCIe 12V-2x6 connectors.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the flagship WS-T3000P supports up to four native PCIe 12V-2x6 connectors"
+    },
+    {
+      "id": "c23",
+      "text": "ASRock shows the DeskMeet X600 with a Radeon RX 9060 XT PRO in a compact 8 liter chassis.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "This showcase pairs the DeskMeet X600 with the AMD Radeon RX 9060 XT PRO 16 GB, bringing desktop processing and discrete graphics into a compact 8 liter chassis."
+    },
+    {
+      "id": "c24",
+      "text": "The DeskMeet X600 system runs SteamOS.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "Running SteamOS, the system delivers a smooth and immersive gaming experience on the big screen."
+    },
+    {
+      "id": "c25",
+      "text": "ASRock says the DeskMeet configuration can also support local AI inference with compatible software.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "the configuration can also support local AI inference and AI image generation with compatible software and operating systems"
+    },
+    {
+      "id": "c26",
+      "text": "TechPowerUp published ASRock's press release on December 28, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+      ],
+      "evidence_excerpt": "Monday, December 28th 2026 ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027 CES Press Release"
+    },
+    {
+      "id": "c27",
+      "text": "Intel's Global Flagship Event will be livestreamed on Tuesday, January 5.",
+      "type": "date",
+      "source_urls": [
+        "https://www.intel.com/content/www/us/en/events/ces.html"
+      ],
+      "evidence_excerpt": "Join us via livestream on Tuesday, January 5"
+    },
+    {
+      "id": "c28",
+      "text": "CES 2027 takes place January 6-9 in Las Vegas.",
+      "type": "date",
+      "source_urls": [
+        "https://www.ces.tech/"
+      ],
+      "evidence_excerpt": "January 6-9 Las Vegas, NV"
+    },
+    {
+      "id": "c29",
+      "text": "ASRock has confirmed 12 Z990 motherboards ahead of CES 2027.",
+      "type": "number",
+      "source_urls": [
+        "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus"
+      ],
+      "evidence_excerpt": "ASRock has confirmed 12 Z990 motherboards ahead of CES 2027."
+    },
+    {
+      "id": "c30",
+      "text": "The Taichi OCF has two DDR5 memory slots.",
+      "type": "fact",
+      "source_urls": [
+        "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus"
+      ],
+      "evidence_excerpt": "the Z990 Taichi OCF, an overclocking motherboard featuring two DDR5 memory slots"
+    },
+    {
+      "id": "c31",
+      "text": "ASRock has not yet detailed the differences between the Taichi, Taichi White and Taichi Lite.",
+      "type": "fact",
+      "source_urls": [
+        "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus"
+      ],
+      "evidence_excerpt": "ASRock has not yet detailed the differences between these three models."
+    },
+    {
+      "id": "c32",
+      "text": "ASRock Z990 motherboards appeared in shipping records in September.",
+      "type": "fact",
+      "source_urls": [
+        "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus"
+      ],
+      "evidence_excerpt": "We previously reported on ASRock Z990 motherboards appearing in shipping records in September."
+    },
+    {
+      "id": "c33",
+      "text": "ASRock has yet to announce full specifications, pricing or retail availability.",
+      "type": "fact",
+      "source_urls": [
+        "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus"
+      ],
+      "evidence_excerpt": "The company has yet to announce full specifications, pricing or retail availability."
+    },
+    {
+      "id": "c34",
+      "text": "ASRock's announcement gives no prices or shipping dates for any of the products.",
+      "type": "fact",
+      "source_urls": [
+        "https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor/"
+      ],
+      "evidence_excerpt": "ASRock’s announcement does not give prices or shipping dates for any of these products."
+    },
+    {
+      "id": "c35",
+      "text": "The Z990 boards are for Intel's upcoming Core Ultra Series 4 processors.",
+      "type": "fact",
+      "source_urls": [
+        "https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor/"
+      ],
+      "evidence_excerpt": "a family of Intel Z990 motherboards for the upcoming Core Ultra Series 4 processors"
+    },
+    {
+      "id": "c36",
+      "text": "Guru3D says the Nova Lake generation brings the first large motherboard launch in several years, since AMD stays on the AM5 socket.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/"
+      ],
+      "evidence_excerpt": "the Nova Lake generation brings the first large motherboard launch in several years, since AMD stays on the AM5 socket for the next Ryzen"
+    },
+    {
+      "id": "c37",
+      "text": "Many LGA 1954 boards are expected in the coming weeks, possibly before the CPUs themselves.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/"
+      ],
+      "evidence_excerpt": "many LGA 1954 boards are expected in the coming weeks, possibly before the CPUs themselves"
+    },
+    {
+      "id": "c38",
+      "text": "Rumors place the desktop launch of Nova Lake, branded Core Ultra 4000, at the end of February 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/"
+      ],
+      "evidence_excerpt": "Recent rumors placed the desktop launch of Nova Lake, branded Core Ultra 4000, at the end of February 2027."
+    },
+    {
+      "id": "c39",
+      "text": "MSI, Gigabyte, Asus and ASRock will all attend CES.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.guru3d.com/story/intel-announces-global-flagship-event-at-ces-2027-on-jan-5-expectations-for-core-ultra-4000/"
+      ],
+      "evidence_excerpt": "MSI, Gigabyte, Asus, and ASRock will all attend CES"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "cross_source_comparison"
+    ],
+    "note": "Put ASRock's release next to Intel's and the CTA's own event pages (Intel event on Jan 5, CES on Jan 6-9), noted what the release leaves out (prices, dates, specs) and the 520 Hz caveat, and explained chipset, socket, WOLED and overclocking for non-specialists."
+  },
+  "cover_scene": "A bare black motherboard with large silver heatsinks resting on an anti-static mat beside a coiled power cable, on an exhibition stand table in a Las Vegas convention hall.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-29T13:41:24+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "This is a catalogue without the one page buyers need: the price list. Twelve boards for processors Intel has not launched yet mostly tell us that Nova Lake needs new motherboards, while AMD buyers can keep theirs. That makes the first months expensive: a new CPU, a new board and possibly a bigger power supply at once. The 520 Hz monitor headline also deserves care, since it only applies at a low resolution. I would wait for Intel's prices and independent tests before planning a build.",
+    "it": "È un catalogo senza l'unica pagina che serve a chi compra: il listino. Dodici schede per processori che Intel non ha ancora lanciato dicono soprattutto che Nova Lake richiede schede madri nuove, mentre chi usa AMD può tenersi la sua. Così i primi mesi costeranno cari: processore, scheda e forse alimentatore più potente, tutto insieme. Anche i 520 Hz del monitor vanno presi con cautela, perché valgono solo a bassa risoluzione. Prima di progettare un PC aspetterei i prezzi di Intel e prove indipendenti."
+  }
+}
