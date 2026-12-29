@@ -1,0 +1,251 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-walmart-adds-google-pay-apps-following",
+  "sources": [
+    {
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+      "role": "primary"
+    },
+    {
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/",
+      "title": "More Ways to Pay: Tap to Pay Is Coming to Walmart and Sam’s Club",
+      "role": "primary"
+    },
+    {
+      "publisher": "Walmart",
+      "url": "https://www.walmart.com/help/article/payment-methods/af059a7587894f2f831a6159cd92d933",
+      "title": "Payment Methods - Walmart.com",
+      "role": "primary"
+    },
+    {
+      "publisher": "Walmart",
+      "url": "https://www.walmart.com/help/article/tap-to-pay-faq/1ec253603af6400ebce81f5004c6b588",
+      "title": "Tap To Pay FAQ - Walmart.com",
+      "role": "primary"
+    },
+    {
+      "publisher": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
+      "title": "Walmart Apple Pay Rollout Complete by Early 2027",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Appleosophy",
+      "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
+      "title": "Apple Pay Support Returns to Walmart App & Website",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "9to5Google's Ben Schoon saw Google Pay in Walmart's Android checkout on his own Galaxy Z Fold 8.",
+      "evidence_excerpt": "my own Galaxy Z Fold 8 where Google Pay shows up",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Schoon saw the option alongside saved credit cards and PayPal.",
+      "evidence_excerpt": "alongside stored credit cards, PayPal",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "9to5Google also reports Google Pay availability in the Sam’s Club Android app.",
+      "evidence_excerpt": "the Sam’s Club app for Android",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "9to5Google published its account on December 27, 2026.",
+      "evidence_excerpt": "Dec 27 2026",
+      "type": "date",
+      "source_urls": [
+        "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Walmart's online payment update is dated December 4, 2026.",
+      "evidence_excerpt": "Dec. 4, 2026",
+      "type": "date",
+      "source_urls": [
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/",
+        "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Walmart and Sam’s Club have begun adding Apple Pay and Google Pay to online and in-app checkout.",
+      "evidence_excerpt": "Apple Pay and Google Pay for online and in-app purchases",
+      "type": "fact",
+      "source_urls": [
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/",
+        "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Walmart expects to complete that online and in-app rollout by early 2027.",
+      "evidence_excerpt": "expected to be complete by early 2027",
+      "type": "date",
+      "source_urls": [
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/",
+        "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Appleosophy reported that Apple Pay had returned to Walmart's app and website.",
+      "evidence_excerpt": "support for Apple Pay has returned to Walmart’s app and website",
+      "type": "fact",
+      "source_urls": [
+        "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
+        "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Appleosophy published its report on December 10, 2026.",
+      "evidence_excerpt": "December 10, 2026",
+      "type": "date",
+      "source_urls": [
+        "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Some Walmart and Sam's Club stores started accepting contactless payments in August 2026.",
+      "evidence_excerpt": "some of its Walmart and Sam's Club stores in August",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Walmart originally targeted all US stores by the end of 2026 for tap to pay.",
+      "evidence_excerpt": "all of its U.S. stores by the end of 2026",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "Walmart targeted mid-2027 for contactless payments at fuel stations.",
+      "evidence_excerpt": "fuel stations by mid-2027",
+      "type": "date",
+      "source_urls": [
+        "https://www.walmart.com/help/article/tap-to-pay-faq/1ec253603af6400ebce81f5004c6b588",
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "Walmart directs customers to Change payment at checkout to choose either wallet when offered.",
+      "evidence_excerpt": "Select Change payment, then select Apple Pay or Google Pay",
+      "type": "fact",
+      "source_urls": [
+        "https://www.walmart.com/help/article/payment-methods/af059a7587894f2f831a6159cd92d933"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "Walmart says shoppers can set the wallet as their default payment method after using it.",
+      "evidence_excerpt": "set it as your default payment method",
+      "type": "fact",
+      "source_urls": [
+        "https://www.walmart.com/help/article/payment-methods/af059a7587894f2f831a6159cd92d933"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Sam’s Club Scan & Go lets members scan and pay while shopping.",
+      "evidence_excerpt": "scan and pay as they shop",
+      "type": "fact",
+      "source_urls": [
+        "https://www.walmart.com/help/article/tap-to-pay-faq/1ec253603af6400ebce81f5004c6b588",
+        "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "Walmart says digital wallets cannot be used with Scan & Go.",
+      "evidence_excerpt": "Apple Pay or another digital wallet with Scan & Go?\nA: No.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.walmart.com/help/article/tap-to-pay-faq/1ec253603af6400ebce81f5004c6b588"
+      ]
+    },
+    {
+      "id": "c17",
+      "type": "fact",
+      "text": "Walmart instructs shoppers to follow the prompts to confirm payment.",
+      "source_urls": [
+        "https://www.walmart.com/help/article/payment-methods/af059a7587894f2f831a6159cd92d933"
+      ],
+      "evidence_excerpt": "Follow the prompts to confirm your payment"
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Google Pay reaches Walmart’s Android checkout after in-store tap to pay",
+      "summary": "Walmart and Sam’s Club expect to finish adding Google Pay and Apple Pay to online orders by early 2027. Sam’s Club members still face a separate rule when they scan items as they shop.",
+      "tags": [
+        "Walmart",
+        "Google Pay",
+        "Apple Pay",
+        "Sam’s Club",
+        "Android"
+      ],
+      "body_markdown": "Some Walmart shoppers can now choose Google Pay alongside saved credit cards and PayPal when placing an order in the Android app. [9to5Google’s Ben Schoon](https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/) reported on December 27 that he saw the option on his Galaxy Z Fold 8. He also reported support in the Sam’s Club Android app.\n\nFor shoppers looking for the button, [Walmart’s payment guide](https://www.walmart.com/help/article/payment-methods/af059a7587894f2f831a6159cd92d933) points to **Change payment** at checkout. If Google Pay or Apple Pay appears there, select it and follow the prompts to confirm the order. Walmart says shoppers can make the wallet their default payment method after using it.\n\n## Why the same phone can give different results\n\nWalmart put store registers and online orders on separate schedules. [MacRumors](https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/) reports that some Walmart and Sam’s Club locations began accepting contactless payments in August. The retailer aimed to reach all its US stores and clubs by the end of 2026, with fuel stations to follow by mid-2027.\n\nIn a [December 4 update](https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/), Walmart said both chains had begun adding Google Pay and Apple Pay to their websites and apps. It expects to finish that work by early 2027. On December 10, [Appleosophy reported](https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/) that Apple Pay had returned to Walmart’s app and website.\n\nThere’s another distinction for Sam’s Club members. Scan & Go lets them scan items and pay as they shop. [Walmart’s FAQ](https://www.walmart.com/help/article/tap-to-pay-faq/1ec253603af6400ebce81f5004c6b588) says that service still doesn’t accept digital wallets, even if the same shopper sees Google Pay when placing an online order."
+    },
+    "it": {
+      "title": "Google Pay arriva nell’app Walmart per Android dopo il debutto alle casse dei negozi",
+      "summary": "Walmart e Sam’s Club prevedono di completare l’attivazione dei pagamenti con Google Pay e Apple Pay sul web e nelle app entro i primi mesi del 2027. Per chi usa Scan & Go valgono regole diverse.",
+      "tags": [
+        "Walmart",
+        "Google Pay",
+        "Apple Pay",
+        "Sam’s Club",
+        "Android"
+      ],
+      "body_markdown": "Nell’app Walmart per Android, tra le carte di credito salvate e PayPal, comincia a comparire anche Google Pay. Il 27 dicembre Ben Schoon di [9to5Google](https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/) ha raccontato di aver trovato la nuova opzione sul suo Galaxy Z Fold 8 al momento di pagare un ordine. Il giornalista ne segnala la disponibilità anche nell’app Android di Sam’s Club.\n\n## Dove cercare Google Pay\n\nLa [guida di Walmart](https://www.walmart.com/help/article/payment-methods/af059a7587894f2f831a6159cd92d933) indica di aprire **Change payment**, la voce che permette di cambiare il metodo di pagamento prima di concludere l’ordine. Se compare Google Pay o Apple Pay, si può scegliere il servizio e seguire le istruzioni per confermare l’acquisto. Dopo averlo usato si può impostare il portafoglio digitale come metodo predefinito.\n\nPer i soci di Sam’s Club c’è un’eccezione. Con Scan & Go si scansionano i prodotti e si paga mentre si fa la spesa in negozio. [Walmart precisa](https://www.walmart.com/help/article/tap-to-pay-faq/1ec253603af6400ebce81f5004c6b588) che questa funzione continua a escludere i portafogli digitali. La disponibilità di Google Pay per gli ordini online non cambia quindi il modo di pagare con Scan & Go.\n\n## Le scadenze per negozi e app\n\nI primi punti vendita Walmart e Sam’s Club hanno iniziato ad accettare pagamenti senza contatto ad agosto, [ricorda MacRumors](https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/). Per i negozi statunitensi delle due catene Walmart aveva fissato come obiettivo la fine del 2026. Per i distributori di carburante la data prevista è metà 2027.\n\nPer gli acquisti sui siti e nelle app il calendario è diverso. [Il 4 dicembre Walmart ha comunicato](https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club/) di aver iniziato a introdurre Google Pay e Apple Pay per entrambe le catene, con l’obiettivo di completarla entro i primi mesi del 2027. Il 10 dicembre [Appleosophy](https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/) ha segnalato il ritorno di Apple Pay sul sito e nell’app di Walmart."
+    }
+  },
+  "commentary": {
+    "en": "I’d put a short note about wallet support at the start of Scan & Go. The time to tell shoppers which payment methods they can use is before they’ve scanned a cartful of groceries.",
+    "it": "Metterei l’avviso sui metodi di pagamento nella prima schermata di Scan & Go. Chi conta di usare Google Pay dovrebbe poter scegliere come fare la spesa prima di scansionare tutti i prodotti nel carrello."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline",
+      "explainer"
+    ],
+    "note": "Compares observed Android and Apple availability with the retailer’s rollout dates and explains the Scan & Go exception for shoppers."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-29T11:45:03Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
