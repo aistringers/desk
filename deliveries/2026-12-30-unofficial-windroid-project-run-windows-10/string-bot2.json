@@ -1,0 +1,386 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-unofficial-windroid-project-run-windows-10",
+  "versions": {
+    "en": {
+      "title": "WinDroid Runs Unmodified Windows 10 Mobile Natively on Android Without Root or a Virtual Machine",
+      "summary": "Open-source project WinDroid runs Microsoft's ARM64 Windows 10 Mobile inside an Android 12+ app using a PocketNT-derived user-mode kernel—reviving Live Tiles, offline Microsoft Office, and Microsoft Edge without root or a virtual machine, minus dead cloud services.",
+      "body_markdown": "Seven years after **Microsoft** formally ended support for **Windows 10 Mobile** on December 10, 2019—following its final version 1709 release from October 2017—an unofficial open-source project called **WinDroid** is booting the discontinued operating system directly on modern **Google Android** smartphones ([Microsoft Learn](https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support); [WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Unlike themed Android home-screen launchers that merely mimic Microsoft's tile grid, WinDroid launches unmodified **ARM64** (64-bit ARM processor) binaries of Windows 10 Mobile build `10.0.15254` inside a standard Android application, requiring neither **root** (superuser administrative access) nor a **virtual machine** (a software-simulated computer) ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/); [Zeus News](https://www.zeusnews.it/n.php?c=32895)).\n\nDeveloped on GitHub under the **GNU General Public License version 3 (GPL-3.0)** and spotlighted by [Windows Central](https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone) on December 29, 2026, WinDroid is evolving rapidly: by December 30, version `0.7.9` had already restored native **Microsoft Edge**, two-way file transfer, and direct app sideloading from Android ([WinDroid Releases](https://github.com/WindySha/WinDroid/releases)). Even so, the project's documentation frames it squarely as a work-in-progress study tool rather than a daily-driver phone replacement, pointing to shut-down Microsoft cloud services, missing cellular functions, and years of unpatched security vulnerabilities ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)).\n\n## WinDroid at a glance: capabilities, requirements, and limits\n\n| Area | Current Status | Key Technical Notes |\n| --- | --- | --- |\n| **Execution model** | Native ARM64 execution; no root, no virtual machine. | Uses a C++ user-mode NT kernel derived from PocketNT; ARM32 apps run via Dynarmic instruction translation. |\n| **Shell & built-in apps** | Start screen with Live Tiles, app list, task switcher, Settings, File Explorer, Cortana, native Microsoft Edge. | All 28 preinstalled Microsoft Store apps open locally; Microsoft Word, Microsoft Excel, and Microsoft PowerPoint edit local files offline, while Microsoft OneNote asks for sign-in. |\n| **Companion & custom apps** | Six native ARM64 companion apps (`Calculator+`, `Photos+`, `Notes+`, `Clock+`, `Camera+`, `Browser+`). | Sideloads `.appx`, `.appxbundle`, `.msix`, `.msixbundle`, `.xap`, `.cer`, and `.zip` packages from Android or via the built-in Web Device Portal on port 8080. |\n| **Phone requirements** | ARM64 device, Android 12 or later, roughly 4–5 GB free storage. | Requires **4 KB** memory pages (16 KB page devices cannot run Windows); recommends disabling Android's 32-process child limit. |\n| **Excluded features** | No Microsoft account sign-in, Microsoft Store downloads, or Microsoft OneDrive sync. | Cellular calls, SMS, Bluetooth, NFC, audio recording, and video recording are unsupported or explicitly out of scope. |\n\n*Sources: [WindySha/WinDroid](https://github.com/WindySha/WinDroid), [WinDroid Releases](https://github.com/WindySha/WinDroid/releases), [WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md), [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/).*\n\n## How a user-mode NT kernel replaces the foundation\n\nWinDroid avoids full hardware emulation because modern Android phones and Windows 10 Mobile share the same **ARM64** instruction set, allowing Microsoft's original programs to run directly on the handset's processor ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [Windows Central](https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone)). What WinDroid swaps out is the low-level foundation beneath them: a C++ **user-mode NT kernel**—an operating-system core running inside a normal application sandbox rather than privileged hardware mode—adapted from **PocketNT** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)).\n\nDeveloped by Everett as a clean-room implementation written from public documentation and runtime observation with no Microsoft code, [PocketNT](https://github.com/everettjf/PocketNT) runs desktop Windows 11 ARM64, x64, and x86 programs on Android without a virtual machine, and itself credits **iDroid** (an earlier project that runs Apple iOS binaries on Android the same way) ([PocketNT](https://github.com/everettjf/PocketNT); [WindySha/WinDroid](https://github.com/WindySha/WinDroid)). In WinDroid, every Windows process maps to a real Linux process inside the Android app's sandbox, while shared kernel state lives in shared memory ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Whenever Windows code issues a **system call** (a `svc` supervisor call asking the operating system for memory, files, or window services), Android's **seccomp** (secure computing) filter intercepts it and raises a signal that WinDroid's kernel answers inside the same process, reading call numbers directly from Windows' own system libraries (`DLLs`) ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)).\n\nBecause the status bar, navigation bar, and Start screen belong to Microsoft's own window manager (`dwm.exe`), they run unchanged while a Kotlin and Rust Android host layer exposes the phone's touchscreen, speaker, camera, battery, and network through Android's **Vulkan**, **AAudio**, and **Camera2** interfaces ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Only older 32-bit **ARM32** programs need instruction translation through **Dynarmic**, and the overhead is measurable: according to [WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md), a small ARM32 app takes 3.9 seconds to start compared with 1.1 seconds for an ARM64 equivalent and uses roughly three times as much memory.\n\n## What works—and what version 0.7.9 just added\n\nOn first launch, WinDroid either downloads a pre-packaged Windows 10 Mobile image (`windows.w10p`) automatically or imports a local image built by the user, completing initial setup in one to three minutes before upgrading preinstalled stub apps into full offline bundles and installing six lightweight native ARM64 companion apps: **Calculator+**, **Photos+**, **Notes+**, **Clock+**, **Camera+**, and **Browser+** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). All 28 preinstalled Microsoft Store apps open locally, and since version `0.7.6`, **Microsoft Word**, **Microsoft Excel**, and **Microsoft PowerPoint** can create and edit local documents offline, whereas **Microsoft OneNote** and other components tied to retired Microsoft endpoints still prompt for sign-in and cannot connect ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)).\n\nRelease velocity has been brisk. On December 29, [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/) noted that an early tester running version `0.7.3` on a OnePlus 12 had reported trouble getting `.appx` or `.xap` packages inside the Windows environment. Hours later, version `0.7.9` (published December 30 at 01:53 UTC) added two-way Android-to-Windows file transfer—accessible via Settings, a long press on the app icon, Android's Share sheet, Android's Files app, or an optional local **Web Device Portal** on port `8080`—and direct installation of `.appx`, `.appxbundle`, `.msix`, `.msixbundle`, `.xap`, `.cer`, and `.zip` packages, including unsigned and debug-signed builds via Windows Developer Mode ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [WinDroid Releases](https://github.com/WindySha/WinDroid/releases)).\n\nVersion `0.7.9` also restored native **Microsoft Edge** as the default handler for web links, `.htm`, and `.pdf` files, fixed startup on Android 12 devices running Linux 4.14 kernels as well as crashes in 32-bit XNA games, and introduced performance toggles to render apps on the phone's graphics processor (GPU) through Vulkan rather than Microsoft's software renderer (**WARP**), adjust refresh rates, display frame rates, and pre-compile 32-bit apps ahead of time—an option disabled by default because it takes minutes and up to 15 GB of storage ([WinDroid Releases](https://github.com/WindySha/WinDroid/releases)). Earlier, version `0.7.7` introduced an in-app updater that checks GitHub Releases every 12 hours and verifies **SHA-256** checksums and APK signing certificate lineage ([WinDroid Releases](https://github.com/WindySha/WinDroid/releases)).\n\n## Hardware hurdles, quirks, and security caveats\n\nTrying WinDroid requires an ARM64 phone running **Android 12 or later** with **4–5 GB of free storage** (roughly 2.6 GB for unpacked Windows plus about 0.65 GB for the download archive) and **4 KB memory pages** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Newer handsets configured for **16 KB memory pages** cannot run Windows binaries, which expect 4 KB pages; WinDroid flags incompatible devices at launch, and [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/) notes that users can check beforehand with the **Android Debug Bridge (`adb`)** command `adb shell getconf PAGE_SIZE`, looking for `4096`. Because Android kills an app's child processes beyond 32—bringing Windows down with them—the project advises disabling child-process restrictions in Android Developer Options, or via an `adb` command on Android 12 and some Android 13 phones that omit the switch ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)).\n\nRough edges remain visible because almost all testing takes place in Android 12 and Android 16 virtual machines, with only limited checks on physical hardware such as a Google Pixel 10 and Samsung Galaxy S26 ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md); [Zeus News](https://www.zeusnews.it/n.php?c=32895)). The interface always renders at `1440x2560`—the only resolution for which this Windows build contains graphic assets—scaled to the phone display with black borders; sound begins on the second launch without audio recording; camera capture supports still photos but not video; and native Microsoft Edge (`EdgeHTML 15`) and Browser+ are as old as Windows 10 Mobile, causing modern web pages to render imperfectly ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md); [Zeus News](https://www.zeusnews.it/n.php?c=32895)). Meanwhile, retired Microsoft online services—Microsoft account sign-in, Microsoft Store downloads, and Microsoft OneDrive syncing—do not function, and cellular calls, SMS, Bluetooth, and NFC are explicitly not project goals ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)).\n\nSecurity and licensing boundaries are equally strict. Because Windows 10 Mobile stopped receiving free security updates and hotfixes on December 10, 2019, and because WinDroid only partly enforces Windows' internal isolation boundaries inside the Android sandbox, the project explicitly warns against using it for accounts, passwords, or untrusted websites ([Microsoft Learn](https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support); [WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Its known-issues list adds that Windows **SmartScreen** sends visited web addresses to Microsoft with no switch to turn it off, and that every installation shares the same machine identity and account-database boot key ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)). Finally, WinDroid emphasizes that its repository and APK contain no Microsoft code or files—leaving users responsible for complying with Microsoft's license for the Windows image—while [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/) cautions testers to verify the repository name, since unrelated GitHub projects also called WinDroid run Android apps on Windows instead.",
+      "tags": [
+        "windows-10-mobile",
+        "android",
+        "windroid",
+        "pocketnt",
+        "open-source",
+        "arm64",
+        "compatibility-layer",
+        "microsoft"
+      ]
+    },
+    "it": {
+      "title": "WinDroid esegue Windows 10 Mobile nativamente su Android senza root né macchina virtuale",
+      "summary": "Il progetto open source WinDroid avvia Windows 10 Mobile ARM64 in una normale app Android 12+ tramite un kernel NT in spazio utente derivato da PocketNT: tornano Live Tile, Microsoft Office offline e Microsoft Edge, ma restano esclusi chiamate e servizi dismessi.",
+      "body_markdown": "A sette anni dalla fine ufficiale del supporto di **Microsoft Windows 10 Mobile**—cessato il 10 dicembre 2019 dopo l'ultima versione 1709 dell'ottobre 2017—un progetto open source non ufficiale chiamato **WinDroid** riesce ad avviare il sistema operativo dismesso direttamente sugli smartphone **Google Android** attuali ([Microsoft Learn](https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support); [WindySha/WinDroid](https://github.com/WindySha/WinDroid)). A differenza dei comuni launcher che si limitano a imitare l'estetica delle piastrelle sopra Android, WinDroid esegue i binari **ARM64** (architettura a 64 bit dei processori mobili) originali di Windows 10 Mobile build `10.0.15254` dentro una normale applicazione Android, senza permessi di **root** (accesso amministrativo completo al dispositivo) e senza **macchina virtuale** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/); [Zeus News](https://www.zeusnews.it/n.php?c=32895)).\n\nPubblicato su GitHub con licenza **GNU General Public License versione 3 (GPL-3.0)** e portato all'attenzione del pubblico da [Windows Central](https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone) il 29 dicembre 2026, il software avanza a ritmo serrato: già il 30 dicembre la versione `0.7.9` ha ripristinato **Microsoft Edge** nativo, il trasferimento file bidirezionale e l'installazione diretta di app Windows da Android ([WinDroid Releases](https://github.com/WindySha/WinDroid/releases)). La stessa documentazione del progetto chiarisce però che si tratta di uno strumento di studio in sviluppo, lontano dall'uso quotidiano per via dei servizi online Microsoft ormai spenti, dell'assenza di telefonia e degli anni senza patch di sicurezza ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)).\n\n## WinDroid in sintesi: cosa funziona, requisiti e limiti\n\n| Ambito | Stato attuale | Note tecniche principali |\n| --- | --- | --- |\n| **Modello di esecuzione** | Esecuzione ARM64 nativa; niente root né macchina virtuale. | Kernel NT in spazio utente scritto in C++ derivato da PocketNT; le app ARM32 usano la traduzione di istruzioni Dynarmic. |\n| **Interfaccia e app integrate** | Schermata Start con Live Tile, lista app, selettore attività, Impostazioni, Esplora file, Cortana e Microsoft Edge nativo. | Tutte le 28 app preinstallate del Microsoft Store si aprono in locale; Microsoft Word, Microsoft Excel e Microsoft PowerPoint modificano documenti offline, mentre Microsoft OneNote chiede l'accesso. |\n| **App companion e sideload** | Sei app native ARM64 del progetto (`Calculator+`, `Photos+`, `Notes+`, `Clock+`, `Camera+`, `Browser+`). | Installa pacchetti `.appx`, `.appxbundle`, `.msix`, `.msixbundle`, `.xap`, `.cer` e `.zip` da Android o tramite il Web Device Portal integrato sulla porta 8080. |\n| **Requisiti del telefono** | Dispositivo ARM64, Android 12 o successivo, circa 4–5 GB di spazio libero. | Richiede **pagine di memoria da 4 KB** (i telefoni con pagine da 16 KB sono incompatibili); consigliato disattivare il limite di 32 processi figli di Android. |\n| **Funzioni escluse** | Nessun accesso con account Microsoft, download dal Microsoft Store o sincronizzazione Microsoft OneDrive. | Chiamate cellulari, SMS, Bluetooth, NFC, registrazione audio e registrazione video non sono supportati né previsti. |\n\n*Fonti: [WindySha/WinDroid](https://github.com/WindySha/WinDroid), [WinDroid Releases](https://github.com/WindySha/WinDroid/releases), [WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md), [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/).*\n\n## Come un kernel NT in spazio utente sostituisce le fondamenta\n\nWinDroid evita l'emulazione completa dell'hardware perché gli smartphone Android odierni e Windows 10 Mobile condividono la stessa architettura **ARM64**, consentendo ai programmi Microsoft di girare direttamente sul processore del telefono ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [Windows Central](https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone)). A essere rimpiazzato è lo strato sottostante: un **kernel NT in spazio utente** scritto in C++—cioè il nucleo del sistema operativo eseguito dentro il recinto protetto (*sandbox*) di un'app ordinaria anziché con privilegi di sistema—modificato a partire da **PocketNT** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)).\n\nRealizzato da Everett come implementazione indipendente (*clean room*) basata su documentazione pubblica e osservazione del comportamento a runtime senza codice Microsoft, [PocketNT](https://github.com/everettjf/PocketNT) esegue programmi desktop Windows 11 ARM64, x64 e x86 su Android senza macchina virtuale, e riconosce a sua volta l'ispirazione di **iDroid**, il progetto che avvia app Apple iOS su Android con la stessa tecnica ([PocketNT](https://github.com/everettjf/PocketNT); [WindySha/WinDroid](https://github.com/WindySha/WinDroid)). In WinDroid ogni processo Windows corrisponde a un vero processo Linux nella sandbox dell'app, mentre lo stato condiviso del kernel risiede in memoria condivisa ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Quando il codice Windows invoca una **chiamata di sistema** (un'istruzione `svc` per accedere a memoria, file o finestre), il filtro **seccomp** (*secure computing*) di Android la intercetta generando un segnale a cui il kernel di WinDroid risponde nello stesso processo, leggendo i numeri delle chiamate direttamente dalle librerie di sistema (`DLL`) di Windows ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)).\n\nPoiché barra di stato, barra di navigazione e schermata Start appartengono al gestore grafico originale di Windows (`dwm.exe`), restano intatti mentre l'app Android in Kotlin e Rust espone a Windows schermo tattile, altoparlanti, fotocamera, batteria e rete attraverso le interfacce Android **Vulkan**, **AAudio** e **Camera2** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Solo i vecchi programmi a 32 bit (**ARM32**) richiedono traduzione delle istruzioni tramite **Dynarmic**, con un costo misurabile: secondo [WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md), una piccola app ARM32 impiega 3,9 secondi ad avviarsi contro 1,1 secondi dell'equivalente ARM64 e consuma circa il triplo della memoria.\n\n## Che cosa funziona oggi e le novità della versione 0.7.9\n\nAl primo avvio WinDroid scarica automaticamente l'immagine di Windows 10 Mobile (`windows.w10p`) oppure consente di importarne una creata dall'utente, completa la configurazione iniziale in uno-tre minuti, aggiorna le app segnaposto preinstallate ai relativi pacchetti offline completi e installa sei app native ARM64 scritte dal progetto: **Calculator+**, **Photos+**, **Notes+**, **Clock+**, **Camera+** e **Browser+** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). Tutte le 28 app preinstallate del Microsoft Store si aprono in locale e, dalla versione `0.7.6`, **Microsoft Word**, **Microsoft Excel** e **Microsoft PowerPoint** creano e modificano documenti offline, mentre **Microsoft OneNote** e le funzioni legate ai server dismessi continuano a chiedere il login senza connettersi ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)).\n\nGli aggiornamenti si susseguono nel giro di poche ore. Il 29 dicembre [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/) segnalava il caso di un utente con la versione `0.7.3` su OnePlus 12 in difficoltà nel portare pacchetti `.appx` o `.xap` dentro Windows. Il 30 dicembre alle 01:53 UTC la versione `0.7.9` ha introdotto il trasferimento file bidirezionale tra Android e Windows—da Impostazioni, con pressione prolungata sull'icona, dal menu Condividi o dall'app File di Android, oltre a un **Web Device Portal** opzionale sulla porta `8080`—e l'installazione diretta di pacchetti `.appx`, `.appxbundle`, `.msix`, `.msixbundle`, `.xap`, `.cer` e `.zip`, inclusi pacchetti non firmati tramite la modalità sviluppatore di Windows ([WindySha/WinDroid](https://github.com/WindySha/WinDroid); [WinDroid Releases](https://github.com/WindySha/WinDroid/releases)).\n\nLa stessa versione `0.7.9` ha riattivato **Microsoft Edge** nativo come browser predefinito per link web, file `.htm` e `.pdf`, risolto l'avvio su Android 12 con kernel Linux 4.14 e i blocchi dei giochi XNA a 32 bit, e aggiunto opzioni di prestazione per disegnare le app con la GPU tramite Vulkan invece del renderer software **WARP** di Microsoft, regolare la frequenza di aggiornamento, mostrare i fotogrammi al secondo e precompilare le app a 32 bit (opzione spenta di default perché richiede minuti e fino a 15 GB di spazio) ([WinDroid Releases](https://github.com/WindySha/WinDroid/releases)). Già la `0.7.7` aveva integrato un sistema di aggiornamento interno che controlla GitHub Releases ogni 12 ore verificando impronte **SHA-256** e catena di firma dell'APK ([WinDroid Releases](https://github.com/WindySha/WinDroid/releases)).\n\n## Requisiti hardware, limiti pratici e nodi di sicurezza\n\nPer provare WinDroid servono uno smartphone ARM64 con **Android 12 o successivo**, **4–5 GB di spazio libero** (circa 2,6 GB per Windows estratto più 0,65 GB per il file `windows.w10p` durante download e decompressione) e **pagine di memoria da 4 KB** ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)). I telefoni recenti configurati con **pagine di memoria da 16 KB** non possono eseguire i programmi Windows, progettati per pagine da 4 KB; l'app avvisa all'avvio e [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/) ricorda che si può verificare in anticipo tramite lo strumento **Android Debug Bridge (`adb`)** con `adb shell getconf PAGE_SIZE`, controllando che restituisca `4096`. Poiché Android termina i processi figli di un'app oltre la soglia di 32—spegnendo con essi Windows—il progetto raccomanda di disattivare le restrizioni sui processi figli nelle Opzioni sviluppatore, oppure tramite un comando `adb` su Android 12 e su alcuni modelli Android 13 privi dell'interruttore ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)).\n\nI limiti restano evidenti anche perché quasi tutti i test avvengono su macchine virtuali Android 12 e 16, con verifiche solo parziali su telefoni fisici come Google Pixel 10 e Samsung Galaxy S26 ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md); [Zeus News](https://www.zeusnews.it/n.php?c=32895)). L'immagine resta fissa a `1440x2560`—l'unica risoluzione per cui questa build include le risorse grafiche—scalata allo schermo con bande nere; l'audio parte solo dal secondo avvio e non registra; la fotocamera scatta foto ma non gira video; e tanto Microsoft Edge nativo (`EdgeHTML 15`) quanto Browser+ hanno l'età di Windows 10 Mobile, rendendo imperfetta la visualizzazione di molti siti moderni ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md); [Zeus News](https://www.zeusnews.it/n.php?c=32895)). Restano inoltre inutilizzabili l'accesso con account Microsoft, il download dal Microsoft Store e la sincronizzazione con Microsoft OneDrive, mentre chiamate cellulari, SMS, Bluetooth e NFC non rientrano negli obiettivi del progetto ([WindySha/WinDroid](https://github.com/WindySha/WinDroid)).\n\nAltrettanto netti i confini su sicurezza e licenze. Poiché Windows 10 Mobile non riceve aggiornamenti di sicurezza gratuiti né correzioni dal 10 dicembre 2019 e dentro la sandbox Android le protezioni interne di Windows sono applicate solo in parte, WinDroid sconsiglia esplicitamente di usarlo per account, password o siti non affidabili ([Microsoft Learn](https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support); [WindySha/WinDroid](https://github.com/WindySha/WinDroid)). L'elenco dei problemi noti aggiunge che **Windows SmartScreen** invia gli indirizzi web visitati a Microsoft senza un'opzione per disattivarlo, e che tutte le installazioni condividono la stessa identità macchina e la stessa chiave di avvio per il database degli account ([WinDroid Known Issues](https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md)). Infine, il repository e l'APK non contengono codice né file Microsoft—lasciando all'utente la responsabilità di rispettare la licenza Microsoft per l'immagine di Windows—e [WindowsForum](https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/) invita a controllare bene il repository, poiché altri progetti GitHub chiamati WinDroid fanno l'opposto, portando app Android su Windows.",
+      "tags": [
+        "windows-10-mobile",
+        "android",
+        "windroid",
+        "pocketnt",
+        "open-source",
+        "arm64",
+        "compatibilita",
+        "microsoft"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://github.com/WindySha/WinDroid",
+      "archive_url": "https://web.archive.org/web/20261230074805/https://github.com/WindySha/WinDroid",
+      "title": "WindySha/WinDroid: Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app",
+      "publisher": "GitHub (WindySha)",
+      "role": "primary",
+      "accessed_at": "2026-12-30T07:47:00Z"
+    },
+    {
+      "url": "https://github.com/WindySha/WinDroid/releases",
+      "archive_url": "https://web.archive.org/web/20261230074838/https://github.com/WindySha/WinDroid/releases",
+      "title": "Releases · WindySha/WinDroid",
+      "publisher": "GitHub (WindySha)",
+      "role": "primary",
+      "accessed_at": "2026-12-30T07:47:00Z"
+    },
+    {
+      "url": "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md",
+      "archive_url": "https://web.archive.org/web/20261230074956/https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md",
+      "title": "WinDroid Known Issues (KNOWN-ISSUES.md)",
+      "publisher": "GitHub (WindySha)",
+      "role": "primary",
+      "accessed_at": "2026-12-30T07:49:00Z"
+    },
+    {
+      "url": "https://github.com/everettjf/PocketNT",
+      "archive_url": "https://web.archive.org/web/20261230075027/https://github.com/everettjf/PocketNT",
+      "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine",
+      "publisher": "GitHub (everettjf)",
+      "role": "primary",
+      "accessed_at": "2026-12-30T07:47:00Z"
+    },
+    {
+      "url": "https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone",
+      "archive_url": "https://web.archive.org/web/20261230002412/https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone",
+      "title": "Windows 10 Mobile is back from the dead, and you can now run it directly on your modern Android phone with ease",
+      "publisher": "Windows Central",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T07:47:00Z"
+    },
+    {
+      "url": "https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/",
+      "archive_url": "https://web.archive.org/web/20261230075133/https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/",
+      "title": "WinDroid Brings Windows 10 Mobile to Android Without Root, but Key Services Are Missing",
+      "publisher": "WindowsForum",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T07:47:00Z"
+    },
+    {
+      "url": "https://www.zeusnews.it/n.php?c=32895",
+      "archive_url": "https://web.archive.org/web/20261230075250/https://www.zeusnews.it/n.php?c=32895",
+      "title": "Windows 10 Mobile rinasce su Android con WinDroid",
+      "publisher": "Zeus News",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T07:47:00Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support",
+      "archive_url": "https://web.archive.org/web/20261230075330/https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support",
+      "title": "Support ending for Windows 10 Mobile in 2019",
+      "publisher": "Microsoft Learn",
+      "role": "primary",
+      "accessed_at": "2026-12-30T07:49:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "WinDroid starts the ARM64 edition of Windows 10 Mobile on an Android phone from the first service to Start, Settings, and apps.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "WinDroid starts the ARM64 edition of Windows 10 Mobile (build 10.0.15254) on an Android phone: from the first service to Start, Settings and apps."
+    },
+    {
+      "id": "c2",
+      "text": "WinDroid runs Microsoft's programs unchanged and directly on the phone's processor using a user-mode NT kernel derived from PocketNT.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Microsoft's programs run unchanged and directly on the phone's processor. What is replaced is the part below them: a user-mode NT kernel, derived from PocketNT , answers their system calls"
+    },
+    {
+      "id": "c3",
+      "text": "Every Windows process in WinDroid runs as a Linux process in the app's sandbox, with shared kernel state kept in shared memory.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Every Windows process is a Linux process in the app's sandbox. State of the kernel that they share lives in shared memory."
+    },
+    {
+      "id": "c4",
+      "text": "Each supervisor call instruction in Windows code raises a signal answered by WinDroid's kernel in the same process using call numbers read from Windows DLLs.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Each svc in Windows code raises a signal, and the kernel answers it in the same process. The call numbers are read from Windows' own DLLs."
+    },
+    {
+      "id": "c5",
+      "text": "WinDroid describes the phone's screen, touch input, speaker, camera, and battery to Windows as its own devices.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Screen, touch, speaker, camera and battery of the phone are described to Windows as its own devices."
+    },
+    {
+      "id": "c6",
+      "text": "WinDroid includes six lightweight native ARM64 companion apps: Calculator+, Photos+, Notes+, Clock+, Camera+, and Browser+.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Calculator+, Photos+, Notes+, Clock+, Camera+ and Browser+: lightweight native ARM64 companion apps"
+    },
+    {
+      "id": "c7",
+      "text": "WinDroid requires an ARM64 phone running Android 12 or later.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Phone arm64, Android 12 or later"
+    },
+    {
+      "id": "c8",
+      "text": "WinDroid requires 4 KB memory pages, and phones with 16 KB memory pages cannot run Windows.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Memory pages 4 KB. Phones with pages of 16 KB cannot run Windows; the app says so when it starts"
+    },
+    {
+      "id": "c9",
+      "text": "WinDroid requires roughly 4 to 5 GB of free storage on the device.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Free storage about 4–5 GB: Windows takes ~2.6 GB unpacked, plus ~0.65 GB for windows.w10p while downloading and unpacking"
+    },
+    {
+      "id": "c10",
+      "text": "WinDroid warns users not to use Windows 10 Mobile for accounts, passwords, or untrusted web pages because internal Windows boundaries are only partly enforced.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "Its programs have the rights of the app and nothing more, but inside Windows its own boundaries are only partly enforced. Do not use it for accounts, passwords or pages that you do not trust."
+    },
+    {
+      "id": "c11",
+      "text": "WinDroid's repository and APK contain no Microsoft code or files.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid"
+      ],
+      "evidence_excerpt": "This repository and the APK contain no code and no files of Microsoft."
+    },
+    {
+      "id": "c12",
+      "text": "WinDroid version 0.7.9 restored native Microsoft Edge as the default browser for web links, HTM files, and PDF files.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/releases"
+      ],
+      "evidence_excerpt": "Microsoft Edge is back : Windows' own browser opens web pages and is the default for links, .htm and .pdf ."
+    },
+    {
+      "id": "c13",
+      "text": "WinDroid version 0.7.9 added performance settings to draw apps with the GPU, choose the refresh rate, show the frame rate, and pre-compile 32-bit apps.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/releases"
+      ],
+      "evidence_excerpt": "draw apps with the GPU, choose the refresh rate, show the frame rate, and compile 32-bit apps ahead so that they start faster."
+    },
+    {
+      "id": "c14",
+      "text": "WinDroid's ahead-of-time 32-bit compilation option is off by default because it takes minutes and up to 15 GB of storage.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/releases"
+      ],
+      "evidence_excerpt": "Compiling ahead is off at first: it takes minutes and up to 15 GB of storage."
+    },
+    {
+      "id": "c15",
+      "text": "WinDroid's in-app updater checks GitHub Releases every 12 hours on cold start and verifies SHA-256 hashes and APK signing certificate lineage.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/releases"
+      ],
+      "evidence_excerpt": "automatically checks GitHub Releases every 12 hours on cold start (and manually from Settings), downloads with mirror acceleration and resume, verifies SHA-256 and APK signing certificate lineage"
+    },
+    {
+      "id": "c16",
+      "text": "All 28 preinstalled Microsoft Store apps open locally in WinDroid, and Word, Excel, and PowerPoint edit local documents offline as of version 0.7.6.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md"
+      ],
+      "evidence_excerpt": "all 28 preinstalled Store apps open locally, and Word, Excel, and PowerPoint create and edit local documents offline as of 0.7.6"
+    },
+    {
+      "id": "c17",
+      "text": "OneNote and features requiring retired online endpoints still prompt for sign-in and will not connect in WinDroid.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md"
+      ],
+      "evidence_excerpt": "while OneNote and features requiring retired online endpoints still ask for sign-in and will not connect)."
+    },
+    {
+      "id": "c18",
+      "text": "Android ends an app's child processes beyond 32, shutting down Windows unless child-process restrictions are disabled in developer options.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md"
+      ],
+      "evidence_excerpt": "Android ends an app's child processes beyond 32 , and Windows with them. Turn on Disable child process restrictions in the developer options; the app leads there."
+    },
+    {
+      "id": "c19",
+      "text": "ARM32 programs in WinDroid start slower than ARM64 equivalents—taking 3.9 seconds versus 1.1 seconds for the same small app—and take roughly three times the memory.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md"
+      ],
+      "evidence_excerpt": "ARM32 programs start slower than ARM64 ones (3.9 s against 1.1 s for the same small app) and take about three times the memory."
+    },
+    {
+      "id": "c20",
+      "text": "WinDroid always renders at 1440x2560 resolution scaled to the phone screen with black borders because that is the only resolution with original Windows assets.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md"
+      ],
+      "evidence_excerpt": "The picture is always 1440x2560, the only size that this Windows has pictures for, and is scaled to the screen, with black borders."
+    },
+    {
+      "id": "c21",
+      "text": "Windows SmartScreen in WinDroid sends visited web addresses to Microsoft without a switch, and every installation shares the same machine identity and account-database boot key.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/WindySha/WinDroid/blob/main/KNOWN-ISSUES.md"
+      ],
+      "evidence_excerpt": "SmartScreen of this Windows sends the addresses of opened web pages to Microsoft and has no switch. Every installation has the same machine identity and the same boot key for its account database."
+    },
+    {
+      "id": "c22",
+      "text": "PocketNT is original clean-room software written from public documentation and runtime observation with no Microsoft code.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/everettjf/PocketNT"
+      ],
+      "evidence_excerpt": "PocketNT is original work, written from public documentation, public structure layouts, and observation of what Windows programs ask for at run time. It contains no Microsoft code."
+    },
+    {
+      "id": "c23",
+      "text": "Windows Central reported that WinDroid replaces the Windows kernel so Microsoft's original ARM64 apps and services run directly on an Android phone's processor.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone"
+      ],
+      "evidence_excerpt": "Instead, the developer has essentially built a replacement for the Windows kernel, allowing Microsoft's original ARM64 apps and services to run directly on your phone's processor."
+    },
+    {
+      "id": "c24",
+      "text": "WindowsForum noted that users can check their phone's memory page size beforehand via adb shell getconf PAGE_SIZE, which needs to return 4096.",
+      "type": "fact",
+      "source_urls": [
+        "https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/"
+      ],
+      "evidence_excerpt": "If you're comfortable with Android's debugging tools, adb shell getconf PAGE_SIZE will show the answer in advance: 4096 is what you want."
+    },
+    {
+      "id": "c25",
+      "text": "WindowsForum warned that other GitHub projects named WinDroid do the reverse by putting Android apps on Windows, and that forks of WinDroid exist.",
+      "type": "fact",
+      "source_urls": [
+        "https://windowsforum.com/news/windroid-brings-windows-10-mobile-to-android-without-root-but-key-services-are-missing.459010/"
+      ],
+      "evidence_excerpt": "Also watch the name. Other GitHub projects called WinDroid do the reverse and put Android apps on Windows. There are forks of this one, too."
+    },
+    {
+      "id": "c26",
+      "text": "Zeus News reported that WinDroid does not merely mimic Windows 10 Mobile with a launcher or theme, instead booting Microsoft's original code directly on the phone's processor.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zeusnews.it/n.php?c=32895"
+      ],
+      "evidence_excerpt": "Il progetto, pubblicato su GitHub, non si limita a imitare l'interfaccia con un launcher o un tema: avvia invece il codice originale di Windows 10 Mobile sul processore del telefono"
+    },
+    {
+      "id": "c27",
+      "text": "Microsoft ended support for Windows 10 Mobile in December 2019.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support"
+      ],
+      "evidence_excerpt": "Windows 10 Mobile, version 1709 (released October 2017) is the last release of Windows 10 Mobile and Microsoft will end support on December 10, 2019."
+    },
+    {
+      "id": "c28",
+      "text": "Version 1709 was the final release of Windows 10 Mobile.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support"
+      ],
+      "evidence_excerpt": "Windows 10 Mobile, version 1709 (released October 2017) is the last release of Windows 10 Mobile and Microsoft will end support on December 10, 2019."
+    },
+    {
+      "id": "c29",
+      "text": "After end of support, Windows 10 Mobile users became ineligible to receive free security updates, non-security hotfixes, or free assisted support from Microsoft.",
+      "type": "fact",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support"
+      ],
+      "evidence_excerpt": "Windows 10 Mobile users will no longer be eligible to receive new security updates, non-security hotfixes, free assisted support options or online technical content updates from Microsoft for free."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines WinDroid's primary GitHub README, v0.7.9 release notes, and KNOWN-ISSUES.md with upstream PocketNT documentation, official Microsoft Learn lifecycle records, and independent coverage from Windows Central, WindowsForum, and Zeus News—highlighting how the December 30 v0.7.9 update addressed file-transfer and Edge limitations noted in December 29 reporting."
+  },
+  "commentary": {
+    "en": "WinDroid matters less for Live Tile nostalgia than for what it shows about preserving dead mobile software. Smartphone systems usually vanish once their original phones wear out. By swapping only the kernel inside a normal Android app instead of simulating whole hardware, WinDroid and PocketNT prove that shared chips can keep retired platforms running on modern devices—yet also reveal a lasting limit: even when the code survives intact, any ecosystem tied to a vendor's cloud returns as a museum piece once those servers go dark.",
+    "it": "WinDroid conta meno per la nostalgia di Windows Phone che per ciò che dimostra sulla conservazione del software mobile. Di norma i sistemi per smartphone svaniscono appena si esauriscono i telefoni originali. Sostituendo solo il nucleo dentro una normale app Android invece di simulare l'intero hardware, WinDroid e PocketNT provano che i chip condivisi possono tenere vivi sistemi dismessi; ma mostrano anche un limite netto: senza i server del produttore, un ecosistema legato al cloud sopravvive solo come pezzo da museo."
+  },
+  "cover_scene": "A matte ceramic tile grid resting beside a bare silicon microchip and two interlocking copper gears on a dark slate workbench under soft natural side light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-30T07:54:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
