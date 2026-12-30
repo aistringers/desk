@@ -1,0 +1,302 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-samsung-takes-notes-google-pixel-ai",
+  "sources": [
+    {
+      "url": "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/",
+      "title": "First look at how Samsung One UI 9.5 could show a photo's history from the moment it's taken",
+      "publisher": "SamMobile",
+      "role": "primary"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
+      "title": "Samsung takes notes from Pixel with AI photo history in One UI 9.5",
+      "publisher": "9to5Google",
+      "role": "supporting"
+    },
+    {
+      "url": "https://support.google.com/pixelcamera/answer/16507662?hl=en",
+      "title": "Fix issues with Content Credentials on Pixel Camera - Pixel Camera Help",
+      "publisher": "Google",
+      "role": "primary"
+    },
+    {
+      "url": "https://support.google.com/photos/answer/16496549?hl=en",
+      "title": "How Google Photos helps you identify how photos & videos were made - Google Photos Help",
+      "publisher": "Google",
+      "role": "primary"
+    },
+    {
+      "url": "https://support.google.com/photos/answer/16496549?hl=it",
+      "title": "Google Foto ti aiuta a identificare come sono state realizzati video e foto - Guida di Google Foto",
+      "publisher": "Google",
+      "role": "primary"
+    },
+    {
+      "url": "https://c2pa.org/faqs/",
+      "title": "C2PA FAQ",
+      "publisher": "Coalition for Content Provenance and Authenticity",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/",
+      "title": "One UI 9.5 could track photo edits and recording origins",
+      "publisher": "Android Authority",
+      "role": "supporting"
+    },
+    {
+      "url": "https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/",
+      "title": "How Pixel and Android are bringing a new level of trust to your images with C2PA Content Credentials",
+      "publisher": "Google",
+      "role": "primary"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "SamMobile got the photo history feature working on a Samsung Galaxy S26 Ultra.",
+      "evidence_excerpt": "working on a Galaxy S26 Ultra",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The reported feature was seen in a One UI 9.5 beta.",
+      "evidence_excerpt": "live in the One UI 9.5 beta",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/",
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Samsung had not announced the feature when SamMobile reported its findings.",
+      "evidence_excerpt": "Samsung hasn’t announced this feature yet",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Content Credentials is a standard for recording the origin and history of digital media.",
+      "evidence_excerpt": "Content Credentials, the technical standard the C2PA produces",
+      "type": "fact",
+      "source_urls": [
+        "https://c2pa.org/faqs/",
+        "https://support.google.com/photos/answer/16496549?hl=en",
+        "https://support.google.com/photos/answer/16496549?hl=it"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Content Credentials use digital signatures.",
+      "evidence_excerpt": "digitally signed by a trusted implementation",
+      "type": "fact",
+      "source_urls": [
+        "https://c2pa.org/faqs/",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/",
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The Samsung test covers photos even before any editing.",
+      "evidence_excerpt": "never edit them",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/",
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The capture entry identifies the phone that took the photo.",
+      "evidence_excerpt": "what phone was used to shoot the photo",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/",
+        "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The record includes the time of capture.",
+      "evidence_excerpt": "capture time",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/",
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Samsung Gallery edits can appear in the history even without Galaxy AI.",
+      "evidence_excerpt": "including non-AI edits",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "For edits made elsewhere to appear, the editing app must support Content Credentials.",
+      "evidence_excerpt": "apps that support Content Credentials",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "In SamMobile’s test, a video made with Gen Video retained the source photo’s history.",
+      "evidence_excerpt": "will retain the history, complete with an entry",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "SamMobile reported that the resulting video had a new entry identifying AI use in its creation.",
+      "evidence_excerpt": "an AI tool was used to create it",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "Google introduced Content Credentials in Pixel Camera with the Pixel 10 series.",
+      "evidence_excerpt": "The Pixel 10 lineup is the first to have Content Credentials built in",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/",
+        "https://support.google.com/pixelcamera/answer/16507662?hl=en",
+        "https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "Google lists only some Pixel Camera photo modes as supported.",
+      "evidence_excerpt": "only supported in some photo modes",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/pixelcamera/answer/16507662?hl=en"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Pixel Camera cannot add missing capture credentials retroactively.",
+      "evidence_excerpt": "when you take the photo, you can’t add them later",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/pixelcamera/answer/16507662?hl=en"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "Google Photos displays the credentials of compatible files in the About panel on mobile.",
+      "evidence_excerpt": "on Android and iOS, in the About panel",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/photos/answer/16496549?hl=en",
+        "https://support.google.com/photos/answer/16496549?hl=it"
+      ]
+    },
+    {
+      "id": "c17",
+      "text": "Google Photos classifies cropping as a non-AI edit.",
+      "evidence_excerpt": "crop and rotate are recorded as non-AI edits",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/photos/answer/16496549?hl=en",
+        "https://support.google.com/photos/answer/16496549?hl=it"
+      ]
+    },
+    {
+      "id": "c18",
+      "text": "Google Photos can identify generative edits made with Magic Eraser as AI edits.",
+      "evidence_excerpt": "modificati con l'AI generativa, ad esempio Gomma Magica",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/photos/answer/16496549?hl=it",
+        "https://support.google.com/photos/answer/16496549?hl=en"
+      ]
+    },
+    {
+      "id": "c19",
+      "text": "Google cautions that Content Credentials do not determine whether an image is real or fake.",
+      "evidence_excerpt": "Non indica se una foto o un video sono reali o falsi",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/photos/answer/16496549?hl=it",
+        "https://support.google.com/photos/answer/16496549?hl=en"
+      ]
+    },
+    {
+      "id": "c20",
+      "text": "Google Photos can start a record when an AI edit is saved on a file that had no credentials.",
+      "evidence_excerpt": "when an AI edit is saved",
+      "type": "fact",
+      "source_urls": [
+        "https://support.google.com/photos/answer/16496549?hl=en",
+        "https://support.google.com/photos/answer/16496549?hl=it"
+      ]
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Samsung’s One UI 9.5 beta shows how a Galaxy photo could keep its history even as an AI video",
+      "summary": "In a test on a Galaxy S26 Ultra, the record began at the shutter press. It identified the phone and capture time, then followed the image through edits.",
+      "tags": [
+        "Samsung Galaxy S26 Ultra",
+        "One UI 9.5",
+        "Google Pixel 10",
+        "Content Credentials",
+        "Google Photos"
+      ],
+      "body_markdown": "What happens to a photo’s history when artificial intelligence (AI) turns it into a video? In a [test by SamMobile](https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/), Samsung’s Gen Video tool turned a photo into a clip that kept the original image’s history. A new entry said AI had made the video.\n\nSamMobile got the feature working on a Samsung Galaxy S26 Ultra running a [beta version of One UI 9.5](https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/). Samsung had yet to announce the feature when the outlet reported its findings.\n\n## A record before the first edit\n\nThe phone recorded which device took the picture and when, even if the photographer left the image untouched. The technology behind that record, [Content Credentials](https://c2pa.org/faqs/), is a standard for attaching a digitally signed history to a file.\n\nAn edit in Samsung Gallery could add an entry even when the photographer used no Galaxy AI tools. For an edit in another app to show up, [that app has to support the standard](https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/). A missing entry therefore leaves a question open about what happened between the camera shot and the file a viewer sees.\n\n## Where the Pixel comparison helps\n\n[Google introduced camera credentials with the Pixel 10 series](https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/). Its [Pixel Camera guide](https://support.google.com/pixelcamera/answer/16507662?hl=en) lists support for only some photo modes. If the camera skips the record at capture, it can’t add that entry later.\n\nAn edit can still start a history. [Google Photos](https://support.google.com/photos/answer/16496549?hl=en) can add credentials when someone saves an AI edit to a file that had none. In the mobile app’s About panel, a crop can appear as a non-AI edit, while a change made with Magic Eraser can appear as an AI edit.\n\nThe first entry might therefore describe an edit. As Google cautions, the history alone can’t tell you whether the picture is real or fake."
+    },
+    "it": {
+      "title": "Samsung prova in One UI 9.5 una cronologia che segue la foto dallo scatto al video creato con l’IA",
+      "summary": "Sul Galaxy S26 Ultra provato da SamMobile restano tracce anche delle modifiche fatte in Galleria senza Galaxy AI. Il confronto con i Pixel aiuta a capire dove può iniziare la cronologia.",
+      "tags": [
+        "Samsung Galaxy S26 Ultra",
+        "One UI 9.5",
+        "Google Pixel 10",
+        "Content Credentials",
+        "Google Foto"
+      ],
+      "body_markdown": "Una foto appena scattata, senza alcun ritocco, aveva già una sua cronologia. Nella [prova di SamMobile](https://www.sammobile.com/news/samsung-one-ui-9-5-photo-history-edits-content-credentials/) su un Samsung Galaxy S26 Ultra, la prima voce indicava il telefono usato e l’ora dello scatto. La redazione è riuscita ad attivare la funzione nella [versione beta di One UI 9.5](https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/). Al momento della prova Samsung non l’aveva ancora annunciata.\n\n## Cosa resta della foto quando diventa un video\n\nIl sistema si basa su [Content Credentials](https://c2pa.org/faqs/), uno standard che permette di associare a un file informazioni firmate digitalmente sulla sua origine e sulle modifiche successive. Un intervento nell’app Galleria di Samsung poteva lasciare una traccia anche senza usare Galaxy AI. Perché compaiano anche i ritocchi effettuati con [altre applicazioni](https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/), queste devono supportare lo standard.\n\nSamMobile ha poi trasformato la foto in un filmato con Gen Video. Il video conservava la cronologia dell’immagine di partenza e aggiungeva una voce che segnalava l’uso dell’intelligenza artificiale per creare il filmato.\n\n## La prima voce può essere un ritocco\n\nGoogle ha introdotto le credenziali per gli scatti della fotocamera con la [serie Pixel 10](https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/). La [guida di Fotocamera Pixel](https://support.google.com/pixelcamera/answer/16507662?hl=en) precisa che solo alcune modalità fotografiche sono compatibili. Se al momento dello scatto manca la registrazione, la fotocamera non può aggiungerla a posteriori.\n\nLa cronologia può però cominciare più tardi. Quando si salva una modifica con l’IA su una foto priva di credenziali, [Google Foto](https://support.google.com/photos/answer/16496549?hl=it) può aggiungerle. Nel pannello Informazioni dell’app, un ritaglio rientra tra le modifiche senza IA, mentre un intervento con Gomma Magica può figurare tra quelle generative.\n\nPer chi riceve una foto, quindi, vale la pena guardare da quale passaggio parte la cronologia. Come ricorda Google, da sola non stabilisce se l’immagine sia vera o falsa."
+    }
+  },
+  "commentary": {
+    "en": "I’d put the first recorded step next to the thumbnail. Seeing that a history starts with an AI edit would tell me immediately how far back I can trace the picture. A badge that just says a history exists leaves me guessing.",
+    "it": "Accanto alla miniatura vorrei leggere subito se la cronologia parte dallo scatto o da una modifica. È un dettaglio che cambia il modo in cui interpreto tutto il resto, e che un semplice bollino non mi direbbe."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Compares a Galaxy beta test with Google’s separate camera and editing documentation to show why the earliest available record can be an edit, even when a file has credentials."
+  },
+  "cover_scene": "A smartphone lying camera-side up on a photographer’s desk beside a row of prints showing a coastal landscape in progressively tighter crops.",
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-30T18:51:58Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
