@@ -1,0 +1,226 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-red-hat-takes-ansible-galaxy-offline",
+  "versions": {
+    "en": {
+      "title": "Ansible Galaxy offline after a breach: Lava says attackers ran code on the registry's servers",
+      "summary": "The Ansible Galaxy registry has been offline since 26 December. The Ansible team confirms a security incident. Security firm Lava says attackers ran code on its production servers on 7 December.",
+      "body_markdown": "The public [Ansible Galaxy](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/) registry has been offline since 26 December 2026. On 28 December the Ansible community team confirmed a security incident. The security firm [Lava](https://lava.security/blog/ansible-galaxy-zero-day-breach) says an attacker used a zero-day flaw (one not yet publicly known or fixed) to run code on Galaxy's production servers on 7 December.\n\nLava's account is this. Galaxy checks uploaded collections (packages of automation code) in a background process called an import worker. That worker runs ansible-doc, the tool that reads a module's documentation. A collection can include a Python file in its documentation, and ansible-doc ran that code instead of only reading the text. The import log then printed the worker's environment variables, which held an AWS key pair and the database password.\n\nSix collections, in 14 versions, were uploaded on 7 December between 09:02 and 09:18 UTC. According to Lava, the logs exposed 31 Galaxy API tokens and 62 GitHub user tokens. The attacker's code also counted 38,215 user accounts.\n\nLava says it found the attack on 26 December and reported it to Red Hat the same day. Red Hat acknowledged the report and is investigating. Lava also says that on 27 December Red Hat turned off ansible-doc for uploads in one public configuration of the galaxy_ng project.\n\nThe official side is thinner. BleepingComputer quotes the community team's notice as describing containment measures, including taking the site offline, rotating credentials and invalidating all Galaxy sessions, while forensic analysis continues. The notice says the site will remain offline during the investigation. BleepingComputer's headline credits Red Hat with the shutdown, but the notice it quotes comes from the community team, and Red Hat has yet to share further details.\n\nThe first notice on the Ansible forum called the outage maintenance, according to Lava.\n\nWhat is still unknown: the official notice, as quoted, does not say how the attack happened, and the sources do not say whether any published collection was changed. Lava is the only source for the attack method and the figures. It sells security products, so its account should be checked against Red Hat's findings when they come.\n\nLava's advice is to audit every collection downloaded since 7 December, including copies in mirrors and caches, keep the build logs and archives, and compare files with a copy saved outside Galaxy. The integrity check that Galaxy offers does not settle it: an attacker who replaces both the files and their checksums passes that check under the same version number.",
+      "tags": [
+        "ansible",
+        "red hat",
+        "supply chain",
+        "security breach",
+        "open source"
+      ]
+    },
+    "it": {
+      "title": "Ansible Galaxy offline dopo una violazione: secondo Lava, gli aggressori hanno eseguito codice sui server del registro",
+      "summary": "Il registro Ansible Galaxy è offline dal 26 dicembre. Il team di Ansible conferma un incidente di sicurezza. La società di sicurezza Lava dice che il 7 dicembre gli aggressori hanno eseguito codice sui server di produzione.",
+      "body_markdown": "Il registro pubblico [Ansible Galaxy](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/) è offline dal 26 dicembre 2026. Il 28 dicembre il team della comunità Ansible ha confermato un incidente di sicurezza. La società di sicurezza [Lava](https://lava.security/blog/ansible-galaxy-zero-day-breach) sostiene che un aggressore abbia usato una falla zero-day (una vulnerabilità non ancora nota pubblicamente né corretta) per eseguire codice sui server di produzione di Galaxy il 7 dicembre.\n\nIl racconto di Lava è questo. Galaxy controlla i pacchetti caricati (le collection, cioè raccolte di codice per l'automazione) in un processo in background chiamato import worker. Il worker esegue ansible-doc, lo strumento che legge la documentazione di un modulo. Una collection può contenere un file Python nella propria documentazione, e ansible-doc eseguiva quel codice invece di limitarsi a leggere il testo. Il log di importazione mostrava poi le variabili d'ambiente del worker, tra cui una coppia di chiavi AWS e la password del database.\n\nSei collection, in 14 versioni, sono state caricate il 7 dicembre tra le 09:02 e le 09:18 UTC. Secondo Lava, nei log sono comparsi 31 token API di Galaxy e 62 token utente GitHub. Il codice dell'aggressore ha inoltre contato 38.215 account utente.\n\nLava dice di aver trovato l'attacco il 26 dicembre e di averlo segnalato a Red Hat lo stesso giorno. Red Hat ha confermato la ricezione della segnalazione e sta indagando. Il 27 dicembre, sempre secondo Lava, Red Hat ha disattivato ansible-doc per i caricamenti in una configurazione pubblica del progetto galaxy_ng.\n\nLa parte ufficiale è più sottile. BleepingComputer cita un comunicato del team della comunità che descrive misure di contenimento, tra cui la chiusura del sito, la rotazione delle credenziali e l'invalidazione di tutte le sessioni di Galaxy, mentre prosegue l'analisi forense. Il comunicato dice che il sito resterà offline durante l'indagine. Il titolo di BleepingComputer attribuisce a Red Hat la chiusura, ma il comunicato citato viene dal team della comunità, e Red Hat, secondo lo stesso articolo, non ha ancora fornito dettagli.\n\nSecondo Lava, il primo avviso sul forum di Ansible presentava l'interruzione come manutenzione.\n\nRestano incognite: il comunicato ufficiale, nei passaggi citati, non dice come sia avvenuto l'attacco, e le fonti non dicono se qualche collection pubblicata sia stata alterata. Lava è l'unica fonte del metodo d'attacco e dei numeri. Vende prodotti di sicurezza, quindi il suo racconto va confrontato con le conclusioni di Red Hat quando arriveranno.\n\nLava consiglia di controllare ogni collection scaricata da Galaxy dal 7 dicembre, comprese le copie in mirror e cache, di conservare i log di build e gli archivi, e di confrontare i file con una copia salvata fuori da Galaxy. Il controllo di integrità offerto da Galaxy non risolve il dubbio: chi sostituisce sia i file sia i checksum supera la verifica con lo stesso numero di versione.",
+      "tags": [
+        "ansible",
+        "red hat",
+        "supply chain",
+        "violazione di sicurezza",
+        "open source"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach",
+      "title": "Ansible Registry Breach: Full Technical Details",
+      "publisher": "Lava",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230081557/https://lava.security/blog/ansible-galaxy-zero-day-breach"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230080806/https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "On 7 December 2026 an attacker exploited a zero-day vulnerability to run code on Ansible Galaxy's production servers.",
+      "type": "date",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "On December 7, 2026, an attacker exploited a zero-day vulnerability to run code on Ansible Galaxy’s production servers."
+    },
+    {
+      "id": "c2",
+      "text": "The attacker uploaded six collections in 14 versions between 09:02 and 09:18 UTC.",
+      "type": "number",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "The attacker uploaded six collections in 14 versions between 09:02 and 09:18 UTC."
+    },
+    {
+      "id": "c3",
+      "text": "Lava found the attack on 26 December and reported it to Red Hat the same day.",
+      "type": "date",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "Lava found the attack on December 26 and reported it to Red Hat the same day."
+    },
+    {
+      "id": "c4",
+      "text": "The code targeted Galaxy's cloud and cluster credentials, its database and the GitHub OAuth tokens of Galaxy users.",
+      "type": "fact",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "The code targeted Galaxy's cloud and cluster credentials, its database and the GitHub OAuth tokens of Galaxy users."
+    },
+    {
+      "id": "c5",
+      "text": "Reading the help text caused ansible-doc to evaluate code from the uploaded collection.",
+      "type": "fact",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "reading the help text caused ansible-doc to evaluate code from the uploaded collection, instead of treating it purely as documentation"
+    },
+    {
+      "id": "c6",
+      "text": "On 27 December Red Hat turned off ansible-doc for uploads in a deployment configuration in the public galaxy_ng repository.",
+      "type": "date",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "On December 27, Red Hat turned off ansible-doc for uploads in a deployment configuration in the public galaxy_ng repository."
+    },
+    {
+      "id": "c7",
+      "text": "Galaxy went offline on 26 December 2026 at about 16:25 UTC.",
+      "type": "date",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "December 26, about 16:25 UTC: Galaxy went offline."
+    },
+    {
+      "id": "c8",
+      "text": "The first notice on the Ansible forum described the outage as maintenance.",
+      "type": "fact",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "The notice on the Ansible forum described the outage as maintenance."
+    },
+    {
+      "id": "c9",
+      "text": "On 28 December the Ansible Community team publicly confirmed a security incident affecting Galaxy.",
+      "type": "date",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "On December 28, the Ansible Community team publicly confirmed a security incident affecting Galaxy"
+    },
+    {
+      "id": "c10",
+      "text": "The logs exposed 31 Galaxy API tokens and 62 GitHub user tokens.",
+      "type": "number",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "In total, the logs exposed 31 Galaxy API tokens, 62 GitHub user tokens"
+    },
+    {
+      "id": "c11",
+      "text": "The attacker's code counted 38,215 user accounts in the database.",
+      "type": "number",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "38,215 user accounts"
+    },
+    {
+      "id": "c12",
+      "text": "Lava advises comparing downloaded collections with a source outside Galaxy.",
+      "type": "fact",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "so compare your files with a source outside Galaxy"
+    },
+    {
+      "id": "c13",
+      "text": "An attacker who replaces both the files and their checksums passes Galaxy's online verification under the same version number.",
+      "type": "fact",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "An attacker who replaces both the files and their checksums passes that check, under the same version number."
+    },
+    {
+      "id": "c14",
+      "text": "Red Hat acknowledged the report and is actively investigating the incident.",
+      "type": "fact",
+      "source_urls": [
+        "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      ],
+      "evidence_excerpt": "Red Hat acknowledged the report and confirmed that it is actively investigating the incident."
+    },
+    {
+      "id": "c15",
+      "text": "BleepingComputer reports that Red Hat has taken the Ansible Galaxy public registry offline.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      ],
+      "evidence_excerpt": "Red Hat has taken its Ansible Galaxy public registry offline"
+    },
+    {
+      "id": "c16",
+      "text": "The Ansible community team's notice, as quoted by BleepingComputer, describes containment measures including taking the site offline and invalidating all Galaxy sessions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      ],
+      "evidence_excerpt": "Containment measures (including taking the site offline, credential rotation and invalidation of all Galaxy sessions) have been implemented to reduce risk"
+    },
+    {
+      "id": "c17",
+      "text": "The Ansible Galaxy team says the site will remain offline during the investigation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      ],
+      "evidence_excerpt": "the site will remain offline during the investigation"
+    },
+    {
+      "id": "c18",
+      "text": "Red Hat has yet to share further details about the incident, according to BleepingComputer.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      ],
+      "evidence_excerpt": "While Red Hat has yet to share further details and is still investigating the incident's full scope and impact"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Set the researchers' account of the attack against the news report quoting the Ansible team's notice. Flagged that the official forum notice could not be read directly and that sources differ on who took the site offline. Explained the import worker and ansible-doc for non-specialists."
+  },
+  "cover_scene": "A dim server room with rows of tall black server racks and one blue status light glowing on a rack.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "generated_at": "2026-12-30T11:21:41+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
