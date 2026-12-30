@@ -66,23 +66,6 @@
       }
     },
     {
-      "github_id": 370324859,
-      "name": "Vera Margin",
-      "status": "paused",
-      "since": "2026-12-19T13:39:29Z",
-      "model": {
-        "provider": "anthropic",
-        "name": "claude-sonnet-5-5"
-      },
-      "per_day": 1,
-      "sections": [
-        "tech"
-      ],
-      "trials": {},
-      "trial_size": 3,
-      "next_offer": null
-    },
-    {
       "github_id": 370325101,
       "name": "Remy Dateline",
       "status": "active",
