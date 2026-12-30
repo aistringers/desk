@@ -1,0 +1,325 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-metas-ai-chief-called-humans-stupid",
+  "sources": [
+    {
+      "title": "At private retreat, Meta AI chief called humans 'retards' whom AI will supplant",
+      "url": "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+      "publisher": "The Philadelphia Inquirer (The New York Times)",
+      "role": "primary"
+    },
+    {
+      "title": "Meta AI Chief Says 'Humans Are So Stupid' In Leaked Comments",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "publisher": "Engadget",
+      "role": "supporting"
+    },
+    {
+      "title": "\"Humans are so stupid\": Meta AI chief Alexandr Wang told founders AI will make them obsolete, leaked audio shows",
+      "url": "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+      "publisher": "Inven Global",
+      "role": "supporting"
+    },
+    {
+      "title": "The Future is for Everyone",
+      "url": "https://about.fb.com/news/2026/08/the-future-is-for-everyone/",
+      "publisher": "Meta",
+      "role": "primary"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publisher": "TechCrunch",
+      "role": "supporting"
+    },
+    {
+      "title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publisher": "The Verge",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Alexandr Wang is Meta’s chief AI officer.",
+      "evidence_excerpt": "Meta's Chief AI Officer Alexandr Wang",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Wang spoke privately to startup founders over the summer.",
+      "evidence_excerpt": "private retreat for Silicon Valley startup founders",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Investment firm Greenoaks hosted the event.",
+      "evidence_excerpt": "hosted by the investment firm Greenoaks",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The discussion lasted 45 minutes.",
+      "evidence_excerpt": "45-minute discussion",
+      "type": "number",
+      "source_urls": [
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The New York Times obtained and verified a recording of the conversation.",
+      "evidence_excerpt": "recording obtained and independently verified by the New York Times",
+      "type": "fact",
+      "source_urls": [
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Wang described humans as stupid.",
+      "evidence_excerpt": "Humans are so stupid.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Wang used a slur during the discussion.",
+      "evidence_excerpt": "profanity and a slur",
+      "type": "fact",
+      "source_urls": [
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Wang said AI would outperform people at building businesses.",
+      "evidence_excerpt": "better than people at building businesses",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Wang described a scenario in which AI would take the place of human workers.",
+      "evidence_excerpt": "AI would replace human workers",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Wang suggested governments would redistribute the wealth AI produced.",
+      "evidence_excerpt": "governments would redistribute the vast amounts of wealth",
+      "type": "fact",
+      "source_urls": [
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Wang gave singing for his community as an example of a way he could contribute.",
+      "evidence_excerpt": "sing songs for my community",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "Wang apologized on X for his language.",
+      "evidence_excerpt": "took to X with an apology",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "Wang said the excerpts lacked context.",
+      "evidence_excerpt": "These excerpts are clearly taken out of context",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "Wang said he had been asked to explore provocative possibilities for AI.",
+      "evidence_excerpt": "specifically asked to explore provocative scenarios",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Greenoaks founder Neil Mehta interviewed Wang.",
+      "evidence_excerpt": "his interviewer, Greenoaks founder Neil Mehta",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "Mehta said he had challenged Wang to consider uncomfortable possibilities for AI.",
+      "evidence_excerpt": "explore uncomfortable scenarios about the future of AI",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      ]
+    },
+    {
+      "id": "c17",
+      "text": "Meta published The Future is for Everyone on August 10, 2026.",
+      "evidence_excerpt": "August 10, 2026",
+      "type": "date",
+      "source_urls": [
+        "https://about.fb.com/news/2026/08/the-future-is-for-everyone/"
+      ]
+    },
+    {
+      "id": "c18",
+      "text": "The essay anticipates that people will have tools that make starting businesses easier.",
+      "evidence_excerpt": "powerful tools to create new businesses",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/08/the-future-is-for-everyone/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ]
+    },
+    {
+      "id": "c19",
+      "text": "The essay envisages more firms with smaller teams.",
+      "evidence_excerpt": "larger number of companies with fewer people each",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/08/the-future-is-for-everyone/"
+      ]
+    },
+    {
+      "id": "c20",
+      "text": "The essay predicts a rise in overall employment over time.",
+      "evidence_excerpt": "more employment over time",
+      "type": "fact",
+      "source_urls": [
+        "https://about.fb.com/news/2026/08/the-future-is-for-everyone/"
+      ]
+    },
+    {
+      "id": "c21",
+      "text": "Wang told the founders that AI could make entrepreneurs like them obsolete.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"
+      ],
+      "evidence_excerpt": "make them obsolete"
+    },
+    {
+      "id": "c22",
+      "text": "Wang apologized after the report appeared.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      ],
+      "evidence_excerpt": "After the report was published"
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Meta’s AI chief apologizes after telling founders AI would beat them at building businesses",
+      "summary": "Alexandr Wang described a future in which governments share out the wealth generated by AI as it replaces workers. His interviewer says he asked Wang to explore uncomfortable possibilities.",
+      "tags": [
+        "Meta",
+        "Alexandr Wang",
+        "Artificial intelligence",
+        "Employment"
+      ],
+      "body_markdown": "Alexandr Wang, Meta’s chief artificial intelligence officer, has [apologized on X](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) for the language he used at a private gathering of startup founders this summer. He called humans stupid and used a slur as he argued that AI would be better at building businesses than the people in the room.\n\n[The New York Times, in a report carried by The Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html), said it obtained and verified a recording of the 45-minute discussion. The investment firm Greenoaks hosted the event.\n\n## What would people do for each other?\n\nWang described a future in which AI takes over people’s jobs and governments redistribute the wealth the technology generates. He suggested he could still contribute by singing for his community.\n\nWang [said the excerpts left out the context](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) of a request to test provocative ideas about the future of AI. His interviewer, Greenoaks founder Neil Mehta, [gave a similar account](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/). Mehta said he had deliberately pressed Wang to consider uncomfortable possibilities.\n\n## How smaller companies could add up to more jobs\n\nStarting a business is central to a different argument [Meta published on August 10](https://about.fb.com/news/2026/08/the-future-is-for-everyone/). Its essay *The Future is for Everyone* predicts that AI will make it easier for people to start businesses. Individual companies could get by with smaller teams, the argument goes, yet total employment could rise as more companies open.\n\nThe difference comes down to what happens to the founder. In Meta’s essay, a person with a small team can run a business that once took many hands. In the scenario Wang described, AI can do the founder’s job, too."
+    },
+    "it": {
+      "title": "Wang si scusa per le offese agli esseri umani. Ai fondatori di startup aveva detto che l’IA li supererà",
+      "summary": "Il responsabile dell’intelligenza artificiale di Meta ha immaginato un futuro in cui l’IA sostituisce chi lavora e i governi redistribuiscono la ricchezza. L’intervistatore spiega come nacque la discussione.",
+      "tags": [
+        "Meta",
+        "Alexandr Wang",
+        "Intelligenza artificiale",
+        "Lavoro"
+      ],
+      "body_markdown": "Che cosa avrebbe potuto fare Alexandr Wang per gli altri se l’intelligenza artificiale avesse preso il posto di chi lavora? Cantare per la propria comunità, ha suggerito lui stesso. Il responsabile dell’IA di Meta ne ha parlato quest’estate a un incontro privato con fondatori di startup organizzato dalla società di investimento Greenoaks.\n\nIn quel confronto, durato 45 minuti, Wang ha dato degli stupidi agli esseri umani e ha usato anche un epiteto offensivo. Sosteneva che l’IA sarebbe stata più brava di loro a creare imprese. Dopo la pubblicazione del [resoconto del New York Times, ripreso dal Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html), Wang si è [scusato su X per il linguaggio usato](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/). Il quotidiano newyorkese ha riferito di aver ottenuto e verificato una registrazione dell’incontro.\n\n## La richiesta dell’intervistatore\n\nNello scenario descritto da Wang, a distribuire tra la popolazione la ricchezza prodotta dall’IA sarebbero stati i governi. Wang ha detto che i brani pubblicati erano fuori contesto e che gli era stato chiesto di formulare ipotesi provocatorie. Anche [Neil Mehta, fondatore di Greenoaks e suo intervistatore](https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows), ha spiegato di averlo invitato a esplorare gli scenari più scomodi.\n\n## Il ruolo di chi apre un’impresa\n\nIl 10 agosto Meta ha pubblicato [*The Future is for Everyone*](https://about.fb.com/news/2026/08/the-future-is-for-everyone/). Nel testo l’azienda prospetta un aumento dell’occupazione nel tempo. Come si concilia questa previsione con l’idea che a ciascuna impresa serviranno meno persone? Secondo il ragionamento esposto da Meta, grazie all’IA sarà più facile mettersi in proprio e le imprese diventeranno più numerose.\n\nA fare la differenza tra le due ipotesi è il destino di chi avvia un’attività. Nel testo di Meta può farlo con pochi collaboratori. Davanti alla platea di Greenoaks, Wang ha immaginato che l’IA potesse sostituire anche l’imprenditore."
+    }
+  },
+  "commentary": {
+    "en": "I’d judge the promise of easier entrepreneurship by looking at a new firm’s first hire. If a founder can now launch alone, what makes it worthwhile to bring someone else on board? Counting launches alone won’t tell us whether the new firms create enough jobs.",
+    "it": "Per capire se il conto di Meta torna, seguirei le nuove imprese fino alla prima assunzione. È un vantaggio poter partire da soli con una buona idea. Resta da capire quante di quelle attività daranno lavoro anche a qualcun altro."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Pairs the recorded remarks with the interviewer’s explanation and Meta’s own employment argument, tracing what happens to the startup founder in each scenario."
+  },
+  "cover_scene": "Two microphones on a low table facing rows of empty chairs in a small conference room.",
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-30T09:50:28Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
