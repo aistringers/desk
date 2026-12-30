@@ -1,0 +1,330 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-samsungs-latest-galaxy-buds-pro-introduces",
+  "sources": [
+    {
+      "publisher": "Samsung Electronics America",
+      "title": "Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US",
+      "url": "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+      "role": "primary"
+    },
+    {
+      "publisher": "SamMobile",
+      "title": "Samsung Galaxy Buds hearing aid feature: First look",
+      "url": "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/",
+      "role": "supporting"
+    },
+    {
+      "publisher": "9to5Google",
+      "title": "Samsung's latest Galaxy Buds Pro update introduces hearing aid support",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "role": "supporting"
+    },
+    {
+      "publisher": "SamMobile",
+      "title": "Samsung Galaxy Buds 3 Pro and Buds 4 Pro can now work as hearing aids in the US",
+      "url": "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/",
+      "role": "supporting"
+    },
+    {
+      "publisher": "U.S. Food and Drug Administration",
+      "title": "K261187 – Samsung Hearing Aid Feature",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf",
+      "role": "primary"
+    },
+    {
+      "publisher": "Samsung Electronics",
+      "title": "Samsung’s Hearing Aid Feature on Galaxy Buds Cleared by FDA",
+      "url": "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+      "role": "primary"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Samsung began the US rollout of its Galaxy Buds hearing features on December 29, 2026.",
+      "evidence_excerpt": "starting Dec. 29, 2026",
+      "type": "date",
+      "source_urls": [
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The US hearing aid rollout covers Samsung Galaxy Buds3 Pro and Galaxy Buds4 Pro.",
+      "evidence_excerpt": "Galaxy Buds3 Pro and Galaxy Buds4 Pro",
+      "type": "spec",
+      "source_urls": [
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The update includes Hearing Aid, Hearing Test and Hearing Protection.",
+      "evidence_excerpt": "Hearing Aid, Hearing Test, and Hearing Protection",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Hearing Aid requires a Samsung Galaxy phone with Android 17 or newer.",
+      "evidence_excerpt": "Hearing Aid requires a Galaxy device running Android 17 or later",
+      "type": "spec",
+      "source_urls": [
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The features appear in the Hearing Health section of Galaxy Buds settings.",
+      "evidence_excerpt": "settings menu under Hearing Health",
+      "type": "fact",
+      "source_urls": [
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "On first use the settings require a download of Hearing Care from Galaxy Store.",
+      "evidence_excerpt": "First time use requires Hearing Care app download from Galaxy Store",
+      "type": "fact",
+      "source_urls": [
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The US Food and Drug Administration cleared Samsung’s Hearing Aid feature.",
+      "evidence_excerpt": "Food and Drug Administration (FDA) clearance",
+      "type": "fact",
+      "source_urls": [
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The FDA letter for Samsung's Hearing Aid Feature is dated July 31, 2026.",
+      "evidence_excerpt": "July 31, 2026",
+      "type": "date",
+      "source_urls": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Hearing Aid is over-the-counter software for sound amplification.",
+      "evidence_excerpt": "over-the-counter (OTC) software-only",
+      "type": "fact",
+      "source_urls": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Hearing Aid is intended for people aged 18 or older.",
+      "evidence_excerpt": "users 18 years or older",
+      "type": "number",
+      "source_urls": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf",
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "The intended users perceive their hearing loss as mild to moderate.",
+      "evidence_excerpt": "feel they have mild to moderate hearing loss",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/",
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "The hearing test precedes activation of Hearing Aid.",
+      "evidence_excerpt": "take the hearing test before you can use it",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/",
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "Samsung estimates the hearing test takes about five minutes.",
+      "evidence_excerpt": "takes around five minutes",
+      "type": "number",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "In SamMobile’s preview the earbuds played tones at different pitches and volumes.",
+      "evidence_excerpt": "tones at different pitches and volumes",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "In SamMobile’s preview the listener tapped the screen upon hearing each tone.",
+      "evidence_excerpt": "tap the screen every time you hear one",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "The hearing test assesses each ear separately.",
+      "evidence_excerpt": "tests each ear individually",
+      "type": "fact",
+      "source_urls": [
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/"
+      ]
+    },
+    {
+      "id": "c17",
+      "text": "Hearing Aid uses the results to amplify sounds the listener has difficulty hearing.",
+      "evidence_excerpt": "amplifies the sounds users have difficulty hearing",
+      "type": "fact",
+      "source_urls": [
+        "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/",
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/"
+      ]
+    },
+    {
+      "id": "c18",
+      "text": "Hearing Protection works in Ambient Mode.",
+      "evidence_excerpt": "using ambient sound mode",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+      ]
+    },
+    {
+      "id": "c19",
+      "text": "Hearing Protection automatically attenuates surrounding noise when it exceeds 80 decibels in Ambient Mode.",
+      "evidence_excerpt": "exceed 80 decibels",
+      "type": "number",
+      "source_urls": [
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+      ]
+    },
+    {
+      "id": "c20",
+      "text": "Samsung puts the maximum reduction in perceived noise at 20 decibels.",
+      "evidence_excerpt": "up to 20db automatically",
+      "type": "number",
+      "source_urls": [
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+        "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/",
+        "https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/"
+      ]
+    },
+    {
+      "id": "c21",
+      "text": "The earbud software processes and amplifies audio.",
+      "evidence_excerpt": "will provide audio processing,",
+      "type": "fact",
+      "source_urls": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf"
+      ]
+    },
+    {
+      "id": "c22",
+      "text": "Users can adjust the hearing aid software themselves.",
+      "evidence_excerpt": "user is intended to self-fit the device",
+      "type": "fact",
+      "source_urls": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf"
+      ]
+    },
+    {
+      "id": "c23",
+      "text": "SamMobile previewed the feature on Galaxy Buds4 Pro.",
+      "evidence_excerpt": "working on the Galaxy Buds 4 Pro",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/"
+      ]
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Samsung brings hearing aid software to Galaxy Buds3 Pro and Buds4 Pro in the US",
+      "summary": "The controls appear in the earbuds’ settings, but setup also requires a Galaxy phone running Android 17 or later and a download from the Galaxy Store.",
+      "tags": [
+        "Samsung",
+        "Galaxy Buds3 Pro",
+        "Galaxy Buds4 Pro",
+        "Hearing aids",
+        "Android"
+      ],
+      "body_markdown": "Samsung began rolling out an over-the-counter hearing aid feature in the United States on December 29, 2026, for the Galaxy Buds3 Pro and Galaxy Buds4 Pro. The update also adds a hearing test and a separate feature that turns down loud surroundings.\n\nThe [US Food and Drug Administration’s July 31, 2026, clearance letter](https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf) identifies the device as hearing aid software. Samsung designed it for people aged 18 or older who feel they have mild to moderate hearing loss. Users can adjust the amplification themselves.\n\n## What the phone does\n\nHearing Aid [requires a Samsung Galaxy phone running Android 17 or later](https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/). The controls sit under Hearing Health in Galaxy Buds settings. There’s an extra step the first time someone opens them. A footnote in [Samsung’s launch announcement](https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/) explains that the phone needs to download Hearing Care from the Galaxy Store.\n\nBefore activating Hearing Aid, the listener takes a test that Samsung estimates will take about five minutes. In [SamMobile’s preview on the Galaxy Buds4 Pro](https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/), the earbuds played tones at different pitches and volumes. The listener tapped the phone screen each time a tone was audible. The test checks each ear separately.\n\n## When the earbuds turn sound up or down\n\nThe software in the earbuds uses the results to [amplify sounds the listener struggled to hear](https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/). That’s the job of Hearing Aid.\n\n[Hearing Protection](https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/) responds to a different signal. In Ambient Mode, it monitors the noise around the wearer and automatically turns it down when it exceeds 80 decibels. Samsung puts the reduction in perceived noise at up to 20 decibels."
+    },
+    "it": {
+      "title": "Galaxy Buds3 Pro e Buds4 Pro diventano apparecchi acustici negli Stati Uniti",
+      "summary": "Samsung ha avviato la distribuzione il 29 dicembre. Per attivare la funzione serve uno smartphone Galaxy con Android 17 o successivo. Al primo accesso si scarica anche l’app Hearing Care.",
+      "tags": [
+        "Samsung",
+        "Galaxy Buds3 Pro",
+        "Galaxy Buds4 Pro",
+        "Apparecchi acustici",
+        "Android"
+      ],
+      "body_markdown": "Gli stessi auricolari possono amplificare i suoni che una persona fatica a sentire oppure attenuare il rumore che la circonda. Sono due funzioni distinte dell’aggiornamento che [Samsung ha iniziato a distribuire negli Stati Uniti](https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/) il 29 dicembre 2026 per Galaxy Buds3 Pro e Galaxy Buds4 Pro.\n\nLa prima, Hearing Aid, trasforma gli auricolari in un apparecchio acustico da banco che l’utente può regolare in autonomia. Il [via libera della Food and Drug Administration statunitense](https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261187.pdf), datato 31 luglio 2026, riguarda il software di amplificazione. La funzione è destinata a chi ha almeno 18 anni e avverte un calo dell’udito lieve o moderato.\n\n## Cosa serve oltre agli auricolari\n\nPer usare Hearing Aid occorre [un telefono Samsung Galaxy con Android 17 o una versione successiva](https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/). I comandi si trovano nella sezione Hearing Health delle impostazioni dei Galaxy Buds. In una nota Samsung precisa che al primo accesso bisogna scaricare l’app Hearing Care dal Galaxy Store.\n\nPrima dell’attivazione si esegue Hearing Test, una prova che secondo Samsung dura circa cinque minuti. [SamMobile l’ha provata in anteprima sui Galaxy Buds4 Pro](https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look/). Gli auricolari riproducono toni di frequenza e volume diversi e chi ascolta tocca lo schermo ogni volta che ne sente uno. Il test valuta un orecchio alla volta. In base ai risultati, il software degli auricolari [amplifica i suoni più difficili da percepire](https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/).\n\n## A cosa si riferiscono gli 80 decibel\n\nPer [Hearing Protection](https://www.sammobile.com/2026/12/29/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa/) conta invece il rumore dell’ambiente. Quando è attiva la modalità di ascolto dei suoni ambientali e il rumore supera gli 80 decibel, gli auricolari lo attenuano automaticamente. Quanto lo riducono? Samsung indica un massimo di 20 decibel per il rumore percepito."
+    }
+  },
+  "commentary": {
+    "en": "I’d put the phone requirement next to the model names at the top of the announcement. Someone checking whether the earbuds they already own will work should be able to answer that question before reading about the hearing test.",
+    "it": "Metterei subito in evidenza la versione di Android richiesta, accanto ai nomi degli auricolari. Chi ha già un paio di Galaxy Buds e vuole capire se può usare la funzione dovrebbe poterlo scoprire senza cercare una nota a fondo pagina."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Connects FDA clearance to the US rollout, checks the first-use download against the launch footnote and separates test-based amplification from automatic noise reduction."
+  },
+  "cover_scene": "Two silver in-ear earbuds with silicone tips in an open charging case beside a face-down smartphone on a quiet desk.",
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-30T13:54:22Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
