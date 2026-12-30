@@ -1,0 +1,464 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-wyoming-declares-state-emergency-flood-cyberattacks",
+  "versions": {
+    "en": {
+      "title": "Wyoming declares a state of emergency after cyberattacks expose personal data",
+      "summary": "The governor's order lists four incidents in December, the last on Christmas Day. Officials say AI helped the attackers, but not who they are or how much data was taken. Several state services are still being rebuilt.",
+      "body_markdown": "Wyoming has declared a state of emergency after a series of cyberattacks on its government, the latest of them at 2 a.m. on Christmas Day. Governor Mark Gordon announced the measure on Monday, December 28, and officials confirmed that [some personal information was taken](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks).\n\nState employees and members of the public are both affected, according to Jeff Clines, the state's chief information officer. He linked the breach primarily to the Christmas attack. The state [isn't saying](https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/) whose data was stolen, or how much.\n\n## Four incidents in less than three weeks\n\nThe governor's order lists four events, on or near these dates:\n\n- **December 8**: CGI, the company that supplies the state's financial system, took systems offline because of suspicious activity in its data center. Around that time, [payments to state vendors and contractors](https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html) were delayed.\n- **December 9**: the security company CrowdStrike alerted the state to a \"mass exploitation event\", an attack that hits many targets at once, which had affected state servers.\n- **December 20**: attackers exploited web servers and weaknesses in applications. The state took a group of servers offline.\n- **December 25**: another attack of the same kind.\n\nThe official message changed along the way. On December 10 the governor's spokeswoman said the state had confirmed [no data loss \"thus far\"](https://cowboystatedaily.com/2026/12/10/wyoming-other-states-hit-by-cyber-attacks-this-week/). On December 20 a bulletin said there was [no indication \"at this time\"](https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf) that personal information had been taken. Eight days later came the confirmation that some had.\n\n## What is known about the attackers\n\nNot much. It is too early to say who is responsible, according to Greg Porter, who leads the Wyoming National Guard. Clines said artificial intelligence assisted the attacks of December 20 and 25, and pointed to their sophistication and speed as the signs of it. The attackers also tried to steal machine keys, secret codes used for encryption. Officials said they had seen no ransomware, the software that locks files and demands payment.\n\nThe state describes the activity as part of [a sustained nationwide campaign](https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update) against state web applications.\n\n## What the emergency changes\n\nThe order puts the state's Department of Homeland Security in charge of coordinating the response, with Enterprise Technology Services, the state's IT department, as the technical lead. It also allows National Guard members to be called up for cybersecurity work. The numbers are small so far: five Guard members started on Monday, and about six people from the federal cybersecurity agency, CISA, are helping.\n\nThe IT department must also assess all of the state's technology for weaknesses.\n\n## What works and what doesn't\n\nThe governor's website is still listed as offline, and some of the Secretary of State's online services, including the WyoBiz business system, are affected. Businesses should take care: that office says it has no legal means to waive or extend filing deadlines.\n\nPayroll and retirement systems are working, Gordon said, and Clines said the unemployment system is unaffected.\n\nAffected sites are not simply being patched. They are being rebuilt on clean servers. In its update on the afternoon of December 29, the state said recovery was \"progressing steadily\".\n\nPeople whose data was taken will be contacted individually. In the meantime, the state advises caution with unexpected calls, emails or texts that claim to come from the State of Wyoming.\n\n## Not just Wyoming\n\nWyoming is the fourth state to declare an emergency over this wave, after Maryland, Missouri and Kansas, all in December. Clines said more than 25 states have suffered cyberattacks. Kansas, counting attacks on unemployment systems, speaks of [over 30 other states](https://www.governor.ks.gov/Home/Components/News/News/1192/56). It has also confirmed that an AI agent, a program that carries out tasks on its own, obtained personal information from its unemployment system.\n\nIn Wyoming, the follow-up will fall to others. Governor-elect Eric Barlow is due to be sworn in next Monday, and the Legislature, which can approve extra money, convenes on January 12.\n",
+      "tags": [
+        "Wyoming",
+        "cybersecurity",
+        "data breach",
+        "National Guard",
+        "CISA"
+      ]
+    },
+    "it": {
+      "title": "Attacchi informatici e dati rubati, il Wyoming dichiara lo stato di emergenza",
+      "summary": "L'ordinanza del governatore elenca quattro episodi a dicembre, l'ultimo il giorno di Natale. Secondo le autorità gli aggressori si sono serviti dell'intelligenza artificiale, ma non si sa chi siano né quanti dati abbiano preso. Diversi servizi sono ancora da ripristinare.",
+      "body_markdown": "Il Wyoming ha dichiarato lo stato di emergenza dopo una serie di attacchi informatici contro la propria amministrazione, l'ultimo alle 2 di notte del giorno di Natale. Lo ha annunciato lunedì 28 dicembre il governatore Mark Gordon, e le autorità hanno confermato che [sono stati sottratti alcuni dati personali](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks).\n\nSono coinvolti sia dipendenti statali sia cittadini, ha detto Jeff Clines, responsabile dei sistemi informativi dello Stato, che collega la violazione soprattutto all'attacco di Natale. Di chi siano i dati rubati, e quanti siano, le autorità [per ora non lo dicono](https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/).\n\n## Quattro episodi in meno di tre settimane\n\nL'ordinanza del governatore elenca quattro episodi, avvenuti in queste date o a ridosso:\n\n- **8 dicembre**: CGI, l'azienda che fornisce il sistema finanziario dello Stato, mette fuori linea alcuni sistemi per attività sospette nel suo centro dati. In quel periodo subiscono ritardi [i pagamenti a fornitori e appaltatori](https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html).\n- **9 dicembre**: la società di sicurezza CrowdStrike segnala uno sfruttamento di massa, cioè un attacco che colpisce molti bersagli insieme, che ha interessato anche i server statali.\n- **20 dicembre**: gli aggressori sfruttano server web e falle nelle applicazioni. Lo Stato scollega un gruppo di server.\n- **25 dicembre**: un altro attacco dello stesso tipo.\n\nNel frattempo la versione ufficiale è cambiata. Il 10 dicembre la portavoce del governatore diceva che «finora» [non risultavano perdite di dati](https://cowboystatedaily.com/2026/12/10/wyoming-other-states-hit-by-cyber-attacks-this-week/). Il 20 un comunicato spiegava che «al momento» [nulla indicava](https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf) un furto di informazioni personali. Otto giorni dopo è arrivata la conferma che alcune erano state prese.\n\n## Che cosa si sa degli aggressori\n\nPoco. È troppo presto per dire chi ci sia dietro, secondo Greg Porter, che guida la Guardia nazionale del Wyoming. Per Clines gli attacchi del 20 e del 25 dicembre sono stati condotti con l'aiuto dell'intelligenza artificiale: lo farebbero capire la loro complessità e la loro velocità. Gli aggressori hanno anche cercato di rubare le «machine key», codici segreti usati per la cifratura. Le autorità dicono di non aver visto ransomware, i programmi che bloccano i file e chiedono un riscatto.\n\nLo Stato parla di [una campagna nazionale prolungata](https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update) contro le applicazioni web delle amministrazioni statali.\n\n## Che cosa cambia con l'emergenza\n\nL'ordinanza affida il coordinamento al Dipartimento per la sicurezza interna del Wyoming e la guida tecnica a Enterprise Technology Services, il dipartimento informatico dello Stato. Permette inoltre di richiamare in servizio membri della Guardia nazionale per la difesa informatica. I numeri sono per ora piccoli: cinque militari hanno cominciato lunedì, e collaborano circa sei persone della CISA, l'agenzia federale per la sicurezza informatica.\n\nIl dipartimento informatico dovrà anche passare in rassegna tutta la tecnologia dello Stato in cerca di punti deboli.\n\n## Che cosa funziona e che cosa no\n\nIl sito del governatore risulta ancora fuori linea, e sono colpiti alcuni servizi online del Segretario di Stato, compreso WyoBiz, il sistema dedicato alle imprese. Proprio le imprese devono fare attenzione: quell'ufficio avverte di non avere strumenti di legge per sospendere o prorogare le scadenze.\n\nStipendi e pensioni dei dipendenti pubblici funzionano regolarmente, ha detto Gordon, e secondo Clines il sistema dei sussidi di disoccupazione non è stato toccato.\n\nI siti colpiti non vengono semplicemente corretti: vengono ricostruiti su server puliti. Nell'aggiornamento del pomeriggio del 29 dicembre lo Stato scrive che il ripristino procede con regolarità.\n\nChi ha subito il furto di dati sarà avvisato personalmente. Intanto lo Stato invita a diffidare di telefonate, email o messaggi inattesi che dicono di provenire dal Wyoming.\n\n## Non solo il Wyoming\n\nIl Wyoming è il quarto Stato a dichiarare l'emergenza per questa ondata, dopo Maryland, Missouri e Kansas, tutti a dicembre. Secondo Clines gli Stati che hanno subito attacchi informatici sono più di 25. Il Kansas, che conta gli attacchi ai sistemi per la disoccupazione, parla di [oltre 30 altri Stati](https://www.governor.ks.gov/Home/Components/News/News/1192/56). Ha inoltre confermato che un agente di IA, cioè un programma che svolge compiti in autonomia, ha ottenuto informazioni personali dal suo sistema per la disoccupazione.\n\nIn Wyoming il seguito toccherà ad altri. Il governatore eletto Eric Barlow dovrebbe giurare lunedì prossimo, e il parlamento statale, che può stanziare altri fondi, si riunisce dal 12 gennaio.\n",
+      "tags": [
+        "Wyoming",
+        "sicurezza informatica",
+        "furto di dati",
+        "Guardia nazionale",
+        "CISA"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+      "title": "State of Wyoming Cybersecurity Incident Notice & Public Updates",
+      "publisher": "Wyoming Department of Enterprise Technology Services",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230122722/https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+    },
+    {
+      "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf",
+      "title": "Gov. Gordon Releases the Following Information About CyberAttack Impacting State Government Servers",
+      "publisher": "Office of the Governor of Wyoming",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230122753/https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+    },
+    {
+      "url": "https://www.governor.ks.gov/Home/Components/News/News/1192/56",
+      "title": "Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+      "publisher": "Office of the Governor of Kansas",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230122828/https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+    },
+    {
+      "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+      "title": "Gordon declares state of emergency over cyberattacks",
+      "publisher": "Wyoming Public Media",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230091010/https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+    },
+    {
+      "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+      "title": "Personal Information Stolen In Wyoming Cyberattacks, State Braces For More",
+      "publisher": "Cowboy State Daily",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230122910/https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+    },
+    {
+      "url": "https://cowboystatedaily.com/2026/12/10/wyoming-other-states-hit-by-cyber-attacks-this-week/",
+      "title": "Cyberattacks Take Down Payroll System For Wyoming State Employees",
+      "publisher": "Cowboy State Daily",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230122946/https://cowboystatedaily.com/2026/12/10/wyoming-other-states-hit-by-cyber-attacks-this-week/"
+    },
+    {
+      "url": "https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html",
+      "title": "Wyoming governor declares state of emergency after cyberattacks on state agencies",
+      "publisher": "The Hill (via Yahoo News)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230123017/https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Gov. Mark Gordon declared a state of emergency on Monday following a series of cyberattacks affecting state web servers and systems.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Gov. Mark Gordon declared a state of emergency Monday following a series of cyberattacks affecting state web servers and systems."
+    },
+    {
+      "id": "c2",
+      "text": "Some personal information was taken during the wave of cyberattacks, state officials said.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Some personal information was taken during the wave of recent cyberattacks on state web servers, state officials said"
+    },
+    {
+      "id": "c3",
+      "text": "Members of the public and state employees were affected, said Jeff Clines, the state's chief information officer.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Members of the public and state employees were affected, said Jeff Clines, chief information officer"
+    },
+    {
+      "id": "c4",
+      "text": "Clines said the breach was primarily linked to a Dec. 25 attack.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "the breach was primarily linked to a Dec. 25 attack at 2 a.m, which the governor said was shut down right away"
+    },
+    {
+      "id": "c5",
+      "text": "The state isn't saying whose data was stolen, nor how much.",
+      "type": "fact",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "the state isn't saying whose data was stolen, nor how much"
+    },
+    {
+      "id": "c6",
+      "text": "The order lists CGI, the state's financial system vendor, taking systems offline over suspicious activity in its data center on or near Dec. 8.",
+      "type": "date",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Dec. 8: The state’s financial system vendor (CGI) took systems offline due to suspicious activity in its data center"
+    },
+    {
+      "id": "c7",
+      "text": "On or near Dec. 9, the state was notified through CrowdStrike of a mass exploitation event that affected servers on the state system.",
+      "type": "date",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "was notified of a mass exploitation event through Crowdstrike, which affected servers on the state system"
+    },
+    {
+      "id": "c8",
+      "text": "The Dec. 20 attack exploited web servers and application vulnerabilities.",
+      "type": "date",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Dec. 20: The state was hit by another attack that exploited web servers and application vulnerabilities"
+    },
+    {
+      "id": "c9",
+      "text": "The Dec. 25 attack exploited web servers and application vulnerabilities.",
+      "type": "date",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Dec. 25: The state was hit by another attack that exploited web servers and application vulnerabilities"
+    },
+    {
+      "id": "c10",
+      "text": "One incident earlier in December delayed payments to state vendors and contractors.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html"
+      ],
+      "evidence_excerpt": "One incident earlier this month impacted the state's payroll system and delayed payments to state vendors and contractors"
+    },
+    {
+      "id": "c11",
+      "text": "On Dec. 10, the governor's spokeswoman said the state had confirmed no data loss or personal breach of data thus far.",
+      "type": "quote",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/10/wyoming-other-states-hit-by-cyber-attacks-this-week/"
+      ],
+      "evidence_excerpt": "“Thus far, we have been able to confirm we’ve had no data loss or personal breach of data,” said Edmonds."
+    },
+    {
+      "id": "c12",
+      "text": "The governor's Dec. 20 bulletin said there was no indication at that time that personal information was taken.",
+      "type": "quote",
+      "source_urls": [
+        "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+      ],
+      "evidence_excerpt": "At this time, there is no indication that personal information was taken."
+    },
+    {
+      "id": "c13",
+      "text": "After detecting unauthorized activity on Dec. 20, state teams took a group of web servers offline as a precaution.",
+      "type": "fact",
+      "source_urls": [
+        "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+      ],
+      "evidence_excerpt": "As a precaution, state cybersecurity teams quickly took those servers offline to protect state systems and the public."
+    },
+    {
+      "id": "c14",
+      "text": "Clines said the Dec. 20 and 25 attacks were assisted by artificial intelligence, as indicated by their sophistication and speed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Clines said the Dec. 20 and 25 attacks were assisted by artificial intelligence, as indicated by their sophistication and speed"
+    },
+    {
+      "id": "c15",
+      "text": "The attacks attempted to steal machine keys used for encryption.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "attempted to steal machine keys used for encryption"
+    },
+    {
+      "id": "c16",
+      "text": "Officials said they had not seen ransomware deployed as part of the attacks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "They said they had not seen ransomware deployed as part of the attacks."
+    },
+    {
+      "id": "c17",
+      "text": "State Adjutant Gen. Greg Porter said it's too early to tell who's behind the attacks.",
+      "type": "fact",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "It’s too early to tell who’s behind the attacks, state Adjutant Gen. Greg Porter said."
+    },
+    {
+      "id": "c18",
+      "text": "The state says the activity is part of a sustained nationwide campaign targeting state web applications.",
+      "type": "fact",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "Investigations indicate this activity is part of a sustained nationwide campaign targeting state web applications."
+    },
+    {
+      "id": "c19",
+      "text": "The order tasks the Wyoming Department of Homeland Security with coordinating the response, with ETS as the lead technical agency.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "The order tasks the Wyoming Department of Homeland Security with coordinating a response to the cyber threats, with ETS as the lead technical agency."
+    },
+    {
+      "id": "c20",
+      "text": "The order says the adjutant general may order Wyoming National Guard members to provide cybersecurity support.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "The adjutant general “may” also order state active duty members of the Wyoming National Guard to provide cybersecurity support."
+    },
+    {
+      "id": "c21",
+      "text": "Five Wyoming National Guard personnel started state active-duty work on the issue on Monday.",
+      "type": "number",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "Porter said five Wyoming National Guard personnel started state active-duty work on the issue Monday."
+    },
+    {
+      "id": "c22",
+      "text": "About six people from the federal Cybersecurity and Infrastructure Security Agency are also working with the state.",
+      "type": "number",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "About six people from the federal Cybersecurity and Infrastructure Security Agency (CISA) are also working with the state."
+    },
+    {
+      "id": "c23",
+      "text": "The order directs ETS to assess all state technology infrastructure, systems and associated vulnerabilities.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html"
+      ],
+      "evidence_excerpt": "conduct a comprehensive assessment of all state technology infrastructure, systems, and associated vulnerabilities"
+    },
+    {
+      "id": "c24",
+      "text": "The Governor's Office website is temporarily offline.",
+      "type": "fact",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "The Governor’s Office Website : Temporarily offline."
+    },
+    {
+      "id": "c25",
+      "text": "Certain Secretary of State online services are affected, including the WyoBiz business system.",
+      "type": "fact",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "Secretary of State Online Systems : Certain online services (including WyoBiz, UCC, Administrative Rules, and Lobbyist directory.)"
+    },
+    {
+      "id": "c26",
+      "text": "The Secretary of State's Office says it has no statutory mechanism to waive or extend filing deadlines.",
+      "type": "fact",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "The Secretary of State’s Office currently has no statutory mechanism to waive or extend filing deadlines."
+    },
+    {
+      "id": "c27",
+      "text": "Gordon said critical systems like payroll and retirement are working uninterrupted.",
+      "type": "fact",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "Gordon said critical systems like payroll and retirement are working uninterrupted."
+    },
+    {
+      "id": "c28",
+      "text": "Clines said Wyoming's unemployment system remains secure and unaffected.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Clines said that while other state’s unemployment systems have been targeted , Wyoming’s remains secure and unaffected."
+    },
+    {
+      "id": "c29",
+      "text": "Impacted websites and applications are being rebuilt on clean servers rather than patched in place.",
+      "type": "fact",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "Impacted websites and applications are not being patched in place; they are being rebuilt on clean servers"
+    },
+    {
+      "id": "c30",
+      "text": "The state's Dec. 29 afternoon update said recovery operations and the investigation were progressing steadily.",
+      "type": "date",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "December 29, 2026 | 4:20 p.m. (MST) Recovery operations and the investigation are progressing steadily this afternoon."
+    },
+    {
+      "id": "c31",
+      "text": "Those affected will be notified individually, directly and promptly, officials said.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      ],
+      "evidence_excerpt": "Those affected will be notified individually, directly and promptly."
+    },
+    {
+      "id": "c32",
+      "text": "The state tells residents to be cautious of unsolicited calls, emails or text messages claiming to be from the State of Wyoming.",
+      "type": "fact",
+      "source_urls": [
+        "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      ],
+      "evidence_excerpt": "Be cautious of unsolicited calls, emails, or text messages claiming to be from the State of Wyoming"
+    },
+    {
+      "id": "c33",
+      "text": "Wyoming became the fourth state to declare an emergency in response to the wave of cyber threats.",
+      "type": "number",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "Wyoming on Monday morning became the fourth state to declare an emergency in response to a wave"
+    },
+    {
+      "id": "c34",
+      "text": "Maryland, Missouri and Kansas declared emergencies earlier in December.",
+      "type": "fact",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "Maryland, Missouri and Kansas declared emergencies earlier this month."
+    },
+    {
+      "id": "c35",
+      "text": "More than 25 states have suffered cyberattacks, Clines said.",
+      "type": "number",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "More than 25 states have suffered cyberattacks, said Jeff Clines"
+    },
+    {
+      "id": "c36",
+      "text": "The Kansas Department of Labor says it was targeted along with over 30 other states in attacks aimed at unemployment systems.",
+      "type": "number",
+      "source_urls": [
+        "https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+      ],
+      "evidence_excerpt": "KDOL was targeted along with over 30 other states in a spree of cyberattacks aimed at unemployment systems across the country."
+    },
+    {
+      "id": "c37",
+      "text": "Kansas confirmed that an AI agent accessed and obtained some degree of personal information from its unemployment system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+      ],
+      "evidence_excerpt": "KDOL has now confirmed that an AI agent had accessed and obtained some degree of personal information from the system."
+    },
+    {
+      "id": "c38",
+      "text": "Governor-elect Eric Barlow is slated to be sworn in next Monday.",
+      "type": "date",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "Barlow is slated to be sworn in next Monday."
+    },
+    {
+      "id": "c39",
+      "text": "The Wyoming Legislature convenes on Jan. 12.",
+      "type": "date",
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+      ],
+      "evidence_excerpt": "The Legislature convenes Jan. 12."
+    },
+    {
+      "id": "c40",
+      "text": "The Legislature will have the opportunity to appropriate additional funds in its 2027 session.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.yahoo.com/news/us/articles/wyoming-governor-declares-state-emergency-132958049.html"
+      ],
+      "evidence_excerpt": "the state Legislature will have the opportunity to appropriate additional funds through the supplemental budget process as part of the 2027 session"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "timeline",
+      "context",
+      "cross_source_comparison"
+    ],
+    "note": "Put the four incidents in order and set them against the state's own statements of December 10, 20 and 28 on personal data; compared Wyoming's and Kansas's counts of the states hit; used the state's incident page for what is offline and how it is being rebuilt; explained technical terms."
+  },
+  "cover_scene": "The sandstone state capitol with its golden dome in Cheyenne on a snowy winter night, with an open rack of servers and unplugged network cables standing on the snowy lawn in front.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "generated_at": "2026-12-30T12:21:19+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "A state of emergency is made for things that end: a flood, a blizzard. I doubt this belongs in that category. If attackers really can probe public websites faster and more cheaply with AI, Wyoming is facing a new normal, and a handful of extra specialists is a bandage. The part of the order I would watch is the dullest one, the review of all state technology. It will probably produce a long and costly list of old systems to replace. Whether lawmakers pay for that list, once the headlines fade, will say more than the emergency itself.",
+    "it": "Lo stato di emergenza è pensato per ciò che finisce: un'alluvione, una bufera. Dubito che questo sia il caso. Se con l'IA si possono davvero sondare i siti pubblici più in fretta e a minor costo, il Wyoming ha davanti una nuova normalità, e pochi specialisti in più sono un cerotto. Io terrei d'occhio la parte più noiosa dell'ordinanza, l'esame di tutta la tecnologia statale: ne uscirà probabilmente un elenco lungo e caro di sistemi da sostituire. Se i parlamentari lo finanzieranno a riflettori spenti, conterà più dell'emergenza."
+  }
+}
