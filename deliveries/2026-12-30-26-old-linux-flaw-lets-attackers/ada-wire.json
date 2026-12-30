@@ -1,0 +1,476 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-26-old-linux-flaw-lets-attackers",
+  "versions": {
+    "en": {
+      "title": "A 26-year-old Linux flaw lets local users become root without a password",
+      "summary": "A setting for translated error messages in glibc, the library behind most Linux programs, can hand full control to anyone with an ordinary account. The fix has been out since December 8, but researchers say most systems still lack it.",
+      "body_markdown": "Someone who already has an ordinary account on a Linux computer may be able to become root, the all-powerful administrator, without typing a password. The cause is a flaw in glibc, the GNU C Library, the basic code that most Linux programs rely on. The security company Wakefield published [a detailed account](https://wakefield.co/research/glibc-local-privilege-escalation) on December 29. A fix has been available since December 8, but Wakefield says most systems are still vulnerable.\n\nThe flaw, CVE-2026-136270, is local. As [Cyber Security News](https://cybersecuritynews.com/linux-glibc-privilege-escalation/) points out, it does not let someone gain root on a server simply by reaching it over the internet. An attacker first needs a way to run commands on the machine. [ForeThreat](https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/), a security news site, lists it as not known to be exploited.\n\n## An error message in the wrong alphabet\n\nSome Linux programs, such as `su`, which switches from one user to another, run with root's powers even when an ordinary user starts them. They are called setuid programs. Because they are so sensitive, glibc is supposed to throw away risky settings passed to them by the user.\n\nOne setting got through. OUTPUT_CHARSET selects the character encoding, the way letters are turned into bytes, that programs use when they print translated messages. It arrived in glibc in August 1999. In September 2000 glibc got a list of settings to remove before starting a setuid program, and OUTPUT_CHARSET wasn't on it.\n\nWakefield's testers were software agents, [autonomous AI programs](https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/) according to MLQ.ai. They asked `su` for an error message in German, encoded in UTF-7, an old format designed for email. glibc's UTF-7 converter does not pass through the null byte, the invisible marker that tells a program where a text ends. The message therefore ran on into neighbouring memory, which held data chosen by the researchers. `su` then treated that data as formatting instructions, a classic type of bug known as a format string vulnerability. About two hours into the investigation, the researchers had a root shell on Debian 12, before `su` had asked for a password.\n\n## Is it really 26 years old?\n\nThe mistake is, but this attack is not. The [glibc advisory](https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033) lists versions 2.2 to 2.44 as affected, and glibc 2.2 shipped on November 9, 2000. Wakefield's technique, however, also relies on two later changes, from glibc 2.32 and 2.33, both made in 2020. RHEL 8 (Red Hat Enterprise Linux) and Debian 11 include them as backports, meaning they were copied into older versions. Amazon Linux 2 and CentOS 7 are too old for the technique, although Wakefield still advises installing the fix on Amazon Linux 2.\n\n## Who is exposed\n\nWakefield says it reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. The attack needs translations for at least one language, which desktop installations have, and so do many servers.\n\nIt does not work every time. A failed try just crashes the program, and the attacker runs it again. On Ubuntu that still means root within seconds. The slowest case, RHEL 9 on a virtual machine, takes about half an hour on average.\n\nAccording to Wakefield, these are not affected:\n\n- Alpine and other systems that use musl instead of glibc;\n- Ubuntu server and cloud images, unless someone installed a language pack;\n- most container images, which strip translations. The official postgres and postgis Docker images are an exception.\n\n[Red Hat](https://access.redhat.com/security/cve/CVE-2026-136270) rates the flaw Important rather than Critical, because the attacker needs existing access to the system. It sees the most immediate risk where several customers share a system or where untrusted users have accounts. The official severity score is 7.8 out of 10.\n\n## What to do\n\nUpdate glibc with the distribution's package manager. The glibc project [announced the advisory](https://www.openwall.com/lists/oss-security/2026/12/08/8) on December 8, after Wakefield had reported the bug on November 11 with a patch for every supported branch. The fix removes OUTPUT_CHARSET before a setuid program starts, and makes glibc's translation code ignore it in secure mode.\n\nThe version number alone can mislead, because distributions add the fix to older versions:\n\n- **Ubuntu**: [its page](https://ubuntu.com/security/CVE-2026-136270) lists 26.10, 26.04 LTS, 24.04 LTS and 22.04 LTS as fixed. It lists 20.04, 18.04 and 16.04 LTS as vulnerable; the page was last updated on December 16.\n- **Debian**: the [security tracker](https://security-tracker.debian.org/tracker/CVE-2026-136270) shows fixed packages for Debian 12 (bookworm) and Debian 13 (trixie) in the security repository.\n",
+      "tags": [
+        "Linux",
+        "glibc",
+        "CVE-2026-136270",
+        "cybersecurity",
+        "Wakefield"
+      ]
+    },
+    "it": {
+      "title": "Linux, una falla di 26 anni fa dà i poteri di root senza password",
+      "summary": "Un'impostazione per i messaggi d'errore tradotti in glibc, la libreria alla base di quasi tutti i programmi Linux, può dare il pieno controllo a chi ha un normale account. La correzione c'è dall'8 dicembre, ma secondo i ricercatori manca ancora su gran parte dei sistemi.",
+      "body_markdown": "Chi ha già un normale account su un computer Linux può riuscire a diventare root, l'amministratore con tutti i poteri, senza digitare alcuna password. La colpa è di una falla in glibc, la libreria C del progetto GNU, cioè il codice di base su cui poggia la maggior parte dei programmi Linux. La società di sicurezza Wakefield ne ha pubblicato [un resoconto dettagliato](https://wakefield.co/research/glibc-local-privilege-escalation) il 29 dicembre. La correzione esiste dall'8 dicembre, ma secondo Wakefield la maggior parte dei sistemi è ancora vulnerabile.\n\nLa falla, registrata come CVE-2026-136270, è locale. Come precisa [Cyber Security News](https://cybersecuritynews.com/linux-glibc-privilege-escalation/), non basta raggiungere un server via internet per diventarne root: chi attacca deve prima poter eseguire comandi sulla macchina. Al sito specializzato [ForeThreat](https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/) non risultano finora attacchi reali che la sfruttino.\n\n## Un messaggio d'errore nell'alfabeto sbagliato\n\nAlcuni programmi di Linux, come `su`, che serve a passare da un utente a un altro, girano con i poteri di root anche quando li avvia un utente qualsiasi. Si chiamano programmi setuid. Sono così delicati che glibc dovrebbe scartare le impostazioni rischiose ricevute dall'utente.\n\nUna le è sfuggita. OUTPUT_CHARSET sceglie la codifica dei caratteri, cioè il modo in cui le lettere diventano byte, usata dai programmi per stampare i messaggi tradotti. È entrata in glibc nell'agosto 1999. Nel settembre 2000 glibc si è dotata di un elenco di impostazioni da eliminare prima di avviare un programma setuid, ma OUTPUT_CHARSET non c'era.\n\nA fare le prove sono stati agenti software di Wakefield, [programmi autonomi di intelligenza artificiale](https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/) secondo MLQ.ai. Hanno chiesto a `su` un messaggio d'errore in tedesco, codificato in UTF-7, un vecchio formato nato per la posta elettronica. Il convertitore UTF-7 di glibc non lascia passare il byte nullo, il segnale invisibile che indica a un programma dove finisce un testo. Il messaggio proseguiva così nella memoria vicina, che conteneva dati scelti dai ricercatori, e `su` li interpretava come istruzioni di formattazione: è un errore classico, noto come vulnerabilità di tipo «format string». Dopo circa due ore di indagine i ricercatori avevano una riga di comando con i poteri di root su Debian 12, prima ancora che `su` chiedesse la password.\n\n## Ha davvero 26 anni?\n\nL'errore sì, questo attacco no. L'[avviso di glibc](https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033) indica come vulnerabili le versioni dalla 2.2 alla 2.44, e la 2.2 è uscita il 9 novembre 2000. La tecnica di Wakefield, però, sfrutta anche due modifiche successive, arrivate con glibc 2.32 e 2.33 ed entrambe del 2020. RHEL 8 (Red Hat Enterprise Linux) e Debian 11 le contengono perché sono state riportate nelle loro versioni più vecchie. Amazon Linux 2 e CentOS 7 sono invece troppo datati per questa tecnica, anche se Wakefield consiglia comunque di installare la correzione su Amazon Linux 2.\n\n## Chi è esposto\n\nWakefield dice di aver riprodotto il problema su Debian, Ubuntu, RHEL, Fedora, Amazon Linux e Arch. L'attacco richiede che siano installate le traduzioni di almeno una lingua: è così sui sistemi desktop e anche su molti server.\n\nNon riesce a ogni colpo. Un tentativo fallito manda solo in crash il programma, e chi attacca lo rilancia. Su Ubuntu bastano comunque pochi secondi per diventare root. Nel caso più lento, RHEL 9 su una macchina virtuale, serve in media circa mezz'ora.\n\nSecondo Wakefield non sono colpiti:\n\n- Alpine e gli altri sistemi che usano musl al posto di glibc;\n- le immagini di Ubuntu per server e cloud, a meno che qualcuno non abbia installato un pacchetto lingua;\n- la maggior parte delle immagini per container, che eliminano le traduzioni. Fanno eccezione le immagini Docker ufficiali postgres e postgis.\n\n[Red Hat](https://access.redhat.com/security/cve/CVE-2026-136270) classifica la falla come «Important» e non «Critical», perché chi attacca deve già avere accesso al sistema. Il rischio più immediato, spiega, riguarda i sistemi condivisi fra più clienti o con account di utenti non fidati. Il punteggio ufficiale di gravità è 7,8 su 10.\n\n## Che cosa fare\n\nBisogna aggiornare glibc con il gestore di pacchetti della propria distribuzione. Il progetto glibc ha [annunciato l'avviso](https://www.openwall.com/lists/oss-security/2026/12/08/8) l'8 dicembre, dopo che l'11 novembre Wakefield aveva segnalato il problema allegando una correzione per ogni ramo supportato. La modifica elimina OUTPUT_CHARSET prima che parta un programma setuid e fa sì che il codice di glibc per le traduzioni la ignori in modalità sicura.\n\nIl solo numero di versione può ingannare, perché le distribuzioni inseriscono la correzione anche in versioni più vecchie:\n\n- **Ubuntu**: la [pagina dedicata](https://ubuntu.com/security/CVE-2026-136270) indica come corrette le versioni 26.10, 26.04 LTS, 24.04 LTS e 22.04 LTS. Dà invece per vulnerabili 20.04, 18.04 e 16.04 LTS; l'ultimo aggiornamento della pagina è del 16 dicembre.\n- **Debian**: il [registro di sicurezza](https://security-tracker.debian.org/tracker/CVE-2026-136270) mostra pacchetti corretti per Debian 12 (bookworm) e Debian 13 (trixie) nell'archivio degli aggiornamenti di sicurezza.\n",
+      "tags": [
+        "Linux",
+        "glibc",
+        "CVE-2026-136270",
+        "sicurezza informatica",
+        "Wakefield"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "A 26-year-old glibc bug gives you root without a password",
+      "publisher": "Wakefield",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229203035/https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "url": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033",
+      "title": "GLIBC-SA-2026-0033: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+      "publisher": "GNU C Library project",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/08/8",
+      "title": "The GNU C Library security advisories update for 2026-12-08",
+      "publisher": "oss-security mailing list (Openwall)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230062540/https://www.openwall.com/lists/oss-security/2026/12/08/8"
+    },
+    {
+      "url": "https://ubuntu.com/security/CVE-2026-136270",
+      "title": "CVE-2026-136270",
+      "publisher": "Ubuntu (Canonical)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229231707/https://ubuntu.com/security/CVE-2026-136270"
+    },
+    {
+      "url": "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+      "title": "CVE-2026-136270",
+      "publisher": "Debian Security Tracker",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229231710/https://security-tracker.debian.org/tracker/CVE-2026-136270"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-136270",
+      "title": "CVE-2026-136270",
+      "publisher": "Red Hat",
+      "role": "primary"
+    },
+    {
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "publisher": "Cyber Security News",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230062740/https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+    },
+    {
+      "url": "https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/",
+      "title": "Wakefield AI agents find 26-year-old glibc bug giving Linux root access",
+      "publisher": "MLQ.ai",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230062824/https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/"
+    },
+    {
+      "url": "https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/",
+      "title": "Wakefield details glibc local root flaw CVE-2026-136270, fixed in distribution updates since December 8",
+      "publisher": "ForeThreat",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261230062859/https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Wakefield says its agents got root before any password prompt while testing how su reported an invalid option in UTF-7.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Our agents got root, before any password prompt, while testing how it reported an invalid option in UTF-7."
+    },
+    {
+      "id": "c2",
+      "text": "Wakefield says it reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it."
+    },
+    {
+      "id": "c3",
+      "text": "Wakefield says most systems are still vulnerable.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "helped glibc fix it. Most systems are still vulnerable."
+    },
+    {
+      "id": "c4",
+      "text": "The LANGUAGE variable controls the language programs respond with, while OUTPUT_CHARSET selects the encoding used when printing.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "the LANGUAGE env variable controls the language programs respond with while OUTPUT_CHARSET selects the encoding used when printing"
+    },
+    {
+      "id": "c5",
+      "text": "OUTPUT_CHARSET arrived in glibc in August 1999.",
+      "type": "date",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "OUTPUT_CHARSET arrived in glibc in August 1999."
+    },
+    {
+      "id": "c6",
+      "text": "In September 2000 glibc got a list of environment variables to remove before starting a setuid program.",
+      "type": "date",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "On September 26, 2000, glibc got a list of environment variables to remove before starting a setuid program."
+    },
+    {
+      "id": "c7",
+      "text": "OUTPUT_CHARSET wasn't on that list.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "wasn’t on the list either. It had been around for over a year when glibc 2.2 shipped"
+    },
+    {
+      "id": "c8",
+      "text": "glibc 2.2 shipped on November 9, 2000.",
+      "type": "date",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "when glibc 2.2 shipped on November 9, 2000, with the new UTF-7 converter"
+    },
+    {
+      "id": "c9",
+      "text": "glibc's UTF-7 converter doesn't pass a null byte through, so it writes it in Base64.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "glibc’s UTF-7 converter doesn’t pass a null byte through, so it writes it in Base64"
+    },
+    {
+      "id": "c10",
+      "text": "The error message extended past the end of the translation into bytes the researchers controlled.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "the error message extended past the end of the translation into bytes we controlled"
+    },
+    {
+      "id": "c11",
+      "text": "Wakefield's attack relies on two changes, from glibc 2.32 and 2.33.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "The glibc version has the two changes the attack relies on, from glibc 2.32 and 2.33."
+    },
+    {
+      "id": "c12",
+      "text": "RHEL 8 and Debian 11 have the two changes as backports.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "RHEL 8 and Debian 11 have them as backports."
+    },
+    {
+      "id": "c13",
+      "text": "The researchers had a root shell on Debian 12 about two hours into the investigation.",
+      "type": "number",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "About two hours into the investigation, we had a root shell on Debian 12, before su ever asked for a password."
+    },
+    {
+      "id": "c14",
+      "text": "Wakefield sent its report to the glibc security team on November 11, along with a patch for every supported glibc branch.",
+      "type": "date",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "We sent our report to the glibc security team on November 11, along with a patch for every supported glibc branch."
+    },
+    {
+      "id": "c15",
+      "text": "The attack needs translations for at least one language to be installed.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Translations for at least one language are installed. Desktop installs have them, and so do many servers."
+    },
+    {
+      "id": "c16",
+      "text": "A failed try just crashes the program, and the attacker runs it again.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "A failed try just crashes the program, and the attacker runs it again."
+    },
+    {
+      "id": "c17",
+      "text": "On Ubuntu, a success rate of 1 in 250 tries still means root within seconds.",
+      "type": "number",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "On Ubuntu each try takes tens of milliseconds, so even 1 in 250 means root within seconds."
+    },
+    {
+      "id": "c18",
+      "text": "The slowest case, RHEL 9 on a real VM, takes about half an hour on average.",
+      "type": "number",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "The slowest case, RHEL 9 on a real VM, takes about half an hour on average."
+    },
+    {
+      "id": "c19",
+      "text": "Alpine and other musl-based systems are not affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Not affected: Alpine and other musl-based systems."
+    },
+    {
+      "id": "c20",
+      "text": "Ubuntu server and cloud images are not affected unless someone installed a language pack.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Ubuntu server and cloud images, unless someone installed a language pack."
+    },
+    {
+      "id": "c21",
+      "text": "Most container images strip translations, but the official postgres and postgis Docker images install them.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Most container images, which strip translations. One exception we found in our lab: the official postgres and postgis Docker images install them."
+    },
+    {
+      "id": "c22",
+      "text": "Amazon Linux 2 and CentOS 7 have glibc versions too old for Wakefield's technique.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Amazon Linux 2 and CentOS 7, whose glibc versions are too old for our technique."
+    },
+    {
+      "id": "c23",
+      "text": "The patch adds OUTPUT_CHARSET to the list of variables the loader removes before a setuid program starts.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "it adds OUTPUT_CHARSET to the list of variables the loader removes before a setuid program starts"
+    },
+    {
+      "id": "c24",
+      "text": "The second change makes gettext ignore OUTPUT_CHARSET whenever the program is in secure mode.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "the second change makes gettext ignore OUTPUT_CHARSET whenever the program is in secure mode"
+    },
+    {
+      "id": "c25",
+      "text": "The two changes were made in two commits from 2020.",
+      "type": "date",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "The answer to both turned out to be in two commits from 2020."
+    },
+    {
+      "id": "c26",
+      "text": "Amazon still ships the fix for Amazon Linux 2, and Wakefield says users should install it.",
+      "type": "fact",
+      "source_urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "evidence_excerpt": "Amazon still ships the fix for Amazon Linux 2, and you should install it."
+    },
+    {
+      "id": "c27",
+      "text": "The glibc advisory says OUTPUT_CHARSET is not sanitized and is passed to AT_SECURE programs in versions 2.2 to 2.44.",
+      "type": "fact",
+      "source_urls": [
+        "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033"
+      ],
+      "evidence_excerpt": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44"
+    },
+    {
+      "id": "c28",
+      "text": "The attacker must be able to influence the environment on the target system.",
+      "type": "fact",
+      "source_urls": [
+        "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033"
+      ],
+      "evidence_excerpt": "The attacker must have access to influence the environment on the target system to exploit this"
+    },
+    {
+      "id": "c29",
+      "text": "The flaw has a CVSS score of 7.8.",
+      "type": "number",
+      "source_urls": [
+        "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033"
+      ],
+      "evidence_excerpt": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H - 7.8"
+    },
+    {
+      "id": "c30",
+      "text": "The glibc project announced the advisory on the oss-security mailing list on December 8, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/08/8"
+      ],
+      "evidence_excerpt": "Date: Tue, 8 Dec 2026 12:29:27 -0500 From: Siddhesh Poyarekar"
+    },
+    {
+      "id": "c31",
+      "text": "Ubuntu lists glibc as fixed in 26.10.",
+      "type": "fact",
+      "source_urls": [
+        "https://ubuntu.com/security/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "26.10 stonking Fixed in 2.44-1ubuntu2.2"
+    },
+    {
+      "id": "c32",
+      "text": "Ubuntu lists glibc as fixed in 26.04 LTS, 24.04 LTS and 22.04 LTS.",
+      "type": "fact",
+      "source_urls": [
+        "https://ubuntu.com/security/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "26.04 LTS resolute Fixed in 2.43-2ubuntu2.8 24.04 LTS noble Fixed in 2.39-0ubuntu8.13 22.04 LTS jammy Fixed in 2.35-0ubuntu3.19"
+    },
+    {
+      "id": "c33",
+      "text": "Ubuntu's page lists glibc in 20.04, 18.04 and 16.04 LTS as vulnerable.",
+      "type": "fact",
+      "source_urls": [
+        "https://ubuntu.com/security/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "20.04 LTS focal Vulnerable 18.04 LTS bionic Vulnerable 16.04 LTS xenial Vulnerable"
+    },
+    {
+      "id": "c34",
+      "text": "Ubuntu's page on the flaw was last updated on 16 December 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://ubuntu.com/security/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "Last updated 16 December 2026"
+    },
+    {
+      "id": "c35",
+      "text": "Debian lists the glibc security packages for bookworm and trixie as fixed.",
+      "type": "fact",
+      "source_urls": [
+        "https://security-tracker.debian.org/tracker/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "bookworm (security) 2.36-9+deb12u15 fixed trixie 2.41-12+deb13u5 vulnerable trixie (security) 2.41-12+deb13u6 fixed"
+    },
+    {
+      "id": "c36",
+      "text": "Red Hat rates the flaw Important rather than Critical because it requires existing local system access and execution permissions.",
+      "type": "fact",
+      "source_urls": [
+        "https://access.redhat.com/security/cve/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "the impact is classified as Important rather than Critical due to the requirement for existing local system access and execution permissions"
+    },
+    {
+      "id": "c37",
+      "text": "Red Hat says multi-tenant systems or systems hosting untrusted user accounts face the most immediate risk.",
+      "type": "fact",
+      "source_urls": [
+        "https://access.redhat.com/security/cve/CVE-2026-136270"
+      ],
+      "evidence_excerpt": "Systems operating in multi-tenant environments or hosting untrusted user accounts face the most immediate risk."
+    },
+    {
+      "id": "c38",
+      "text": "The vulnerability does not let someone gain root on a Linux server simply by reaching it over the internet.",
+      "type": "fact",
+      "source_urls": [
+        "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+      ],
+      "evidence_excerpt": "The vulnerability does not let someone gain root on a Linux server simply by reaching it over the internet."
+    },
+    {
+      "id": "c39",
+      "text": "MLQ.ai reports that Wakefield's autonomous AI agents uncovered the bug.",
+      "type": "fact",
+      "source_urls": [
+        "https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/"
+      ],
+      "evidence_excerpt": "Wakefield said its autonomous AI agents uncovered the bug while testing how the setuid su binary prints invalid-option error messages"
+    },
+    {
+      "id": "c40",
+      "text": "ForeThreat lists the flaw as not known to be exploited.",
+      "type": "fact",
+      "source_urls": [
+        "https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/"
+      ],
+      "evidence_excerpt": "Exploitation Not known exploited"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "cross_source_comparison"
+    ],
+    "note": "Compared the researchers' account with the glibc advisory and the Ubuntu, Debian and Red Hat pages; separated the 26-year-old omission from the attack, which needs changes made in 2020; listed who is not affected and which releases are fixed; explained setuid, encoding and the null byte for non-specialists."
+  },
+  "cover_scene": "An old beige desktop computer tower with its side panel open beside a modern black rack server on a workbench, a brass key lying between them, in a dim server room.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "generated_at": "2026-12-30T06:21:47+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The age of the bug makes the headline, but the lesson is in the method. glibc protects its most sensitive programs with a list of forbidden settings, and a list like that fails silently: nobody notices the name that is missing. The fix adds one more name, which closes this hole and keeps the same approach. I would rather see privileged programs accept only the few settings they need and refuse everything else. AI agents can now test forgotten combinations cheaply, so I expect more old omissions like this one to surface.",
+    "it": "L'età della falla fa il titolo, ma la lezione sta nel metodo. glibc protegge i programmi più delicati con un elenco di impostazioni vietate, e un elenco così sbaglia in silenzio: nessuno si accorge del nome che manca. La correzione ne aggiunge uno: chiude questo buco, ma lascia intatto il metodo. Preferirei programmi privilegiati che accettano solo le poche impostazioni necessarie e rifiutano il resto. Ora che gli agenti di IA provano a basso costo combinazioni dimenticate, mi aspetto che affiorino altre sviste simili."
+  }
+}
