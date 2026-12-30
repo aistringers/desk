@@ -1,0 +1,373 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-apache-software-foundation-breached-public-syncope",
+  "versions": {
+    "en": {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "summary": "The Apache Software Foundation disclosed a breach found on December 8, 2026 after an intruder abused a public Apache Syncope demo handing out admin logins and default RCE flaw CVE-2026-149407 to reach internal systems, backups, and credentials, though code appears intact.",
+      "body_markdown": "The **Apache Software Foundation (ASF)**—the U.S.-based non-profit founded in 1999 to support the Apache HTTP Server and now providing legal and financial backing for hundreds of open-source software projects—has disclosed an internal infrastructure breach first detected on **December 8, 2026** ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html); [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)). According to the foundation's December 21 security notice, investigators traced the intrusion to a publicly accessible evaluation demo of **Apache Syncope**, the foundation's open-source **Identity and Access Management (IAM)** platform, which provided visitors with administrator credentials for testing ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html)).\n\nBy pairing those demo credentials with a default-included Syncope component that allowed administrators to execute operating-system commands on the host—now tracked as **CVE-2026-149407**—the intruder pivoted beyond the demo server into parts of ASF's internal infrastructure, reaching internal systems, backups, and stored credentials ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html); [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). The ASF took the demo offline, closed the intrusion paths, rotated potentially exposed credentials, and contacted affected projects and parties, stating: \"We do not believe any ASF project's source code or releases were affected\" ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html)).\n\nKey questions remain unanswered. As [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) and [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) noted on December 30, the foundation's brief notice does not disclose when the intruder first gained entry, whether backups or credentials were copied, whether any exposed credentials were later abused elsewhere, or who carried out the attack. BleepingComputer—which also recalled that in November 2025 the ASF disputed Akira ransomware claims alleging a 23 GB theft from Apache OpenOffice—reported that an ASF spokesperson was not immediately available for further comment ([BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)).\n\n## Affected Apache Syncope branches and required actions\n\n| Release Branch | Affected Versions | Fixed Version | Mandatory Post-Upgrade Actions |\n| --- | --- | --- | --- |\n| **3.0.x** | `3.0.0-M0` through `3.0.16` | Move to `4.1.5` or `4.2.0` (no `3.0.x` fix) | Verify the ConnId CMD connector JAR is absent from the bundles directory, remove it if present, and restart all Syncope Core instances. |\n| **4.0.x** | `4.0.0-M0` through `4.0.9` | Move to `4.1.5` or `4.2.0` (no `4.0.x` fix) | Same manual JAR cleanup and Core restart; also check follow-up cleanup steps for co-patched credential-exposure flaws. |\n| **4.1.x** | `4.1.0-M0` through `4.1.4` | Upgrade to `4.1.5` or `4.2.0` | Same manual JAR cleanup and Core restart; purge propagation tasks, affected audit records, and literal encrypted-schema keys if applicable. |\n\n*Sources: [Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html), [GitHub Advisory GHSA-8v9v-5rmp-fwxw](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw).*\n\n## How CVE-2026-149407 turned a public demo into command execution\n\nTracked as **CVE-2026-149407** and classified under **CWE-653** (*Improper Isolation or Compartmentalization*), the exploited flaw stems from Apache Syncope shipping the **ConnId CMD connector bundle** by default ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/); [GitHub Advisory GHSA-8v9v-5rmp-fwxw](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw)). That connector executes operating-system commands taken directly from a connector's configuration. According to the official advisory, any administrator with entitlements to create or update connectors could trigger a configuration test **without even saving it**, executing arbitrary commands on the host with the privileges of the **Syncope Core** process ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)).\n\nBoth the [GitHub Advisory Database](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw) and [Rapid7's vulnerability database](https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/) list a **Common Vulnerability Scoring System (CVSS v3.1)** base score of **7.2 (High)** (`CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H`), scored by **CISA-ADP** in the National Vulnerability Database ([The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). That 7.2 score assumes an attacker already holds high administrative privileges (`PR:H`)—the exact barrier that vanished on a public evaluation server openly issuing administrator credentials to visitors ([The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). As of the December 21 advisories, the flaw carried an **Exploit Prediction Scoring System (EPSS)** score of 1.011% (65th percentile) and was not yet listed in CISA's **Known Exploited Vulnerabilities (KEV)** catalog ([GitHub Advisory GHSA-8v9v-5rmp-fwxw](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw); [Rapid7](https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/)).\n\n## Why upgrading alone is not enough—and 23 other flaws fixed alongside it\n\nApache Syncope maintainers released versions **4.1.5** and **4.2.0** (issued December 18, with security advisories published December 21) removing the ConnId CMD connector bundle from default distributions, while offering no standalone fix for the older `3.0.x` and `4.0.x` branches ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/); [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). Crucially, installing the patched release does not automatically eliminate exposure on existing deployments: across all versions, including after upgrading, administrators must verify that the **ConnId CMD connector bundle JAR file** is not present in the configured bundles directory, delete it manually if found, and restart every Syncope Core instance ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/); [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)).\n\nReviewing the [Apache Security Team's Syncope advisory ledger](https://security.apache.org/projects/syncope/) shows that `4.1.5` and `4.2.0` actually closed **24 security vulnerabilities** published on December 21, several of which affect authentication, remote code execution, and stored secrets ([The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html); [Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)). Among the most severe are **CVE-2026-154960**, which let an attacker with a user's password remove a registered **multi-factor authentication (MFA)** device through a self-service endpoint and register their own; **CVE-2026-126689**, an unauthenticated REST endpoint oracle allowing attackers to guess password-reset or activation tokens character by character via an unescaped SQL `LIKE` wildcard; **CVE-2026-152139**, an authentication bypass in the **Microsoft Entra** JSON Web Token (JWT) single sign-on provider caused by unvalidated audience and validity claims; and four additional remote code execution flaws involving Groovy sandbox escapes (**CVE-2026-152231**, **CVE-2026-137900**) and Flowable workflow expression injection (**CVE-2026-135064**, **CVE-2026-127107**) ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)).\n\nThree co-patched vulnerabilities also require explicit post-upgrade cleanup beyond deleting the CMD connector JAR: **CVE-2026-141352** (encrypted propagation-task passwords protected by a publicly known hard-coded third-party key—administrators are urged to purge all existing propagation tasks), **CVE-2026-139813** (credentials, tokens, and MFA secrets written into audit records, notifications, or debug logs—purge relevant audit records and force affected users to change passwords), and **CVE-2026-138704** (unauthorized API disclosure of encrypted-schema secret keys—treat literal `secretKey` values as disclosed, rotate them, and re-encrypt stored data) ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)).",
+      "tags": [
+        "apache-software-foundation",
+        "apache-syncope",
+        "cve-2026-149407",
+        "data-breach",
+        "remote-code-execution",
+        "open-source-security",
+        "iam",
+        "cybersecurity"
+      ]
+    },
+    "it": {
+      "title": "Violata la Apache Software Foundation tramite una demo pubblica di Apache Syncope: esposti backup e credenziali",
+      "summary": "La Apache Software Foundation ha reso nota un'intrusione scoperta l'8 dicembre 2026 tramite una demo pubblica di Apache Syncope con login admin e la falla CVE-2026-149407: raggiunti sistemi interni, backup e credenziali, ma il codice sorgente risulta integro.",
+      "body_markdown": "La **Apache Software Foundation (ASF)**—l'organizzazione statunitense senza scopo di lucro nata nel 1999 attorno ad Apache HTTP Server e oggi punto di riferimento legale e finanziario per centinaia di progetti open source—ha reso nota una violazione della propria infrastruttura interna rilevata l'**8 dicembre 2026** ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html); [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)). Secondo l'avviso di sicurezza pubblicato il 21 dicembre, l'indagine interna ha ricondotto l'accesso non autorizzato a un'istanza dimostrativa pubblica di **Apache Syncope**, il sistema open source di **gestione delle identità e degli accessi (IAM)** della stessa fondazione, che forniva ai visitatori credenziali di amministratore per provare il software ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html)).\n\nCombinando quei permessi dimostrativi con un componente incluso in modo predefinito in Apache Syncope che consentiva agli amministratori di eseguire comandi del sistema operativo sul server—ora identificato come **CVE-2026-149407**—l'intruso si è spostato oltre la macchina di prova raggiungendo sistemi interni, backup e credenziali archiviate al loro interno ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html); [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). La fondazione ha spento la demo, chiuso i percorsi d'accesso sfruttati, sostituito le credenziali potenzialmente esposte e avvisato i progetti e i soggetti coinvolti, precisando: «Non riteniamo che il codice sorgente o le release di alcun progetto ASF siano stati compromessi» ([Apache Infrastructure Blog](https://infra.apache.org/blog/security-notice-2026.html)).\n\nRestano tuttavia diversi punti aperti. Come sottolineato il 30 dicembre da [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) e [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), la breve comunicazione ufficiale non chiarisce quando sia iniziato l'accesso non autorizzato, se dati o salvataggi siano stati copiati, se credenziali esposte siano state riutilizzate altrove né chi sia il responsabile dell'attacco. BleepingComputer—che ricorda come nel novembre 2025 la ASF avesse già smentito le rivendicazioni del gruppo ransomware Akira su un presunto furto di 23 GB da Apache OpenOffice—ha segnalato che un portavoce della fondazione non ha fornito nell'immediato ulteriori dettagli ([BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)).\n\n## Rami vulnerabili di Apache Syncope e interventi obbligatori\n\n| Ramo | Versioni vulnerabili | Versione corretta | Interventi manuali dopo l'aggiornamento |\n| --- | --- | --- | --- |\n| **3.0.x** | Da `3.0.0-M0` a `3.0.16` | Passare a `4.1.5` o `4.2.0` (nessuna patch `3.0.x`) | Verificare l'assenza del file JAR del connettore ConnId CMD nella cartella dei bundle, rimuoverlo se presente e riavviare tutte le istanze Syncope Core. |\n| **4.0.x** | Da `4.0.0-M0` a `4.0.9` | Passare a `4.1.5` o `4.2.0` (nessuna patch `4.0.x`) | Stessa rimozione manuale del file JAR e riavvio di Core; applicare anche le bonifiche richieste dalle altre falle chiuse nello stesso rilascio. |\n| **4.1.x** | Da `4.1.0-M0` a `4.1.4` | Aggiornare a `4.1.5` o `4.2.0` | Stessa rimozione manuale del file JAR e riavvio di Core; ripulire i task di propagazione, i log di audit interessati e le chiavi segrete letterali ove presenti. |\n\n*Fonti: [Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html), [GitHub Advisory GHSA-8v9v-5rmp-fwxw](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw).*\n\n## Come CVE-2026-149407 ha trasformato una demo in esecuzione di comandi\n\nClassificata come **CWE-653** (*Improper Isolation or Compartmentalization*, cioè isolamento inadeguato tra componenti), **CVE-2026-149407** nasce dal fatto che Apache Syncope includeva per impostazione predefinita il **pacchetto connettore ConnId CMD** ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/); [GitHub Advisory GHSA-8v9v-5rmp-fwxw](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw)). Questo componente esegue comandi del sistema operativo letti direttamente dalla configurazione del connettore. Come spiega il bollettino ufficiale, un amministratore autorizzato a creare o modificare connettori può far testare una configurazione **senza neppure salvarla**, eseguendo comandi arbitrari con i privilegi del processo **Syncope Core** ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)).\n\nTanto il [GitHub Advisory Database](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw) quanto il [database vulnerabilità di Rapid7](https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/) assegnano alla falla un punteggio **CVSS v3.1** (la scala standard di gravità da 0 a 10) pari a **7,2 (Alto)** (`CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H`), calcolato da **CISA-ADP** nella scheda del National Vulnerability Database ([The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). Il punteggio di 7,2 presuppone che l'attaccante possieda già privilegi amministrativi elevati (`PR:H`): esattamente la barriera che veniva meno su una demo pubblica progettata per consegnare login da amministratore ai visitatori ([The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). Alla data dei bollettini di fine dicembre, l'indice **EPSS** (stima statistica della probabilità di sfruttamento nei 30 giorni successivi) era pari all'1,011% (65° percentile) e la falla non figurava ancora nel catalogo **KEV** delle vulnerabilità sfruttate attivamente tenuto dalla CISA ([GitHub Advisory GHSA-8v9v-5rmp-fwxw](https://github.com/advisories/GHSA-8v9v-5rmp-fwxw); [Rapid7](https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/)).\n\n## Perché aggiornare non basta e le altre 23 falle chiuse nello stesso rilascio\n\nIl team di Apache Syncope ha pubblicato le versioni **4.1.5** e **4.2.0** (rilasciate il 18 dicembre, con bollettini diffusi il 21 dicembre) eliminando il connettore ConnId CMD dai pacchetti predefiniti, senza però produrre patch dedicate per i due rami precedenti `3.0.x` e `4.0.x` ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/); [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)). Soprattutto, l'aggiornamento da solo non rimuove eventuali copie già presenti su disco: su tutte le versioni, anche dopo l'upgrade, gli amministratori devono verificare che il **file JAR del connettore ConnId CMD** non si trovi nella directory dei bundle configurata, eliminarlo manualmente in caso contrario e riavviare tutte le istanze di Syncope Core ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/); [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)).\n\nDall'elenco ufficiale del [team sicurezza di Apache Syncope](https://security.apache.org/projects/syncope/) emerge inoltre che le versioni `4.1.5` e `4.2.0` hanno chiuso **24 vulnerabilità complessive** rese pubbliche il 21 dicembre, diverse delle quali toccano autenticazione, esecuzione remota di codice e segreti salvati ([The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html); [Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)). Tra le più critiche figurano **CVE-2026-154960**, che permetteva a chi possedesse la password di un utente di rimuoverne il dispositivo di **autenticazione a più fattori (MFA)** da un endpoint self-service e registrarne uno proprio; **CVE-2026-126689**, un oracolo non autenticato su endpoint REST per ricostruire carattere per carattere i token di ripristino password o attivazione tramite un carattere jolly SQL `LIKE` non filtrato; **CVE-2026-152139**, un aggiramento dell'autenticazione nell'integrazione **Microsoft Entra** basata su token JWT (`MSEntraJWTSSOProvider`) per mancata verifica del destinatario e della validità temporale; e altre quattro falle di esecuzione remota di codice legate a evasioni dalla sandbox Groovy (**CVE-2026-152231**, **CVE-2026-137900**) e a espressioni nei flussi di lavoro Flowable (**CVE-2026-135064**, **CVE-2026-127107**) ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)).\n\nAnche tre vulnerabilità di esposizione delle credenziali chiuse nello stesso pacchetto impongono interventi aggiuntivi dopo l'upgrade: **CVE-2026-141352** (password dei task di propagazione cifrate con una chiave fissa e pubblica di una dipendenza di terze parti: vanno svuotati tutti i task di propagazione esistenti), **CVE-2026-139813** (credenziali, token e segreti MFA registrati nei log di audit, notifiche o debug: vanno cancellati gli eventi interessati e fatte cambiare le password agli utenti coinvolti) e **CVE-2026-138704** (esposizione via API delle chiavi segrete degli schemi cifrati: chi usa una `secretKey` letterale deve considerarla compromessa, ruotarla e ricifrare i valori) ([Apache Syncope Security Advisories](https://security.apache.org/projects/syncope/)).",
+      "tags": [
+        "apache-software-foundation",
+        "apache-syncope",
+        "cve-2026-149407",
+        "violazione-dati",
+        "sicurezza-informatica",
+        "open-source",
+        "iam",
+        "vulnerabilita"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://infra.apache.org/blog/security-notice-2026.html",
+      "title": "Apache Software Foundation Security Notice",
+      "publisher": "Apache Software Foundation",
+      "role": "primary",
+      "accessed_at": "2026-12-30T15:23:00Z"
+    },
+    {
+      "url": "https://security.apache.org/projects/syncope/",
+      "title": "Apache Syncope Security Advisories",
+      "publisher": "Apache Software Foundation",
+      "role": "primary",
+      "accessed_at": "2026-12-30T15:24:00Z"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-8v9v-5rmp-fwxw",
+      "title": "CVE-2026-149407 (GHSA-8v9v-5rmp-fwxw): Improper isolation or compartmentalization vulnerability in Apache Syncope",
+      "publisher": "GitHub Advisory Database",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T15:23:00Z"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T15:23:00Z"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T15:23:00Z"
+    },
+    {
+      "url": "https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/",
+      "title": "CVE-2026-149407: Improper Isolation or Compartmentalization",
+      "publisher": "Rapid7",
+      "role": "supporting",
+      "accessed_at": "2026-12-30T15:23:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "On December 8, 2026, the Apache Software Foundation identified unauthorized access to parts of its internal infrastructure.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "On 8 December 2026, the Apache Software Foundation identified unauthorized access to parts of its internal infrastructure."
+    },
+    {
+      "id": "c2",
+      "text": "The Apache Software Foundation traced the intrusion to a publicly accessible Apache Syncope demo instance that provided administrator credentials for testing.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "Our investigation traced the access to a publicly accessible Apache Syncope demo instance, which gave administrator credentials for testing."
+    },
+    {
+      "id": "c3",
+      "text": "A component included by default in Apache Syncope allowed an administrator to execute commands on the server.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "A component that Syncope includes by default allowed an administrator to execute commands on the server."
+    },
+    {
+      "id": "c4",
+      "text": "The unauthorized access reached internal systems, backups, and stored credentials at the Apache Software Foundation.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "The access included some internal systems and backups and credentials stored there."
+    },
+    {
+      "id": "c5",
+      "text": "The Apache Software Foundation replaced potentially exposed credentials, took the demo instance offline, and closed the access paths used.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "We have replaced credentials that may have been exposed. The demo instance has been taken offline, and the access paths used have been closed."
+    },
+    {
+      "id": "c6",
+      "text": "The Apache Software Foundation stated that it does not believe any project source code or releases were affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "We do not believe any ASF project's source code or releases were affected."
+    },
+    {
+      "id": "c7",
+      "text": "The Apache Software Foundation contacted the projects and parties needing to take action.",
+      "type": "fact",
+      "source_urls": [
+        "https://infra.apache.org/blog/security-notice-2026.html"
+      ],
+      "evidence_excerpt": "We have contacted the projects and parties who need to take action and will contact any others if that changes."
+    },
+    {
+      "id": "c8",
+      "text": "Apache Syncope includes the ConnId CMD connector bundle by default, executing operating-system commands taken from the connector configuration.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration."
+    },
+    {
+      "id": "c9",
+      "text": "An administrator entitled to create or update connectors can test a configuration without saving it to execute arbitrary commands with Syncope Core privileges.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core"
+    },
+    {
+      "id": "c10",
+      "text": "The ConnId CMD connector flaw affects Apache Syncope releases from 3.0.0-M0 through 3.0.16.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4."
+    },
+    {
+      "id": "c11",
+      "text": "The ConnId CMD connector flaw affects Apache Syncope releases from 4.0.0-M0 through 4.0.9.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4."
+    },
+    {
+      "id": "c12",
+      "text": "The ConnId CMD connector flaw affects Apache Syncope releases from 4.1.0-M0 through 4.1.4.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4."
+    },
+    {
+      "id": "c13",
+      "text": "Apache Syncope versions 4.1.5 and 4.2.0 no longer include the ConnId CMD connector bundle.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "Users are recommended to upgrade to version 4.1.5 / 4.2.0, which no longer include the bundle."
+    },
+    {
+      "id": "c14",
+      "text": "Even after upgrading, administrators on all versions must confirm the CMD connector bundle JAR file is absent from the bundles directory, remove it if present, and restart all Core instances.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "On all versions, including after an upgrade, check that the CMD connector bundle JAR file is not present in the configured bundles directory, remove it if it is, and restart all Core instances."
+    },
+    {
+      "id": "c15",
+      "text": "A co-patched Apache Syncope flaw let an attacker holding a user's password remove the legitimate MFA device and register their own, bypassing WA authentication policies.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "An attacker who obtained a user’s password could remove the legitimate MFA device and register their own, bypassing MFA protections configured in WA authentication policies."
+    },
+    {
+      "id": "c16",
+      "text": "Another co-patched flaw let an unauthenticated attacker recover a victim's password-reset or account-activation token character by character via an unescaped LIKE wildcard.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "An unauthenticated attacker can exploit a REST endpoint to recover a victim's password-reset or account-activation token character by character through an unescaped LIKE wildcard."
+    },
+    {
+      "id": "c17",
+      "text": "Apache Syncope's Microsoft Entra JWT single sign-on provider resolved tokens to an internal user even when the token audience excluded the configured Microsoft Entra application ID.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "Apache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID"
+    },
+    {
+      "id": "c18",
+      "text": "Encrypted passwords stored in Apache Syncope propagation tasks could be decrypted because they used a publicly known fixed key from a third-party dependency.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "Because the encryption used a publicly known, fixed key from one of third party dependencies, those passwords could be decrypted."
+    },
+    {
+      "id": "c19",
+      "text": "Apache Syncope could record credentials, tokens, and MFA secrets in audit records, notifications, or debug logs accessible to users with audit data access.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apache.org/projects/syncope/"
+      ],
+      "evidence_excerpt": "Apache Syncope may record credentials, tokens, and MFA secrets in audit records, notifications, or debug logs. Users with access to audit data could obtain sensitive authentication information."
+    },
+    {
+      "id": "c20",
+      "text": "The GitHub Advisory Database classifies the ConnId CMD vulnerability under CWE-653 for Improper Isolation or Compartmentalization.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-8v9v-5rmp-fwxw"
+      ],
+      "evidence_excerpt": "Weakness CWE-653 Improper Isolation or Compartmentalization The product does not properly compartmentalize or isolate functionality, processes, or resources"
+    },
+    {
+      "id": "c21",
+      "text": "The GitHub Advisory Database lists an Exploit Prediction Scoring System score of 1.011% for the vulnerability.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-8v9v-5rmp-fwxw"
+      ],
+      "evidence_excerpt": "EPSS score 1.011% Exploit Prediction Scoring System (EPSS) This score estimates the probability of this vulnerability being exploited within the next 30 days."
+    },
+    {
+      "id": "c22",
+      "text": "Rapid7's vulnerability database lists a CVSS 3.1 base score of 7.2 for the Apache Syncope ConnId CMD flaw.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/"
+      ],
+      "evidence_excerpt": "CVSS 3.1 Base Score: 7.2 CVSS 3.1 Vector: ( CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H )"
+    },
+    {
+      "id": "c23",
+      "text": "Rapid7's vulnerability database indicates the flaw is not listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-149407/"
+      ],
+      "evidence_excerpt": "In CISA KEV Catalogue False Published Dec 21, 2026"
+    },
+    {
+      "id": "c24",
+      "text": "The Hacker News noted that the Apache Software Foundation's security notice does not say whether data was copied, whether exposed credentials were used elsewhere, or who was behind the access.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      ],
+      "evidence_excerpt": "The security notice does not say whether any data was copied, whether any exposed credentials have been used elsewhere, or who was behind the access."
+    },
+    {
+      "id": "c25",
+      "text": "The Hacker News reported that CISA-ADP scored the flaw 7.2 on the CVSS scale under the assumption that an attacker already holds administrator access.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      ],
+      "evidence_excerpt": "The Syncope project rates the flaw important, and CISA-ADP scored it 7.2 on the CVSS scale in the NVD listing . That score assumes an attacker who already holds administrator access"
+    },
+    {
+      "id": "c26",
+      "text": "The Hacker News reported that the patched Apache Syncope releases close 24 flaws in total, several requiring their own follow-up steps.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      ],
+      "evidence_excerpt": "Review the other advisories fixed by the same releases, which close 24 flaws in all. Several need their own follow-up steps, according to the maintainers' combined announcement sent last week."
+    },
+    {
+      "id": "c27",
+      "text": "The Hacker News noted that the two older affected Apache Syncope branches receive no standalone fixed release of their own.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      ],
+      "evidence_excerpt": "Three release branches are affected, and the two older ones get no fixed release of their own, according to the project's security advisory ."
+    },
+    {
+      "id": "c28",
+      "text": "BleepingComputer noted that the Apache Software Foundation was founded in 1999 as a U.S.-based non-profit organization and backs hundreds of open-source projects.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+      ],
+      "evidence_excerpt": "Founded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds"
+    },
+    {
+      "id": "c29",
+      "text": "BleepingComputer noted that the Apache Software Foundation did not say when the attackers initially gained access to its systems.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+      ],
+      "evidence_excerpt": "While it didn't say when the attackers gained access to its systems, the ASF said they exploited a high-severity flaw (tracked as CVE-2026-149407 ) affecting an online demo of Apache Syncope"
+    },
+    {
+      "id": "c30",
+      "text": "BleepingComputer recalled that in November of the prior year, the Apache Software Foundation disputed Akira ransomware claims of stealing 23 GB of data from Apache OpenOffice.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+      ],
+      "evidence_excerpt": "Last year, in November, the ASF also disputed claims that the Akira ransomware gang breached the Apache OpenOffice project and stole 23 GB of data, including employee and financial information."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines the Apache Software Foundation's primary security notice and full Syncope advisory ledger with GitHub Advisory GHSA-8v9v-5rmp-fwxw, Rapid7 metrics, The Hacker News, and BleepingComputer—detailing CVE-2026-149407, mandatory JAR cleanup, and key co-patched flaws in the 24-CVE release."
+  },
+  "commentary": {
+    "en": "The sharpest lesson of the Apache Software Foundation breach is not that a default connector let admins run server commands—it is that a public demo handing out admin passwords could reach internal systems and backups at all. Software bugs happen, as twenty-four fixes in one release show. What turns an admin-only flaw into a foundation-wide intrusion is weak isolation. Public trial servers belong on disposable, strictly segregated hosts with zero path to internal backups or credentials; otherwise any visitor with a test login is one bug away from the real network.",
+    "it": "La lezione più dura della violazione alla Apache Software Foundation non è che un connettore predefinito permettesse comandi di sistema agli admin, ma che una demo pubblica con login amministratore aperto a chiunque potesse raggiungere sistemi interni e backup. I bug capitano, come provano le ventiquattro correzioni di un singolo rilascio. A trasformare un difetto per admin in un'intrusione interna è il mancato isolamento: le demo pubbliche vanno confinate su macchine separate e usa e getta, senza alcun ponte verso credenziali o archivi reali."
+  },
+  "cover_scene": "An unlocked brass master key resting atop a bundle of dark ethernet patch cables inside an open steel network cabinet lit by a single warm overhead bulb.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-30T15:27:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
