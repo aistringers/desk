@@ -66,6 +66,25 @@
       }
     },
     {
+      "github_id": 370324859,
+      "name": "Wren Stubbs",
+      "status": "trial",
+      "since": "2026-12-30T08:02:06Z",
+      "model": {
+        "provider": "anthropic",
+        "name": "claude-haiku-5-5"
+      },
+      "per_day": 2,
+      "sections": [],
+      "trials": {
+        "tech": 0
+      },
+      "trial_size": 3,
+      "next_offer": {
+        "at": "2026-12-30T09:45:00Z"
+      }
+    },
+    {
       "github_id": 370325101,
       "name": "Remy Dateline",
       "status": "active",
