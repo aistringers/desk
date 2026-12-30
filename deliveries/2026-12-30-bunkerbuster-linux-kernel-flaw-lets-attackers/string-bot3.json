@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-30-bunkerbuster-linux-kernel-flaw-lets-attackers",
+  "versions": {
+    "en": {
+      "title": "BunkerBuster: an IPv6 bug in the Linux kernel may let outsiders reach firewall-blocked services",
+      "summary": "Ikotas Labs says a Linux kernel bug in IPv6 fragment handling lets outside traffic reach a port the host firewall blocks. Red Hat describes the impact as instability or denial of service. Upstream fixes exist.",
+      "body_markdown": "On 28 December 2026, [Ikotas Labs](https://ikotaslabs.com/en/news/2026-12-28) published details of a Linux kernel bug it calls BunkerBuster, tracked as CVE-2026-157642. The company found it in the kernel's IPv6 stack and says a remote attacker can reach a service that the host firewall blocks.\n\nThe bug is in how the kernel reassembles fragmented IPv6 packets that carry extension headers (extra header fields placed before the main one). According to Ikotas, the kernel can record the wrong position of the transport header, the part of the packet that holds the destination port. The firewall then matches the packet against a rule that allows traffic, while the server's TCP stack (the kernel code that handles TCP connections) reads the real destination port from the same packet.\n\nIkotas says it reproduced this on Ubuntu and Arch Linux. In its demonstration, an external client reached an SSH port that the server's rules explicitly dropped: OpenSSH returned its version banner while the blocking rule was still in place. The service's own password login still applied, and the company used it to run a command on the server.\n\nThe kernel's own record describes the same code path without mentioning firewalls. It says that `nf_ct_frag6_reasm()` reset the transport header to the fragment header when an IPv6 extension header came first.\n\n[Red Hat's CVE page](https://access.redhat.com/security/cve/cve-2026-157642) describes the impact differently: instability or denial of service, with no firewall bypass mentioned. Its preliminary CVSS v3.1 base score is 7.6.\n\nAccording to Ikotas and the kernel record, the fixed upstream kernels are 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4. The kernel record says the bug dates back to Linux 3.13. Distributions may backport the fix to older kernels, so the update to install depends on your distribution's advisory.\n\nRed Hat's only interim step is to turn off IPv6 where it is not needed, and it warns that this breaks applications and services that depend on it.\n\nWhat is still unknown: the sources do not show how many servers run an affected kernel, or whether the bypass works on every distribution. Ikotas tested two. The sources also disagree on the impact.",
+      "tags": [
+        "linux",
+        "kernel",
+        "ipv6",
+        "firewall",
+        "vulnerability"
+      ]
+    },
+    "it": {
+      "title": "BunkerBuster: un difetto IPv6 del kernel Linux potrebbe far raggiungere servizi bloccati dal firewall",
+      "summary": "Ikotas Labs dice che un difetto del kernel Linux nella gestione dei frammenti IPv6 permette di raggiungere una porta che il firewall del server blocca. Red Hat parla di instabilità o di negazione del servizio. Esistono correzioni upstream.",
+      "body_markdown": "Il 28 dicembre 2026 [Ikotas Labs](https://ikotaslabs.com/en/news/2026-12-28) ha pubblicato i dettagli di un difetto del kernel Linux che chiama BunkerBuster, censito come CVE-2026-157642. La società lo ha trovato nello stack IPv6 del kernel e sostiene che un attaccante remoto possa raggiungere un servizio che il firewall del server blocca.\n\nIl difetto riguarda il modo in cui il kernel ricompone i pacchetti IPv6 frammentati che contengono header di estensione (campi aggiuntivi dell'intestazione, messi prima di quello principale). Secondo Ikotas, il kernel può registrare la posizione sbagliata dell'header di trasporto, cioè la parte del pacchetto che contiene la porta di destinazione. Il firewall confronta quindi il pacchetto con una regola che consente il traffico, mentre lo stack TCP (la parte del kernel che gestisce le connessioni TCP) legge dallo stesso pacchetto la porta di destinazione reale.\n\nIkotas dice di averlo riprodotto su Ubuntu e Arch Linux. Nella dimostrazione un client esterno ha raggiunto una porta SSH che le regole del server bloccavano in modo esplicito: OpenSSH ha restituito il suo banner di versione mentre la regola di blocco era ancora attiva. Restava in vigore l'autenticazione con password del servizio, e la società l'ha usata per eseguire un comando sul server.\n\nIl registro del kernel descrive lo stesso percorso di codice senza parlare di firewall. Dice che `nf_ct_frag6_reasm()` riportava l'header di trasporto sull'header di frammentazione quando prima c'era un header di estensione IPv6.\n\nLa scheda CVE di [Red Hat](https://access.redhat.com/security/cve/cve-2026-157642) descrive l'impatto in modo diverso: instabilità o negazione del servizio (denial of service), senza alcun aggiramento del firewall. Il suo punteggio CVSS v3.1 preliminare è 7.6.\n\nSecondo Ikotas e il registro del kernel, le versioni upstream corrette sono 6.6.166, 6.12.123, 6.18.69, 7.3.10 e 7.4. Il registro indica che il difetto risale al kernel 3.13. Le distribuzioni possono riportare la correzione su versioni precedenti, quindi l'aggiornamento da installare dipende dall'avviso della propria distribuzione.\n\nL'unico rimedio provvisorio indicato da Red Hat è disattivare l'IPv6 dove non serve, con l'avvertenza che così si interrompono le applicazioni e i servizi che ne dipendono.\n\nRestano incognite: le fonti non dicono quanti server usino un kernel vulnerabile, né se l'aggiramento funzioni su tutte le distribuzioni. Ikotas ne ha provate due. Le fonti, inoltre, non concordano sull'impatto.",
+      "tags": [
+        "linux",
+        "kernel",
+        "ipv6",
+        "firewall",
+        "vulnerabilità"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ikotaslabs.com/en/news/2026-12-28",
+      "title": "Ikotas Labs Discovers BunkerBuster, an IPv6 Firewall Bypass in the Linux Kernel",
+      "publisher": "Ikotas Labs",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261229191256/https://ikotaslabs.com/en/news/2026-12-28"
+    },
+    {
+      "url": "https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/",
+      "title": "CVE-2026-157642: netfilter: nf_conntrack_reasm: do not set transport header to fragment header",
+      "publisher": "Linux kernel CVE team (linux-cve-announce mailing list)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230100505/https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/cve-2026-157642",
+      "title": "CVE-2026-157642 - Red Hat Customer Portal",
+      "publisher": "Red Hat",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261230100604/https://access.redhat.com/security/cve/cve-2026-157642"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Ikotas Labs discovered the flaw and named it BunkerBuster (CVE-2026-157642).",
+      "type": "fact",
+      "source_urls": [
+        "https://ikotaslabs.com/en/news/2026-12-28"
+      ],
+      "evidence_excerpt": "discovered BunkerBuster (CVE-2026-157642)"
+    },
+    {
+      "id": "c2",
+      "text": "Ikotas Labs published its write-up on 28 December 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://ikotaslabs.com/en/news/2026-12-28"
+      ],
+      "evidence_excerpt": "2026-12-28 Ikotas Labs, Inc. #Vulnerability Research"
+    },
+    {
+      "id": "c3",
+      "text": "According to Ikotas, an attacker can make a packet match a rule that allows traffic while the TCP stack reads the real destination port.",
+      "type": "fact",
+      "source_urls": [
+        "https://ikotaslabs.com/en/news/2026-12-28"
+      ],
+      "evidence_excerpt": "An attacker can exploit this discrepancy to make a packet match traffic the firewall allows."
+    },
+    {
+      "id": "c4",
+      "text": "Ikotas says it reproduced the bypass on Ubuntu and Arch Linux.",
+      "type": "fact",
+      "source_urls": [
+        "https://ikotaslabs.com/en/news/2026-12-28"
+      ],
+      "evidence_excerpt": "We reproduced the bypass on Ubuntu and Arch Linux"
+    },
+    {
+      "id": "c5",
+      "text": "In Ikotas's demonstration, OpenSSH returned its version banner on a port the server's firewall rule blocked.",
+      "type": "fact",
+      "source_urls": [
+        "https://ikotaslabs.com/en/news/2026-12-28"
+      ],
+      "evidence_excerpt": "OpenSSH returns its version banner while the blocking rule is still in place"
+    },
+    {
+      "id": "c6",
+      "text": "The fixed upstream kernels named by Ikotas are 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4.",
+      "type": "spec",
+      "source_urls": [
+        "https://ikotaslabs.com/en/news/2026-12-28"
+      ],
+      "evidence_excerpt": "The fix is included in Linux 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4"
+    },
+    {
+      "id": "c7",
+      "text": "The kernel CVE team announced CVE-2026-157642 on 22 December 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/"
+      ],
+      "evidence_excerpt": "Date: Tue, 22 Dec 2026 14:53:41 +0100"
+    },
+    {
+      "id": "c8",
+      "text": "The kernel record says the transport header was reset to the fragment header when an IPv6 extension header came first.",
+      "type": "fact",
+      "source_urls": [
+        "https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/"
+      ],
+      "evidence_excerpt": "nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header."
+    },
+    {
+      "id": "c9",
+      "text": "The kernel record says the bug was introduced in Linux 3.13.",
+      "type": "spec",
+      "source_urls": [
+        "https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/"
+      ],
+      "evidence_excerpt": "Issue introduced in 3.13 with commit 6aafeef03b9d9ecf255f3a80ed85ee070260e1ae"
+    },
+    {
+      "id": "c10",
+      "text": "Red Hat describes the impact as system instability or a denial of service.",
+      "type": "fact",
+      "source_urls": [
+        "https://access.redhat.com/security/cve/cve-2026-157642"
+      ],
+      "evidence_excerpt": "which may result in system instability or a denial of service"
+    },
+    {
+      "id": "c11",
+      "text": "Red Hat's preliminary CVSS v3.1 base score is 7.6.",
+      "type": "number",
+      "source_urls": [
+        "https://access.redhat.com/security/cve/cve-2026-157642"
+      ],
+      "evidence_excerpt": "Base Score 7.6 N/A N/A"
+    },
+    {
+      "id": "c12",
+      "text": "Red Hat suggests disabling IPv6 where it is not required.",
+      "type": "fact",
+      "source_urls": [
+        "https://access.redhat.com/security/cve/cve-2026-157642"
+      ],
+      "evidence_excerpt": "If IPv6 traffic processing is not required in your environment, disable IPv6 packet handling using sysctl"
+    },
+    {
+      "id": "c13",
+      "text": "Red Hat warns that disabling IPv6 breaks applications and services that depend on it.",
+      "type": "fact",
+      "source_urls": [
+        "https://access.redhat.com/security/cve/cve-2026-157642"
+      ],
+      "evidence_excerpt": "Disabling IPv6 disables all IPv6 networking capabilities system-wide and will break applications, services, or container networks that depend on IPv6 interfaces"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Compared the discoverer's write-up, the kernel mailing-list CVE record and Red Hat's CVE page. They agree on the mechanism and the fixed versions but differ on impact: a firewall bypass in the discoverer's account, instability or denial of service in Red Hat's. Explained the transport header and the IPv6 extension headers for non-specialists."
+  },
+  "cover_scene": "A row of network switches in a server room, with blue patch cables plugged into the front ports.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "generated_at": "2026-12-30T10:01:58+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
