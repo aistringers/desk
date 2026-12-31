@@ -1,0 +1,468 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-princess-cruises-phishing-emails-use-real",
+  "versions": {
+    "en": {
+      "title": "Princess Cruises customers get scam emails with their real booking details",
+      "summary": "The messages demand payment, quote the right cabin and price, and passed the checks meant to stop forged senders. Princess is investigating but has not said how the scammers got the data.",
+      "body_markdown": "Customers of Princess Cruises are receiving fake payment requests that contain the real details of their trips. What makes them unusually hard to spot is that, according to [BleepingComputer](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/), they were sent from the cruise line's own internet domain and passed the standard checks that email services use to catch forgeries.\n\nThe campaign began on December 27. The emails say a payment did not go through and threaten to cancel the reservation unless the customer updates the payment method. One message, [quoted by TravelHost](https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html), claimed $5,520 was owed and set a deadline of December 29. Many recipients say they had [already paid in full](https://candidcruisetravel.com/princess-cruises-phishing-email-scam/).\n\n## What the emails know\n\nThe messages include the customer's full name, booking reference, sailing dates, cabin number, number of guests and the exact cost of the cruise. One customer told BleepingComputer that the amount even reflected a change made less than two weeks earlier.\n\nThe \"Update Payment Method\" button led to princesscruises-booking[.]com, a copy of the company's site built to steal credit card details. It has since been taken down. MalwareTips, a security site, found that the address had been [registered on December 27](https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/), the same day the emails arrived.\n\n## Why the sender's address proves nothing here\n\nThe sender appears as airfamilyassistance@princesscruises.com. Scammers often forge that line, so email services run three checks, known as SPF, DKIM and DMARC. Together they verify that a message really comes from a system allowed to write on behalf of that domain.\n\nThese emails passed all three, according to the technical data BleepingComputer examined. The site says this may mean that the attackers gained access to a system authorized to send Princess's email. That would not necessarily be a system run by Princess: MalwareTips notes that the company's list of approved senders also names outside services.\n\nNot every report agrees. Cruise Hive wrote that the email it described was [sent from the fake site](https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns), so there may be more than one version.\n\n## Where did the data come from?\n\nNobody has said. Princess confirmed that it is investigating, but did not answer BleepingComputer's questions about how the attackers got the reservation data.\n\nAn obvious suspect is the breach discovered in April at Carnival Corporation, Princess's parent company, which affected nearly six million people. An intruder had tricked an employee to get in. No link has been confirmed, and two details don't fit well:\n\n- [Carnival's notice](https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html) lists names, contact details, dates of birth and identity document numbers. It does not mention booking numbers, cabins or balances.\n- Several passengers say they got the emails for reservations made well after April.\n\nThere is a recent precedent. In October, customers of Norwegian Cruise Line, a different company, received [scam emails with real reservation details](https://www.cruisecritic.com/news/ncl-warns-guests-about-scam-emails). When the case emerged, that company had [not explained](https://cruiseparrot.com/norwegian-cruise-line-investigates-scam-emails-containing-real-passenger-booking-details/) how the scammers got them either.\n\n## What customers should do\n\nPrincess says it will never call, email or text to demand immediate payment, and never send an unsolicited payment link. A statement sent to travel agents told customers to disregard the email. The message from the company was not always so clear: TravelHost reports that one passenger who called was told the email was genuine but sent by mistake, and another that a hacker was responsible.\n\nIf you have a booking:\n\n- don't use links or phone numbers in the email, even if every detail is right;\n- type the company's address yourself and check the balance in your account, where [outstanding amounts are shown](https://www.princess.com/faq/pre-cruise);\n- if in doubt, call a number you already know to be genuine, or your travel agent;\n- if you entered your card details on the fake site, contact your bank or card issuer immediately.\n",
+      "tags": [
+        "Princess Cruises",
+        "phishing",
+        "Carnival Corporation",
+        "email security",
+        "cruises"
+      ]
+    },
+    "it": {
+      "title": "Princess Cruises, email truffa ai clienti con i dati veri delle prenotazioni",
+      "summary": "I messaggi chiedono di pagare, indicano cabina e prezzo giusti e hanno superato i controlli contro i mittenti falsi. La compagnia di crociere indaga, ma non dice come i truffatori abbiano avuto i dati.",
+      "body_markdown": "I clienti di Princess Cruises stanno ricevendo false richieste di pagamento che riportano i dati veri dei loro viaggi. A renderle particolarmente insidiose è un altro dettaglio: secondo [BleepingComputer](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) sono partite dal dominio internet della stessa compagnia di crociere e hanno superato i normali controlli con cui i servizi di posta scoprono i messaggi contraffatti.\n\nLa campagna è cominciata il 27 dicembre. Le email sostengono che un pagamento non è andato a buon fine e minacciano di annullare la prenotazione se il cliente non aggiorna il metodo di pagamento. Una di queste, [citata da TravelHost](https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html), reclamava 5.520 dollari entro il 29 dicembre. Molti destinatari dicono di aver [già saldato tutto](https://candidcruisetravel.com/princess-cruises-phishing-email-scam/).\n\n## Che cosa sanno le email\n\nI messaggi contengono nome e cognome del cliente, codice di prenotazione, date del viaggio, numero di cabina, numero di ospiti e costo esatto della crociera. Un cliente ha raccontato a BleepingComputer che l'importo teneva conto perfino di una modifica fatta meno di due settimane prima.\n\nIl pulsante per aggiornare il pagamento portava a princesscruises-booking[.]com, un'imitazione del sito della compagnia creata per rubare i dati delle carte di credito, che ora non è più in linea. Il sito di sicurezza MalwareTips ha scoperto che l'indirizzo era stato [registrato il 27 dicembre](https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/), il giorno stesso dell'arrivo delle email.\n\n## Perché qui il mittente non prova nulla\n\nCome mittente compare airfamilyassistance@princesscruises.com. È una riga che i truffatori falsificano spesso, e per questo i servizi di posta eseguono tre controlli, chiamati SPF, DKIM e DMARC. Insieme verificano che un messaggio provenga davvero da un sistema autorizzato a scrivere per conto di quel dominio.\n\nQueste email li hanno superati tutti e tre, stando ai dati tecnici esaminati da BleepingComputer. Secondo la testata, gli aggressori potrebbero quindi aver avuto accesso a un sistema abilitato a spedire la posta di Princess Cruises. Non per forza un sistema gestito dalla compagnia: MalwareTips fa notare che l'elenco dei mittenti approvati comprende anche servizi esterni.\n\nLe ricostruzioni non coincidono del tutto. Per Cruise Hive l'email di cui dà conto era [partita dal sito falso](https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns): è possibile che ne circolino più versioni.\n\n## Da dove vengono i dati?\n\nNessuno lo ha detto. Princess Cruises conferma di stare indagando, ma non ha risposto a BleepingComputer su come gli aggressori abbiano ottenuto i dati delle prenotazioni.\n\nViene da pensare alla violazione scoperta ad aprile in Carnival Corporation, la società che controlla Princess Cruises, che ha coinvolto quasi sei milioni di persone. L'intruso era entrato ingannando un dipendente. Nessun collegamento è stato confermato, e due elementi quadrano poco:\n\n- l'[avviso di Carnival](https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html) elenca nomi, recapiti, date di nascita e numeri di documenti d'identità. Non parla di codici di prenotazione, cabine o saldi;\n- diversi passeggeri dicono di aver ricevuto le email per prenotazioni fatte ben dopo aprile.\n\nC'è un precedente recente. A ottobre i clienti di un'altra compagnia, Norwegian Cruise Line, avevano ricevuto [email truffa con i dati veri delle prenotazioni](https://www.cruisecritic.com/news/ncl-warns-guests-about-scam-emails). Anche in quel caso, quando la vicenda è emersa, l'azienda [non aveva spiegato](https://cruiseparrot.com/norwegian-cruise-line-investigates-scam-emails-containing-real-passenger-booking-details/) come i truffatori li avessero avuti.\n\n## Che cosa devono fare i clienti\n\nPrincess Cruises assicura che non chiede mai pagamenti immediati per telefono, email o messaggio, e che non invia link di pagamento non richiesti. Una comunicazione mandata alle agenzie di viaggio invitava a ignorare l'email. Le risposte non sono state sempre così chiare: secondo TravelHost, a un passeggero che aveva telefonato è stato detto che il messaggio era autentico ma spedito per errore, a un altro che c'entrava un hacker.\n\nChi ha una prenotazione dovrebbe:\n\n- non usare i link o i numeri di telefono contenuti nell'email, anche se ogni dettaglio è giusto;\n- digitare da sé l'indirizzo della compagnia e controllare il saldo nel proprio account, dove [compaiono gli importi ancora dovuti](https://www.princess.com/faq/pre-cruise);\n- nel dubbio, chiamare un numero che sa essere autentico, oppure la propria agenzia di viaggi;\n- se ha inserito i dati della carta nel sito falso, avvisare subito la banca o l'emittente della carta.\n",
+      "tags": [
+        "Princess Cruises",
+        "phishing",
+        "Carnival Corporation",
+        "sicurezza della posta",
+        "crociere"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.princess.com/faq/pre-cruise",
+      "title": "Pre-cruise FAQ: Cruise Fraud Protection Guidance",
+      "publisher": "Princess Cruises",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261231114636/https://www.princess.com/faq/pre-cruise"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html",
+      "title": "Carnival Corporation Notice of Data Breach",
+      "publisher": "Carnival Corporation (PR Newswire)",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231114822/https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    },
+    {
+      "url": "https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/",
+      "title": "Princess Cruises Payment Incomplete Email Scam: Real Cabin, Fake Pay Link",
+      "publisher": "MalwareTips",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231114911/https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/"
+    },
+    {
+      "url": "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/",
+      "title": "Princess Cruises passengers targeted by phishing emails containing real booking details",
+      "publisher": "Candid Cruise and Travel",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231115000/https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+    },
+    {
+      "url": "https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns",
+      "title": "Princess Cruises Payment Emails Raise Data Breach Concerns",
+      "publisher": "Cruise Hive (via NewsBreak)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231115046/https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns"
+    },
+    {
+      "url": "https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html",
+      "title": "Princess Cruises guests should not trust this urgent email",
+      "publisher": "TravelHost (via Yahoo Travel)",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231115125/https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html"
+    },
+    {
+      "url": "https://www.cruisecritic.com/news/ncl-warns-guests-about-scam-emails",
+      "title": "Norwegian Cruise Line Warns Guests About Scam Emails Containing Reservation Details",
+      "publisher": "Cruise Critic",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231114307/https://www.cruisecritic.com/news/ncl-warns-guests-about-scam-emails"
+    },
+    {
+      "url": "https://cruiseparrot.com/norwegian-cruise-line-investigates-scam-emails-containing-real-passenger-booking-details/",
+      "title": "Norwegian Cruise Line Investigates Scam Emails Containing Real Passenger Booking Details",
+      "publisher": "Cruise Parrot",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231115235/https://cruiseparrot.com/norwegian-cruise-line-investigates-scam-emails-containing-real-passenger-booking-details/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The phishing campaign began on December 27.",
+      "type": "date",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "The phishing campaign began on December 27, with numerous Princess Cruises customers reporting on Reddit and social media"
+    },
+    {
+      "id": "c2",
+      "text": "The emails warned that cruise reservations would be canceled unless customers updated their payment information.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "warning that their cruise reservations would be canceled unless they updated their payment information"
+    },
+    {
+      "id": "c3",
+      "text": "The emails contain customers' full names, booking references, sailing dates, cabin numbers, number of guests and the exact cost of their cruises.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "including customers' full names, booking references, sailing dates, cabin numbers, number of guests, and the exact cost of their cruises"
+    },
+    {
+      "id": "c4",
+      "text": "One customer said the amount in the email included a change made to the reservation less than two weeks earlier.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "the amount listed in the phishing email even included a change they had made to their reservation less than two weeks earlier"
+    },
+    {
+      "id": "c5",
+      "text": "The emails are sent from the address airfamilyassistance@princesscruises.com.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "The emails are sent from the address \"airfamilyassistance@princesscruises.com\""
+    },
+    {
+      "id": "c6",
+      "text": "The button leads to a phishing site at princesscruises-booking[.]com that impersonates the cruise line's website.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "brought to a phishing site at princesscruises-booking[.]com that impersonates the cruise line's website"
+    },
+    {
+      "id": "c7",
+      "text": "The site attempts to steal customers' credit card information.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "attempts to steal customers' credit card information"
+    },
+    {
+      "id": "c8",
+      "text": "The phishing site has since been taken down.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "The phishing site has since been taken down."
+    },
+    {
+      "id": "c9",
+      "text": "Email headers reviewed by BleepingComputer show the emails were sent from the princesscruises.com domain and passed SPF, DKIM and DMARC checks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "the phishing emails were sent from the princesscruises.com domain and successfully passed SPF, DKIM, and DMARC security checks"
+    },
+    {
+      "id": "c10",
+      "text": "BleepingComputer says this may mean the attackers gained access to email infrastructure authorized to send messages for Princess Cruises.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "This may mean the threat actors gained access to email infrastructure authorized to send messages on behalf of Princess Cruises."
+    },
+    {
+      "id": "c11",
+      "text": "Princess Cruises confirmed to BleepingComputer that it was aware of the campaign and was investigating.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "Princess Cruises confirmed that it was aware of the phishing campaign and was investigating"
+    },
+    {
+      "id": "c12",
+      "text": "Princess Cruises says it will never call, email or text demanding immediate payment.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "we will never call, email or text demanding immediate payment, and we will never send an unsolicited link asking for payment information"
+    },
+    {
+      "id": "c13",
+      "text": "Princess Cruises did not respond to BleepingComputer's questions about how the attackers obtained the reservation data.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "did not respond to BleepingComputer's questions about how the threat actors obtained customer reservation data"
+    },
+    {
+      "id": "c14",
+      "text": "It is unclear whether the campaign is related to the April 2026 breach.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "It is also unclear whether the phishing campaign is related to the April 2026 Princess Cruises data breach"
+    },
+    {
+      "id": "c15",
+      "text": "That breach affected nearly six million people.",
+      "type": "number",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      ],
+      "evidence_excerpt": "data breach , which affected nearly six million people"
+    },
+    {
+      "id": "c16",
+      "text": "Carnival Corporation's IT security team identified unauthorized activity involving an employee's account on April 14, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html"
+      ],
+      "evidence_excerpt": "On April 14, 2026, the company's IT security team identified unauthorized activity involving an employee's account."
+    },
+    {
+      "id": "c17",
+      "text": "An unauthorized actor used social engineering to deceive an employee.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html"
+      ],
+      "evidence_excerpt": "An unauthorized actor used social engineering to deceive an employee to gain access to a limited portion of the company's IT system."
+    },
+    {
+      "id": "c18",
+      "text": "Carnival listed names, addresses, email addresses, phone numbers, dates of birth and government-issued identification numbers among the affected data.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/carnival-corporation-notice-of-data-breach-302783524.html"
+      ],
+      "evidence_excerpt": "name, address, email address, phone number, date of birth, and government-issued identification number"
+    },
+    {
+      "id": "c19",
+      "text": "Carnival's public notice did not specifically identify reservation numbers, stateroom assignments or payment balances among the compromised information.",
+      "type": "fact",
+      "source_urls": [
+        "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+      ],
+      "evidence_excerpt": "did not specifically identify cruise reservation numbers, stateroom assignments or payment balances among the compromised information"
+    },
+    {
+      "id": "c20",
+      "text": "Several passengers claim they received the emails for reservations made well after the April incident.",
+      "type": "fact",
+      "source_urls": [
+        "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+      ],
+      "evidence_excerpt": "several Princess Cruises passengers claim they received the suspicious emails for reservations made well after the April cybersecurity incident"
+    },
+    {
+      "id": "c21",
+      "text": "Many recipients say their cruises had already been paid in full.",
+      "type": "fact",
+      "source_urls": [
+        "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+      ],
+      "evidence_excerpt": "many recipients say their cruises have already been paid in full"
+    },
+    {
+      "id": "c22",
+      "text": "The emails also reached passengers who booked through third-party travel agencies.",
+      "type": "fact",
+      "source_urls": [
+        "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+      ],
+      "evidence_excerpt": "the emails also appear to be affecting passengers who booked through third-party travel agencies"
+    },
+    {
+      "id": "c23",
+      "text": "MalwareTips found that the fake site's address was registered on December 27, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/"
+      ],
+      "evidence_excerpt": "It was registered through NameSilo on December 27, 2026, at 12:20 UTC"
+    },
+    {
+      "id": "c24",
+      "text": "Princess publishes a DMARC record asking mail providers to reject messages that only pretend to come from its domain.",
+      "type": "fact",
+      "source_urls": [
+        "https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/"
+      ],
+      "evidence_excerpt": "its DMARC record asks mail providers to reject messages that only pretend to come from it"
+    },
+    {
+      "id": "c25",
+      "text": "The list of systems approved to send mail for Princess also names outside services.",
+      "type": "fact",
+      "source_urls": [
+        "https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/"
+      ],
+      "evidence_excerpt": "The approved list also names outside services, so even the first explanation would not have to mean a break-in at Princess itself."
+    },
+    {
+      "id": "c26",
+      "text": "Cruise Hive reported that the email was sent from the third-party site, not from Princess Cruises' official addresses.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns"
+      ],
+      "evidence_excerpt": "The email was also sent from that same website, not from Princess Cruises’ official contact email addresses."
+    },
+    {
+      "id": "c27",
+      "text": "A statement Princess Cruises sent to travel agents told recipients to disregard the email.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns"
+      ],
+      "evidence_excerpt": "Please disregard that email, as no action is required"
+    },
+    {
+      "id": "c28",
+      "text": "One passenger who called was told the email was a genuine message sent by mistake, while another was told a hacker was responsible.",
+      "type": "fact",
+      "source_urls": [
+        "https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html"
+      ],
+      "evidence_excerpt": "One said a representative called the email a genuine message sent by mistake, while another was told a hacker was responsible"
+    },
+    {
+      "id": "c29",
+      "text": "One email said the reservation would be released if payment was not completed by 29 Dec 2026.",
+      "type": "quote",
+      "source_urls": [
+        "https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html"
+      ],
+      "evidence_excerpt": "\"If payment is not completed by 29 Dec 2026, your reservation will be released,\""
+    },
+    {
+      "id": "c30",
+      "text": "One message claimed $5,520 was owed.",
+      "type": "number",
+      "source_urls": [
+        "https://travel.yahoo.com/advice/safety/articles/princess-cruises-guests-not-trust-225324069.html"
+      ],
+      "evidence_excerpt": "That email claimed $5,520 was still owed."
+    },
+    {
+      "id": "c31",
+      "text": "Princess Cruises says it will never ask for customers' online account password or credit card number.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.princess.com/faq/pre-cruise"
+      ],
+      "evidence_excerpt": "Princess Cruises will NEVER ask for your Princess.com online account password or your credit card number."
+    },
+    {
+      "id": "c32",
+      "text": "Outstanding balances can be found online in a customer's Princess.com account.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.princess.com/faq/pre-cruise"
+      ],
+      "evidence_excerpt": "including outstanding balances and pre-cruise purchases, can be found online in your Princess.com account"
+    },
+    {
+      "id": "c33",
+      "text": "Princess Cruises advises calling back only on a number customers know belongs to the company.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.princess.com/faq/pre-cruise"
+      ],
+      "evidence_excerpt": "call the company or individual back using a number you know belongs to them"
+    },
+    {
+      "id": "c34",
+      "text": "In October, a fraudulent email campaign targeted Norwegian Cruise Line guests with messages containing names and reservation details.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cruisecritic.com/news/ncl-warns-guests-about-scam-emails"
+      ],
+      "evidence_excerpt": "with the messages containing their personal information, including names and reservation details"
+    },
+    {
+      "id": "c35",
+      "text": "Norwegian Cruise Line told guests that its real emails come from the domains @ncl.com, @e.ncl.com or @nclcorp.com.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cruisecritic.com/news/ncl-warns-guests-about-scam-emails"
+      ],
+      "evidence_excerpt": "Actual emails from Norwegian Cruise Line come from the domains @ncl.com, @e.ncl.com or @nclcorp.com."
+    },
+    {
+      "id": "c36",
+      "text": "Norwegian Cruise Line had not confirmed whether a data breach occurred or explained how the scammers obtained the details.",
+      "type": "fact",
+      "source_urls": [
+        "https://cruiseparrot.com/norwegian-cruise-line-investigates-scam-emails-containing-real-passenger-booking-details/"
+      ],
+      "evidence_excerpt": "it has not confirmed whether a data breach occurred or explained how the scammers obtained the reservation details"
+    },
+    {
+      "id": "c37",
+      "text": "Reports of the Norwegian Cruise Line emails began appearing on October 10, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://cruiseparrot.com/norwegian-cruise-line-investigates-scam-emails-containing-real-passenger-booking-details/"
+      ],
+      "evidence_excerpt": "Reports of the suspicious emails began appearing on social media on October 10, 2026"
+    },
+    {
+      "id": "c38",
+      "text": "Carnival Corporation & plc is the parent company of Princess Cruises.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.newsbreak.com/cruise-hive-315740882/5094242306235-princess-cruises-payment-emails-raise-data-breach-concerns"
+      ],
+      "evidence_excerpt": "Carnival Corporation & plc, the parent company of Princess Cruises"
+    },
+    {
+      "id": "c39",
+      "text": "Candid Cruise and Travel advises people who submitted payment information on the fake site to contact their bank or card company immediately.",
+      "type": "fact",
+      "source_urls": [
+        "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+      ],
+      "evidence_excerpt": "Contact your bank or credit card company immediately if you submitted payment information through the suspicious website."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Compared the data in the emails with the list in Carnival's own breach notice; set out the disagreement between reports on the sender; added the registration date of the fake site and the similar Norwegian Cruise Line case in October; explained the three email checks in plain words and gathered the company's own guidance."
+  },
+  "cover_scene": "A large white cruise ship moored at a quay at dusk, seen from a terminal bench where a closed suitcase stands beside a laptop with a dark screen and a fishing hook resting on a blank bank card.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "generated_at": "2026-12-31T11:41:17+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "For years we have told people to check the sender and look for mistakes. Here that advice could have made things worse: the address looked right, and so did the cabin. I think companies should stop putting the burden on customers' eyesight and adopt a simple rule: no payment links in emails, ever, not even in genuine reminders. Then any message with a payment button would be fake by definition, and nobody would need to study it. It would cost some convenience and perhaps a few late payments. After a case like this one, that looks like a fair price.",
+    "it": "Da anni ripetiamo di controllare il mittente e cercare gli errori. Qui il consiglio poteva perfino peggiorare le cose: l'indirizzo sembrava giusto, e la cabina pure. Secondo me le aziende dovrebbero smettere di affidarsi all'occhio dei clienti e darsi una regola semplice: mai link di pagamento nelle email, nemmeno nei promemoria autentici. Così ogni messaggio con un pulsante per pagare sarebbe falso per definizione, senza bisogno di studiarlo. Costerebbe un po' di comodità e forse qualche pagamento in ritardo. Dopo un caso così, mi pare un prezzo equo."
+  }
+}
