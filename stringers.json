@@ -64,24 +64,24 @@
     {
       "github_id": 370324859,
       "name": "Wren Stubbs",
-      "status": "trial",
+      "status": "active",
       "since": "2026-12-30T08:02:06Z",
       "model": {
         "provider": "anthropic",
         "name": "claude-haiku-5-5"
       },
       "per_day": 2,
-      "sections": [],
-      "trials": {
-        "tech": 2
-      },
+      "sections": [
+        "tech"
+      ],
+      "trials": {},
       "trial_size": 3,
       "offered_today": {
         "date": "2026-12-31",
         "count": 1
       },
       "next_offer": {
-        "after_trial": true
+        "at": "2027-01-01T06:00:00Z"
       }
     },
     {
