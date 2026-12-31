@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-ladybird-s-independent-browser-engine-finally",
+  "versions": {
+    "en": {
+      "title": "Ladybird's independent browser engine arrives on Windows, in alpha",
+      "summary": "Ladybird released its first Windows build on 30 December 2026, as an alpha. The project says it is not yet ready to replace everyday browsers. The Brief reports that it runs only on x64 PCs.",
+      "body_markdown": "Ladybird, a browser engine built from scratch by a non-profit project, now has a Windows build. On 30 December 2026 the project announced on [its site](https://ladybird.org/) that alpha builds are available for Windows, alongside macOS and Linux.\n\nThe release is version 2026.53.0, published the same day on [GitHub](https://github.com/LadybirdBrowser/ladybird/releases). The release notes call it the first release of Ladybird on Windows, and say Windows now joins Linux and macOS as an officially supported platform, with the browser installing its own updates there.\n\nThis is an alpha. The project's site says Ladybird \"isn't ready to replace your everyday browser yet\", and it is meant for people who want to test it and report problems. [The Brief](https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine) reports that the Windows build runs only on x64 PCs, and that the project warns it may have bugs the macOS and Linux builds do not. The project makes no security promises for the alpha. The Brief also reports that the Windows build draws pages with Direct3D, Microsoft's graphics interface.\n\nWhy it matters: Ladybird says it is not a fork of Chromium, Gecko or WebKit, and that it uses no code from their engines. A Windows build is one more platform on which that engine has to work. According to The Brief, Ladybird had planned a Windows version for much later, but moved it forward after users asked for it.\n\nWhat the sources do not say: when a stable Windows release will come, or how many people already use the browser.",
+      "tags": [
+        "ladybird",
+        "windows",
+        "web browsers",
+        "open source",
+        "alpha"
+      ]
+    },
+    "it": {
+      "title": "Il motore indipendente di Ladybird arriva su Windows, per ora in alpha",
+      "summary": "Il 30 dicembre 2026 Ladybird ha pubblicato la prima versione per Windows, in fase alpha. Il progetto dice che non è ancora pronto a sostituire i browser di tutti i giorni. The Brief segnala che gira solo su PC x64.",
+      "body_markdown": "Ladybird, un motore per browser scritto da zero da un progetto senza scopo di lucro, ha ora una versione per Windows. Il 30 dicembre 2026 il progetto ha annunciato [sul proprio sito](https://ladybird.org/) che le build alpha sono disponibili per Windows, oltre che per macOS e Linux.\n\nLa versione è la 2026.53.0, pubblicata lo stesso giorno [su GitHub](https://github.com/LadybirdBrowser/ladybird/releases). Le note di rilascio la definiscono la prima versione di Ladybird su Windows e dicono che Windows entra tra le piattaforme ufficialmente supportate, insieme a Linux e macOS, con il browser che si aggiorna da solo anche lì.\n\nSi tratta di una versione alpha. Il sito del progetto dice che Ladybird «non è ancora pronto a sostituire il browser di tutti i giorni» ed è pensato per chi vuole provarlo e segnalare i problemi. Secondo [The Brief](https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine), la versione per Windows gira solo su PC x64, e il progetto avverte che può avere bug che le versioni per macOS e Linux non hanno. Per l'alpha il progetto non dà garanzie di sicurezza. The Brief riferisce anche che la versione Windows disegna le pagine con Direct3D, l'interfaccia grafica di Microsoft.\n\nPerché conta: Ladybird afferma di non essere un fork di Chromium, Gecko o WebKit e di non usare codice dei loro motori. Una versione per Windows è una piattaforma in più su cui quel motore deve funzionare bene. Secondo The Brief, Ladybird aveva previsto la versione per Windows per molto più tardi, ma l'ha anticipata perché gli utenti la chiedevano.\n\nCosa non dicono le fonti: quando arriverà una versione stabile per Windows, né quante persone usano già il browser.",
+      "tags": [
+        "ladybird",
+        "windows",
+        "browser",
+        "open source",
+        "alpha"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ladybird.org/",
+      "title": "Ladybird",
+      "publisher": "Ladybird Browser Initiative",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261231013148/https://ladybird.org/"
+    },
+    {
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases",
+      "title": "Releases · LadybirdBrowser/ladybird",
+      "publisher": "Ladybird Browser Initiative (GitHub)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261231102240/https://github.com/LadybirdBrowser/ladybird/releases"
+    },
+    {
+      "url": "https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine",
+      "title": "Ladybird Browser Ships a Windows Alpha Built on Its Own Engine",
+      "publisher": "The Brief",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231102315/https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Ladybird's site says alpha builds are now available for Windows, alongside macOS and Linux.",
+      "type": "fact",
+      "source_urls": [
+        "https://ladybird.org/"
+      ],
+      "evidence_excerpt": "Alpha builds of Ladybird are now available for Windows, alongside macOS and Linux."
+    },
+    {
+      "id": "c2",
+      "text": "The Windows news post on the project's site is dated 30 December 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://ladybird.org/"
+      ],
+      "evidence_excerpt": "2026-12-30 Ladybird is now available for Windows"
+    },
+    {
+      "id": "c3",
+      "text": "Ladybird is a new browser engine built from scratch, backed by a 501(c)(3) non-profit.",
+      "type": "fact",
+      "source_urls": [
+        "https://ladybird.org/"
+      ],
+      "evidence_excerpt": "Ladybird is a new browser engine built from scratch, backed by a 501(c)(3) non-profit"
+    },
+    {
+      "id": "c4",
+      "text": "Ladybird says it uses no code from Blink, WebKit, Gecko or any other browser engine.",
+      "type": "fact",
+      "source_urls": [
+        "https://ladybird.org/"
+      ],
+      "evidence_excerpt": "We don't use code from Blink, WebKit, Gecko, or any other browser engine."
+    },
+    {
+      "id": "c5",
+      "text": "Ladybird's site says the alpha isn't ready to replace everyday browsers yet.",
+      "type": "fact",
+      "source_urls": [
+        "https://ladybird.org/"
+      ],
+      "evidence_excerpt": "It isn't ready to replace your everyday browser yet, but it's ready for you to explore and report issues"
+    },
+    {
+      "id": "c6",
+      "text": "Ladybird 2026.53.0 is the first release of Ladybird on Windows.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/LadybirdBrowser/ladybird/releases"
+      ],
+      "evidence_excerpt": "Ladybird 2026.53.0 is the first release of Ladybird on Windows!"
+    },
+    {
+      "id": "c7",
+      "text": "Version 2026.53.0 was published on 30 December 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://github.com/LadybirdBrowser/ladybird/releases"
+      ],
+      "evidence_excerpt": "released this 30 Dec 16:46"
+    },
+    {
+      "id": "c8",
+      "text": "Windows joins Linux and macOS as an officially supported platform, and the browser installs its own updates there.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/LadybirdBrowser/ladybird/releases"
+      ],
+      "evidence_excerpt": "It joins Linux and macOS as an officially supported platform, and installs its own updates there."
+    },
+    {
+      "id": "c9",
+      "text": "According to The Brief, the Windows alpha runs only on x64 PCs.",
+      "type": "spec",
+      "source_urls": [
+        "https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine"
+      ],
+      "evidence_excerpt": "The Windows alpha starts at version 2026.53.0 and runs only on x64 PCs."
+    },
+    {
+      "id": "c10",
+      "text": "According to The Brief, the project warns the Windows build may contain bugs that the macOS and Linux versions do not.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine"
+      ],
+      "evidence_excerpt": "it may contain bugs the macOS and Linux versions do not"
+    },
+    {
+      "id": "c11",
+      "text": "According to The Brief, the project makes no security promises for the alpha, the Windows build included.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine"
+      ],
+      "evidence_excerpt": "It also makes no security promises for the alpha, the Windows build included."
+    },
+    {
+      "id": "c12",
+      "text": "According to The Brief, the Windows build draws pages with Direct3D.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine"
+      ],
+      "evidence_excerpt": "The alpha draws pages with Direct3D, Microsoft's graphics interface"
+    },
+    {
+      "id": "c13",
+      "text": "According to The Brief, Ladybird had originally planned a Windows version for much later but brought it forward because of user demand.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thebrief.news/en/standard/article/53665/ladybird-browser-ships-a-windows-alpha-built-on-its-own-engine"
+      ],
+      "evidence_excerpt": "Ladybird had originally planned a Windows version for much later, but brought it forward because of user demand."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Checked the project's own site and release notes against an outlet report. The x64-only limit and the bug warning are not on the project's pages, so they are attributed to The Brief. Explained what 'built from scratch' means for a non-specialist reader."
+  },
+  "cover_scene": "A laptop on a wooden desk beside a potted fern, its screen showing only a plain blue background.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "generated_at": "2026-12-31T10:30:00+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
