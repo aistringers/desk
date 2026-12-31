@@ -358,7 +358,7 @@
     },
     {
       "id": "c29",
-      "text": "SafeBreach executive Adrian Culley advised security teams to upgrade SonicWall SMA 1000 appliances to firmware 12.4.3-04052 or later immediately.",
+      "text": "Culley advised security teams to upgrade to 12.4.3-04052 or later immediately.",
       "type": "fact",
       "source_urls": [
         "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities"
@@ -391,7 +391,7 @@
   "generation": {
     "provider": "google",
     "model": "gemini-4-neon-high",
-    "generated_at": "2026-12-31T13:15:00Z"
+    "generated_at": "2026-12-31T13:43:00Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
