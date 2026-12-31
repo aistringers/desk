@@ -1,0 +1,399 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-u-s-cisa-adds-sonicwall-sma1000",
+  "versions": {
+    "en": {
+      "title": "CISA Adds SonicWall SMA 1000, Six Apart Movable Type, and Rocket Flaws to KEV Catalog",
+      "summary": "U.S. agency CISA added three actively exploited enterprise vulnerabilities in SonicWall SMA 1000 appliances, Six Apart Movable Type, and Rocket Terminal Emulator Web Edition to its Known Exploited Vulnerabilities catalog, setting a December 31, 2026 federal remediation deadline.",
+      "body_markdown": "The **U.S. Cybersecurity and Infrastructure Security Agency (CISA)** has added three actively exploited enterprise software and appliance flaws—affecting **SonicWall Secure Mobile Access (SMA) 1000 Series**, **Six Apart Movable Type**, and **Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)**—to its **Known Exploited Vulnerabilities (KEV) Catalog**, setting a December 31, 2026 remediation deadline for U.S. Federal Civilian Executive Branch (**FCEB**) agencies ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). Announced on December 28, 2026, the listings—**CVE-2026-152654**, **CVE-2026-139968**, and **CVE-2026-155261**—fall under CISA's **Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk**, which compels federal agencies not only to rapidly patch internet-facing bugs that can grant full system control, but also to perform **forensic triage** (a structured check of logs and system artifacts to verify whether attackers breached a device before it was updated) ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)).\n\nAlthough BOD 26-04 legally binds only federal civilian agencies, CISA urged private-sector defenders worldwide to prioritize KEV updates because these bug classes are routinely abused to establish footholds inside enterprise networks ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). The three additions opened a busy holiday week for the agency, which added four more actively exploited flaws the following day across GLPI, Carel boss, and Nu.Validator ([SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)).\n\n## Summary of the three CISA KEV additions\n\n| Product | CVE ID | CVSS Severity | Flaw Class & Impact | Fixed Release | Required Triage / Extra Action |\n| --- | --- | --- | --- | --- | --- |\n| **SonicWall Secure Mobile Access (SMA) 1000 Series** (6210, 7210, 8200v) | `CVE-2026-152654` | 9.8 (Critical) | **Authentication bypass** in the management console REST API; allows configuration theft, security changes, and OS takeover if SSH is reachable. | `12.4.3-04052` or later | BOD 26-04 forensic triage required; restrict management interface and block inbound SSH if unpatched. |\n| **Six Apart Movable Type** (incl. Advanced, Premium, EOL back to 5.1) | `CVE-2026-139968` | 9.3 (CVSS v4.0) / 9.8 (CVSS v3.0) | **Code injection** in the Listing Framework allowing remote, unauthenticated execution of arbitrary Perl code. | `9.3.3`, `9.0.13`, `8.8.9` (Premium `2.21`); Cloud patched Dec 22 | BOD 26-04 forensic triage required; disable unused Data API and restrict `mt.cgi` and `mt-data-api.cgi` to trusted IPs as workaround. |\n| **Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)** and **WDM** | `CVE-2026-155261` | 6.9–7.0 (Medium–High) | **Missing authentication** enabling unauthenticated WebSocket-to-TCP proxying into internal networks and hosts. | RTE Web `10.3.1.5` and WDM `10.3.1.5` | Rotate stored mainframe credentials in RTE Web or WDM sessions and audit access and network logs regardless of upgrade status. |\n\n*Sources: [CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog), [MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html), [JVN](https://jvn.jp/en/jp/JVN87281170/), [Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712), [ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654), [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html), [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/), [SC Media](https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities).*\n\n## SonicWall SMA 1000 authentication bypass (`CVE-2026-152654`)\n\nThe most severe entry by **Common Vulnerability Scoring System (CVSS)** score—**9.8** out of 10—is **CVE-2026-152654**, an **authentication bypass** (a defect letting an attacker skip login controls via an alternate path) in the management console **REST API** (the web-based programming interface used to administer the device) of **SonicWall SMA 1000 Series** gateways, specifically models **6210**, **7210**, and **8200v** running firmware `12.4.3-03670 (platform-hotfix)` and earlier `12.4.*` releases ([BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/); [ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654)). A remote, unauthenticated attacker who can reach the management interface can read device configurations, modify security settings, and take over the underlying operating system if **SSH** (Secure Shell, the encrypted command-line remote login service) is reachable ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). SonicWall noted that the flaw does not affect SSL-VPN features on SonicWall firewalls or **SMA 100 Series** devices ([ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654)).\n\nSonicWall initially patched the vulnerability on December 17, 2026, warning of \"suspected exploitation attempts\" without confirming customer compromises ([SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Following CISA's confirmation of active attacks, Italy's national cybersecurity agency **ACN (CSIRT Italia)** also updated its alert (`AL03/261218/CSIRT-ITA`) on December 29 to reflect confirmed in-the-wild exploitation and a critical systemic impact score of 79.23 ([ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654)). Internet monitoring organization **Shadowserver** was tracking nearly 400 online IP addresses showing SMA 1000 fingerprints, though some may already have been updated ([BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Administrators are advised to upgrade to firmware `12.4.3-04052` or later, restrict management console exposure, block inbound SSH, and inspect logs for unexpected configuration exports, newly created administrator accounts, or altered access rules ([SC Media](https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Since November 2021, CISA has added 21 SonicWall flaws to the KEV catalog, 13 of which it linked to ransomware operations ([BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)).\n\n## Six Apart Movable Type remote code execution (`CVE-2026-139968`)\n\nThe second high-impact addition, **CVE-2026-139968**, is a **code injection** flaw—scored **9.3** under CVSS v4.0 and **9.8** under CVSS v3.0 by Japan's **JVN** advisory—in the **Listing Framework** shared by the **Six Apart Movable Type** administration panel (`mt.cgi`) and Data API (`mt-data-api.cgi`) ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html); [JVN](https://jvn.jp/en/jp/JVN87281170/)). When either interface is reachable from the internet, a remote attacker without credentials can execute arbitrary **Perl** code on the host server ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html); [JVN](https://jvn.jp/en/jp/JVN87281170/)).\n\nSix Apart disclosed the issue and released patched versions—**Movable Type 9.3.3**, **9.0.13**, and **8.8.9** (including Advanced and AWS Marketplace editions), plus **Movable Type Premium 9.3.3**, **9.0.13**, and **2.21**—on December 22, 2026, before updating the advisory on December 24 after observing live attacks ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html); [JVN](https://jvn.jp/en/jp/JVN87281170/); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). According to JVN, **Movable Type Cloud Edition** was patched on December 22, while end-of-life installations dating back to version **5.1** are also vulnerable ([JVN](https://jvn.jp/en/jp/JVN87281170/)). For organizations unable to patch immediately, Six Apart advised disabling `mt-data-api.cgi` if unused and restricting `mt.cgi` and `mt-data-api.cgi` to trusted IP addresses, while stressing that upgrading is the only complete remedy ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html)). The listing follows CISA's addition a week earlier of two other Movable Type vulnerabilities—`CVE-2026-125615` and `CVE-2026-144980`—with a December 26 federal deadline ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)).\n\n## Rocket Terminal Emulator Web Edition proxy flaw (`CVE-2026-155261`)\n\nThe third vulnerability, **CVE-2026-155261** (scored **7.0** by The Hacker News and **6.9** in the National Vulnerability Database record cited by SecurityWeek), stems from **missing authentication for a critical function** in **Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)** and also impacts **Rocket TE Desktop** deployments managed through **Rocket Web Deployment Manager (WDM)** ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/); [Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712)). An unauthenticated remote attacker can abuse the application as a network proxy, using **WebSocket** connections (persistent web communication channels) to open **TCP** connections to internal addresses and ports reachable by the server; in `10.3.x` builds, destinations are limited to existing connection profiles, though attackers could potentially alter those profiles by chaining other flaws ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)).\n\nRocket Software initially flagged reported exploitation in December and confirmed in a December 30 advisory update that **RTE Web 10.3.1.5** and **WDM 10.3.1.5** are available to fix `CVE-2026-155261` alongside ten additional vulnerabilities (`CVE-2026-161293` through `CVE-2026-161303`, excluding `161298`), with no upgrade needed for standalone RTE Desktop clients ([Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). Crucially, Rocket Software warned that regardless of whether customers have already upgraded, they should rotate any **mainframe** credentials stored in RTE Web or WDM sessions and inspect access and network logs for unusual activity ([Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712)).\n\n## Why BOD 26-04 shifts focus beyond patching\n\nA notable thread across the December 28 KEV update is CISA's emphasis on post-exploitation verification under **BOD 26-04**. For both the SonicWall SMA 1000 and Six Apart Movable Type vulnerabilities, CISA noted that federal agencies must carry out forensic triage in addition to meeting the December 31 patch deadline ([SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). As CISA's alert outlines, BOD 26-04 establishes baseline expectations for checking whether intruders already compromised an exposed asset before a security update was applied—reflecting security practitioners' warning that installing firmware or software patches closes the entry point without removing attackers who arrived during the disclosure window ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [SC Media](https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities)).",
+      "tags": [
+        "cisa",
+        "kev",
+        "sonicwall",
+        "movable-type",
+        "rocket-software",
+        "cybersecurity",
+        "vulnerabilities",
+        "enterprise-security"
+      ]
+    },
+    "it": {
+      "title": "CISA inserisce nel catalogo KEV tre falle sfruttate in SonicWall SMA 1000, Six Apart Movable Type e Rocket Software",
+      "summary": "L'agenzia federale USA CISA ha inserito nel catalogo KEV tre vulnerabilità attivamente sfruttate in SonicWall SMA 1000, Six Apart Movable Type e Rocket Terminal Emulator Web Edition, fissando al 31 dicembre 2026 la scadenza per le agenzie federali.",
+      "body_markdown": "La **Cybersecurity and Infrastructure Security Agency (CISA)**, l'agenzia federale statunitense per la sicurezza informatica, ha inserito nel proprio **catalogo delle vulnerabilità note sfruttate attivamente (Known Exploited Vulnerabilities, KEV)** tre falle che colpiscono apparati e software aziendali di **SonicWall Secure Mobile Access (SMA) 1000 Series**, **Six Apart Movable Type** e **Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)** ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). Annunciata il 28 dicembre 2026 sulla base di prove di sfruttamento attivo, la triplice inclusione—**CVE-2026-152654**, **CVE-2026-139968** e **CVE-2026-155261**—impone alle agenzie federali civili statunitensi (**FCEB**) di applicare gli aggiornamenti entro il 31 dicembre 2026 ai sensi della direttiva vincolante **Binding Operational Directive (BOD) 26-04** ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)).\n\nLa BOD 26-04 non si limita a ordinare interventi rapidi sui sistemi esposti a Internet dove una falla concede il controllo completo del dispositivo, ma definisce anche criteri precisi di **verifica forense preliminare** (*forensic triage*, ossia l'analisi di registri di sistema e tracce di rete per accertare se un aggressore sia già entrato prima dell'aggiornamento) ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). Pur vincolando giuridicamente solo le amministrazioni federali USA, CISA ha invitato tutte le organizzazioni pubbliche e private a trattare queste falle come prioritarie, all'inizio di una settimana festiva molto intensa in cui il 29 dicembre l'agenzia ha aggiunto al KEV altri quattro difetti in GLPI, Carel boss e Nu.Validator ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)).\n\n## Quadro comparativo delle tre vulnerabilità inserite nel KEV\n\n| Prodotto | Codice CVE | Gravità CVSS | Tipo di falla e impatto | Versione correttiva | Verifica forense e azioni extra |\n| --- | --- | --- | --- | --- | --- |\n| **SonicWall Secure Mobile Access (SMA) 1000 Series** (6210, 7210, 8200v) | `CVE-2026-152654` | 9,8 (Critica) | **Aggiramento dell'autenticazione** nell'interfaccia applicativa REST di gestione: lettura configurazioni, modifica criteri di sicurezza e presa di controllo del sistema se SSH è raggiungibile. | `12.4.3-04052` o successiva | Verifica forense obbligatoria per BOD 26-04; limitare l'interfaccia di gestione e bloccare SSH in ingresso se non ancora aggiornato. |\n| **Six Apart Movable Type** (incl. Advanced, Premium e versioni dismesse dalla 5.1) | `CVE-2026-139968` | 9,3 (CVSS v4.0) / 9,8 (CVSS v3.0) | **Iniezione di codice** nel Listing Framework che consente a un attaccante remoto non autenticato di eseguire codice Perl arbitrario. | `9.3.3`, `9.0.13`, `8.8.9` (Premium `2.21`); Cloud corretta il 22 dic. | Verifica forense obbligatoria per BOD 26-04; disattivare la Data API se inutilizzata e limitare `mt.cgi` e `mt-data-api.cgi` a IP fidati. |\n| **Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)** e **WDM** | `CVE-2026-155261` | 6,9–7,0 (Media–Alta) | **Mancata autenticazione** su funzione critica: uso dell'app come ponte (*proxy*) WebSocket verso connessioni TCP su indirizzi e porte interne. | RTE Web `10.3.1.5` e WDM `10.3.1.5` | Cambiare tutte le credenziali mainframe salvate nelle sessioni RTE Web o WDM e controllare i log di accesso e rete a prescindere dall'aggiornamento. |\n\n*Fonti: [CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog), [MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html), [JVN](https://jvn.jp/en/jp/JVN87281170/), [Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712), [ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654), [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html), [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/), [SC Media](https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities).*\n\n## SonicWall SMA 1000: aggiramento dell'autenticazione (`CVE-2026-152654`)\n\nLa vulnerabilità più grave secondo la scala **Common Vulnerability Scoring System (CVSS)**—**9,8** su 10—è la **CVE-2026-152654**, un difetto di **aggiramento dell'autenticazione tramite percorso o canale alternativo** presente nell'**API REST** (l'interfaccia di programmazione web dedicata all'amministrazione) della console di gestione degli apparati di accesso remoto **SonicWall SMA 1000 Series**, modelli **6210**, **7210** e **8200v**, con firmware `12.4.3-03670 (platform-hotfix)` e versioni `12.4.*` precedenti ([ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Un aggressore remoto privo di credenziali che riesca a raggiungere la console di gestione può leggere la configurazione del dispositivo, alterare le impostazioni di sicurezza e, qualora il servizio **SSH** (il protocollo cifrato di accesso remoto da riga di comando) risulti raggiungibile, assumere il controllo del sistema operativo sottostante ([ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654); [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)). SonicWall ha precisato che il difetto non riguarda né le funzionalità SSL-VPN dei firewall SonicWall né i dispositivi della famiglia **SMA 100 Series** ([ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654)).\n\nIl produttore aveva rilasciato la patch già il 17 dicembre 2026, parlando allora di «sospetti tentativi di sfruttamento» senza confermare compromissioni presso i clienti ([SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Dopo la conferma di CISA, il 29 dicembre anche l'**Agenzia per la cybersicurezza nazionale (ACN / CSIRT Italia)** ha aggiornato il proprio bollettino (`AL03/261218/CSIRT-ITA`) per segnalare lo sfruttamento attivo in rete e ricalcolare l'impatto sistemico su livello **Critico** (punteggio 79,23) ([ACN / CSIRT Italia](https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654)). Secondo l'osservatorio **Shadowserver**, restavano visibili online quasi 400 indirizzi IP riconducibili ad apparati SMA 1000, una parte dei quali potrebbe tuttavia aver già installato la correzione ([BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Gli esperti indicano di aggiornare alla versione `12.4.3-04052` o successiva, isolare la console di gestione su reti fidate, bloccare l'accesso SSH in ingresso e controllare i registri alla ricerca di esportazioni impreviste di configurazioni, nuovi account amministratore o modifiche alle regole di accesso ([SC Media](https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities); [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)). Dal novembre 2021 CISA ha inserito nel KEV 21 falle SonicWall, 13 delle quali associate a campagne ransomware ([BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)).\n\n## Six Apart Movable Type: esecuzione remota di codice Perl (`CVE-2026-139968`)\n\nLa seconda falla critica, **CVE-2026-139968**, è una **iniezione di codice**—valutata **9,3** in CVSS v4.0 e **9,8** in CVSS v3.0 dal bollettino giapponese **JVN**—nel **Listing Framework** utilizzato sia dal pannello di amministrazione (`mt.cgi`) sia dalla **Data API** (`mt-data-api.cgi`) del sistema di gestione contenuti **Six Apart Movable Type** ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html); [JVN](https://jvn.jp/en/jp/JVN87281170/)). Se una delle due interfacce è esposta su Internet, un attaccante remoto senza credenziali può eseguire codice **Perl** arbitrario sul server ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html); [JVN](https://jvn.jp/en/jp/JVN87281170/)).\n\nSix Apart ha divulgato il problema e distribuito gli aggiornamenti—**Movable Type 9.3.3**, **9.0.13** e **8.8.9** (incluse le edizioni Advanced e AWS Marketplace), oltre a **Movable Type Premium 9.3.3**, **9.0.13** e **2.21**—il 22 dicembre 2026, per poi avvertire il 24 dicembre di aver osservato attacchi reali ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html); [JVN](https://jvn.jp/en/jp/JVN87281170/); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). Secondo JVN, **Movable Type Cloud Edition** è già stata corretta con gli aggiornamenti del 22 dicembre, mentre restano esposte anche tutte le versioni ormai fuori supporto a partire dalla **5.1** ([JVN](https://jvn.jp/en/jp/JVN87281170/)). Chi non può aggiornare immediatamente dovrebbe disattivare `mt-data-api.cgi` se non utilizzato e limitare l'accesso a `mt.cgi` e `mt-data-api.cgi` ai soli indirizzi IP fidati, tenendo presente che solo l'aggiornamento chiude definitivamente la falla ([MovableType.org](https://movabletype.org/news/2026/12/mt-933-released.html)). Appena la settimana precedente CISA aveva già inserito nel KEV altre due falle di Movable Type (`CVE-2026-125615` e `CVE-2026-144980`) con scadenza al 26 dicembre ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)).\n\n## Rocket Terminal Emulator Web Edition: abuso come ponte di rete (`CVE-2026-155261`)\n\nLa terza vulnerabilità, **CVE-2026-155261** (punteggio CVSS **7,0** secondo The Hacker News e **6,9** nella scheda del National Vulnerability Database citata da SecurityWeek), è causata da **mancata autenticazione per una funzione critica** in **Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)** e interessa anche le installazioni **Rocket TE Desktop** gestite tramite **Rocket Web Deployment Manager (WDM)** ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/); [Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712)). Un attaccante remoto non autenticato può sfruttare l'applicazione come *proxy* (ponte di rete) per aprire connessioni **TCP** attraverso canali **WebSocket** verso indirizzi e porte interni raggiungibili dal server; nelle versioni `10.3.x` le destinazioni sono limitate ai profili di connessione già configurati, ma altri difetti potrebbero consentire di modificarli ([The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html); [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)).\n\nRocket Software ha aggiornato il proprio bollettino il 30 dicembre confermando la disponibilità di **RTE Web 10.3.1.5** e **WDM 10.3.1.5**, che chiudono la `CVE-2026-155261` insieme ad altre dieci vulnerabilità (`CVE-2026-161293`–`CVE-2026-161303`, esclusa la `161298`), senza richiedere interventi sul client autonomo RTE Desktop ([Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712)). L'azienda raccomanda con forza a tutti i clienti—anche a chi ha già aggiornato—di ruotare qualsiasi credenziale **mainframe** salvata nelle sessioni RTE Web o WDM e di ispezionare i registri di accesso e rete alla ricerca di attività anomale ([Rocket Software](https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712)).\n\n## Perché la direttiva BOD 26-04 sposta l'attenzione oltre la sola patch\n\nUn elemento trasversale all'aggiornamento KEV del 28 dicembre è il peso attribuito alla verifica post-sfruttamento prevista dalla **BOD 26-04**. Sia per SonicWall SMA 1000 sia per Six Apart Movable Type, CISA ha indicato l'obbligo di verifica forense preliminare accanto alla scadenza di patching del 31 dicembre ([SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)). Come chiarisce l'avviso dell'agenzia, la direttiva fissa criteri minimi per verificare se un attaccante abbia già compromesso un sistema esposto prima dell'installazione della correzione—un punto ribadito dagli analisti intervistati da [SC Media](https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities), secondo cui la patch chiude la falla ma non rimuove chi fosse entrato nei giorni precedenti ([CISA](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)).",
+      "tags": [
+        "cisa",
+        "kev",
+        "sonicwall",
+        "movable-type",
+        "rocket-software",
+        "cybersicurezza",
+        "vulnerabilita",
+        "sicurezza-aziendale"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "archive_url": "https://web.archive.org/web/20261231131022/https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+      "role": "primary",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    },
+    {
+      "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+      "title": "Movable Type 9.3.3 / 9.0.13 / 8.8.9 Released",
+      "publisher": "Six Apart (MovableType.org)",
+      "role": "primary",
+      "accessed_at": "2026-12-31T13:10:00Z"
+    },
+    {
+      "url": "https://jvn.jp/en/jp/JVN87281170/",
+      "title": "JVN#87281170: Multiple vulnerabilities in Movable Type",
+      "publisher": "Japan Vulnerability Notes (JPCERT/CC and IPA)",
+      "role": "primary",
+      "accessed_at": "2026-12-31T13:10:00Z"
+    },
+    {
+      "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+      "archive_url": "https://web.archive.org/web/20261231131218/https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+      "title": "CVE-2026-155261: Rocket TE Web (RTE Web) and Rocket Web Deployment Manager (WDM) Security Vulnerabilities Update",
+      "publisher": "Rocket Software Community",
+      "role": "primary",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    },
+    {
+      "url": "https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654",
+      "archive_url": "https://web.archive.org/web/20261231131301/https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654",
+      "title": "SonicWall: segnalati possibili tentativi di sfruttamento della CVE-2026-152654 (Alert AL03/261218/CSIRT-ITA)",
+      "publisher": "Agenzia per la cybersicurezza nazionale (ACN / CSIRT Italia)",
+      "role": "primary",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "archive_url": "https://web.archive.org/web/20261231131501/https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    },
+    {
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "publisher": "SecurityWeek",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    },
+    {
+      "url": "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities",
+      "archive_url": "https://web.archive.org/web/20261230163002/https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities",
+      "title": "CISA adds critical SonicWall flaw to list of exploited vulnerabilities",
+      "publisher": "SC Media",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T13:07:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "CISA added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog on December 28, 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "evidence_excerpt": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog"
+    },
+    {
+      "id": "c2",
+      "text": "CISA warned that these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "evidence_excerpt": "These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise."
+    },
+    {
+      "id": "c3",
+      "text": "Binding Operational Directive 26-04 establishes basic expectations for when federal agencies must check whether threat actors compromised a system before patching.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "evidence_excerpt": "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+    },
+    {
+      "id": "c4",
+      "text": "Potential additions to CISA's KEV Catalog must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "evidence_excerpt": "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
+    },
+    {
+      "id": "c5",
+      "text": "Six Apart fixed critical vulnerabilities in the Listing Framework and Data API of Movable Type.",
+      "type": "fact",
+      "source_urls": [
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ],
+      "evidence_excerpt": "Critical vulnerabilities were found and fixed in the Listing Framework and Data API of Movable Type."
+    },
+    {
+      "id": "c6",
+      "text": "CVE-2026-139968 is a Listing Framework vulnerability in Movable Type that could allow arbitrary code execution.",
+      "type": "fact",
+      "source_urls": [
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ],
+      "evidence_excerpt": "A vulnerability was found in the Listing Framework that could allow the execution of arbitrary code (MTC-32015 / CVE-2026-139968)."
+    },
+    {
+      "id": "c7",
+      "text": "Six Apart stated that the Movable Type issues may occur when the Admin Panel or Data API is accessible from the internet.",
+      "type": "fact",
+      "source_urls": [
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ],
+      "evidence_excerpt": "These issues may occur when the Admin Panel or Data API can be accessed from the Internet."
+    },
+    {
+      "id": "c8",
+      "text": "Six Apart noted that because the flaws affect core framework components, upgrading to the latest Movable Type version is the only complete resolution.",
+      "type": "fact",
+      "source_urls": [
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ],
+      "evidence_excerpt": "Since these vulnerabilities affect core framework components, upgrading to the latest version is the only way to fully resolve the issues."
+    },
+    {
+      "id": "c9",
+      "text": "According to JVN, Six Apart stated that attacks exploiting CVE-2026-139968 and CVE-2026-144980 have been observed.",
+      "type": "fact",
+      "source_urls": [
+        "https://jvn.jp/en/jp/JVN87281170/"
+      ],
+      "evidence_excerpt": "The developer states that attacks exploiting CVE-2026-139968 and CVE-2026-144980 have been observed."
+    },
+    {
+      "id": "c10",
+      "text": "JVN reported that CVE-2026-139968 may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "type": "fact",
+      "source_urls": [
+        "https://jvn.jp/en/jp/JVN87281170/"
+      ],
+      "evidence_excerpt": "Arbitrary Perl code may be executed by a remote unauthenticated attacker (CVE-2026-139968)."
+    },
+    {
+      "id": "c11",
+      "text": "JVN noted that Movable Type Cloud Edition and end-of-life releases dating back to version 5.1 are also affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://jvn.jp/en/jp/JVN87281170/"
+      ],
+      "evidence_excerpt": "Note that Movable Type Cloud Edition and EOL products including all versions of Movable Type 5.1 or later are affected as well."
+    },
+    {
+      "id": "c12",
+      "text": "JVN confirmed that the vulnerability in Movable Type Cloud Edition was already fixed in December 22, 2026 updates.",
+      "type": "fact",
+      "source_urls": [
+        "https://jvn.jp/en/jp/JVN87281170/"
+      ],
+      "evidence_excerpt": "The issue in Movable Type Cloud Edition has been already fixed in December 22, 2026 updates."
+    },
+    {
+      "id": "c13",
+      "text": "Rocket Software confirmed it is aware of reported exploitation of CVE-2026-155261, which is listed in CISA's KEV catalog.",
+      "type": "fact",
+      "source_urls": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+      ],
+      "evidence_excerpt": "Rocket is aware of reported exploitation of CVE-2026-155261 which is listed in CISA’s Known Exploited Vulnerabilities (KEV) catalog."
+    },
+    {
+      "id": "c14",
+      "text": "Rocket Software strongly recommended that RTE Web and WDM customers upgrade immediately to version 10.3.1.5 to address the listed vulnerabilities.",
+      "type": "fact",
+      "source_urls": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+      ],
+      "evidence_excerpt": "Rocket strongly recommends that RTE Web customers WDM customers upgrade to versions 10.3.1.5 immediately, which addresses all of the RTE Web and WDM vulnerabilities listed above."
+    },
+    {
+      "id": "c15",
+      "text": "Rocket Software advised customers, whether upgraded or not, to change mainframe credentials stored in RTE Web or WDM sessions and review access and network logs.",
+      "type": "fact",
+      "source_urls": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+      ],
+      "evidence_excerpt": "Whether or not they have upgraded, customers should change any mainframe credentials stored in RTE Web or WDM sessions and review access and network logs for unusual activity."
+    },
+    {
+      "id": "c16",
+      "text": "Rocket Software stated that Rocket TE Desktop deployments managed through WDM are also affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+      ],
+      "evidence_excerpt": "Rocket TE Desktop deployments managed through WDM are also affected."
+    },
+    {
+      "id": "c17",
+      "text": "Italy's ACN/CSIRT Italia reported that active exploitation in the wild was detected for the SonicWall SMA 1000 vulnerability.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654"
+      ],
+      "evidence_excerpt": "SonicWall ha rilasciato aggiornamenti di sicurezza per sanare una nuova vulnerabilità, per la quale è stato rilevato lo sfruttamento attivo in rete"
+    },
+    {
+      "id": "c18",
+      "text": "According to ACN/CSIRT Italia, SonicWall stated the flaw does not affect firewall SSL-VPN features or SMA 100 Series devices.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.acn.gov.it/portale/w/sonicwall-segnalati-possibili-tentativi-di-sfruttamento-della-cve-2026-152654"
+      ],
+      "evidence_excerpt": "Il vendor afferma che la vulnerabilità non interessa le funzionalità SSL-VPN dei firewall SonicWall né i dispositivi della famiglia SMA 100 Series."
+    },
+    {
+      "id": "c19",
+      "text": "CVE-2026-152654 affects the management console REST API of SonicWall SMA 1000 Series appliances and lets unauthenticated remote attackers hijack the underlying operating system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      ],
+      "evidence_excerpt": "the vulnerability affects the management console REST API of SonicWall SMA1000 Series appliances (6210, 7210, 8200v) and allows remote attackers without privileges to hijack the underlying OS"
+    },
+    {
+      "id": "c20",
+      "text": "Shadowserver tracked nearly 400 online IP addresses with SonicWall SMA 1000 fingerprints, though some may already have been patched.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      ],
+      "evidence_excerpt": "Internet security watchdog Shadowserver currently tracks nearly 400 IP addresses with SMA1000 fingerprints exposed online, but some may have already been patched against CVE-2026-152654."
+    },
+    {
+      "id": "c21",
+      "text": "Administrators unable to patch SonicWall SMA 1000 appliances immediately are advised to restrict management interface access and block inbound SSH.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      ],
+      "evidence_excerpt": "Admins who can't immediately patch their SMA1000 appliances are advised to restrict access to the management interface and block inbound SSH access."
+    },
+    {
+      "id": "c22",
+      "text": "Since November 2021, CISA has added 21 SonicWall vulnerabilities to its list of actively exploited bugs.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      ],
+      "evidence_excerpt": "Since November 2021, CISA has added 21 SonicWall flaws to its list of security bugs abused in the wild"
+    },
+    {
+      "id": "c23",
+      "text": "The week prior, CISA added two other Movable Type flaws to the KEV catalog with a December 26, 2026 remediation deadline.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      ],
+      "evidence_excerpt": "Last week, CISA also added two other flaws in Movable Type (CVE-2026-125615 and CVE-2026-144980) to the KEV catalog, requiring federal agencies to apply the fixes by December 26, 2026."
+    },
+    {
+      "id": "c24",
+      "text": "Federal Civilian Executive Branch agencies are recommended to update affected instances to patched versions by December 31, 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      ],
+      "evidence_excerpt": "Federal Civilian Executive Branch (FCEB) agencies are recommended to update their instances to the latest patched version by December 31, 2026."
+    },
+    {
+      "id": "c25",
+      "text": "CVE-2026-155261 lets an unauthenticated remote attacker use RTE Web as a proxy to open TCP connections via WebSocket to addresses reachable by the application.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      ],
+      "evidence_excerpt": "could allow an unauthenticated remote attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application."
+    },
+    {
+      "id": "c26",
+      "text": "Six Apart disclosed the Movable Type code injection flaw on December 22 and warned of active exploitation on December 24.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+      ],
+      "evidence_excerpt": "Six Apart disclosed it on December 22 and warned of its in-the-wild exploitation on December 24."
+    },
+    {
+      "id": "c27",
+      "text": "SonicWall patched CVE-2026-152654 on December 17 while stating it was aware of suspected exploitation attempts.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+      ],
+      "evidence_excerpt": "SonicWall patched it on December 17, saying it was made “aware of suspected exploitation attempts”."
+    },
+    {
+      "id": "c28",
+      "text": "CISA requires forensic triage for the SonicWall and Six Apart vulnerabilities under BOD 26-04 alongside the December 31 patch deadline.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+      ],
+      "evidence_excerpt": "CISA urges federal agencies to patch all three security defects by December 31, noting that forensic triage is required for the SonicWall and Six Apart flaws, in line with BOD 26-04 requirements."
+    },
+    {
+      "id": "c29",
+      "text": "SafeBreach executive Adrian Culley advised security teams to upgrade SonicWall SMA 1000 appliances to firmware 12.4.3-04052 or later immediately.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities"
+      ],
+      "evidence_excerpt": "Culley’s advice to security teams: upgrade to 12.4.3-04052 or later now."
+    },
+    {
+      "id": "c30",
+      "text": "Sectigo senior fellow Jason Soroko advised teams with exposed SonicWall consoles to preserve logs and check for unexpected configuration exports, new admin accounts, or altered access rules.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities"
+      ],
+      "evidence_excerpt": "If the console was exposed, Soroko said preserve the logs and look for unexpected configuration exports, new administrator accounts, or changes to access rules."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Synthesizes five primary institutional and vendor advisories (U.S. CISA, Six Apart, Japan's JVN, Rocket Software, and Italy's ACN/CSIRT Italia) alongside four independent security outlets (BleepingComputer, The Hacker News, SecurityWeek, and SC Media), contrasting exact patched builds, CVSS v3/v4 ratings, exposure telemetry, and BOD 26-04 forensic triage requirements."
+  },
+  "commentary": {
+    "en": "What stands out in CISA's three-day holiday deadline is not the severity of these bugs, but the quiet end of treat-and-forget patching. All three flaws were disclosed days earlier, yet hundreds of edge gateways remained visible online while active attacks unfolded. Under BOD 26-04, installing an update on a remote-access gateway, web server, or mainframe bridge is no longer the finish line: without checking logs and rotating stored credentials, an update simply locks the front door after someone may already be sitting inside.",
+    "it": "Nella scadenza lampo di tre giorni fissata da CISA tra Natale e Capodanno non colpisce tanto la gravità delle singole falle, quanto il tramonto definitivo della vecchia routine di aggiornamento periodico. Tutti e tre i difetti erano noti da giorni, ma centinaia di apparati di accesso remoto restavano esposti mentre gli attacchi correvano già. Con la direttiva BOD 26-04 installare una patch non basta più: su gateway perimetrali, server web e ponti verso mainframe, chiudere la porta senza controllare i registri e cambiare le credenziali rischia di lasciare dentro chi è entrato prima."
+  },
+  "cover_scene": "Rows of dark steel server racks wired with coiled blue and amber patch cables inside a dimly lit data center aisle, with a brushed metal padlock resting on a metal cable tray.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-31T13:15:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
