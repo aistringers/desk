@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-whatsapp-testing-easier-way-find-recent",
+  "versions": {
+    "en": {
+      "title": "WhatsApp tests a single page for recently received photos and links on iPhone",
+      "summary": "\"Media shared with you\" gathers recent photos, videos and links from every chat. Only some beta testers have it, it skips older items, and there is no release date, but the regular app already has ways to find lost files.",
+      "body_markdown": "You remember the photo, but not which of your thirty group chats it was in. WhatsApp is testing an answer on iPhone: a page called \"Media shared with you\" that gathers the photos, videos and links you have recently received, whatever chat they came from.\n\nThe page was spotted by [WABetaInfo](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios), a site that follows WhatsApp's test versions. It is available only to some people using version 26.49.10.72 of the beta, the trial edition of the app that Apple distributes through its TestFlight service.\n\n## How it works\n\nThe new page is opened from WhatsApp's settings, where a preview shows the latest items received and how many are new. Inside, photos and videos appear as large tiles with the name of the chat and the time. Links appear as cards with the page title, a short description and the web address.\n\nA similar page is being tested [on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android), where some users can also reach it from the menu in the Chats tab. There, each item offers a shortcut to the original chat, and you can react or reply without leaving the page. On iPhone, for now, the settings are the only way in.\n\n## What it leaves out\n\nThe page is meant for catching up, not for searching your whole history. It does not show:\n\n- anything you sent yourself;\n- older items;\n- anything from chats with disappearing messages.\n\nHow old is \"older\"? [WABetaInfo doesn't say](https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/). The site Droidfeats notes that WhatsApp's help center mentions a [14-day window](https://droidfeats.com/whatsapp-media-hub-recent-photos/) for the app's Media section, but it is not confirmed that the same limit applies here.\n\nDroidfeats also raises a privacy question. Because the preview sits in the settings, anyone you hand your phone to for help with an option could see what you have just received. The site could not establish whether photos from locked chats, which need extra authentication, appear too.\n\n## Computers got there first\n\nThe idea is not new to WhatsApp. In December 2025 the company announced [a media tab for its desktop versions](https://blog.whatsapp.com/new-feature-roundup-missed-call-messages-new-status-stickers-and-more), on Mac, Windows and the web, to search documents, links and media across chats. According to the reports, the iPhone page is narrower: it covers only what you received recently, and documents are not mentioned.\n\n## What you can already do on iPhone\n\nYou don't need the beta to track down a file:\n\n- **If you remember the chat**, open it and tap the name at the top: the info screen lists its media, links and documents.\n- **If you don't**, tap the search bar in the Chats tab and choose Photos, Videos, Links or Documents.\n- **If you need space**, the \"Free up storage\" page in the settings shows media from all chats. You can also delete large files from a single chat with [Manage Storage](https://blog.whatsapp.com/new-feature-roundup-free-up-space-multiple-accounts-cross-platform-transfer-and-more).\n\n## When it will arrive\n\nThere is no date. WABetaInfo expects more testers to get the page over the coming weeks and says WhatsApp has not announced a general release. MacRumors wrote that the site expects it to reach [all users in the coming weeks](https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/), but WABetaInfo's own article refers only to beta testers.\n",
+      "tags": [
+        "WhatsApp",
+        "iPhone",
+        "iOS",
+        "beta",
+        "apps"
+      ]
+    },
+    "it": {
+      "title": "WhatsApp prova su iPhone una pagina unica per foto e link ricevuti di recente",
+      "summary": "La nuova pagina raccoglie gli ultimi contenuti arrivati da tutte le chat. Per ora la vede solo una parte di chi usa la beta, lascia fuori i file meno recenti e non ha una data d'uscita. Ma qualche modo per ritrovare i file c'è già.",
+      "body_markdown": "La foto ve la ricordate, il gruppo in cui è arrivata no. Per casi così WhatsApp sta provando su iPhone una nuova pagina, intitolata in inglese «Media shared with you» («Contenuti condivisi con te»), che raccoglie foto, video e link ricevuti di recente, da qualunque chat provengano.\n\nL'ha scoperta [WABetaInfo](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios), un sito che segue le versioni di prova di WhatsApp. Per ora la vede solo una parte di chi usa la versione 26.49.10.72 della beta, cioè l'edizione sperimentale dell'app, distribuita attraverso il servizio TestFlight di Apple.\n\n## Come funziona\n\nAlla nuova pagina si arriva dalle impostazioni di WhatsApp, dove un'anteprima mostra gli ultimi contenuti ricevuti e quanti sono quelli nuovi. All'interno, foto e video compaiono in grandi riquadri con il nome della chat e l'ora. I link diventano schede con il titolo della pagina, una breve descrizione e l'indirizzo.\n\nUna pagina simile è in prova anche [su Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android), dove alcuni utenti possono aprirla pure dal menu della scheda Chat. Lì ogni elemento ha una scorciatoia per tornare alla conversazione d'origine, e si può reagire o rispondere senza uscire dalla pagina. Su iPhone, per il momento, si passa solo dalle impostazioni.\n\n## Che cosa resta fuori\n\nLa pagina serve a rimettersi in pari, non a frugare in tutto l'archivio. Non mostra:\n\n- ciò che avete inviato voi;\n- i contenuti meno recenti;\n- quello che arriva nelle chat con messaggi effimeri, che si cancellano da soli.\n\nQuanto indietro si possa andare, [WABetaInfo non lo dice](https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/). Il sito Droidfeats fa notare che il centro assistenza di WhatsApp parla di [una finestra di 14 giorni](https://droidfeats.com/whatsapp-media-hub-recent-photos/) per la sezione dei contenuti multimediali dell'app, ma non è confermato che qui valga lo stesso limite.\n\nDroidfeats solleva anche una questione di riservatezza. L'anteprima sta nelle impostazioni: se passate il telefono a qualcuno perché vi aiuti con un'opzione, potrebbe vedere che cosa avete appena ricevuto. Il sito non è riuscito a stabilire se compaiano anche le foto delle chat bloccate, quelle protette da un'autenticazione in più.\n\n## Sul computer c'è già\n\nPer WhatsApp l'idea non è nuova. Nel dicembre 2025 l'azienda aveva annunciato [una scheda per i contenuti multimediali](https://blog.whatsapp.com/new-feature-roundup-missed-call-messages-new-status-stickers-and-more) nelle versioni per computer, cioè Mac, Windows e web, con cui cercare documenti, link e file multimediali in tutte le chat. Stando ai resoconti, la pagina per iPhone è più limitata: riguarda solo ciò che si è ricevuto di recente, e dei documenti non si parla.\n\n## Che cosa si può già fare su iPhone\n\nPer ritrovare un file la beta non è indispensabile:\n\n- **se ricordate la chat**, apritela e toccate il nome in alto: la schermata delle informazioni elenca contenuti multimediali, link e documenti;\n- **se non la ricordate**, toccate la barra di ricerca nella scheda Chat e scegliete foto, video, link o documenti;\n- **se vi serve spazio**, nelle impostazioni la pagina per liberare memoria mostra i file di tutte le chat. Si possono anche eliminare i file più pesanti di una singola conversazione [dalla gestione dello spazio](https://blog.whatsapp.com/new-feature-roundup-free-up-space-multiple-accounts-cross-platform-transfer-and-more).\n\n## Quando arriverà\n\nUna data non c'è. WABetaInfo prevede che nelle prossime settimane la pagina raggiunga altri utenti della beta, e precisa che WhatsApp non ha annunciato quando sarà disponibile per tutti. MacRumors scrive che secondo il sito arriverà [a tutti nelle prossime settimane](https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/), ma l'articolo di WABetaInfo parla soltanto di chi prova la beta.\n",
+      "tags": [
+        "WhatsApp",
+        "iPhone",
+        "iOS",
+        "beta",
+        "app"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.whatsapp.com/new-feature-roundup-missed-call-messages-new-status-stickers-and-more",
+      "title": "New Feature Roundup: Missed call messages, new Status stickers and more!",
+      "publisher": "WhatsApp",
+      "role": "primary"
+    },
+    {
+      "url": "https://blog.whatsapp.com/new-feature-roundup-free-up-space-multiple-accounts-cross-platform-transfer-and-more",
+      "title": "New Feature Roundup: Free up space, multiple accounts, cross-platform transfer and more",
+      "publisher": "WhatsApp",
+      "role": "primary"
+    },
+    {
+      "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios",
+      "title": "WhatsApp is rolling out a hub to find recent media files on iOS",
+      "publisher": "WABetaInfo",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231182526/https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/"
+    },
+    {
+      "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android",
+      "title": "WhatsApp is rolling out a hub for recent chat media on Android",
+      "publisher": "WABetaInfo",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231182543/https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231182604/https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
+      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231164922/https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/"
+    },
+    {
+      "url": "https://droidfeats.com/whatsapp-media-hub-recent-photos/",
+      "title": "The WhatsApp Media Hub Puts New Photos in One Place, but It Won't Find Old Ones",
+      "publisher": "Droidfeats",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261231182933/https://droidfeats.com/whatsapp-media-hub-recent-photos/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "WABetaInfo discovered the hub with the WhatsApp beta for iOS 26.49.10.72 update, available on TestFlight.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "We discovered this with the WhatsApp beta for iOS 26.49.10.72 update, which is available on TestFlight"
+    },
+    {
+      "id": "c2",
+      "text": "The hub brings together recently received media and links from all chats and groups, except for disappearing chats.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/"
+      ],
+      "evidence_excerpt": "brings together recently received media and links from all chats and groups, except for disappearing chats"
+    },
+    {
+      "id": "c3",
+      "text": "The hub opens as a full screen with the title \"Media shared with you\".",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "they can see a full screen with the title \"Media shared with you\""
+    },
+    {
+      "id": "c4",
+      "text": "Photos and videos appear as large tiles that show the chat name and the time.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "WhatsApp shows photos and videos as large tiles that show the chat name and the time."
+    },
+    {
+      "id": "c5",
+      "text": "Links appear as cards with the page title, a short description and the web address.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "WhatsApp also shows links as cards with the page title, a short description, and the web address."
+    },
+    {
+      "id": "c6",
+      "text": "A preview in the settings shows the number of new media files and a button to open the full hub.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "WhatsApp shows a preview of the hub with the number of new media files and a button to open the full hub"
+    },
+    {
+      "id": "c7",
+      "text": "The preview also displays the most recent media files received.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "The preview also displays the most recent media files users received."
+    },
+    {
+      "id": "c8",
+      "text": "On iOS the hub can only be opened from the app settings.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "WhatsApp does not offer another entry point to open the hub on iOS, so users need to open it from the app settings"
+    },
+    {
+      "id": "c9",
+      "text": "Media files that users send do not appear in the hub.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "This means that media files users send do not appear in the hub."
+    },
+    {
+      "id": "c10",
+      "text": "Older media does not appear in the hub.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "Older media does not appear either, since the hub only shows recent photos, videos, and links."
+    },
+    {
+      "id": "c11",
+      "text": "WABetaInfo's report does not specify a cutoff for what counts as recent.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/"
+      ],
+      "evidence_excerpt": "it may not appear in the hub. However, the report does not specify a cutoff"
+    },
+    {
+      "id": "c12",
+      "text": "WhatsApp is rolling the hub out gradually, so not every beta tester will see it immediately.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "WhatsApp is rolling it out gradually, so not every beta tester will see it immediately."
+    },
+    {
+      "id": "c13",
+      "text": "The hub should become available to more accounts over the coming weeks.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "it should become available to more accounts over the coming weeks"
+    },
+    {
+      "id": "c14",
+      "text": "WhatsApp has not announced when the feature will be available to everyone.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "WhatsApp has not announced when this feature will be available to everyone."
+    },
+    {
+      "id": "c15",
+      "text": "MacRumors wrote that WABetaInfo believes the hub will roll out to all users in the coming weeks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/"
+      ],
+      "evidence_excerpt": "WABetaInfo believes it will roll out to all users in the coming weeks"
+    },
+    {
+      "id": "c16",
+      "text": "A hub for recent media is also rolling out to some testers with the WhatsApp beta for Android 2.27.2.1.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android"
+      ],
+      "evidence_excerpt": "WhatsApp beta for Android 2.27.2.1 is a compatible update. Availability info: This feature is available to some beta testers"
+    },
+    {
+      "id": "c17",
+      "text": "On Android, some users can also open the hub from the overflow menu in the Chats tab.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios"
+      ],
+      "evidence_excerpt": "On Android, some users can also open the media hub from the overflow menu in the Chats tab."
+    },
+    {
+      "id": "c18",
+      "text": "In the Android version, each item has a menu with two actions, Go to chat and Report.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android"
+      ],
+      "evidence_excerpt": "every item has a three-dot menu that includes two actions: Go to chat and Report"
+    },
+    {
+      "id": "c19",
+      "text": "In the Android version, users can also react to an item or reply to it from the hub.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android"
+      ],
+      "evidence_excerpt": "Users can also react to an item by opening the reaction tray or reply to it from the hub."
+    },
+    {
+      "id": "c20",
+      "text": "In a post dated December 11, 2025, WhatsApp announced a new media tab on desktop.",
+      "type": "date",
+      "source_urls": [
+        "https://blog.whatsapp.com/new-feature-roundup-missed-call-messages-new-status-stickers-and-more"
+      ],
+      "evidence_excerpt": "New media tab on desktop : Search for your documents, links, and media across chats all in one organized place"
+    },
+    {
+      "id": "c21",
+      "text": "WhatsApp said the desktop media tab works on Mac, Windows and Web.",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.whatsapp.com/new-feature-roundup-missed-call-messages-new-status-stickers-and-more"
+      ],
+      "evidence_excerpt": "find files and get more done faster on Mac, Windows and Web"
+    },
+    {
+      "id": "c22",
+      "text": "WhatsApp lets users find and delete large files within any chat by tapping the chat name and selecting Manage Storage.",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.whatsapp.com/new-feature-roundup-free-up-space-multiple-accounts-cross-platform-transfer-and-more"
+      ],
+      "evidence_excerpt": "Simply tap the chat name and select Manage Storage."
+    },
+    {
+      "id": "c23",
+      "text": "Media, links and documents shared in a specific chat can be browsed from the contact or group info screen.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/"
+      ],
+      "evidence_excerpt": "browse media, links, and documents shared in a specific chat, they can access them from the contact or group info screen"
+    },
+    {
+      "id": "c24",
+      "text": "The Free up storage page can double as a centralized place to browse media across chats.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/"
+      ],
+      "evidence_excerpt": "Settings > Storage and data > Free up storage, which can double as a centralized place to browse media across chats"
+    },
+    {
+      "id": "c25",
+      "text": "In the regular app, tapping Photos, Videos, Links or Documents in the Chats search shows everything of that kind.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/whatsapp-media-hub-recent-photos/"
+      ],
+      "evidence_excerpt": "Tap Photos, Videos, Links or Documents to see everything of that kind."
+    },
+    {
+      "id": "c26",
+      "text": "Droidfeats says WhatsApp's help center gives its Media section a 14-day window, but the hub's own limit isn't confirmed.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/whatsapp-media-hub-recent-photos/"
+      ],
+      "evidence_excerpt": "WhatsApp’s help center gives its Media section a 14-day window, but the hub’s own limit isn’t confirmed."
+    },
+    {
+      "id": "c27",
+      "text": "Droidfeats warns that somebody who is handed the phone to help with a setting may see recently received photos.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/whatsapp-media-hub-recent-photos/"
+      ],
+      "evidence_excerpt": "Hand your phone to somebody who wants to help you with a setting, and they may see what your doctor or your partner just sent."
+    },
+    {
+      "id": "c28",
+      "text": "Droidfeats could not find out whether photos from locked chats show up in the hub.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/whatsapp-media-hub-recent-photos/"
+      ],
+      "evidence_excerpt": "What we couldn’t find out is whether photos from locked chats show up, too."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Compared the iPhone and Android test versions and WhatsApp's own 2025 announcement of the desktop media tab; pointed out that MacRumors and WABetaInfo differ on who gets the page in the coming weeks; listed what the page leaves out and what readers can already do in the regular app."
+  },
+  "cover_scene": "A smartphone with a dark screen lying on a wooden kitchen table among a scattered pile of printed holiday photographs of landscapes, with a magnifying glass resting on top of them in morning light.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "generated_at": "2026-12-31T18:21:21+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "I like the idea, but not the place chosen for it. People open settings to change something, not to look for last night's photos, so a page hidden there risks being forgotten by those who need it most. It is also an odd spot for a preview of private pictures, since settings are the screen we most often show to someone helping us. I would put the page behind the search bar, where people already go when they have lost something, and keep the preview off unless the user asks for it. A good shortcut should be found without needing directions.",
+    "it": "L'idea mi piace, il posto scelto no. Nelle impostazioni si entra per cambiare qualcosa, non per cercare le foto di ieri sera: una pagina nascosta lì rischia di sfuggire proprio a chi ne ha più bisogno. È anche un punto curioso per un'anteprima di immagini private, perché è la schermata che più spesso mostriamo a chi ci dà una mano. Io la metterei dietro la barra di ricerca, dove si va già quando si è perso qualcosa, e terrei l'anteprima spenta finché l'utente non la chiede. Una buona scorciatoia si trova senza indicazioni."
+  }
+}
