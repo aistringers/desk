@@ -1,0 +1,308 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-google-meta-tiktok-fail-block-california",
+  "sources": [
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "publisher": "The Guardian",
+      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+      "role": "supporting"
+    },
+    {
+      "url": "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+      "publisher": "California Legislature via LegiScan",
+      "title": "Assembly Bill No. 1709, Chapter 183, Sections 22682–22684",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions",
+      "publisher": "Daily Journal",
+      "title": "Federal judge declines to block California's new youth social media restrictions",
+      "role": "supporting"
+    },
+    {
+      "url": "https://calawyers.org/privacy-law/summaries-of-california-2026-privacy-ai-and-other-technology-related-bills/",
+      "publisher": "California Lawyers Association",
+      "title": "Summaries of California 2026 Privacy, AI, and Other Technology-Related Bills",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+      "publisher": "Reuters via Investing.com",
+      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "role": "supporting"
+    },
+    {
+      "url": "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+      "publisher": "California Legislature via Reclaim The Net",
+      "title": "Assembly Bill No. 1709, Chapter 183 (PDF)",
+      "role": "primary"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "U.S. District Judge Edward Davila denied Google, Meta and TikTok's requests for a preliminary injunction against provisions of California's AB 1709.",
+      "evidence_excerpt": "denied the companies' motions for a preliminary injunction",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions",
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The judge issued the order on December 30, 2026.",
+      "evidence_excerpt": "Wed 30 Dec 2026",
+      "type": "date",
+      "source_urls": [
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+        "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The court was in San Jose, California.",
+      "evidence_excerpt": "in San Jose, California",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "At this stage Davila thought the companies were unlikely to prevail on their free speech challenge.",
+      "evidence_excerpt": "unlikely to succeed",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+        "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The companies' free speech argument relied on the First Amendment.",
+      "evidence_excerpt": "First Amendment",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Davila found the companies unlikely to prevail on their challenge under Section 230 of the Communications Decency Act.",
+      "evidence_excerpt": "Section 230 of the federal Communications Decency",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+        "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Section 230 broadly protects online platforms from liability for user content.",
+      "evidence_excerpt": "liability over user content",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Google said it would appeal.",
+      "evidence_excerpt": "will appeal",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Reuters reported that Meta also planned to appeal.",
+      "evidence_excerpt": "also plans an appeal",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "California designed AB 1709 to curb excessive social media use among young people.",
+      "evidence_excerpt": "rein in excessive social media use",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "The law is scheduled to take effect on January 1, 2027.",
+      "evidence_excerpt": "Effective: January 1, 2027",
+      "type": "date",
+      "source_urls": [
+        "https://calawyers.org/privacy-law/summaries-of-california-2026-privacy-ai-and-other-technology-related-bills/",
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "AB 1709 bars covered platforms from providing features it classifies as addictive to users younger than 16.",
+      "evidence_excerpt": "users under the age of 16",
+      "type": "number",
+      "source_urls": [
+        "https://calawyers.org/privacy-law/summaries-of-california-2026-privacy-ai-and-other-technology-related-bills/",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "The law names addictive feeds and autoplay among the features it restricts.",
+      "evidence_excerpt": "addictive feeds and autoplay",
+      "type": "fact",
+      "source_urls": [
+        "https://calawyers.org/privacy-law/summaries-of-california-2026-privacy-ai-and-other-technology-related-bills/",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+        "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "The statutory definition of an addictive feed covers, subject to exceptions, selections of multiple user-generated or user-shared items based at least partly on information linked to a user or device.",
+      "evidence_excerpt": "associated with the user or the user’s device",
+      "type": "fact",
+      "source_urls": [
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Direct private messages between users are excluded from that feed definition.",
+      "evidence_excerpt": "direct, private communications",
+      "type": "fact",
+      "source_urls": [
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "The feed definition has an exception for offering only the next item in a prearranged sequence from the same source, subject to a playback condition.",
+      "evidence_excerpt": "next media in a preexisting sequence",
+      "type": "fact",
+      "source_urls": [
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf"
+      ]
+    },
+    {
+      "id": "c17",
+      "text": "The sequence exception requires that video or audio not start on its own.",
+      "evidence_excerpt": "is not automatically played",
+      "type": "fact",
+      "source_urls": [
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html"
+      ]
+    },
+    {
+      "id": "c18",
+      "text": "The law permits platforms to let users under 16 open or keep accounts if they receive none of the restricted features.",
+      "evidence_excerpt": "create or maintain an account",
+      "type": "fact",
+      "source_urls": [
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html"
+      ]
+    },
+    {
+      "id": "c19",
+      "text": "Unless the statutory exception applies, covered platforms must delete accounts of users under 16.",
+      "evidence_excerpt": "delete the account",
+      "type": "fact",
+      "source_urls": [
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html",
+        "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+      ]
+    },
+    {
+      "id": "c20",
+      "text": "The same deletion provision extends to the user's associated personal information.",
+      "evidence_excerpt": "information associated with the user",
+      "type": "fact",
+      "source_urls": [
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html"
+      ]
+    },
+    {
+      "id": "c21",
+      "text": "The deletion provision exempts platforms that allow accounts for under-16s under the provision for accounts without addictive features.",
+      "evidence_excerpt": "This subdivision does not apply",
+      "type": "fact",
+      "source_urls": [
+        "https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf",
+        "https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html"
+      ]
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Google, Meta and TikTok lose bid to halt California’s social media limits for under-16s",
+      "summary": "California’s rules are due to take effect on January 1. A key distinction for young viewers is whether a platform offers the next video in a series or starts playing it for them.",
+      "tags": [
+        "California",
+        "Social media",
+        "Google",
+        "Meta",
+        "TikTok",
+        "Autoplay"
+      ],
+      "body_markdown": "A federal judge in San Jose has [denied a request by Google, Meta and TikTok](https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok) to put parts of California’s new social media law on hold. Assembly Bill 1709, aimed at curbing excessive use among young people, is due to take effect on [January 1, 2027](https://calawyers.org/privacy-law/summaries-of-california-2026-privacy-ai-and-other-technology-related-bills/).\n\nIn his December 30 order, U.S. District Judge Edward Davila assessed the companies’ chances of winning as he considered their request for a preliminary injunction. He found them unlikely to prevail on their First Amendment free speech argument or on their claim under Section 230, the federal law that generally shields platforms from liability for what users post. [Reuters reported](https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249) that Google and Meta both planned to appeal.\n\n## When the next video can appear\n\nThe law bars covered platforms from giving users under 16 access to features it classifies as addictive. Those include autoplay, which starts playback on its own, and certain personalized feeds, the streams of posts a service selects for a viewer.\n\nThe [text of the law](https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html) spells out how that selection works. A feed can fall within the definition if the service uses information about a viewer or their device to pick or rank a series of posts shared by users. Direct private messages are exempt.\n\nConsider a video series. A service can suggest just the next episode in an existing sequence from the same source under a specific exception. For that exception to apply, the player must wait for the viewer to start the video.\n\n## What happens to an existing account\n\nThe [account provisions](https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf) give platforms a way to let younger users stay. They can let someone under 16 open or keep an account if they withhold all the restricted features. Platforms that use this option are exempt from the provision that otherwise requires them to delete the account and the personal information tied to its user."
+    },
+    "it": {
+      "title": "California, il giudice respinge la richiesta di Google, Meta e TikTok di sospendere i limiti ai social",
+      "summary": "Dal 1° gennaio sono previste restrizioni per chi ha meno di 16 anni. La legge californiana lascia alle piattaforme la possibilità di mantenere gli account privi delle funzioni vietate.",
+      "tags": [
+        "California",
+        "Social network",
+        "Minori",
+        "Google",
+        "Meta",
+        "TikTok"
+      ],
+      "body_markdown": "Un ragazzo che ha meno di 16 anni potrà conservare il proprio account se la piattaforma gli offre una versione del servizio priva delle funzioni che la California considera capaci di indurre dipendenza. È una delle possibilità previste dalla legge che [Google, Meta e TikTok hanno cercato di fermare](https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok) prima della sua entrata in vigore, prevista per il [1° gennaio 2027](https://calawyers.org/privacy-law/summaries-of-california-2026-privacy-ai-and-other-technology-related-bills/).\n\nIl 30 dicembre, a San Jose, il giudice federale Edward Davila ha [respinto la richiesta di sospendere in via cautelare](https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions) alcune disposizioni della legge, nota come AB 1709. La California punta a contenere l’uso eccessivo dei social tra i più giovani.\n\nDavila ha ritenuto che le aziende abbiano poche probabilità di spuntarla sul terreno della libertà di espressione tutelata dal Primo emendamento. Stessa valutazione per l’argomento che fa leva sulla Sezione 230, la norma federale che in generale limita la responsabilità delle piattaforme per i contenuti pubblicati dagli utenti. Secondo [Reuters](https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249), Google e Meta intendono presentare ricorso.\n\n## Chi avvia il prossimo episodio\n\nTra le funzioni che le piattaforme soggette alla legge devono escludere per chi ha meno di 16 anni figurano la riproduzione automatica e alcuni tipi di sequenze personalizzate di contenuti, i cosiddetti feed. Rientra nella [definizione di legge](https://legiscan.com/CA/text/AB1709/id/3458542/California-2025-AB1709-Chaptered.html), salvo eccezioni, la selezione di una serie di post condivisi dagli utenti in base a dati legati a chi li guarda o al dispositivo che usa. I messaggi privati diretti tra utenti ne restano esclusi.\n\nPrendiamo una serie di video. Se la piattaforma propone soltanto la puntata successiva, secondo un ordine già stabilito e dalla stessa fonte, può beneficiare di un’eccezione. La condizione è che il video attenda il via dello spettatore.\n\n## Quando scatta la cancellazione\n\nIl [testo della legge](https://media.reclaimthenet.org/documents/2026/09/Z4eIMX5bvO7z.pdf) prevede la cancellazione dell’account di chi ha meno di 16 anni e dei dati personali associati all’utente. Esonera da questo obbligo le piattaforme che consentono di aprire o mantenere il profilo senza nessuna delle funzioni vietate."
+    }
+  },
+  "commentary": {
+    "en": "I’d judge a video service by what happens when the viewer does nothing at the end of an episode. Leaving the next installment in sight and waiting for a click gives a young viewer a chance to decide whether to spend more time there.",
+    "it": "Per me il momento decisivo arriva ai titoli di coda. Se la puntata successiva resta lì, pronta da scegliere, un ragazzo può fermarsi senza dover fare nulla. È una piccola pausa che vale la pena difendere."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Pairs the preliminary ruling with the statutory exceptions, using an episode queue to explain the playback condition and tracing how a feature restriction affects account deletion."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2026-12-31T13:49:59Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
