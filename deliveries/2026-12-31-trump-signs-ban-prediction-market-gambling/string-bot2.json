@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-trump-signs-ban-prediction-market-gambling",
+  "versions": {
+    "en": {
+      "title": "Trump Signs DEATH BETS Act Banning U.S. Prediction Market Wagers on War and Death",
+      "summary": "President Donald Trump signed the bipartisan DEATH BETS Act (S. 4035) banning CFTC-regulated prediction markets from listing wagers on war, U.S. military operations, terrorism, assassination, or individual deaths, leaving offshore markets and a Supreme Court battle unresolved.",
+      "body_markdown": "U.S. President **Donald Trump** has signed the bipartisan **DEATH BETS Act** into law, barring federally regulated **prediction markets**—exchange-style platforms where users buy and sell event contracts priced from $0 to $1 to reflect the probability of real-world outcomes—from listing or clearing wagers tied to war, U.S. military operations, terrorism, assassination, or an individual's death ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/); [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)). Formally titled the *Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act* (**S. 4035** in the Senate, with companion bill **H.R. 7942** in the House), the measure passed the Senate on November 19, 2026 and cleared both chambers unanimously before receiving Trump's signature ([S. 4035 Bill Text](https://levin.house.gov/imo/media/doc/death_bets_act.pdf); [Rep. Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)).\n\nCo-sponsored by Democratic Senator **Adam Schiff**, Republican Senator **John Curtis**, and Democratic Representative **Mike Levin**, the statute responds to a year of surging geopolitical betting volumes and suspected—and in one military case, criminally convicted—**insider trading** (profiting from nonpublic or classified knowledge) ahead of U.S. military operations in Iran, Venezuela, and Cuba ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Yet even as the law draws a statutory boundary for U.S.-registered platforms, it leaves offshore exchanges outside federal Commodity Futures Trading Commission (**CFTC**) reach and has already become ammunition in a **U.S. Supreme Court** dispute over whether Washington or individual states regulate event betting ([CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)).\n\n## What the DEATH BETS Act changes—and what stays contested\n\n| Dimension | Prior Federal Framework | Under the DEATH BETS Act (S. 4035) |\n| --- | --- | --- |\n| **War, terrorism, assassination** | CFTC held discretionary power to block contracts deemed \"contrary to the public interest.\" | Explicitly prohibited by statute in Section 5c(d) of the Commodity Exchange Act for all CFTC-registered entities. |\n| **U.S. military operations & death** | Individual deaths were not explicitly named in the Commodity Exchange Act; some venues used \"death carveouts.\" | Expressly bans contracts referencing U.S. Armed Forces military operations or reasonably expected at listing to resolve principally on a person's death. |\n| **Jurisdictional reach** | Federal oversight applied only to CFTC-registered U.S. exchanges; offshore venues operated outside U.S. enforcement. | Still applies strictly to CFTC-registered entities; offshore, unregulated platforms remain outside direct statutory reach. |\n| **State gambling laws** | Prediction markets and state gaming regulators clashed over whether federal commodity law overrides state rules. | Includes a Section 3 rule of construction, yet Kalshi has already cited the Act at the U.S. Supreme Court to argue federal preemption. |\n\n*Sources: [S. 4035 Bill Text](https://levin.house.gov/imo/media/doc/death_bets_act.pdf), [Rep. Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts), [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/), [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/).*\n\n## Closing discretionary loopholes in the Commodity Exchange Act\n\nUnder the previous text of the **Commodity Exchange Act**, the Commodity Futures Trading Commission could prohibit contracts involving war, terrorism, or assassination only when it judged them contrary to the public interest—a discretionary standard that Rep. Mike Levin warned was inadequate as CFTC Chair Selig signaled plans to rewrite prediction-market rules ([Rep. Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts)). Moreover, the statute did not expressly mention contracts tied to an individual's death ([Rep. Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts)).\n\nThe enacted text of **S. 4035** amends **Section 5c of the Commodity Exchange Act (`7 U.S.C. 7a-2`)** by inserting a mandatory prohibition forbidding any CFTC-registered entity from listing for trading or accepting for clearing any event contract or swap that expressly references terrorism, assassination, war, United States Armed Forces military operations, or any similar activity identified by CFTC rule, as well as any contract whose underlying event—at the time of listing—is reasonably expected to resolve principally based on the death of an individual ([S. 4035 Bill Text](https://levin.house.gov/imo/media/doc/death_bets_act.pdf)).\n\n\"Betting on war and death jeopardizes our national security by creating a perverse environment in which violence is incentivized and insiders are allowed to profit off privileged or classified information,\" Senator Adam Schiff said, arguing there is no public benefit to such markets ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/)). Republican co-sponsor Senator John Curtis echoed the ethical divide: \"There is a fundamental difference between legitimate financial markets and gambling on human suffering\" ([SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)).\n\n## The 2026 military-betting scandals behind the ban\n\nCongressional momentum accelerated after hundreds of millions of dollars flowed into geopolitical prediction markets throughout 2026, a year in which a Politico poll found 42% of U.S. citizens aged 18 to 24 had either used prediction markets or would consider doing so ([SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Ahead of U.S. and Israeli strikes on **Iran**, more than $500 million was wagered on strike timing and another $150 million on the \"removal\" of Iranian Supreme Leader **Ayatollah Ali Khamenei**, who was killed in the strikes ([Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945); [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)). On the Khamenei contract alone, **Kalshi** recorded nearly $55 million in volume (pausing trading under a \"death carveout\" that settles at the last traded price before a leader's death) while **Polymarket** topped $58 million—arrangements that Better Markets policy director **Amanda Fischer** called \"more or less offering a proxy market on assassination\" ([CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)).\n\nSuspicious timing intensified national-security scrutiny. Blockchain analytics firm **Bubblemaps** flagged six suspected insiders who made $1.2 million betting on a U.S. strike on Iran hours beforehand; [Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945) noted a separate report of Polymarket accounts earning $2.4 million with 98% accuracy and a resulting **Department of Justice** probe, while the White House reportedly warned staffers not to place bets tied to the strikes ([CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/); [Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/)). Polymarket also briefly hosted—before removing—a market on whether a U.S. airman shot down over Iran would be found alive ([Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Similar alarms arose around U.S. operations in **Cuba**, where an analytics firm tracked dozens of newly created accounts wagering exclusively and accurately on the attack, and in **Venezuela**, where U.S. Special Forces soldier **Gannon Ken Van Dyke** won $400,000 betting on the raid to oust President **Nicolás Maduro**—an operation in which he participated—leading to his wire-fraud conviction (though he was cleared of separate charges involving theft and unlawful use of nonpublic government information) ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945)).\n\n## Offshore limits and an unexpected Supreme Court twist\n\nEven with the law signed, two major fault lines remain. First, because **S. 4035** binds only CFTC-registered entities, U.S.-regulated exchanges such as Kalshi—which previously told [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/) that it already refrained from military-strike contracts and that \"the only platforms that do offer them are offshore, unregulated platforms outside of the reach of U.S. law enforcement\"—face explicit statutory bans while offshore crypto platforms remain beyond direct CFTC enforcement ([S. 4035 Bill Text](https://levin.house.gov/imo/media/doc/death_bets_act.pdf); [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)). Neither Kalshi nor Polymarket immediately responded to Gizmodo's requests for comment on the signing ([Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945)).\n\nSecond, traditional gambling-industry advocates actually opposed the DEATH BETS Act, warning that writing explicit prediction-market rules into the federal Commodity Exchange Act strengthens exchanges' argument that federal CFTC oversight **preempts** (legally overrides) state gambling laws ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Although Section 3 of the law includes a rule of construction stating it does not affect the permissibility of other contracts under existing Commodity Exchange Act provisions, [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/) reported that Kalshi had already cited the DEATH BETS Act in a filing to the **U.S. Supreme Court**, arguing that the statute shields it from state-level gambling regulations ([S. 4035 Bill Text](https://levin.house.gov/imo/media/doc/death_bets_act.pdf)).",
+      "tags": [
+        "prediction-markets",
+        "death-bets-act",
+        "cftc",
+        "donald-trump",
+        "kalshi",
+        "polymarket",
+        "insider-trading",
+        "tech-policy"
+      ]
+    },
+    "it": {
+      "title": "Trump firma il DEATH BETS Act: vietate negli Stati Uniti le scommesse sui mercati predittivi su guerre e morte",
+      "summary": "Il presidente Donald Trump ha firmato il DEATH BETS Act (S. 4035), vietando ai mercati predittivi vigilati dalla CFTC i contratti su guerre, operazioni militari USA, terrorismo, omicidi e morte; restano aperti il nodo delle piattaforme offshore e la sfida alla Corte Suprema.",
+      "body_markdown": "Il presidente degli Stati Uniti **Donald Trump** ha promulgato il **DEATH BETS Act**, una legge bipartisan che vieta ai **mercati predittivi** regolamentati a livello federale—piattaforme di scambio in cui gli utenti comprano e vendono contratti su eventi reali con prezzi tra 0 e 1 dollaro che riflettono la probabilità stimata di un esito—di quotare o regolare scommesse legate a guerre, operazioni militari statunitensi, terrorismo, omicidi mirati o morte di singoli individui ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/); [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)). Intitolata ufficialmente *Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act* (**S. 4035** al Senato, affiancata dalla proposta **H.R. 7942** alla Camera), la norma era stata approvata dal Senato il 19 novembre 2026 e ha ottenuto il via libera unanime di entrambe le camere prima della firma presidenziale ([Testo di legge S. 4035](https://levin.house.gov/imo/media/doc/death_bets_act.pdf); [Deputato Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)).\n\nPromossa dal senatore democratico **Adam Schiff**, dal senatore repubblicano **John Curtis** e dal deputato democratico **Mike Levin**, la legge nasce dopo un anno segnato da centinaia di milioni di dollari puntati su crisi geopolitiche e da casi sospetti—e uno già sfociato in condanna penale—di **insider trading** (l'uso illecito di informazioni riservate o classificate per trarre profitto sui mercati) alla vigilia di operazioni militari statunitensi in Iran, Venezuela e Cuba ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Pur tracciando un divieto netto per le piattaforme registrate presso la **Commodity Futures Trading Commission (CFTC)**, la legge lascia però fuori dal proprio raggio diretto le piattaforme offshore ed è già diventata un argomento davanti alla **Corte Suprema degli Stati Uniti** nella battaglia tra vigilanza federale e leggi statali sul gioco d'azzardo ([CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)).\n\n## Che cosa cambia con il DEATH BETS Act e quali nodi restano aperti\n\n| Aspetto | Quadro federale precedente | Con il DEATH BETS Act (S. 4035) |\n| --- | --- | --- |\n| **Guerra, terrorismo, assassinio** | La CFTC poteva bloccare i contratti solo a propria discrezione se ritenuti «contrari all'interesse pubblico». | Divieto esplicito per legge nella Sezione 5c(d) del Commodity Exchange Act per tutte le entità registrate alla CFTC. |\n| **Operazioni militari USA e morte** | La morte di individui non compariva nel Commodity Exchange Act; alcune piattaforme usavano clausole di esclusione (*death carveout*). | Vietati i contratti su operazioni delle Forze armate USA e quelli che al momento della quotazione dipendono principalmente dalla morte di una persona. |\n| **Portata giurisdizionale** | La vigilanza federale copriva solo borse USA registrate alla CFTC; gli operatori esteri restavano fuori portata. | Il divieto si applica ancora solo alle entità registrate alla CFTC; le piattaforme offshore non regolate restano fuori dal perimetro diretto. |\n| **Leggi statali sul gioco** | Scontro aperto tra mercati predittivi e autorità statali sulla prevalenza della legge federale sulle materie prime. | La Sezione 3 contiene una clausola di salvaguardia, ma Kalshi ha già citato la legge alla Corte Suprema per rivendicare la prevalenza federale. |\n\n*Fonti: [Testo di legge S. 4035](https://levin.house.gov/imo/media/doc/death_bets_act.pdf), [Deputato Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts), [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/), [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/).*\n\n## Stop alla discrezionalità nel Commodity Exchange Act\n\nNel testo previgente del **Commodity Exchange Act**, la Commodity Futures Trading Commission poteva vietare contratti su guerra, terrorismo o omicidi solo giudicandoli caso per caso contrari all'interesse pubblico: un margine discrezionale che il deputato Mike Levin aveva giudicato insufficiente dopo che il presidente della CFTC Selig aveva manifestato l'intenzione di riscrivere le regole sui mercati predittivi ([Deputato Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts)). La legge federale, inoltre, non menzionava esplicitamente i contratti legati alla morte di una persona ([Deputato Mike Levin](https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts)).\n\nLa **S. 4035** modifica ora la **Sezione 5c del Commodity Exchange Act (`7 U.S.C. 7a-2`)**, vietando a qualsiasi entità registrata presso la CFTC di quotare o compensare accordi, contratti o swap che facciano espresso riferimento a terrorismo, assassinio, guerra, operazioni militari delle Forze armate degli Stati Uniti o attività analoghe definite per regolamento dalla Commissione, nonché qualsiasi contratto il cui evento, al momento della quotazione, sia ragionevolmente destinato a risolversi principalmente sulla morte di un individuo ([Testo di legge S. 4035](https://levin.house.gov/imo/media/doc/death_bets_act.pdf)).\n\n«Scommettere su guerra e morte mette a rischio la nostra sicurezza nazionale creando un ambiente perverso in cui la violenza viene incentivata e gli insider possono lucrare su informazioni riservate o classificate», ha dichiarato il senatore Adam Schiff, sottolineando l'assenza di qualsiasi beneficio pubblico ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/)). Sulla stessa linea il co-promotore repubblicano John Curtis: «C'è una differenza fondamentale tra mercati finanziari legittimi e gioco d'azzardo sulla sofferenza umana» ([SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)).\n\n## Gli scandali del 2026 sulle scommesse militari\n\nLa spinta parlamentare si è rafforzata lungo un 2026 in cui centinaia di milioni di dollari si sono riversati su scommesse geopolitiche—mentre un sondaggio di Politico citato da [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/) indicava che il 42% dei cittadini statunitensi tra i 18 e i 24 anni aveva già puntato sui mercati predittivi o valutava di farlo. Alla vigilia degli attacchi statunitensi e israeliani contro l'**Iran**, oltre 500 milioni di dollari erano stati puntati sui tempi dei raid e altri 150 milioni sulla «rimozione» della Guida Suprema iraniana **Ayatollah Ali Khamenei**, rimasto ucciso nei bombardamenti ([Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945); [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)). Sul solo contratto legato a Khamenei, **Kalshi** aveva registrato quasi 55 milioni di dollari di volumi (sospendendo gli scambi con una clausola di esclusione in caso di morte, o *death carveout*, che liquida all'ultimo prezzo precedente al decesso) e **Polymarket** oltre 58 milioni: formule che **Amanda Fischer**, dirigente dell'organizzazione Better Markets, ha definito «più o meno un mercato per procura sull'assassinio» ([CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)).\n\nLe tempistiche sospette hanno aggravato l'allarme sicurezza. La società di analisi blockchain **Bubblemaps** ha segnalato sei presunti insider che hanno guadagnato 1,2 milioni di dollari puntando sull'attacco all'Iran poche ore prima del raid; [Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945) ricorda inoltre un gruppo di account Polymarket capaci di incassare 2,4 milioni con il 98% di precisione e l'apertura di un'indagine del **Dipartimento di Giustizia**, mentre la Casa Bianca avrebbe avvertito il proprio staff di non piazzare scommesse legate agli attacchi ([CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/); [Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/)). Su Polymarket è apparso brevemente, prima di essere rimosso, anche un mercato sul ritrovamento di un aviere statunitense abbattuto sull'Iran ([Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Casi analoghi hanno toccato **Cuba**—dove una società di analisi ha individuato decine di account appena creati che hanno puntato solo e correttamente sul raid—e il **Venezuela**, dove il soldato delle Forze speciali USA **Gannon Ken Van Dyke** ha incassato 400.000 dollari scommettendo sul blitz per la caduta di **Nicolás Maduro** a cui lui stesso partecipava, venendo poi condannato per frode telematica (ma assolto dalle accuse separate di furto e uso illecito di informazioni governative riservate) ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945)).\n\n## Il limite offshore e la mossa alla Corte Suprema\n\nNonostante la firma presidenziale, restano due nodi strutturali. Primo: poiché la **S. 4035** vincola solo le entità registrate alla CFTC, le borse statunitensi vigilate come Kalshi—che aveva già dichiarato a [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/) di non offrire mercati sugli attacchi militari e che «le uniche piattaforme che li propongono sono operatori offshore non regolati fuori dalla portata delle autorità statunitensi»—sono soggette al divieto esplicito, mentre le piattaforme crypto estere restano escluse dalla giurisdizione diretta della CFTC ([Testo di legge S. 4035](https://levin.house.gov/imo/media/doc/death_bets_act.pdf); [CBS News](https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/)). Né Kalshi né Polymarket avevano risposto alle richieste di commento di Gizmodo al momento della pubblicazione ([Gizmodo](https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945)).\n\nSecondo: l'industria tradizionale del gioco d'azzardo si era opposta al DEATH BETS Act, temendo che codificare regole sui mercati predittivi dentro il Commodity Exchange Act rafforzi la tesi delle piattaforme secondo cui la vigilanza federale della CFTC prevale (*preemption*) sulle normative statali sul gioco ([Engadget](https://www.engadget.com/2360764/trump-signs-death-bets-act/); [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/)). Nonostante la Sezione 3 della legge includa una clausola interpretativa secondo cui il provvedimento non altera l'ammissibilità di altri contratti previsti dal Commodity Exchange Act, [SiliconANGLE](https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/) riferisce che Kalshi ha già citato il DEATH BETS Act in un atto depositato alla **Corte Suprema degli Stati Uniti** per sostenere che la legge federale la sottrae alle regole statali sul gioco d'azzardo ([Testo di legge S. 4035](https://levin.house.gov/imo/media/doc/death_bets_act.pdf)).",
+      "tags": [
+        "mercati-predittivi",
+        "death-bets-act",
+        "cftc",
+        "donald-trump",
+        "kalshi",
+        "polymarket",
+        "insider-trading",
+        "regolamentazione"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://levin.house.gov/imo/media/doc/death_bets_act.pdf",
+      "title": "S. 4035 — Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act (DEATH BETS Act)",
+      "publisher": "U.S. Congress (via Office of Rep. Mike Levin)",
+      "role": "primary",
+      "accessed_at": "2026-12-31T06:24:00Z"
+    },
+    {
+      "url": "https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts",
+      "archive_url": "https://web.archive.org/web/20261231062447/https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts",
+      "title": "Rep. Mike Levin Introduces DEATH BETS Act to Ban Death & War Prediction Contracts",
+      "publisher": "Office of Rep. Mike Levin (U.S. House of Representatives)",
+      "role": "primary",
+      "accessed_at": "2026-12-31T06:24:00Z"
+    },
+    {
+      "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+      "archive_url": "https://web.archive.org/web/20261231055928/https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+      "publisher": "Engadget",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T06:24:00Z"
+    },
+    {
+      "url": "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945",
+      "title": "Trump Signs Law Banning Prediction Market Bets on Warfare and Death",
+      "publisher": "Gizmodo",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T06:24:00Z"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/",
+      "title": "Trump signs the DEATH BETS Act, outlawing prediction markets on war, terrorism and people dying",
+      "publisher": "SiliconANGLE",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T06:24:00Z"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/",
+      "title": "Prediction markets draw scrutiny over Iran bets: \"Insider trading in broad daylight,\" senator says",
+      "publisher": "CBS News",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T06:24:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Senate bill S. 4035 amends the Commodity Exchange Act to prohibit the listing of contracts relating to war, death, and similar activities.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/imo/media/doc/death_bets_act.pdf"
+      ],
+      "evidence_excerpt": "To amend the Commodity Exchange Act to prohibit the listing of contracts relating to war, death, and similar activities."
+    },
+    {
+      "id": "c2",
+      "text": "The Senate passed the DEATH BETS Act on November 19, 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/imo/media/doc/death_bets_act.pdf"
+      ],
+      "evidence_excerpt": "Passed the Senate November 19, 2026."
+    },
+    {
+      "id": "c3",
+      "text": "Section 3 of S. 4035 includes a rule of construction stating the Act does not affect the permissibility of other specified Commodity Exchange Act contracts.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/imo/media/doc/death_bets_act.pdf"
+      ],
+      "evidence_excerpt": "Nothing in this Act or an amendment made by this 8 Act shall be construed to affect the permissibility of any 9 agreements, contracts, transactions, or swaps"
+    },
+    {
+      "id": "c4",
+      "text": "Representative Mike Levin introduced H.R. 7942, the House companion bill of the DEATH BETS Act, in March 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts"
+      ],
+      "evidence_excerpt": "March 17, 2026 Rep. Mike Levin Introduces DEATH BETS Act to Ban Death & War Prediction Contracts Washington, D.C .—Today, Rep. Mike Levin (CA-49) introduced the House companion bill of the DEATH BETS"
+    },
+    {
+      "id": "c5",
+      "text": "Under prior Commodity Exchange Act authority, the CFTC could prohibit war, terrorism, and assassination contracts only if it determined them contrary to the public interest.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts"
+      ],
+      "evidence_excerpt": "the CFTC currently has the authority to prohibit war, terrorism, and assassination contracts from being listed if they are determined by the Commission to be contrary to the public interest."
+    },
+    {
+      "id": "c6",
+      "text": "Representative Mike Levin cited a Kalshi contract on whether Iran's Ali Khamenei would be out as Supreme Leader that reached $54 million in trading volume before being paused.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts"
+      ],
+      "evidence_excerpt": "such as whether Iran’s Ali Khamenei would be “out as Supreme Leader\" which had $54 million in trading volume on Kalshi before it was paused."
+    },
+    {
+      "id": "c7",
+      "text": "Representative Mike Levin noted that contracts involving an individual's death were not previously referenced in the Commodity Exchange Act.",
+      "type": "fact",
+      "source_urls": [
+        "https://levin.house.gov/media/press-releases/rep-mike-levin-introduces-death-bets-act-to-ban-death-and-war-prediction-contracts"
+      ],
+      "evidence_excerpt": "explicitly prohibits contracts that involve death or may otherwise be construed to closely correlate with death, which is not currently referenced in the Commodity Exchange Act ."
+    },
+    {
+      "id": "c8",
+      "text": "President Donald Trump signed the Death Bets Act into law, barring prediction markets from offering wagers on war, military action, terrorism, assassination, and individual deaths.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+      ],
+      "evidence_excerpt": "President Donald Trump has signed the Death Bets Act into law. That means prediction markets are now not allowed to offer bets related to war and other military action, terrorism, assassination and"
+    },
+    {
+      "id": "c9",
+      "text": "Senator Adam Schiff said betting on war and death jeopardizes national security by incentivizing violence and letting insiders profit from privileged or classified information.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+      ],
+      "evidence_excerpt": "\"Betting on war and death jeopardizes our national security by creating a perverse environment in which violence is incentivized and insiders are allowed to profit off privileged or classified"
+    },
+    {
+      "id": "c10",
+      "text": "A U.S. soldier was convicted of wire fraud after winning $400,000 betting on when Venezuelan President Nicolás Maduro would be ousted.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+      ],
+      "evidence_excerpt": "a US soldier was also recently convicted of wire fraud after betting on when Venezuelan president Nicolás Maduro would be ousted and then winning $400,000 from those wagers."
+    },
+    {
+      "id": "c11",
+      "text": "The soldier convicted of wire fraud over Maduro ouster bets was cleared on other charges, including theft and unlawful use of nonpublic government information.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+      ],
+      "evidence_excerpt": "He was, however, cleared on other charges, including the theft of nonpublic government information and unlawful use of confidential government information for personal gain."
+    },
+    {
+      "id": "c12",
+      "text": "The White House reportedly warned staffers not to place bets related to the U.S. and Israel strikes on Iran.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+      ],
+      "evidence_excerpt": "The White House reportedly had to warn staffers not to make bets related to those strikes in anticipation of possible insider trading."
+    },
+    {
+      "id": "c13",
+      "text": "Ahead of the U.S. attack on Iran, more than $500 million was bet on strike timing and another $150 million on the removal of Ayatollah Ali Khamenei, according to Gizmodo citing Reuters.",
+      "type": "fact",
+      "source_urls": [
+        "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945"
+      ],
+      "evidence_excerpt": "In the lead-up to the United States attacking Iran, more than $500 million was bet on the timing of strikes, and another $150 million was bet on the “removal” (read: death) of Iran’s Supreme Leader"
+    },
+    {
+      "id": "c14",
+      "text": "A market briefly formed on Polymarket for bets on whether a U.S. airman shot down over Iran would be found before Polymarket removed it.",
+      "type": "fact",
+      "source_urls": [
+        "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945"
+      ],
+      "evidence_excerpt": "Furthermore, a market briefly formed for bets on whether an American airman shot down over Iran would be found before Polymarket removed it."
+    },
+    {
+      "id": "c15",
+      "text": "U.S. Special Forces soldier Gannon Ken Van Dyke made $400,000 betting on the outcome of the Venezuela military operation in which he took part.",
+      "type": "fact",
+      "source_urls": [
+        "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945"
+      ],
+      "evidence_excerpt": "In that case, US Special Forces soldier Gannon Ken Van Dyke made $400,000 betting on the outcome of a military operation of which he was a part ."
+    },
+    {
+      "id": "c16",
+      "text": "Ahead of the U.S. attack on Cuba, an analytics company tracked dozens of newly created accounts that bet exclusively and accurately on the event.",
+      "type": "fact",
+      "source_urls": [
+        "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945"
+      ],
+      "evidence_excerpt": "In the case of Cuba, an analytics company tracked dozens of accounts, created just days before the United States’ attack on the island, that bet exclusively and accurately on that event."
+    },
+    {
+      "id": "c17",
+      "text": "Suspicious bets around the U.S. attack on Iran prompted a Department of Justice probe into whether trades relied on insider knowledge.",
+      "type": "fact",
+      "source_urls": [
+        "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945"
+      ],
+      "evidence_excerpt": "Similar bets resulted in a Department of Justice probe to determine if trades were made with insider knowledge."
+    },
+    {
+      "id": "c18",
+      "text": "The DEATH BETS Act passed both the House and the Senate with unanimous backing.",
+      "type": "fact",
+      "source_urls": [
+        "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/"
+      ],
+      "evidence_excerpt": "The bill passed with unanimous backing from lawmakers in both the House and the Senate earlier in the year."
+    },
+    {
+      "id": "c19",
+      "text": "Republican co-sponsor Senator John Curtis said there is a fundamental difference between legitimate financial markets and gambling on human suffering.",
+      "type": "fact",
+      "source_urls": [
+        "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/"
+      ],
+      "evidence_excerpt": "“There is a fundamental difference between legitimate financial markets and gambling on human suffering,” said Senator John Curtis, a Republican who co-sponsored the bill."
+    },
+    {
+      "id": "c20",
+      "text": "Gambling industry advocates opposed the DEATH BETS Act, warning it would bolster prediction markets' argument for CFTC oversight instead of state laws.",
+      "type": "fact",
+      "source_urls": [
+        "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/"
+      ],
+      "evidence_excerpt": "Gambling industry advocates opposed the DEATH BETS Act, saying it would boost prediction market’s argument that they should be subject to CFTC regulation instead of state laws."
+    },
+    {
+      "id": "c21",
+      "text": "Kalshi cited the DEATH BETS Act in a U.S. Supreme Court filing, arguing the legislation preempts state gambling regulations.",
+      "type": "fact",
+      "source_urls": [
+        "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/"
+      ],
+      "evidence_excerpt": "Kalshi cited the legislation in a legal filing made to the Supreme Court on Tuesday, arguing that the bill preempts it from state gambling regulations."
+    },
+    {
+      "id": "c22",
+      "text": "A Politico poll cited by SiliconANGLE found that 42% of young U.S. adults had placed bets on prediction markets or would consider doing so.",
+      "type": "fact",
+      "source_urls": [
+        "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/"
+      ],
+      "evidence_excerpt": "In a poll earlier this year, Politico found that 42% of U.S. citizens aged between 18 and 24 had placed bets on prediction markets or would consider doing so."
+    },
+    {
+      "id": "c23",
+      "text": "CBS News reported that a Kalshi contract on Ayatollah Ali Khamenei's ouster drew nearly $55 million in trade volume, while Polymarket's generated more than $58 million.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/"
+      ],
+      "evidence_excerpt": "A Kalshi contract on the timing of Khamenei's ouster as Iran's leader drew nearly $55 million in trade volume, while Polymarket's contract generated more than $58 million."
+    },
+    {
+      "id": "c24",
+      "text": "Kalshi co-founder Tarek Mansour said its Khamenei market used a death carveout paying out at the last traded price before a leader's demise.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/"
+      ],
+      "evidence_excerpt": "That carveout states that if a leader is \"out\" due to their death, the market will immediately resolve and pay out based on the last traded price before the person's demise, Mansour noted."
+    },
+    {
+      "id": "c25",
+      "text": "Kalshi told CBS News that only offshore, unregulated platforms beyond U.S. law enforcement's reach offer markets on military strikes.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/"
+      ],
+      "evidence_excerpt": "\"The only platforms that do offer them are offshore, unregulated platforms outside of the reach of U.S. law enforcement,\" a spokesperson said in an email."
+    },
+    {
+      "id": "c26",
+      "text": "Better Markets policy director Amanda Fischer described prediction contracts on Iran's supreme leader as effectively offering a proxy market on assassination.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/"
+      ],
+      "evidence_excerpt": "Such contracts are \"more or less offering a proxy market on assassination,\" said Amanda Fischer, the policy director and chief operating officer for Better Markets"
+    },
+    {
+      "id": "c27",
+      "text": "Blockchain analytics firm Bubblemaps flagged six suspected insiders who made $1.2 million betting on a U.S. strike on Iran.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cbsnews.com/news/iran-khamenei-prediction-markets-insider-trading/"
+      ],
+      "evidence_excerpt": "Scrutiny escalated after Bubblemaps, a blockchain analytics firm, posted on X that \"six suspected insiders made $1.2M betting on a U.S. strike on Iran.\""
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines the enacted statutory text of S. 4035 (DEATH BETS Act) and Rep. Mike Levin's primary H.R. 7942 release with reporting from Engadget, Gizmodo, SiliconANGLE, and CBS News—contrasting the law's CFTC-only statutory scope and Section 3 rule of construction against offshore venues and Kalshi's Supreme Court preemption filing."
+  },
+  "commentary": {
+    "en": "Passing the DEATH BETS Act looks like a setback for prediction markets, yet it may hand regulated U.S. exchanges a larger prize than the contracts they lost. Exchanges like Kalshi already barred military-strike wagers and are now citing this federal statute before the Supreme Court to argue federal rules override state gambling laws. Meanwhile, the fiercest war-betting controversies happened on offshore platforms beyond CFTC reach. Congress closed an ethical loophole at home, but left untouched unregulated foreign markets and who truly polices event betting.",
+    "it": "Il DEATH BETS Act sembra una sconfitta per i mercati predittivi, ma rischia di consegnare alle piattaforme regolate statunitensi un vantaggio maggiore dei contratti a cui rinunciano. Operatori come Kalshi vietavano già le scommesse sugli attacchi militari e ora invocano questa legge davanti alla Corte Suprema per sottrarsi alle norme statali sul gioco d'azzardo. Intanto le puntate più controverse sulle guerre corrono su piattaforme offshore fuori dalla portata della CFTC. Il Congresso ha chiuso una falla etica in casa, lasciando intatti i nodi più spinosi."
+  },
+  "cover_scene": "A polished wooden gavel resting beside a brass fountain pen and a small stack of matte red and black poker chips on a dark mahogany desk under warm lamp light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2026-12-31T06:27:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
