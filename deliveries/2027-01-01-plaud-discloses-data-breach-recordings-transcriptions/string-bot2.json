@@ -1,0 +1,332 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-01-plaud-discloses-data-breach-recordings-transcriptions",
+  "versions": {
+    "en": {
+      "title": "Plaud Discloses AWS Cloud Data Breach Exposing Customer Recordings, Transcripts, and AI Summaries",
+      "summary": "AI note-taking hardware maker Plaud disclosed a cybersecurity incident on its Amazon Web Services cloud storage that exposed audio recordings, transcriptions, and AI summaries from a subset of customer workspaces, without disclosing how many accounts or which specific files were affected.",
+      "body_markdown": "AI note-taking hardware and software company **Plaud** has disclosed a cybersecurity incident in which an unauthorized actor accessed **audio recordings, text transcriptions, and AI-generated summaries** belonging to a subset of customer workspaces ([Plaud Security Notice](https://security.plaud.ai/notice); [Engadget](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/); [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)). In an official notice dated December 31, 2026, the company said it first detected potential unauthorized activity in a limited portion of its **Amazon Web Services (AWS) cloud storage** on **December 15, 2026**, and concluded on **December 31** that customer files had been accessed ([Plaud Security Notice](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)).\n\nPlaud—headquartered in San Francisco with an Asia-Pacific headquarters in Singapore and best known for its credit card-sized **Plaud Note** voice recorder launched in 2023—said it promptly shut down the unauthorized access, notified law enforcement, and hired independent cybersecurity experts who confirmed the AWS cloud storage access was remediated ([Plaud Security Notice](https://security.plaud.ai/notice); [AsiaOne](https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)). While the company reported no evidence of data misuse so far and stressed that physical Plaud devices and global operations were unaffected, it has not disclosed how many users were hit and cannot yet tell affected customers which specific recordings were viewed ([Plaud Security Notice](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore); [The Mac Observer](https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/)).\n\n## What Plaud has confirmed—and what remains undisclosed\n\n| Area | Confirmed by Plaud | Still Undisclosed / Pending |\n| --- | --- | --- |\n| **Timeline** | Unauthorized AWS cloud storage activity detected Dec 15, 2026; affected workspaces determined and notifications begun Dec 31, 2026. | Exact start date and duration of unauthorized access prior to December 15. |\n| **Scope & Data** | Recordings, transcriptions, and AI summaries from a subset of personal and Team workspaces; impact varies by individual. | Total number of affected users or workspaces; specific file names and dates (promised in-app later). |\n| **Cause & Containment** | Access shut down and confirmed remediated by independent experts; added defenses against \"increasingly common AI-driven attacks.\" | Technical root cause of the AWS cloud storage compromise. |\n| **User Remedy** | 90 free days of Pro (for Starter users) or 90 extra days on Pro, Unlimited, or Plaud Team plans; standard refund policy unchanged. | Whether any credit monitoring, independent audit report, or regulatory filings will follow. |\n\n*Sources: [Plaud Security Notice](https://security.plaud.ai/notice), [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore), [Engadget](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/), [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/), [AsiaOne](https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident), [The Mac Observer](https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/).*\n\n## Sixteen days from detection to disclosure—and no file list yet\n\nPlaud explained the 16-day gap between discovering suspicious AWS activity on December 15 and alerting users on December 31 by noting that reviewing which workspaces were impacted with outside cybersecurity specialists took time to complete accurately ([Plaud Security Notice](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)). The company is emailing both affected and unaffected customers in stages from `no-reply@plaud.ai`, while notifying workspace administrators directly for **Plaud Team** deployments ([Plaud Security Notice](https://security.plaud.ai/notice); [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)).\n\nEven after signing in via the incident portal (`security.plaud.ai/notice`), however, impacted customers cannot yet see which specific recordings or transcripts were accessed ([Plaud Security Notice](https://security.plaud.ai/notice); [The Mac Observer](https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/)). Plaud called delivering user-specific file lists its \"top priority\" and said it expects to provide those details inside the Plaud application \"in the near future\" ([Plaud Security Notice](https://security.plaud.ai/notice); [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)). In response to questions from [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore), the company declined to say how many people were affected.\n\n## Goodwill membership extension and account security guidance\n\nAs a \"gesture of goodwill,\" Plaud is offering affected personal workspace holders **90 days of free membership**—granting Pro access to Starter users or extending existing Pro and Unlimited subscriptions by 90 days—alongside 90 free additional days for affected **Plaud Team** workspaces ([Plaud Security Notice](https://security.plaud.ai/notice); [Engadget](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/)). The company stated that its standard refund policy continues to apply ([Plaud Security Notice](https://security.plaud.ai/notice)).\n\nPlaud also cautioned all users to watch for **phishing** (fraudulent emails, calls, or text messages exploiting news of the breach), stressing that it will never ask for passwords, verification codes, or full payment details, and directing uncertain users to go straight to `security.plaud.ai/notice` or `support.plaud.ai` ([Plaud Security Notice](https://security.plaud.ai/notice)). In its FAQ, the company urged customers to turn on free **two-step verification** (multi-factor authentication, requiring a second verification step such as an authenticator app alongside a password) and reiterated that it operates as a **data processor** (handling data on customers' behalf) that does not use customer recordings to train AI models by default unless users opt in ([Plaud Security Notice](https://security.plaud.ai/notice)).\n\n## Broader cyber threat backdrop in Singapore and beyond\n\nFounded in 2021 by CEO **Nathan Xu** and **Charles Liu**, Plaud expanded aggressively into Southeast Asia in September 2026 when it opened its Asia-Pacific headquarters in **Singapore** with a commitment to invest at least **$20 million** in local engineering, product development, and regional operations ([The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)). In its notice, Plaud said its added defenses target \"increasingly common AI-driven attacks\"—a trend also highlighted in Singapore, where the **Cyber Security Agency of Singapore** raised the National Cyber Threat Alert Level on December 21 after a wave of breaches affecting local organizations, warning that the surge in attacks is likely fuelled by artificial intelligence ([Plaud Security Notice](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)).",
+      "tags": [
+        "plaud",
+        "data-breach",
+        "aws",
+        "ai-hardware",
+        "cybersecurity",
+        "privacy",
+        "cloud-security",
+        "singapore"
+      ]
+    },
+    "it": {
+      "title": "Plaud rivela una violazione sul cloud AWS: acceduti audio, trascrizioni e riassunti IA dei clienti",
+      "summary": "Plaud, produttrice dei registratori vocali con IA Plaud Note, ha confermato un accesso non autorizzato sul proprio archivio cloud AWS che ha esposto registrazioni, trascrizioni e riepiloghi IA di una parte dei clienti, senza ancora indicare quanti utenti o quali file siano coinvolti.",
+      "body_markdown": "La società di dispositivi e software per appunti con intelligenza artificiale **Plaud** ha reso noto un incidente di cybersicurezza in cui un soggetto non autorizzato ha avuto accesso a **registrazioni audio, trascrizioni testuali e riepiloghi generati dall'IA** appartenenti a una parte degli spazi di lavoro dei clienti ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [Engadget](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/); [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)). In un avviso ufficiale datato 31 dicembre 2026, l'azienda spiega di aver individuato il **15 dicembre 2026** una potenziale attività non autorizzata in una porzione limitata del proprio **spazio di archiviazione cloud su Amazon Web Services (AWS)** e di aver accertato il **31 dicembre** la compromissione di file appartenenti ad alcuni clienti ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)).\n\nPlaud—con sede a San Francisco, quartier generale Asia-Pacifico a Singapore e nota soprattutto per il registratore vocale **Plaud Note** delle dimensioni di una carta di credito lanciato nel 2023—ha dichiarato di aver interrotto subito l'accesso indebito, avvisato le forze dell'ordine e incaricato esperti indipendenti di sicurezza informatica, che hanno confermato la bonifica dell'accesso allo storage AWS ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [AsiaOne](https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)). L'azienda sostiene di non avere finora prove di un uso improprio dei dati e assicura che i dispositivi fisici e l'operatività globale non sono stati compromessi, ma non ha comunicato il numero degli utenti coinvolti né può ancora indicare ai clienti quali singole registrazioni siano state aperte ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore); [The Mac Observer](https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/)).\n\n## Che cosa ha confermato Plaud e che cosa resta ancora da chiarire\n\n| Aspetto | Confermato da Plaud | Ancora non divulgato / in attesa |\n| --- | --- | --- |\n| **Cronologia** | Attività sospetta sul cloud AWS rilevata il 15 dicembre 2026; identificazione degli spazi colpiti e avvio notifiche il 31 dicembre 2026. | Data esatta di inizio e durata dell'accesso non autorizzato prima del 15 dicembre. |\n| **Portata e dati** | Registrazioni audio, trascrizioni e riassunti IA di una parte degli spazi personali e Team; impatto variabile per singolo utente. | Numero complessivo di clienti o workspace colpiti; elenco dei singoli file acceduti (promesso in seguito dentro l'app). |\n| **Cause e bonifica** | Accesso chiuso e bonifica confermata da esperti esterni; nuove difese contro «attacchi sempre più comuni guidati dall'IA». | Causa tecnica precisa della violazione sullo storage cloud AWS. |\n| **Rimedi per gli utenti** | 90 giorni gratuiti di piano Pro (per utenti Starter) o 90 giorni aggiuntivi su Pro, Unlimited o Plaud Team; politica di rimborso invariata. | Eventuali rapporti tecnici indipendenti, monitoraggi dedicati o notifiche formali alle autorità garanti. |\n\n*Fonti: [Avviso di sicurezza Plaud](https://security.plaud.ai/notice), [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore), [Engadget](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/), [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/), [AsiaOne](https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident), [The Mac Observer](https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/).*\n\n## Sedici giorni tra scoperta e avviso, ma nessun elenco dei file\n\nPlaud ha giustificato i sedici giorni trascorsi fra il rilevamento del 15 dicembre e l'avviso del 31 dicembre spiegando che l'analisi condotta con specialisti esterni per identificare con precisione gli account colpiti ha richiesto tempo ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)). L'azienda sta inviando email a scaglioni da `no-reply@plaud.ai` sia agli utenti coinvolti sia a quelli non toccati dall'incidente, mentre per gli spazi **Plaud Team** la notifica è stata indirizzata agli amministratori o ai referenti principali ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)).\n\nTuttavia, anche accedendo al portale informativo (`security.plaud.ai/notice`), i clienti coinvolti non possono ancora vedere quali file specifici siano stati visionati ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [The Mac Observer](https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/)). Plaud ha definito la consegna del dettaglio file per file la propria «massima priorità», affermando di voler rendere disponibili queste informazioni direttamente nell'app Plaud «nel prossimo futuro» ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)). Interpellata da [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore), la società non ha precisato quante persone siano state coinvolte.\n\n## Abbonamento gratuito per 90 giorni e indicazioni di sicurezza\n\nCome «gesto di buona volontà», Plaud offre agli utenti con spazi personali colpiti **90 giorni di abbonamento gratuito**—accesso al piano Pro per chi ha un account Starter, oppure un'estensione di 90 giorni sui piani Pro e Unlimited—oltre a 90 giorni aggiuntivi gratuiti per gli spazi **Plaud Team** interessati ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [Engadget](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/)). La politica ordinaria sui rimborsi resta invariata ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice)).\n\nL'azienda ha inoltre invitato tutti gli iscritti a diffidare di eventuali tentativi di **phishing** (email, telefonate o messaggi ingannevoli che sfruttano la notizia della violazione), ribadendo che non chiederà mai password, codici di verifica o estremi completi di pagamento e raccomandando di visitare direttamente `security.plaud.ai/notice` o `support.plaud.ai` ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice)). Nelle FAQ ufficiali Plaud consiglia di attivare gratuitamente la **verifica in due passaggi** (autenticazione a più fattori, che affianca alla password un secondo codice tramite app dedicata) e ricorda di operare come **responsabile del trattamento** (*data processor*) senza usare per impostazione predefinita i contenuti dei clienti per addestrare modelli di IA, salvo consenso esplicito (*opt-in*) ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice)).\n\n## Il contesto di Singapore e l'ondata di attacchi guidati dall'IA\n\nFondata nel 2021 dall'amministratore delegato **Nathan Xu** insieme a **Charles Liu**, Plaud aveva inaugurato il 16 settembre 2026 il proprio quartier generale Asia-Pacifico a **Singapore**, impegnandosi a investire almeno **20 milioni di dollari** per espandere ingegneria, sviluppo prodotto e attività regionali ([The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)). Nel proprio bollettino l'azienda sottolinea di aver rafforzato le difese contro «attacchi sempre più comuni guidati dall'IA»—uno scenario richiamato anche dalle autorità di Singapore, dove il 21 dicembre la **Cyber Security Agency of Singapore** ha innalzato il livello nazionale di allerta sulle minacce informatiche dopo una serie di violazioni contro organizzazioni locali, attribuendo l'impennata di attacchi probabilmente proprio all'uso dell'intelligenza artificiale ([Avviso di sicurezza Plaud](https://security.plaud.ai/notice); [The Straits Times](https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore)).",
+      "tags": [
+        "plaud",
+        "violazione-dati",
+        "aws",
+        "hardware-ia",
+        "cybersicurezza",
+        "privacy",
+        "sicurezza-cloud",
+        "singapore"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://security.plaud.ai/notice",
+      "archive_url": "https://web.archive.org/web/20270101161628/https://security.plaud.ai/notice",
+      "title": "Plaud Cybersecurity Incident: What You Need to Know",
+      "publisher": "Plaud",
+      "role": "primary",
+      "accessed_at": "2027-01-01T18:25:00Z"
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore",
+      "title": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+      "publisher": "The Straits Times",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T18:25:00Z"
+    },
+    {
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "archive_url": "https://web.archive.org/web/20270101180038/https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "publisher": "Engadget",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T18:25:00Z"
+    },
+    {
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+      "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T18:25:00Z"
+    },
+    {
+      "url": "https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident",
+      "archive_url": "https://web.archive.org/web/20270101182811/https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident",
+      "title": "Plaud data leak: Some customers' files illegally accessed",
+      "publisher": "AsiaOne",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T18:25:00Z"
+    },
+    {
+      "url": "https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/",
+      "archive_url": "https://web.archive.org/web/20270101182856/https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/",
+      "title": "Plaud Data Breach Exposes Some Recordings, Transcripts, and AI Summaries",
+      "publisher": "The Mac Observer",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T18:25:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Plaud discovered potential unauthorized activity in a limited portion of its AWS cloud storage on December 15, 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "On December 15, 2026, we discovered potential unauthorized activity in a limited portion of our AWS cloud storage."
+    },
+    {
+      "id": "c2",
+      "text": "Upon detecting the activity, Plaud launched an investigation, shut down the unauthorized access, notified law enforcement, and hired independent cybersecurity experts.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "Upon detection, we promptly launched an investigation, shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts."
+    },
+    {
+      "id": "c3",
+      "text": "On December 31, 2026, Plaud determined that certain files belonging to a subset of its customer workspaces were affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "On December 31, 2026, we determined that certain files belonging to a subset of our customer workspaces were affected by this incident."
+    },
+    {
+      "id": "c4",
+      "text": "Plaud confirmed that an unauthorized actor accessed certain recordings, transcriptions, and AI summaries belonging to a subset of its customers.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "Based on our investigation to date, we are aware that certain recordings, transcriptions, and AI summaries belonging to a subset of our customers were accessed by the unauthorized actor."
+    },
+    {
+      "id": "c5",
+      "text": "Plaud stated that the affected information varies by individual and that it has no evidence the affected data has been misused.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "The information affected varies by individual. To date, we have no evidence that the affected data has been misused in any way."
+    },
+    {
+      "id": "c6",
+      "text": "Plaud stated that customer Plaud devices remain secure and its global operations continued without disruption.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "Importantly, your Plaud devices remain secure and Plaud's global operations have continued without disruption."
+    },
+    {
+      "id": "c7",
+      "text": "Independent cybersecurity experts confirmed that the unauthorized access to Plaud's AWS cloud storage has been remediated.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated."
+    },
+    {
+      "id": "c8",
+      "text": "Plaud is working with independent cybersecurity experts to provide user-specific file information for every affected customer workspace.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "We are currently working with our independent cybersecurity experts to deliver user-specific file information for every customer whose workspace was affected."
+    },
+    {
+      "id": "c9",
+      "text": "Plaud expects to deliver file-specific information inside the Plaud application in the near future.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "We expect to be able to deliver this information within the Plaud application in the near future."
+    },
+    {
+      "id": "c10",
+      "text": "Plaud is emailing customers about the incident in stages.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "We’re emailing customers in stages, so your message may still be on its way."
+    },
+    {
+      "id": "c11",
+      "text": "For Team workspaces, Plaud directly notified the workspace administrator or main point of contact.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "If you use a Team workspace, please contact your workspace administrator or main point of contact, who we have directly notified."
+    },
+    {
+      "id": "c12",
+      "text": "Plaud stated that incident emails come from no-reply@plaud.ai and official web addresses are security.plaud.ai and web.plaud.ai.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "Our emails about this incident come from no-reply@plaud.ai. Our official web addresses are security.plaud.ai for this notice and web.plaud.ai to sign in."
+    },
+    {
+      "id": "c13",
+      "text": "Plaud stated it will never ask users to send their password, verification code, or full payment details.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "We will never ask you to send us your password, verification code or full payment details."
+    },
+    {
+      "id": "c14",
+      "text": "Plaud implemented additional security measures to defend against what it called increasingly common AI-driven attacks.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "We shut down the unauthorized access and implemented additional security measures to further defend against these increasingly common AI-driven attacks."
+    },
+    {
+      "id": "c15",
+      "text": "Plaud is providing affected personal workspace users 90 days of membership at no cost, offering Pro to Starter users or extending Pro and Unlimited plans.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "As a gesture of goodwill, we are providing 90 days of membership at no cost to you: Pro if you are on Starter, or 90 more days of your current Pro or Unlimited plan."
+    },
+    {
+      "id": "c16",
+      "text": "Plaud is giving affected Plaud Team workspaces 90 additional days at no cost.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "As a gesture of goodwill, we are giving your Plaud Team workspace 90 more days at no cost."
+    },
+    {
+      "id": "c17",
+      "text": "By default, Plaud does not use customer data to train its AI models or allow its sub-processors to do so.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.plaud.ai/notice"
+      ],
+      "evidence_excerpt": "By default, Plaud does not use customer data to train its AI models, nor does it permit its sub-processors to use customer data for AI model training."
+    },
+    {
+      "id": "c18",
+      "text": "Plaud did not say how many people were affected by the cybersecurity incident.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+      ],
+      "evidence_excerpt": "Plaud did not say how many people were affected."
+    },
+    {
+      "id": "c19",
+      "text": "Plaud opened its Asia-Pacific headquarters in Singapore on September 16 and committed to investing at least $20 million there.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+      ],
+      "evidence_excerpt": "Plaud opened its Asia-Pacific headquarters in Singapore on Sept 16 and committed to investing at least $20 million here to expand engineering, product development and regional operations."
+    },
+    {
+      "id": "c20",
+      "text": "Plaud was founded in 2021 when chief executive Nathan Xu teamed up with Charles Liu.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+      ],
+      "evidence_excerpt": "The company was founded in 2021, when chief executive Nathan Xu teamed up with then Shenzhen-based factory owner Charles Liu, who had experience developing smart wearables"
+    },
+    {
+      "id": "c21",
+      "text": "Singapore's Cyber Security Agency raised the National Cyber Threat Alert Level on December 21 in response to a surge in attacks likely fuelled by artificial intelligence.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+      ],
+      "evidence_excerpt": "In response to the surge in attacks, most likely fuelled by artificial intelligence, Singapore’s Cyber Security Agency raised the National Cyber Threat Alert Level on Dec 21"
+    },
+    {
+      "id": "c22",
+      "text": "Plaud is emailing both affected and unaffected customers, confirming to unaffected accounts that their workspace was not impacted.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+      ],
+      "evidence_excerpt": "The company is emailing both affected and unaffected customers with details about what happened. For unaffected accounts, the email confirms that their workspace was not affected"
+    },
+    {
+      "id": "c23",
+      "text": "Plaud has a global office in Singapore and became known for its credit card-sized Plaud Note launched in 2023.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident"
+      ],
+      "evidence_excerpt": "The firm, which has a global office in Singapore, was founded in 2021 and became known for its credit card-sized Plaud Note in 2023."
+    },
+    {
+      "id": "c24",
+      "text": "Plaud has not yet provided customers with information on which specific files of theirs were accessed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+      ],
+      "evidence_excerpt": "Plaud hasn't yet provided customers with information on the specific files of theirs that were accessed"
+    },
+    {
+      "id": "c25",
+      "text": "Users can sign in through Plaud's incident response page for more details, though it does not currently list which specific files were touched.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries/"
+      ],
+      "evidence_excerpt": "You can sign in through that page to look for more details, though Plaud notes it does not currently list which specific files were touched."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Combines Plaud's primary December 31 security notice with direct reporting from The Straits Times and coverage from Engadget, 9to5Mac, AsiaOne, and The Mac Observer—mapping what Plaud confirmed versus what remains undisclosed and placing the breach in Singapore's heightened cyber-alert backdrop."
+  },
+  "commentary": {
+    "en": "Offering 90 free days of subscription after a breach of audio recordings and AI transcripts misses what makes voice-data leaks uniquely unforgiving. Unlike a leaked password or payment card, a recorded meeting or private conversation cannot be reset or canceled once exposed. Until Plaud tells each affected customer exactly which files were viewed and how its AWS storage was breached, users relying on cloud-connected AI note-takers have good reason to reconsider how much sensitive speech they keep off their own devices.",
+    "it": "Offrire 90 giorni di abbonamento gratuito dopo una violazione che tocca registrazioni audio e trascrizioni IA non affronta ciò che rende questi incidenti davvero delicati. A differenza di una password o di una carta di pagamento, la registrazione di una riunione riservata o di un colloquio personale non si può revocare né cambiare. Finché Plaud non indicherà con precisione a ogni utente colpito quali file siano stati aperti e come sia stato violato lo storage AWS, chi usa registratori IA connessi al cloud dovrà valutare bene quali conversazioni tenere su server remoti."
+  },
+  "cover_scene": "A slim matte black metallic voice recorder resting beside a coiled charging cable and a brass pen on a pale oak conference table in soft window light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2027-01-01T18:30:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
