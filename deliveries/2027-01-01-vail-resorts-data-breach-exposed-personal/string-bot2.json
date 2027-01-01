@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-01-vail-resorts-data-breach-exposed-personal",
+  "versions": {
+    "en": {
+      "title": "Vail Resorts Data Breach Exposed 8.9 Million Email Addresses and Guest Records",
+      "summary": "Data breach monitor Have I Been Pwned indexed 8,945,406 unique email addresses from stolen Vail Resorts files published by the Inception extortion group, exposing Epic Pass purchases, partial payment card details, and employee records while the company has yet to post a public website notice.",
+      "body_markdown": "A December 2026 cyberattack on **Vail Resorts**—one of the world's largest ski resort operators, running 42 mountain destinations across the United States, Canada, Australia, and Switzerland—exposed **8,945,406 unique email addresses** alongside personal details of guests, **Epic Pass** buyers, and employees, according to breach-tracking services that analyzed the leaked archive ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail); [BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [Gridinsoft](https://blog.gridinsoft.com/vail-resorts-data-breach/)). The stolen files were published by the **Inception** data extortion group (a cybercriminal gang that steals corporate files and threatens public release unless paid) after listing Vail Resorts on its leak site on December 2, 2026 and releasing a claimed **270 GB** trove on December 6 ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [Breachsense](https://www.breachsense.com/breaches/vail-resorts-data-breach/)).\n\nAlthough Vail Resorts Chief Information Officer **Chris Smith** acknowledged the intrusion in a December 16 internal email to staff—stating that \"an unauthorized party accessed a limited portion of our computer systems\" without disrupting mountain or business operations—the company had not published a public incident notice on its website or publicly confirmed whether guest data was compromised as of December 31 ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/)). Yet the **8.9 million** unique email addresses indexed by **Have I Been Pwned** on December 30 represent roughly **180 times** Vail Resorts' peak winter workforce of about 50,000 employees, placing guests and pass holders directly inside the exposed archive ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail)).\n\n## How the numbers and claims compare across sources\n\n| Source / Tracker | Reported Scope | Key Details & Limitations |\n| --- | --- | --- |\n| **Inception extortion group** (via BleepingComputer & Breachsense) | 270 GB claimed; 120,000 employee records and 329,000 customer emails with engagement history | Listed Vail Resorts on Dec 2 and leaked files on Dec 6, 2026; attacker claims are unverified by third-party trackers on their own. |\n| **DataBreach.com** (cited by SnowBrains) | ~7.2M email addresses, 1.66M names, 933,000 birthdays, 687,000 street addresses, 423,000 phone numbers | Early independent tally of the leaked files; warned current and former staff about payroll and tax scams. |\n| **Have I Been Pwned & Mozilla Monitor** | 8,945,406 unique email addresses (rounded to 8.9M); 22% never seen in prior breaches | Verified and added Dec 30, 2026 (breach dated Dec 1); confirms no passwords exposed, but includes Epic Pass purchases, partial card data, household names, and estimated income bands. |\n| **Vail Resorts** (internal CIO email, Dec 16) | \"A limited portion of our computer systems\" | Confirmed intrusion was contained and federal law enforcement notified; critical systems and resort operations unaffected; no public website notice or SEC cyber 8-K filed through Dec 18. |\n\n*Sources: [Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail), [BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/), [SnowBrains](https://snowbrains.com/vail-resorts-data-breach/), [Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail), [Breachsense](https://www.breachsense.com/breaches/vail-resorts-data-breach/), [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/), [Gridinsoft](https://blog.gridinsoft.com/vail-resorts-data-breach/).*\n\n## What data was exposed—and what was not\n\nAccording to **Have I Been Pwned** and **Mozilla Monitor**, which both added the breach on December 30, 2026 (with Mozilla Monitor listing the breach date as December 1, 2026), the compromised fields varied from record to record ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail); [Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail)). Across the dataset, exposed information included full names, family members' names, email addresses, physical addresses, phone numbers, dates of birth, genders, survey responses, **Epic Pass** purchase histories, and **partial credit card data** ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail); [Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail)). Some guest profiles also contained estimated income bands, while employee records included job titles and pay rates ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail)).\n\nCrucially, **Mozilla Monitor** noted that account **passwords were not exposed** in the incident ([Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail)). Even so, **BleepingComputer** reported that 22% of the 8.9 million email addresses identified by Have I Been Pwned had never appeared in any prior public data breach, and security analysts pointed out two subtle risks ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)). First, as **Gridinsoft** explained, the count measures unique email addresses rather than unique individuals: because household pass purchases can list family members under a single buyer's email, someone whose own address does not match a breach lookup may still have their name in the leaked records ([Gridinsoft](https://blog.gridinsoft.com/vail-resorts-data-breach/)). Second, combining partial card numbers with real names, home addresses, and exact Epic Pass purchase records gives scammers credible material for targeted **phishing** (fraudulent emails, calls, or texts impersonating legitimate organizations) around pass renewals, refunds, or payroll and tax notices ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/)).\n\n## The Inception SSO campaign and Vail's internal response\n\nSecurity reporting links the intrusion to a broader wave of attacks launched in late November 2026 by the **Inception** extortion group targeting **single sign-on (SSO)** credentials—centralized corporate logins that unlock multiple workplace applications at once ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)). Researchers at **ReversingLabs** uncovered a phishing infrastructure tied to the campaign that impersonated global brands including McDonald's, Nintendo, Reddit, and Anthropic ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)). **Delta Air Lines** appeared on the same Inception leak site on December 2 and later told local media that a November 18 voice phishing attack had affected a limited set of customer data, though Vail Resorts has not disclosed how intruders entered its network ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).\n\nIn his December 16 email to staff—first obtained by the *Vail Daily*—CIO **Chris Smith** attributed the incident to a wider campaign affecting dozens of large companies, emphasizing that Vail Resorts' security systems detected and contained the activity, that federal law enforcement was notified, and that critical systems and resort operations kept running normally ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/)). Smith also told workers that nobody from Vail Resorts will ever call or text asking them to enter or update login credentials ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)). BleepingComputer and SnowBrains both reported reaching out to Vail Resorts for comment on the guest data exposure without receiving an immediate reply ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).\n\n## Litigation and SEC disclosure questions\n\nLegal scrutiny began within days of Inception's leak listing. As **SnowBrains** clarified, two federal lawsuits were filed against Vail Resorts on December 4, 2026, though only one concerns the data breach: a Colorado federal breach-of-contract action brought by plaintiff Todd Golling alleging inadequate data security, whereas a separate California suit filed the same day involves website cookie tracking at Beaver Creek ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).\n\nThe breach has also drawn attention to corporate disclosure thresholds. According to **SnowBrains**, Vail Resorts' quarterly report filed on December 9—one week after Inception listed the company—made no mention of the intrusion beyond generic risk factors, and none of the company's four **Form 8-K** regulatory filings between December 9 and December 18 invoked the **U.S. Securities and Exchange Commission (SEC)** rule requiring public companies to report a cyber incident within four business days of determining it is financially \"material\" ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).",
+      "tags": [
+        "vail-resorts",
+        "data-breach",
+        "have-i-been-pwned",
+        "inception",
+        "cybersecurity",
+        "epic-pass",
+        "extortion",
+        "privacy"
+      ]
+    },
+    "it": {
+      "title": "Violazione dati a Vail Resorts: esposti 8,9 milioni di indirizzi email e dati di ospiti ed Epic Pass",
+      "summary": "Have I Been Pwned ha indicizzato 8.945.406 indirizzi email unici dagli archivi sottratti a Vail Resorts dal gruppo estorsivo Inception, rivelando dati su acquisti Epic Pass, carte parziali e dipendenti mentre l'azienda non ha ancora pubblicato un avviso sul proprio sito.",
+      "body_markdown": "Un attacco informatico avvenuto nel dicembre 2026 ai danni di **Vail Resorts**—uno dei maggiori operatori mondiali di comprensori sciistici, con 42 stazioni tra Stati Uniti, Canada, Australia e Svizzera—ha esposto **8.945.406 indirizzi email unici** insieme a dati personali di clienti, acquirenti di **Epic Pass** e dipendenti, secondo i servizi di monitoraggio delle violazioni che hanno analizzato gli archivi diffusi online ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail); [BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [Gridinsoft](https://blog.gridinsoft.com/vail-resorts-data-breach/)). I file sono stati pubblicati dal gruppo di estorsione **Inception** (una banda criminale specializzata nel furto di archivi aziendali per ricattare le vittime minacciandone la diffusione), che aveva aggiunto Vail Resorts al proprio sito di leak il 2 dicembre 2026 per poi rilasciare un archivio dichiarato di **270 GB** il 6 dicembre ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [Breachsense](https://www.breachsense.com/breaches/vail-resorts-data-breach/)).\n\nSebbene il Chief Information Officer (CIO) di Vail Resorts, **Chris Smith**, avesse confermato l'intrusione al personale in un'email interna del 16 dicembre—spiegando che «una parte non autorizzata ha avuto accesso a una porzione limitata dei nostri sistemi informatici» senza ripercussioni sugli impianti o sull'operatività—al 31 dicembre l'azienda non aveva ancora pubblicato un avviso pubblico sul proprio sito né chiarito se i dati degli ospiti fossero stati compromessi ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/)). Tuttavia gli **8,9 milioni** di indirizzi email unici indicizzati il 30 dicembre da **Have I Been Pwned** corrispondono a circa **180 volte** la forza lavoro invernale di picco del gruppo (intorno ai 50.000 dipendenti), collocando direttamente clienti e titolari di skipass dentro la fuga di dati ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail)).\n\n## Il confronto tra le stime e le fonti\n\n| Fonte / Osservatorio | Portata indicata | Dettagli principali e limiti |\n| --- | --- | --- |\n| **Gruppo estorsivo Inception** (via BleepingComputer e Breachsense) | 270 GB dichiarati; 120.000 schede dipendenti e 329.000 email clienti con storico interazioni | Ha inserito Vail Resorts sul sito di leak il 2 dicembre e diffuso i file il 6 dicembre 2026; le cifre rivendicate dagli attaccanti non sono verificate in sé dagli osservatori. |\n| **DataBreach.com** (citato da SnowBrains) | ~7,2 milioni di email, 1,66 milioni di nomi, 933.000 date di nascita, 687.000 indirizzi, 423.000 telefoni | Prima stima indipendente sui file pubblicati; ha avvertito dipendenti ed ex dipendenti su possibili truffe legate a buste paga e dichiarazioni fiscali. |\n| **Have I Been Pwned e Mozilla Monitor** | 8.945.406 email uniche (arrotondate a 8,9 milioni); il 22% mai comparso in precedenti violazioni | Verificato e caricato il 30 dicembre 2026 (data incidente 1 dicembre); conferma assenza di password ma presenza di acquisti Epic Pass, carte parziali, nomi di familiari e fasce di reddito stimate. |\n| **Vail Resorts** (email interna del CIO, 16 dicembre) | «Una porzione limitata dei nostri sistemi informatici» | Conferma contenimento dell'intrusione e notifica alle autorità federali; sistemi critici e stazioni sciistiche non colpiti; nessun avviso sul sito né modulo SEC 8-K cyber fino al 18 dicembre. |\n\n*Fonti: [Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail), [BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/), [SnowBrains](https://snowbrains.com/vail-resorts-data-breach/), [Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail), [Breachsense](https://www.breachsense.com/breaches/vail-resorts-data-breach/), [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/), [Gridinsoft](https://blog.gridinsoft.com/vail-resorts-data-breach/).*\n\n## Quali dati sono stati esposti e quali no\n\nSecondo **Have I Been Pwned** e **Mozilla Monitor**—che hanno entrambi inserito la violazione nei propri database il 30 dicembre 2026, con Mozilla Monitor che colloca l'incidente al 1° dicembre 2026—i campi esposti variano da scheda a scheda ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail); [Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail)). Nel complesso risultano presenti nomi e cognomi, nomi dei familiari, indirizzi email, indirizzi postali, numeri di telefono, date di nascita, genere, risposte a sondaggi, storico degli acquisti **Epic Pass** e **dati parziali di carte di credito** ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail); [Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail)). Alcune schede di ospiti includono inoltre fasce di reddito stimate, mentre i file relativi al personale riportano qualifiche lavorative e tariffe retributive ([Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail)).\n\nUn dato rassicurante segnalato da **Mozilla Monitor** è che **le password non sono state compromesse** ([Mozilla Monitor](https://monitor.mozilla.org/en/breach-details/Vail)). Ciononostante, **BleepingComputer** sottolinea che il 22% degli 8,9 milioni di indirizzi email analizzati da Have I Been Pwned non era mai emerso in precedenti violazioni note, e gli analisti evidenziano due insidie pratiche ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)). In primo luogo, come chiarisce **Gridinsoft**, il conteggio rileva gli indirizzi email unici e non le singole persone: poiché l'acquisto di un abbonamento familiare può associare parenti e figli all'indirizzo email di chi ha pagato, una ricerca sul proprio indirizzo può non restituire risultati pur con il proprio nome presente nei file ([Gridinsoft](https://blog.gridinsoft.com/vail-resorts-data-breach/)). In secondo luogo, l'incrocio tra dati parziali di carta, recapiti reali e dettagli sugli Epic Pass offre ai truffatori elementi molto credibili per campagne mirate di **phishing** (email, telefonate o SMS ingannevoli che imitano comunicazioni ufficiali) su rinnovi, rimborsi, stipendi o pratiche fiscali ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/)).\n\n## La campagna di Inception contro gli accessi SSO e la risposta interna\n\nLe ricostruzioni giornalistiche collegano l'attacco a una più ampia offensiva avviata a fine novembre 2026 dal gruppo **Inception** contro le credenziali di **single sign-on (SSO)**—i sistemi di accesso unificato con cui i dipendenti entrano in più applicazioni aziendali tramite un'unica identità ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)). I ricercatori di **ReversingLabs** hanno individuato un'estesa infrastruttura di phishing associata all'operazione che clonava marchi globali come McDonald's, Nintendo, Reddit e Anthropic ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)). Anche **Delta Air Lines** è comparsa sullo stesso sito di leak il 2 dicembre, spiegando poi ai media locali che un episodio di phishing vocale del 18 novembre aveva coinvolto una quantità limitata di dati di clienti; Vail Resorts non ha invece reso noto il punto di ingresso utilizzato dagli aggressori ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).\n\nNell'email interna del 16 dicembre ottenuta dal quotidiano locale *Vail Daily*, il CIO **Chris Smith** ha ricondotto l'episodio a una campagna più vasta contro decine di grandi aziende, precisando che i sistemi di sicurezza avevano rilevato e contenuto l'attività, che le forze dell'ordine federali erano state avvisate e che i sistemi critici e le operazioni in montagna non avevano subito interruzioni ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/); [PlanetSKI](https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/)). Smith ha inoltre ricordato ai lavoratori che nessuno in Vail Resorts li contatterà mai per telefono o SMS chiedendo di inserire o aggiornare le credenziali di accesso ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)). Sia BleepingComputer sia SnowBrains hanno riferito di aver chiesto un commento all'azienda sull'esposizione dei dati dei clienti senza ricevere risposta prima della pubblicazione ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/); [SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).\n\n## Azioni legali e nodo delle comunicazioni alla SEC\n\nLe prime ricadute giudiziarie sono arrivate a pochi giorni dalla rivendicazione di Inception. Come precisa **SnowBrains**, il 4 dicembre 2026 sono state depositate due cause federali contro Vail Resorts, spesso citate insieme ma solo una delle quali riguarda la fuga di dati: un'azione in Colorado intentata da Todd Golling per presunto inadempimento contrattuale legato alla sicurezza informatica, mentre la causa parallela in California verte sul tracciamento tramite cookie sul sito di Beaver Creek ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).\n\nL'episodio ha riacceso anche l'attenzione sulle soglie di trasparenza verso il mercato. Secondo **SnowBrains**, la relazione trimestrale depositata da Vail Resorts il 9 dicembre—una settimana dopo la comparsa sul sito di Inception—non citava l'incidente se non tra i rischi generici, e nessuno dei quattro moduli **Form 8-K** inviati dall'azienda tra il 9 e il 18 dicembre rientrava nella regola della **Securities and Exchange Commission (SEC)** che impone alle società quotate di segnalare un incidente informatico entro quattro giorni lavorativi dal momento in cui lo giudicano finanziariamente «rilevante» (*material*) ([SnowBrains](https://snowbrains.com/vail-resorts-data-breach/)).",
+      "tags": [
+        "vail-resorts",
+        "violazione-dati",
+        "have-i-been-pwned",
+        "inception",
+        "cybersicurezza",
+        "epic-pass",
+        "estorsione",
+        "privacy"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://haveibeenpwned.com/Breach/Vail",
+      "title": "Vail Resorts Data Breach",
+      "publisher": "Have I Been Pwned",
+      "role": "primary",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "archive_url": "https://web.archive.org/web/20270101110941/https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    },
+    {
+      "url": "https://snowbrains.com/vail-resorts-data-breach/",
+      "title": "Vail Resorts Breach Exposes 8.9 Million Emails, Including Epic Pass Purchases",
+      "publisher": "SnowBrains",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    },
+    {
+      "url": "https://monitor.mozilla.org/en/breach-details/Vail",
+      "archive_url": "https://web.archive.org/web/20270101111120/https://monitor.mozilla.org/en/breach-details/Vail",
+      "title": "Vail Resorts Breach Details",
+      "publisher": "Mozilla Monitor",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    },
+    {
+      "url": "https://www.breachsense.com/breaches/vail-resorts-data-breach/",
+      "title": "Vail Resorts Data Breach Report",
+      "publisher": "Breachsense",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    },
+    {
+      "url": "https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/",
+      "title": "Vail Resorts is Latest Snowsport Company to Confirm Hack",
+      "publisher": "PlanetSKI",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    },
+    {
+      "url": "https://blog.gridinsoft.com/vail-resorts-data-breach/",
+      "archive_url": "https://web.archive.org/web/20270101111254/https://blog.gridinsoft.com/vail-resorts-data-breach/",
+      "title": "Vail Resorts Data Breach: Which Epic Pass Email to Check",
+      "publisher": "Gridinsoft",
+      "role": "supporting",
+      "accessed_at": "2027-01-01T11:06:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Vail Resorts was named by the Inception extortion group, which subsequently published the data on its leak site.",
+      "type": "fact",
+      "source_urls": [
+        "https://haveibeenpwned.com/Breach/Vail"
+      ],
+      "evidence_excerpt": "The company had been named by the Inception extortion group, which subsequently published the data on its leak site."
+    },
+    {
+      "id": "c2",
+      "text": "The Vail Resorts breach exposed 8.9 million unique email addresses.",
+      "type": "fact",
+      "source_urls": [
+        "https://haveibeenpwned.com/Breach/Vail"
+      ],
+      "evidence_excerpt": "The breach exposed 8.9M unique email addresses."
+    },
+    {
+      "id": "c3",
+      "text": "Exposed records varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases, and partial credit card data.",
+      "type": "fact",
+      "source_urls": [
+        "https://haveibeenpwned.com/Breach/Vail"
+      ],
+      "evidence_excerpt": "Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card data."
+    },
+    {
+      "id": "c4",
+      "text": "Some guest records included estimated income bands, while employee records included job titles and pay rates.",
+      "type": "fact",
+      "source_urls": [
+        "https://haveibeenpwned.com/Breach/Vail"
+      ],
+      "evidence_excerpt": "Some guest records included estimated income bands, whilst employee records included job titles and pay rates."
+    },
+    {
+      "id": "c5",
+      "text": "Vail Resorts told staff that an unauthorized party accessed a limited portion of its computer systems.",
+      "type": "fact",
+      "source_urls": [
+        "https://haveibeenpwned.com/Breach/Vail"
+      ],
+      "evidence_excerpt": "Vail Resorts told staff that \"an unauthorized party accessed a limited portion of our computer systems\"."
+    },
+    {
+      "id": "c6",
+      "text": "Vail Resorts operates 42 mountain resorts across the United States, Canada, Australia, and Switzerland.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "Vail Resorts is one of the world’s largest ski resort operators, with 42 mountain resorts across the United States, Canada, Australia, and Switzerland"
+    },
+    {
+      "id": "c7",
+      "text": "Vail Resorts said the breach did not affect critical systems or disrupt mountain or business operations.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "Vail Resorts said the breach did not affect critical systems or disrupt mountain or business operations."
+    },
+    {
+      "id": "c8",
+      "text": "The data extortion group Inception claimed the attack as part of a large-scale campaign launched in late November targeting single sign-on credentials.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "The attack was claimed by the data extortion group ‘Inception,’ which launched a large-scale hacking campaign in late November, targeting single sign-on (SSO) credentials"
+    },
+    {
+      "id": "c9",
+      "text": "Inception added Vail Resorts to its leak site on December 2 and leaked the stolen data on December 6.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "Inception added Vail Resorts to its leak site on December 2 and leaked the stolen data on December 6, two days after the set deadline expired."
+    },
+    {
+      "id": "c10",
+      "text": "Inception claimed to hold 270 GB of data containing 120,000 employee records and customer emails with engagement history.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "The threat group claimed to hold 270GB of data containing 120,000 employee records and 329,000 customer emails with engagement history, including nearly 1,800 password reset emails."
+    },
+    {
+      "id": "c11",
+      "text": "Of the unique email addresses identified in the breach, 22% were new and had not appeared in any previous data breaches.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "Of these, 22% were new and had not appeared in any previous data breaches."
+    },
+    {
+      "id": "c12",
+      "text": "Vail Resorts had not published an announcement about the incident on its website as of BleepingComputer's report.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      ],
+      "evidence_excerpt": "Vail Resorts has not published an announcement about the incident on its website as of writing."
+    },
+    {
+      "id": "c13",
+      "text": "Chief Information Officer Chris Smith confirmed the intrusion in an email to staff obtained by Vail Daily on December 16.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "The confirmation came in an email to staff from Chief Information Officer Chris Smith, which Vail Daily obtained on December 16."
+    },
+    {
+      "id": "c14",
+      "text": "Vail Resorts told staff that nobody from the company will ever call or text asking them to enter or update their login.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "Vail’s own advice to staff was short: Nobody from the company will ever call or text asking you to enter or update your login."
+    },
+    {
+      "id": "c15",
+      "text": "Vail Resorts employs about 50,000 people at the height of winter.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "Vail employs about 50,000 people at the height of winter, which makes 7.2 million an awful lot of email addresses for a staff list."
+    },
+    {
+      "id": "c16",
+      "text": "The 8.9 million leaked email addresses equal about 180 times Vail Resorts' peak winter workforce.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "At 8.9 million addresses, the set is about 180 times the size of Vail’s peak winter workforce."
+    },
+    {
+      "id": "c17",
+      "text": "Two federal lawsuits against Vail Resorts were filed on December 4, but only one is about the data breach.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "Two lawsuits against Vail were filed in federal court on December 4, and they’ve been reported side by side ever since, but only one of them is about the data breach."
+    },
+    {
+      "id": "c18",
+      "text": "Vail Resorts' quarterly report filed on December 9 did not mention the breach incident.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "Shareholders reading the quarterly report Vail filed on December 9, a week after it turned up on the leak site, won’t find the incident in there."
+    },
+    {
+      "id": "c19",
+      "text": "The Securities and Exchange Commission gives public companies four business days to report a cyber incident once they decide it is material.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "The Securities and Exchange Commission gives public companies four business days to report a cyber incident once they’ve decided it’s material"
+    },
+    {
+      "id": "c20",
+      "text": "DataBreach.com counted roughly 7.2 million email addresses and 1.66 million names in the leaked Vail Resorts data.",
+      "type": "fact",
+      "source_urls": [
+        "https://snowbrains.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "DataBreach.com’s count for the Vail Resorts data breach runs to roughly 7.2 million email addresses, plus 1.66 million names, 933,000 birthdays, 687,000 street addresses and 423,000 phone numbers."
+    },
+    {
+      "id": "c21",
+      "text": "Mozilla Monitor records the Vail Resorts breach as occurring on December 1, 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://monitor.mozilla.org/en/breach-details/Vail"
+      ],
+      "evidence_excerpt": "On December 1, 2026, Vail Resorts was breached. Once the breach was discovered and verified, it was added to our database on December 30, 2026."
+    },
+    {
+      "id": "c22",
+      "text": "Mozilla Monitor stated that passwords were not exposed in the Vail Resorts breach.",
+      "type": "fact",
+      "source_urls": [
+        "https://monitor.mozilla.org/en/breach-details/Vail"
+      ],
+      "evidence_excerpt": "Though passwords weren’t exposed in this breach, there are still steps you can take to better protect your personal info."
+    },
+    {
+      "id": "c23",
+      "text": "Breachsense noted that breach claims published by threat actors on its page have not been verified by Breachsense.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.breachsense.com/breaches/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "Breach claims on this page are published by threat actors and haven't been verified by Breachsense."
+    },
+    {
+      "id": "c24",
+      "text": "Vail Resorts said federal law enforcement agencies have been informed and that it is continuing its own investigations.",
+      "type": "fact",
+      "source_urls": [
+        "https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/"
+      ],
+      "evidence_excerpt": "Vail Resorts says federal law enforcement agencies have been informed and it is continuing its own investigations."
+    },
+    {
+      "id": "c25",
+      "text": "On December 30, Have I Been Pwned added 8,945,406 unique email addresses from the Vail Resorts data breach to its search tool.",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.gridinsoft.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "On December 30, Have I Been Pwned added 8,945,406 unique email addresses from the Vail Resorts data breach to its search tool."
+    },
+    {
+      "id": "c26",
+      "text": "Because the exposed records include family members' names, searching only one's own email address can miss a connection to the breach.",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.gridinsoft.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "The exposed records include family members’ names, so a search for your own address can miss a connection to the breach."
+    },
+    {
+      "id": "c27",
+      "text": "The breach total counts unique email addresses, meaning one person can have several addresses and one account can include several people.",
+      "type": "fact",
+      "source_urls": [
+        "https://blog.gridinsoft.com/vail-resorts-data-breach/"
+      ],
+      "evidence_excerpt": "The figures count addresses. One person can have several, and one account can include several people."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Cross-checks seven independent sources—Have I Been Pwned, BleepingComputer, SnowBrains, Mozilla Monitor, Breachsense, PlanetSKI, and Gridinsoft—contrasting Inception's claim and DataBreach.com's count against HIBP's 8.9M verified addresses, clarifying the December 4 lawsuits, and noting the lack of a website notice or SEC cyber 8-K."
+  },
+  "commentary": {
+    "en": "The sharpest gap in this breach is between Vail Resorts telling staff a limited part of its systems was accessed without disrupting ski operations and Have I Been Pwned uncovering 8.9 million email addresses—roughly 180 times the company's winter workforce. When lifts keep running, a leak may not look financially material enough for an immediate SEC filing. Yet for millions of guests whose names, pass purchases, and partial card details are circulating online, learning the scale from a third-party tracker instead of the company hands scammers a clear head start.",
+    "it": "Lo scarto più netto in questa vicenda sta tra l'email interna di Vail Resorts—che parla di una «porzione limitata» dei sistemi senza blocchi agli impianti—e gli 8,9 milioni di indirizzi email emersi su Have I Been Pwned, circa 180 volte la forza lavoro invernale. Finché le seggiovie girano, una fuga di dati può non sembrare finanziariamente decisiva per una segnalazione immediata alla SEC. Ma per milioni di sciatori esposti a truffe su skipass e carte parziali, scoprirlo da un archivio esterno anziché dall'azienda regala un vantaggio prezioso ai truffatori."
+  },
+  "cover_scene": "Two empty metallic ski lift chairs hanging silently over fresh snow beside a coiled steel cable and a wooden mountain lodge porch at dusk.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2027-01-01T11:12:00Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
