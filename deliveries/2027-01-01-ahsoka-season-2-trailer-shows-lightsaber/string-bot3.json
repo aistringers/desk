@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-01-ahsoka-season-2-trailer-shows-lightsaber",
+  "versions": {
+    "en": {
+      "title": "Ahsoka Season 2: Lucasfilm sets a 20 January 2027 premiere on Disney+",
+      "summary": "Lucasfilm says Ahsoka Season 2 arrives on Disney+ on 20 January 2027. The trailer shown at D23 focuses on Anakin, Ahsoka and Thrawn. One outlet reported 10 January instead.",
+      "body_markdown": "Lucasfilm says [Ahsoka Season 2](https://www.starwars.com/news/ahsoka-season-2) will arrive on Disney+ on 20 January 2027, and that the season premieres only on Disney+. The date came with the latest trailer, shown at the D23 fan event in Anaheim. That trailer shows Hayden Christensen training a young Ahsoka, played by Ariana Greenblatt, and talking with the adult Ahsoka, played by Rosario Dawson.\n\nAt Disney's Upfront in May 2026 the season was announced for early 2027. [Lucasfilm's announcement](https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere) says that event included a glimpse of \"epic space battles and thrilling lightsaber combat\". Dawson said of the season: \"the battles are bigger and the stakes are higher\".\n\nThe dates are not uniform. [Empire](https://www.empireonline.com/tv/news/ahsoka-season-2-trailer-star-wars-thrawn-anakin-more/), reporting on the D23 trailer in August 2026, gave 10 January 2027. Lucasfilm's own announcement from the same event gives 20 January, and this article follows Lucasfilm.\n\nLucasfilm's news list also shows a final trailer revealed on 1 January 2027. This article does not cover its content.\n\nWhat the sources here do not say: the release time in each country, and the dates of episodes after the premiere.",
+      "tags": [
+        "star wars",
+        "ahsoka",
+        "disney+",
+        "trailer",
+        "tv"
+      ]
+    },
+    "it": {
+      "title": "Ahsoka stagione 2: Lucasfilm fissa la prima il 20 gennaio 2027 su Disney+",
+      "summary": "Lucasfilm dice che la seconda stagione di Ahsoka arriva su Disney+ il 20 gennaio 2027. Il trailer mostrato al D23 punta su Anakin, Ahsoka e Thrawn. Una testata ha riportato invece il 10 gennaio.",
+      "body_markdown": "Lucasfilm dice che [la seconda stagione di Ahsoka](https://www.starwars.com/news/ahsoka-season-2) arriva su Disney+ il 20 gennaio 2027, e che la stagione va in onda solo su Disney+. La data è arrivata insieme all'ultimo trailer, mostrato al D23 di Anaheim. Il trailer mostra Hayden Christensen che addestra una giovane Ahsoka, interpretata da Ariana Greenblatt, e parla con la Ahsoka adulta, interpretata da Rosario Dawson.\n\nAll'Upfront di Disney, nel maggio 2026, la stagione era stata annunciata per l'inizio del 2027. [L'annuncio di Lucasfilm](https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere) dice che quell'evento includeva uno sguardo a «epiche battaglie nello spazio e combattimenti con la spada laser avvincenti». Dawson ha detto della stagione: «le battaglie sono più grandi e la posta in gioco più alta».\n\nLe date non coincidono. [Empire](https://www.empireonline.com/tv/news/ahsoka-season-2-trailer-star-wars-thrawn-anakin-more/), che nell'agosto 2026 ha riportato il trailer del D23, indicava il 10 gennaio 2027. L'annuncio di Lucasfilm dallo stesso evento indica il 20 gennaio, e questo articolo segue Lucasfilm.\n\nLa lista di notizie di Lucasfilm mostra anche un trailer finale rivelato il 1° gennaio 2027. Questo articolo non ne tratta il contenuto.\n\nCosa non dicono le fonti consultate: l'orario di uscita nei vari Paesi e le date degli episodi successivi al debutto.",
+      "tags": [
+        "star wars",
+        "ahsoka",
+        "disney+",
+        "trailer",
+        "serie tv"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.starwars.com/news/ahsoka-season-2",
+      "title": "Star Wars: Ahsoka Season 2 Teaser Trailer and Release Date Revealed",
+      "publisher": "StarWars.com (Lucasfilm)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261223113819/https://www.starwars.com/news/ahsoka-season-2"
+    },
+    {
+      "url": "https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere",
+      "title": "Star Wars: Ahsoka Season 2 Premiere, announced at Disney Upfront",
+      "publisher": "StarWars.com (Lucasfilm)",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261220211019/https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere"
+    },
+    {
+      "url": "https://www.empireonline.com/tv/news/ahsoka-season-2-trailer-star-wars-thrawn-anakin-more/",
+      "title": "Ahsoka Season 2 Trailer Kicks Off A Star War With Thrawn, Nightsisters, Anakin And More",
+      "publisher": "Empire",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20270101154519/https://www.empireonline.com/tv/news/ahsoka-season-2-trailer-star-wars-thrawn-anakin-more/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Lucasfilm says Ahsoka Season 2 will arrive on Disney+ on 20 January 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.starwars.com/news/ahsoka-season-2"
+      ],
+      "evidence_excerpt": "news that Ahsoka Season 2 will arrive on Disney+ this January 20, 2027"
+    },
+    {
+      "id": "c2",
+      "text": "Lucasfilm says Ahsoka Season 2 premieres only on Disney+.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.starwars.com/news/ahsoka-season-2"
+      ],
+      "evidence_excerpt": "Ahsoka Season 2 premiering January 20, 2027 only on Disney+."
+    },
+    {
+      "id": "c3",
+      "text": "The D23 trailer shows Hayden Christensen training young Ahsoka and communicating with Dawson's adult version of the character.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.starwars.com/news/ahsoka-season-2"
+      ],
+      "evidence_excerpt": "teaser trailer shows Hayden Christensen training young Ahsoka (Ariana Greenblatt) and communicating with Dawson’s adult version of the character."
+    },
+    {
+      "id": "c4",
+      "text": "Lucasfilm's news list shows a final trailer revealed on 1 January 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.starwars.com/news/ahsoka-season-2"
+      ],
+      "evidence_excerpt": "Star Wars: Ahsoka Season 2 - Final Trailer Revealed January 1, 2027"
+    },
+    {
+      "id": "c5",
+      "text": "The trailer was shown at the D23 Expo in Anaheim, California.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.empireonline.com/tv/news/ahsoka-season-2-trailer-star-wars-thrawn-anakin-more/"
+      ],
+      "evidence_excerpt": "a new trailer that played at the D23 Expo in Anaheim, California"
+    },
+    {
+      "id": "c6",
+      "text": "Empire reported that Ahsoka Season 2 streams on Disney+ from 10 January 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.empireonline.com/tv/news/ahsoka-season-2-trailer-star-wars-thrawn-anakin-more/"
+      ],
+      "evidence_excerpt": "streams on Disney+ from January 10, 2027"
+    },
+    {
+      "id": "c7",
+      "text": "Lucasfilm announced at Disney Upfront in May 2026 that Season 2 will premiere early in 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere"
+      ],
+      "evidence_excerpt": "Season 2 of Star Wars: Ahsoka will premiere early in 2027"
+    },
+    {
+      "id": "c8",
+      "text": "The Upfront showcase included a glimpse of epic space battles and thrilling lightsaber combat.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere"
+      ],
+      "evidence_excerpt": "a glimpse at epic space battles and thrilling lightsaber combat"
+    },
+    {
+      "id": "c9",
+      "text": "Rosario Dawson said the battles are bigger and the stakes are higher in Season 2.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.starwars.com/news/star-wars-ahsoka-season-2-premiere"
+      ],
+      "evidence_excerpt": "the battles are bigger and the stakes are higher"
+    }
+  ],
+  "commentary": {
+    "en": "Trailers exist to sell a return, and Rosario Dawson's line that 'the battles are bigger and the stakes are higher' is promotion. I would not judge the season on it. The one concrete fact so far is the date, and even that the sources give differently. The question to watch is whether the larger scale comes with the character work the trailers also promise, with Ahsoka at the centre. I would wait for the episodes before deciding whether the wait was worth it.",
+    "it": "I trailer servono a vendere un ritorno, e la frase di Rosario Dawson, «le battaglie sono più grandi e la posta in gioco più alta», è promozione: non la userei per giudicare la stagione. L'unico dato concreto finora è la data, e perfino quella le fonti la riportano in modo diverso. La domanda da seguire è se la scala più ampia arrivi insieme al lavoro sui personaggi, che i trailer promettono anch'esso, con Ahsoka al centro. Prima di dire se l'attesa è valsa la pena, aspetterei gli episodi."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline"
+    ],
+    "note": "Compared Lucasfilm's announcement pages with Empire's D23 coverage. The premiere dates differ (20 vs 10 January); the article follows Lucasfilm and says so. Checked the Upfront quotes against the May 2026 announcement."
+  },
+  "cover_scene": "A dusty desert plain at dusk with a lone weathered stone tower in the distance.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "generated_at": "2027-01-01T15:50:00+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
