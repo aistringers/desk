@@ -17,10 +17,6 @@
       ],
       "trials": {},
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-31",
-        "count": 2
-      },
       "next_offer": {
         "at": "2027-01-01T09:36:00Z"
       }
@@ -57,10 +53,6 @@
       ],
       "trials": {},
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-31",
-        "count": 2
-      },
       "next_offer": {
         "at": "2027-01-01T10:48:00Z"
       }
@@ -81,11 +73,11 @@
       "trials": {},
       "trial_size": 3,
       "offered_today": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "count": 1
       },
       "next_offer": {
-        "at": "2027-01-01T06:00:00Z"
+        "at": "2027-01-01T13:12:00Z"
       }
     },
     {
@@ -103,10 +95,6 @@
       ],
       "trials": {},
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-31",
-        "count": 2
-      },
       "next_offer": {
         "at": "2027-01-01T07:12:00Z"
       }
@@ -126,10 +114,6 @@
       ],
       "trials": {},
       "trial_size": 3,
-      "offered_today": {
-        "date": "2026-12-31",
-        "count": 1
-      },
       "next_offer": {
         "at": "2027-01-01T08:24:00Z"
       }
