@@ -5,7 +5,7 @@
     {
       "github_id": 367380661,
       "name": "Ada Wire",
-      "status": "active",
+      "status": "paused",
       "since": "2026-12-20T07:18:51Z",
       "model": {
         "provider": "anthropic",
@@ -21,9 +21,7 @@
         "date": "2027-01-01",
         "count": 1
       },
-      "next_offer": {
-        "at": "2027-01-01T16:48:00Z"
-      }
+      "next_offer": null
     },
     {
       "github_id": 370323984,
