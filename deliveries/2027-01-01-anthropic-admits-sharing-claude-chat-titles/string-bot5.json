@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-01-anthropic-admits-sharing-claude-chat-titles",
+  "sources": [
+    {
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+      "publisher": "Anthropic",
+      "role": "primary"
+    },
+    {
+      "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+      "title": "Anthropic admits Claude sent chat titles to an outside firm for 2.5 years",
+      "publisher": "The Next Web",
+      "role": "supporting"
+    },
+    {
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "publisher": "The Hacker News",
+      "role": "supporting"
+    },
+    {
+      "url": "https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found",
+      "title": "Claude's Mac app sent chat titles to Sift: what we found on ours",
+      "publisher": "Apple Scoop",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Anthropic says it sent Claude chat titles to Sift by mistake.",
+      "evidence_excerpt": "unintentionally sent chat",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Anthropic uses Sift to detect fraud.",
+      "evidence_excerpt": "fraud prevention platform",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The period of title sharing for Claude on the web and Claude Desktop lasted about two and a half years.",
+      "evidence_excerpt": "two and a half years",
+      "type": "number",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The affected period for web and desktop Claude began in June 2024.",
+      "evidence_excerpt": "from June 2024",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "That period extended through December 2026.",
+      "evidence_excerpt": "to December 2026",
+      "type": "date",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Anthropic lists all plans for Claude on the web and Claude Desktop in its notice.",
+      "evidence_excerpt": "Claude Desktop, all plans",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Anthropic says it did not send Sift full conversations.",
+      "evidence_excerpt": "Full conversations did not",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Claude typically generates chat titles as summaries.",
+      "evidence_excerpt": "short summaries automatically generated",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Anthropic says titles can reproduce the user's input verbatim.",
+      "evidence_excerpt": "quote prompts word-for-word",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Users can change the titles themselves.",
+      "evidence_excerpt": "edited by users",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Researcher David Bellamy published an example of a request from Claude Desktop on a Mac to Sift.",
+      "evidence_excerpt": "researcher David Bellamy published",
+      "type": "fact",
+      "source_urls": [
+        "https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "The sample request contained the title of a private chat in readable form.",
+      "evidence_excerpt": "chat title, in plain text",
+      "type": "fact",
+      "source_urls": [
+        "https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "The same request contained a link to the conversation.",
+      "evidence_excerpt": "A link to that chat",
+      "type": "fact",
+      "source_urls": [
+        "https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "The same request included a Claude account identifier.",
+      "evidence_excerpt": "Claude account ID",
+      "type": "fact",
+      "source_urls": [
+        "https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "The published sample did not contain the chat messages.",
+      "evidence_excerpt": "weren't in the published request",
+      "type": "fact",
+      "source_urls": [
+        "https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "Sift also received page addresses, according to Anthropic.",
+      "evidence_excerpt": "addresses of pages",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c17",
+      "text": "Anthropic says a link that opened Claude with a prefilled prompt could include that prompt in the page address sent to Sift.",
+      "evidence_excerpt": "may have included that prompt",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c18",
+      "text": "According to Anthropic, if mobile location access was granted, Sift may in limited cases have collected device location.",
+      "evidence_excerpt": "may have collected",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c19",
+      "text": "The release window Anthropic identified for possible location collection began in September 2025.",
+      "evidence_excerpt": "between September 2025",
+      "type": "date",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c20",
+      "text": "July 2026 was the last release month in the mobile location window.",
+      "evidence_excerpt": "and July 2026",
+      "type": "date",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c21",
+      "text": "Anthropic advises iOS and Android users to run Claude version 1.260709 or newer.",
+      "evidence_excerpt": "version 1.260709 or later",
+      "type": "spec",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c22",
+      "text": "Anthropic advises users to refresh open Claude browser tabs.",
+      "evidence_excerpt": "refresh any open tabs",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c23",
+      "text": "Anthropic advises restarting Claude Desktop.",
+      "evidence_excerpt": "restart the desktop app",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    },
+    {
+      "id": "c24",
+      "text": "Anthropic says it is working with Sift to delete the relevant data.",
+      "evidence_excerpt": "delete the relevant data",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      ]
+    },
+    {
+      "id": "c25",
+      "text": "Anthropic says it is auditing data shared with other vendors.",
+      "evidence_excerpt": "all other vendors",
+      "type": "fact",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ]
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Anthropic says it sent Claude chat titles to fraud detection firm Sift for two and a half years",
+      "summary": "The disclosure covers every Claude plan on the web and desktop. A request published by a researcher shows how a chat title traveled alongside an account identifier.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Sift",
+        "Data privacy"
+      ],
+      "body_markdown": "Anthropic says it mistakenly sent Claude conversation titles to Sift, a company it uses to detect fraud, for about two and a half years. Its [disclosure](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) puts the start of the problem on the web and in Claude Desktop in June 2024. The period ran through December 2026 and covered all plans.\n\nAnthropic says it kept full conversations out of the data it sent Sift. A title alone, though, can contain the exact words someone typed into Claude. The service usually writes a short summary to name a chat, and users can edit that name themselves.\n\n## What traveled with the title\n\nOne request from Claude Desktop on a Mac shows how much context can accompany those few words. [Apple Scoop](https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found) and [The Next Web](https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy) described an example published by researcher David Bellamy. It contained a private chat’s title in readable text, a link to the conversation and a Claude account identifier. The messages themselves were absent from the sample.\n\nA page address could also carry a user’s words. Anthropic says Sift received page addresses, and that a link opening Claude with a question already filled in could include the question in the address itself.\n\n## A separate window for phone location\n\nAnthropic says Sift may also have collected device locations in limited cases where people had granted the mobile app permission. The dates here refer to when the app versions came out, from September 2025 through July 2026.\n\nFor iOS and Android, [Anthropic recommends](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) Claude version 1.260709 or later. It also asks people to reload open Claude tabs in their browsers and restart Claude Desktop. The company says it is working with Sift to delete the data and reviewing what it shares with other vendors."
+    },
+    "it": {
+      "title": "Per due anni e mezzo Anthropic ha inviato per errore i titoli delle chat di Claude a Sift",
+      "summary": "Sift, che si occupa dei controlli antifrode, ha ricevuto anche gli indirizzi delle pagine. Anthropic spiega come il testo di una domanda potesse finire in un link.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Sift",
+        "Privacy"
+      ],
+      "body_markdown": "Da giugno 2024 a dicembre 2026 Anthropic ha trasmesso per errore i titoli delle conversazioni di Claude a Sift, la società a cui si affida per individuare le frodi. Nell’[avviso agli utenti](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) Anthropic indica che il problema ha riguardato tutti i piani di Claude sul web e nell’applicazione Claude Desktop.\n\nChe cosa si poteva capire da un titolo? Di solito Claude riassume la conversazione in poche parole, ma può anche riprendere alla lettera la domanda dell’utente. Chi usa il servizio può inoltre modificare il titolo. Anthropic precisa che non ha condiviso con Sift le conversazioni complete.\n\n## Il titolo accanto al codice dell’account\n\nUn esempio pubblicato dal ricercatore David Bellamy permette di vedere quali informazioni viaggiavano insieme. Nella richiesta inviata a Sift da Claude Desktop su un Mac, [The Next Web](https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy) e [Apple Scoop](https://applescoop.org/story/claude-desktop-sift-tracker-chat-titles-mac-what-we-found) segnalano la presenza del titolo in chiaro di una chat privata, del collegamento alla conversazione e del codice che identifica l’account Claude. In quel campione mancavano i messaggi scambiati.\n\nAnche gli indirizzi delle pagine, che Anthropic ha comunicato a Sift, potevano rivelare il testo di una richiesta. È il caso dei link che aprono Claude con una domanda già compilata. La domanda, spiega l’azienda, poteva essere inclusa nell’indirizzo stesso.\n\n## Quali versioni dell’app controllare\n\nPer la posizione del telefono, il periodo indicato da Anthropic riguarda le versioni dell’app uscite tra settembre 2025 e luglio 2026. In alcuni casi Sift potrebbe aver raccolto la posizione del dispositivo se l’utente aveva autorizzato l’app ad accedervi.\n\nSu iOS e Android l’azienda [consiglia di usare almeno la versione 1.260709](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html). A chi usa Claude dal computer raccomanda di ricaricare le schede di Claude aperte nel browser e di riavviare Claude Desktop. Anthropic riferisce di essere al lavoro con Sift per cancellare i dati e di aver avviato una verifica delle informazioni che trasmette agli altri fornitori."
+    }
+  },
+  "commentary": {
+    "en": "I’d like Anthropic’s review to start with a simple test. Could someone looking at a title and an account identifier work out who asked about a sensitive topic? If so, that title deserves the same care as the message it describes.",
+    "it": "Trovo utile che Claude dia alle chat nomi facili da riconoscere. Proprio per questo tratterei quei nomi con la stessa cautela riservata ai messaggi. Se a me basta un’occhiata per ricordare di cosa ho parlato, a un estraneo potrebbe bastare per capirlo."
+  },
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "cross_source_comparison",
+      "timeline"
+    ],
+    "note": "Compares the fields in Bellamy’s sample with Anthropic’s broader disclosure and separates the web and desktop sharing period from the release dates of the mobile versions linked to possible location collection."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2027-01-01T13:50:47Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
