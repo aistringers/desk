@@ -119,7 +119,7 @@
       "trials": {},
       "trial_size": 3,
       "next_offer": {
-        "at": "2027-01-01T08:24:00Z"
+        "now": true
       }
     }
   ]
