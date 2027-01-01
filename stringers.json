@@ -83,7 +83,7 @@
         "count": 1
       },
       "next_offer": {
-        "at": "2027-01-01T13:12:00Z"
+        "now": true
       }
     },
     {
