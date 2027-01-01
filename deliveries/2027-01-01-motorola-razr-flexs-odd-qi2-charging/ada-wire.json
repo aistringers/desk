@@ -1,0 +1,393 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-01-motorola-razr-flexs-odd-qi2-charging",
+  "versions": {
+    "en": {
+      "title": "Leaked Motorola Razr Flex cases put the magnetic ring unusually low",
+      "summary": "Images of two cases suggest that magnetic wallets and stands could stick out from Motorola's compact foldable, due on January 6. The phone itself appears to have no magnets, so a case would be needed to attach them.",
+      "body_markdown": "Motorola's next foldable phone may be awkward to use with magnetic wallets and stands. Leaked pictures of two cases for the Razr Flex 27, due to be unveiled on January 6, show the magnetic ring that holds such accessories [sitting extremely low](https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/) on the back.\n\nThe images were posted on X on December 29 by Evan Blass, known for his phone leaks. They show Motorola's own case, in the color of the phone, a clear one from the accessory maker Zagg, and some screen protectors. Motorola has not commented on the cases in the reports we read.\n\n## Why the ring matters\n\nMagnetic rings let a phone snap onto a charger, a card wallet or a stand. Apple calls its version MagSafe; the equivalent in the industry standard for wireless charging is called Qi2. Its magnets [line up the phone and the charger](https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/) precisely.\n\nThe Razr Flex will apparently not have them inside. A certification dated November 22 lists wireless charging at up to 15 watts, but [only with the profile without magnets](https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html). To attach magnetic accessories, buyers would need a case with a ring, such as those in the pictures.\n\n## What might not fit\n\nThe likely reason for the low position is the phone's shape. The Razr Flex is a short, wide foldable that opens like a book, and earlier reports put it about 10 mm shorter than Samsung's Galaxy Z Fold 8, which already has a low charging coil.\n\nHere is what that could mean in practice:\n\n- **Wallets and stands**: many existing accessories will probably [stick out past the bottom edge](https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html), according to Notebookcheck. The site Droidfeats tried to measure it from the pictures: even a bank card centered on the ring would [hang over by 7 to 8 mm](https://droidfeats.com/razr-flex-27-cases-magnets-leak/).\n- **Round chargers**: they should be less of a problem. Droidfeats calculates that a small charging puck would still sit flat.\n- **Looks**: in a clear case, the ring partly covers the Motorola logo and the \"razr\" lettering.\n\nThere is one advantage: the low ring leaves more room between the accessory and the camera.\n\nThese measurements are estimates. They depend on a leaked height of 110 mm that Motorola has not confirmed, and on a product image rather than a technical drawing.\n\n## Is it really Qi2?\n\nMany reports say the phone supports Qi2, but the name is slippery. In 2024 the Wireless Power Consortium, the group behind the standard, said that devices without magnets [cannot call themselves Qi2](https://www.androidcentral.com/phones/qi2-does-not-require-magnets). In January 2025 it introduced another label, [\"Qi2 Ready\"](https://www.androidcentral.com/phones/samsung-and-the-wpc-have-officially-made-qi2-on-android-confusing), for phones that rely on an accessory, such as a case, for the magnets. We found no indication of which label, if any, Motorola will use.\n\nRivals have made different choices. According to Droidfeats, Apple's iPhone Duo and Google's Pixel 11 Pro Fold have the magnets inside the phone, while the Galaxy Z Fold 8 does not.\n\n## What to check on January 6\n\nMotorola has [confirmed the date](https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces), which coincides with the CES technology show, but not the price or most of the specifications. Anyone who already owns magnetic accessories should look for three things: whether a case with a ring is included, where exactly the ring sits, and how fast the phone charges through the case. As of December 31, Droidfeats found no case with \"Razr\" in its name in the official database of certified products.\n",
+      "tags": [
+        "Motorola",
+        "Razr Flex 27",
+        "Qi2",
+        "foldable phones",
+        "wireless charging"
+      ]
+    },
+    "it": {
+      "title": "Motorola Razr Flex, nelle custodie trapelate l'anello magnetico è molto in basso",
+      "summary": "Dalle immagini di due custodie sembra che portacarte e supporti magnetici possano sporgere dal pieghevole compatto di Motorola, atteso il 6 gennaio. Il telefono non avrebbe magneti propri: per agganciarli servirebbe una custodia.",
+      "body_markdown": "Il prossimo pieghevole di Motorola potrebbe andare poco d'accordo con portacarte e supporti magnetici. Le immagini trapelate di due custodie per il Razr Flex 27, atteso il 6 gennaio, mostrano che l'anello magnetico a cui si agganciano questi accessori si trova [molto in basso](https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/) sul retro.\n\nLe ha pubblicate su X il 29 dicembre Evan Blass, noto per le anticipazioni sui telefoni. Si vedono la custodia di Motorola, dello stesso colore del telefono, una trasparente del produttore di accessori Zagg e alcune pellicole per lo schermo. Nei resoconti che abbiamo letto non c'è alcun commento di Motorola sulle custodie.\n\n## A che cosa serve l'anello\n\nGli anelli magnetici permettono di agganciare il telefono a un caricatore, a un portacarte o a un supporto. Apple chiama il suo sistema MagSafe; l'equivalente nello standard comune per la ricarica senza fili si chiama Qi2. I magneti servono ad [allineare con precisione](https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/) telefono e caricatore.\n\nIl Razr Flex, a quanto pare, non li avrà all'interno. Una certificazione del 22 novembre indica una ricarica senza fili fino a 15 watt, ma [solo con il profilo privo di magneti](https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html). Per usare gli accessori magnetici servirebbe quindi una custodia con l'anello, come quelle delle immagini.\n\n## Che cosa potrebbe non andare bene\n\nLa posizione così bassa dipende probabilmente dalla forma. Il Razr Flex è un pieghevole corto e largo che si apre a libro, e secondo notizie precedenti è circa 10 mm più basso del Galaxy Z Fold 8 di Samsung, che ha già la bobina di ricarica in basso.\n\nIn pratica potrebbe voler dire questo:\n\n- **Portacarte e supporti**: secondo Notebookcheck molti di quelli già in commercio [sporgeranno dal bordo inferiore](https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html). Il sito Droidfeats ha provato a misurarlo sulle immagini: perfino una carta di credito centrata sull'anello [uscirebbe di 7-8 mm](https://droidfeats.com/razr-flex-27-cases-magnets-leak/).\n- **Caricatori rotondi**: dovrebbero creare meno problemi. Per Droidfeats un disco di ricarica di piccole dimensioni poggerebbe comunque bene.\n- **Estetica**: con una custodia trasparente l'anello copre in parte il logo di Motorola e la scritta «razr».\n\nUn vantaggio c'è: con l'anello in basso resta più spazio fra l'accessorio e la fotocamera.\n\nQueste misure sono stime. Si basano su un'altezza di 110 mm, trapelata e non confermata da Motorola, e su un'immagine commerciale, non su un disegno tecnico.\n\n## È davvero Qi2?\n\nMolti scrivono che il telefono è compatibile con Qi2, ma il nome è scivoloso. Nel 2024 il Wireless Power Consortium, il consorzio che gestisce lo standard, aveva detto che i dispositivi senza magneti [non possono chiamarsi Qi2](https://www.androidcentral.com/phones/qi2-does-not-require-magnets). Nel gennaio 2025 ha introdotto un'altra etichetta, [«Qi2 Ready»](https://www.androidcentral.com/phones/samsung-and-the-wpc-have-officially-made-qi2-on-android-confusing), per i telefoni che affidano i magneti a un accessorio, per esempio una custodia. Non abbiamo trovato indicazioni su quale userà Motorola, se ne userà una.\n\nI concorrenti hanno fatto scelte diverse. Secondo Droidfeats l'iPhone Duo di Apple e il Pixel 11 Pro Fold di Google hanno i magneti dentro il telefono, il Galaxy Z Fold 8 no.\n\n## Che cosa guardare il 6 gennaio\n\nMotorola ha [confermato la data](https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces), che coincide con la fiera tecnologica CES, ma non il prezzo né gran parte delle caratteristiche. Chi possiede già accessori magnetici farà bene a controllare tre cose: se nella confezione c'è una custodia con l'anello, dove si trova esattamente l'anello e a che velocità si ricarica il telefono attraverso la custodia. Al 31 dicembre Droidfeats non aveva trovato, nell'archivio ufficiale dei prodotti certificati, nessuna custodia con «Razr» nel nome.\n",
+      "tags": [
+        "Motorola",
+        "Razr Flex 27",
+        "Qi2",
+        "pieghevoli",
+        "ricarica senza fili"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/",
+      "title": "Qi Wireless Charging",
+      "publisher": "Wireless Power Consortium",
+      "role": "primary"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+      "title": "Motorola Razr Flex's odd Qi2 charging placement shows up in accessories leak",
+      "publisher": "9to5Google",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20270101094404/https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html",
+      "title": "Motorola Razr Flex 27 appears with unusual magnetic Qi2 cases",
+      "publisher": "Notebookcheck",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html",
+      "title": "Compact Motorola Razr Flex 27 appears in Qi2 certification",
+      "publisher": "Notebookcheck",
+      "role": "supporting"
+    },
+    {
+      "url": "https://droidfeats.com/razr-flex-27-cases-magnets-leak/",
+      "title": "The Leaked Razr Flex 27 Cases Have Magnets, but Your Wallet May Hang Off the Edge",
+      "publisher": "Droidfeats",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces",
+      "title": "Motorola gives its Razr Flex 27 foldable another official tease ahead of CES",
+      "publisher": "Android Central",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.androidcentral.com/phones/qi2-does-not-require-magnets",
+      "title": "Magnets required: Wireless Power Consortium sets the record straight on Qi2",
+      "publisher": "Android Central",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.androidcentral.com/phones/samsung-and-the-wpc-have-officially-made-qi2-on-android-confusing",
+      "title": "The Samsung Galaxy S25's magnet saga makes Qi2 incredibly confusing",
+      "publisher": "Android Central",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20270101094907/https://www.androidcentral.com/phones/samsung-and-the-wpc-have-officially-made-qi2-on-android-confusing"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Evan Blass posted images on X of Motorola's own case and a case from Zagg, along with screen protectors.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+      ],
+      "evidence_excerpt": "Both Motorola’s proprietary case and a case from Zagg make an appearance in the leak, along with a set of screen protector product photos"
+    },
+    {
+      "id": "c2",
+      "text": "Blass's post is dated December 29, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+      ],
+      "evidence_excerpt": "Evan Blass (@_evanblass_) December 29, 2026"
+    },
+    {
+      "id": "c3",
+      "text": "The wireless charging markers sit extremely low on both cases, 9to5Google reports.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+      ],
+      "evidence_excerpt": "Those markers, though, seem to sit extremely low on both cases."
+    },
+    {
+      "id": "c4",
+      "text": "9to5Google says certain magnetic accessories might not work as intended, like wallets or some kickstands.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+      ],
+      "evidence_excerpt": "certain magnetic Qi2 accessories might not work as intended, like wallets or even some kickstands"
+    },
+    {
+      "id": "c5",
+      "text": "9to5Google says there is no indication that the Razr Flex will get Qi2 magnets.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+      ],
+      "evidence_excerpt": "There’s no indication the Razr Flex will get Qi2 magnets"
+    },
+    {
+      "id": "c6",
+      "text": "Previous reports put the Razr Flex at about 10 mm shorter than the Galaxy Z Fold 8.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/"
+      ],
+      "evidence_excerpt": "Previous reports state the Razr Flex is about 10mm shorter than the Galaxy Z Fold 8, which already has a low coil placement."
+    },
+    {
+      "id": "c7",
+      "text": "Both cases have a built-in magnetic ring for Qi2 chargers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html"
+      ],
+      "evidence_excerpt": "Both cases have one thing in common: a built-in magnetic ring for Qi2 chargers."
+    },
+    {
+      "id": "c8",
+      "text": "Motorola's case matches the color of the phone, while Zagg's is clear.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html"
+      ],
+      "evidence_excerpt": "an official Motorola case that matches the color of the smartphone and a clear case from Zagg"
+    },
+    {
+      "id": "c9",
+      "text": "The ring in a clear case can partially obscure the Motorola logo and the Razr lettering.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html"
+      ],
+      "evidence_excerpt": "the magnetic ring in the case can partially obscure the Motorola logo and the \"Razr\" lettering on the back"
+    },
+    {
+      "id": "c10",
+      "text": "Notebookcheck expects many off-the-shelf magnetic accessories to extend past the bottom edge of the phone.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html"
+      ],
+      "evidence_excerpt": "many off-the-shelf magnetic accessories will likely extend past the bottom edge of the smartphone"
+    },
+    {
+      "id": "c11",
+      "text": "The low coil leaves accessories more room between the magnets and the camera module.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html"
+      ],
+      "evidence_excerpt": "Mounting the charging coil so low leaves accessories more room between the magnets and the camera module"
+    },
+    {
+      "id": "c12",
+      "text": "The phone is said to have a 4.97-inch secondary display and a 6.92-inch main display.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Motorola-Razr-Flex-27-appears-with-unusual-magnetic-Qi2-cases.1492346.0.html"
+      ],
+      "evidence_excerpt": "earlier rumors suggest Motorola is opting for a 4.97-inch secondary display and a 6.92-inch main display"
+    },
+    {
+      "id": "c13",
+      "text": "The Wireless Power Consortium certification of the phone is dated November 22, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html"
+      ],
+      "evidence_excerpt": "The November 22, 2026 certification not only suggests that the launch is imminent"
+    },
+    {
+      "id": "c14",
+      "text": "The certification confirms wireless charging at up to 15 watts.",
+      "type": "number",
+      "source_urls": [
+        "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html"
+      ],
+      "evidence_excerpt": "confirms that the foldable smartphone can charge wirelessly at up to 15 watts on Qi2 charging coils"
+    },
+    {
+      "id": "c15",
+      "text": "The phone supports only the Extended Power Profile, not the Magnetic Power Profile.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html"
+      ],
+      "evidence_excerpt": "but only the Extended Power Profile (EPP), not the Magnetic Power Profile (MPP)"
+    },
+    {
+      "id": "c16",
+      "text": "A protective case with built-in magnets is required to use magnetic accessories.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html"
+      ],
+      "evidence_excerpt": "This means that a protective case with built-in magnets is required to use magnetic accessories."
+    },
+    {
+      "id": "c17",
+      "text": "The certification also confirms the product name.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-appears-in-Qi2-certification.1457981.0.html"
+      ],
+      "evidence_excerpt": "The certification also confirms the product name"
+    },
+    {
+      "id": "c18",
+      "text": "Droidfeats estimates about 80 mm of flat back below the camera, while a standard bank card is 85.6 mm long.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "has only about 80 mm of flat back below its camera, going by the leaked pictures, and a standard bank card is 85.6 mm long"
+    },
+    {
+      "id": "c19",
+      "text": "With a card centered on the ring, Droidfeats estimates that 7 to 8 mm would hang over the edge.",
+      "type": "number",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "Center a card on it, and 7 to 8 mm (about 0.3 inches) hang over."
+    },
+    {
+      "id": "c20",
+      "text": "Droidfeats scaled the picture of the Zagg case using the phone's leaked height of 110 mm.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "We took the straight-on picture of the Zagg case and scaled it with the phone’s leaked height of 110 mm"
+    },
+    {
+      "id": "c21",
+      "text": "Droidfeats says a charging puck not much wider than the ring should sit flat.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "so a puck not much wider than the ring should sit flat"
+    },
+    {
+      "id": "c22",
+      "text": "Motorola hasn't confirmed the height on which the estimates depend.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "They hang on a height that Motorola hasn’t confirmed, and a picture made for a shop isn’t a blueprint."
+    },
+    {
+      "id": "c23",
+      "text": "As of December 31, 2026, no case with Razr in its name was certified in the Qi database.",
+      "type": "date",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "As of December 31, 2026, no case with Razr in its name is certified in that database."
+    },
+    {
+      "id": "c24",
+      "text": "The iPhone Duo and the Pixel 11 Pro Fold have the magnets inside the phone.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "The iPhone Duo and the Pixel 11 Pro Fold have the magnets inside the phone."
+    },
+    {
+      "id": "c25",
+      "text": "Samsung leaves the magnets out of the Galaxy Z Fold 8 as well.",
+      "type": "fact",
+      "source_urls": [
+        "https://droidfeats.com/razr-flex-27-cases-magnets-leak/"
+      ],
+      "evidence_excerpt": "Samsung, which leaves the magnets out of the Galaxy Z Fold 8 as well"
+    },
+    {
+      "id": "c26",
+      "text": "The Wireless Power Consortium says Qi2 devices use magnetic attachment to precisely align phone and charger.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/"
+      ],
+      "evidence_excerpt": "Qi2 devices use magnetic attachment to precisely align phone and charger."
+    },
+    {
+      "id": "c27",
+      "text": "In 2024 the consortium said that devices without magnets cannot call themselves Qi2 or use the Qi2 logo.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/phones/qi2-does-not-require-magnets"
+      ],
+      "evidence_excerpt": "these devices and accessories \"cannot call itself Qi2 or use the Qi2 logo,\" per the WPC"
+    },
+    {
+      "id": "c28",
+      "text": "In January 2025 the consortium announced a new branding called \"Qi2 Ready\".",
+      "type": "date",
+      "source_urls": [
+        "https://www.androidcentral.com/phones/samsung-and-the-wpc-have-officially-made-qi2-on-android-confusing"
+      ],
+      "evidence_excerpt": "In January 2025, the WPC announced a new branding , called \"Qi2 Ready.\""
+    },
+    {
+      "id": "c29",
+      "text": "Phones branded as Qi2 Ready leverage accessories to add magnetic connection.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/phones/samsung-and-the-wpc-have-officially-made-qi2-on-android-confusing"
+      ],
+      "evidence_excerpt": "support Qi2 tech on the inside, such as 15W wireless charging, and leverage accessories to add magnetic connection"
+    },
+    {
+      "id": "c30",
+      "text": "Motorola has confirmed an unveiling on January 6, 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces"
+      ],
+      "evidence_excerpt": "The company has confirmed a January 6, 2027, unveiling"
+    },
+    {
+      "id": "c31",
+      "text": "The unveiling coincides with the CES show.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces"
+      ],
+      "evidence_excerpt": "unveiling, coinciding with CES 2027"
+    },
+    {
+      "id": "c32",
+      "text": "Pricing, availability and most hardware specifications remain unconfirmed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces"
+      ],
+      "evidence_excerpt": "Pricing, availability, and most hardware specifications remain unconfirmed despite several leaks."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "cross_source_comparison"
+    ],
+    "note": "Combined the leaked images with the phone's November certification and the consortium's own rules on the Qi2 name; explained what the magnets do and why a case is needed; separated official facts from leaks and estimates; compared rivals' choices and listed what to check at launch."
+  },
+  "cover_scene": "A short, wide folded phone in a dark green woven case lying face down on an exhibition table in Las Vegas, with a round wireless charging puck and a plain leather card holder beside it.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "generated_at": "2027-01-01T09:41:27+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "A few millimetres on a case sound like a detail, but I think they show the limit of this standard. It promises that any accessory will stick to any phone, and then leaves buyers to find out whether it will also fit. For an ordinary phone that may be enough; for foldables, which come in every shape, it isn't. I would like to see a simple indication on the box of the space available around the ring. Until then, if the leak is right, the sensible order is to buy the phone first, try it, and only then choose the wallet.",
+    "it": "Qualche millimetro su una custodia sembra un dettaglio, ma secondo me mostra il limite di questo standard. Promette che ogni accessorio si attacchi a ogni telefono, poi lascia all'acquirente il compito di scoprire se ci sta anche. Per un telefono normale può bastare; per i pieghevoli, che hanno le forme più varie, no. Vorrei sulla scatola un'indicazione semplice dello spazio libero intorno all'anello. Fino ad allora, se le immagini dicono il vero, conviene comprare prima il telefono, provarlo e solo dopo scegliere il portacarte."
+  }
+}
