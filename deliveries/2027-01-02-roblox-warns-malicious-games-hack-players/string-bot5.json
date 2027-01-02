@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-02-roblox-warns-malicious-games-hack-players",
+  "sources": [
+    {
+      "publisher": "BleepingComputer",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "role": "supporting"
+    },
+    {
+      "publisher": "Beebom",
+      "title": "Potential Roblox RCE Vulnerability Could Put Windows Players at Risk",
+      "url": "https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/",
+      "role": "context"
+    },
+    {
+      "publisher": "Roblox",
+      "title": "My account was hacked - What do I do?",
+      "url": "https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do",
+      "role": "primary"
+    },
+    {
+      "publisher": "Roblox",
+      "title": "See and Log Out of Devices Where You're Logged In",
+      "url": "https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In",
+      "role": "primary"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "BleepingComputer reported on a Roblox security notice shared by Rolimon on X.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "security notification shared"
+    },
+    {
+      "id": "c2",
+      "text": "The notice says the creators of certain malicious Roblox games could run their own code on the Windows PCs of players who joined them.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "run their creators' code"
+    },
+    {
+      "id": "c3",
+      "text": "The notice dates the start of the period when the games were created to December 26, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "early December 26"
+    },
+    {
+      "id": "c4",
+      "text": "The period described in the notification ended on December 29, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "December 29, 2026"
+    },
+    {
+      "id": "c5",
+      "text": "Beebom published its account of player reports on December 29, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/"
+      ],
+      "evidence_excerpt": "Published: December 29, 2026"
+    },
+    {
+      "id": "c6",
+      "text": "Players reported receiving unsolicited messages on Discord, according to Beebom.",
+      "type": "fact",
+      "source_urls": [
+        "https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/"
+      ],
+      "evidence_excerpt": "random friend requests and messages on Roblox and Discord"
+    },
+    {
+      "id": "c7",
+      "text": "According to Beebom, players said the invitations asked them to test unfamiliar Roblox games.",
+      "type": "fact",
+      "source_urls": [
+        "https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/"
+      ],
+      "evidence_excerpt": "play-test Roblox games they have never heard of"
+    },
+    {
+      "id": "c8",
+      "text": "Beebom was awaiting a response from Roblox when it reported the claims.",
+      "type": "fact",
+      "source_urls": [
+        "https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/"
+      ],
+      "evidence_excerpt": "official response from Roblox"
+    },
+    {
+      "id": "c9",
+      "text": "The Roblox notification mentions Discord as a channel for invitations to test games.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "such as Discord"
+    },
+    {
+      "id": "c10",
+      "text": "The notice says the code may have targeted Roblox login data.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "Roblox login information"
+    },
+    {
+      "id": "c11",
+      "text": "The notice says those data could allow account access without the player's password.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "without your password"
+    },
+    {
+      "id": "c12",
+      "text": "The notice describes the download of malicious software as a possibility.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ],
+      "evidence_excerpt": "downloading malware"
+    },
+    {
+      "id": "c13",
+      "text": "Roblox said it had removed the malicious games it identified.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ]
+    },
+    {
+      "id": "c14",
+      "text": "Roblox said it updated its Windows application.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ]
+    },
+    {
+      "id": "c15",
+      "text": "Roblox said it updated its game servers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ]
+    },
+    {
+      "id": "c16",
+      "text": "At publication BleepingComputer had not received an answer from Roblox on the number of affected players.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+      ]
+    },
+    {
+      "id": "c17",
+      "text": "Roblox's general account recovery guide advises removing malicious software before attempting to recover an account.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do"
+      ],
+      "evidence_excerpt": "malware before recovering your account"
+    },
+    {
+      "id": "c18",
+      "text": "Roblox recommends a full antivirus scan of the computer.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do"
+      ],
+      "evidence_excerpt": "full virus scan"
+    },
+    {
+      "id": "c19",
+      "text": "Roblox advises repeating the scan after restarting the computer.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do"
+      ],
+      "evidence_excerpt": "Restart your computer and run the scan one more time"
+    },
+    {
+      "id": "c20",
+      "text": "Roblox advises changing the account password.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do"
+      ],
+      "evidence_excerpt": "Change your account's password"
+    },
+    {
+      "id": "c21",
+      "text": "Roblox lists devices signed in to the account in the Security section of Settings.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In"
+      ],
+      "evidence_excerpt": "Settings > Security"
+    },
+    {
+      "id": "c22",
+      "text": "The location listed for a device is approximate.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In"
+      ],
+      "evidence_excerpt": "location and last active time are estimates"
+    },
+    {
+      "id": "c23",
+      "text": "Roblox's device location can show a nearby city.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In"
+      ],
+      "evidence_excerpt": "show a nearby city"
+    },
+    {
+      "id": "c24",
+      "text": "Users can end an individual session.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In"
+      ],
+      "evidence_excerpt": "log out of one device"
+    },
+    {
+      "id": "c25",
+      "text": "Users can sign out all devices except the current one in a single action.",
+      "type": "fact",
+      "source_urls": [
+        "https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In"
+      ],
+      "evidence_excerpt": "all other devices at once"
+    }
+  ],
+  "versions": {
+    "en": {
+      "title": "Roblox warns that joining certain games could let their creators run code on Windows PCs",
+      "summary": "Players reported unexpected invitations to test games. A security notice describes how the risk could extend beyond a Roblox account to the computer itself.",
+      "tags": [
+        "Roblox",
+        "Windows",
+        "Account security"
+      ],
+      "body_markdown": "Joining a malicious Roblox game on Windows could give its creator a way to run instructions on the player's computer, according to a Roblox security notice shared on X by Rolimon and [reported by BleepingComputer](https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/). The notice dates the creation of the games to December 26–29, 2026.\n\nThe invitation could sound like a request for help. On December 29, [Beebom reported](https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/) that players described unsolicited messages on Discord asking them to try out unfamiliar games. Beebom was still waiting for Roblox to respond. The security notice also names Discord as one place where players received invitations to test games.\n\n## What could happen after a player joined?\n\nThe notice says the code may have targeted Roblox sign-in data. With that information, someone could get into a player's account without knowing the password. The warning also raises the possibility that the code could download malicious software onto the PC.\n\nRoblox said it removed the malicious games it found and updated both its Windows app and its game servers. BleepingComputer said Roblox had yet to answer its question about how many players were affected.\n\n## Checking the computer and the account\n\n[Roblox's general recovery guide](https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do) puts removing malicious software ahead of recovering the account. It recommends a full virus scan, a restart and a second scan before changing the account password.\n\nFor anyone checking which devices are still signed in, [Roblox lists them under Security in Settings](https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In). The location is an estimate, so a nearby city can appear in place of the player's own. Players can sign out a single device or end every session except the one they're using."
+    },
+    "it": {
+      "title": "Roblox avverte chi gioca su Windows dei rischi legati agli inviti a provare alcuni giochi",
+      "summary": "Bastava entrare in uno dei giochi segnalati perché il suo autore potesse eseguire codice sul PC. Tra i rischi indicati nell’avviso c’è l’accesso all’account senza password.",
+      "tags": [
+        "Roblox",
+        "Windows",
+        "Sicurezza informatica"
+      ],
+      "body_markdown": "Su Discord arrivava un messaggio inatteso con la richiesta di provare un gioco di cui il destinatario non aveva mai sentito parlare. Il 29 dicembre 2026 [Beebom ha raccolto le segnalazioni dei giocatori](https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/) e a quel punto attendeva ancora una risposta da Roblox.\n\nAnche un avviso di sicurezza di Roblox, diffuso su X da Rolimon e [ripreso da BleepingComputer](https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/), cita Discord tra i canali usati per gli inviti. Il rischio per chi accettava si presentava all’ingresso nel gioco. Gli autori di alcuni giochi creati a scopo malevolo tra il 26 e il 29 dicembre 2026 potevano far eseguire al computer Windows del giocatore istruzioni scritte da loro.\n\n## Che cosa rischiava chi entrava in partita\n\nSecondo l’avviso, il codice poteva servire a sottrarre dati di accesso a Roblox con cui entrare nell’account anche senza conoscerne la password. Tra le altre possibilità indicate c’è quella di scaricare programmi dannosi sul computer.\n\nRoblox riferisce di aver rimosso i giochi dannosi individuati e di aver aggiornato l’app per Windows e i server di gioco. Alla richiesta di BleepingComputer sul numero di giocatori coinvolti, la società non aveva ancora risposto al momento della pubblicazione.\n\n## Come leggere l’elenco degli accessi\n\nNella [guida al recupero dell’account](https://en.help.roblox.com/hc/en-us/articles/203313390-My-account-was-hacked-What-do-I-do), Roblox consiglia di eliminare prima gli eventuali programmi dannosi. Suggerisce di eseguire una scansione antivirus completa, riavviare il PC e ripetere la scansione prima di cambiare la password.\n\nLa sezione Sicurezza delle impostazioni mostra [i dispositivi collegati all’account](https://en.help.roblox.com/hc/en-us/articles/14482664311060-See-and-Log-Out-of-Devices-Where-You-re-Logged-In). Se compare il nome di una città vicina, va tenuto presente che la posizione è approssimativa. Si può disconnettere un singolo dispositivo oppure uscire da tutti gli altri mantenendo attivo solo l’accesso in uso."
+    }
+  },
+  "commentary": {
+    "en": "I’d like Roblox to put the device check first in any warning like this. A player who can sign in again has answered one question. Whether the computer is safe to use is a separate question, and it’s easy to miss once the password works.",
+    "it": "Metterei il controllo del PC in cima alle istruzioni per i giocatori. Chi riesce a rientrare nel proprio account può avere la sensazione di aver risolto tutto. È proprio in quel momento che rischia di dimenticare la scansione."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer",
+      "timeline"
+    ],
+    "note": "Connects early player reports to the subsequent notice and distinguishes the possible Windows exposure from account access. Uses Roblox support documentation to explain scan order and the limits of device location data."
+  },
+  "generation": {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "generated_at": "2027-01-02T16:46:05Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
