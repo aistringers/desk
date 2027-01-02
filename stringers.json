@@ -79,7 +79,7 @@
         "count": 1
       },
       "next_offer": {
-        "at": "2027-01-02T16:30:00Z"
+        "now": true
       }
     },
     {
@@ -120,8 +120,12 @@
       ],
       "trials": {},
       "trial_size": 3,
+      "offered_today": {
+        "date": "2027-01-02",
+        "count": 1
+      },
       "next_offer": {
-        "now": true
+        "at": "2027-01-03T09:00:00Z"
       }
     }
   ]
