@@ -1,0 +1,423 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-02-security-bite-podcast-2026-recap-biggest",
+  "versions": {
+    "en": {
+      "title": "Security Bite 2026 Recap: How AI Agents, ClickFix, and Zero-Days Reshaped Apple Security",
+      "summary": "In its year-end 2026 recap, 9to5Mac's Security Bite Podcast reviews the forces that reshaped Apple security and privacy across more than 2 billion devices—from macOS ClickFix lures and Meta's Muse controversy to Apple's Full Disk Access overhaul, AI-flooded bug bounties, and late-year zero-days.",
+      "body_markdown": "In the final 2026 episode of the **Security Bite Podcast**, published on December 31, host Arin Waichulis looked back at the defining stories in Apple security and privacy across an ecosystem of more than 2 billion devices ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/)). Rather than a single breach, the year was shaped by four converging pressures: **ClickFix** social engineering targeting Apple macOS, desktop artificial intelligence (AI) agents colliding with **Full Disk Access** permissions, a flood of AI-generated submissions hitting the **Apple Security Bounty** program, and a late-December round of critical patches capped by an actively exploited Apple iOS zero-day ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/); [Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk); [Apple Security Research](https://security.apple.com/bounty/guidelines/); [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)).\n\nTogether, those threads show how threats to Apple platforms shifted in 2026 from breaking system defenses outright to exploiting user consent, desktop automation, and even the vulnerability-reporting pipeline itself ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/); [TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/); [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/)).\n\n## The four defining Apple security stories of 2026\n\n| Theme | What Happened in 2026 | Apple's Response |\n| --- | --- | --- |\n| **ClickFix on macOS** | Attackers used fake troubleshooting posts on Medium, Craft, and Squarespace—and later `applescript://` links opening Apple Script Editor—to trick users into running commands that install infostealers such as AMOS, SHub Stealer, and Macsync. | Updated Apple XProtect signatures and added a warning starting in macOS 26.4 (`Possible malware, Paste blocked`) when suspicious commands are pasted into Apple Terminal. |\n| **Desktop AI agents & Full Disk Access** | After *Inc.* columnist Jason Aten claimed Meta's **Muse** app knew his private messages (a claim Meta disputed) and *Wired* reported a flaw in OpenAI's ChatGPT Mac app, broad disk permissions drew scrutiny. | In macOS 27.3 beta 2, Apple split *Device Control and Data Access* into *System & App Protection Override* and *Accessibility*, added data-inventory consent screens, folder/app scoping, per-use prompts, and a menu bar indicator. |\n| **AI flood in Apple Security Bounty** | A wave of unvalidated, large-language-model (LLM) bug reports overwhelmed human triage, even as legitimate AI tools helped uncover real vulnerabilities in updates such as iOS 26.6. | Apple capped open submissions per researcher (with exception requests for critical bugs), warned of 180-day pauses or permanent removal for repeated invalid reports, and used **Target Flags** for faster validation. |\n| **Year-end zero-day & TLS patches** | On December 21, Apple patched an exploited MobileBackup zero-day (`CVE-2026-145459`), a BoringSSL certificate validation flaw (`CVE-2026-114015`), and a WebKit Private Relay leak (`CVE-2026-145443`). | Shipped iOS 27.3.1, iPadOS 27.3.1, and 15 advisories across Apple operating systems and Safari, crediting researchers who included AI-assisted analysis. |\n\n*Sources: [9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/), [Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk), [Apple Security Research](https://security.apple.com/bounty/guidelines/), [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/), [Malwarebytes](https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs), [TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/), [Addigy](https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/), [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/), [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/), [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/).*\n\n## ClickFix turned macOS users into their own malware installers\n\nA central thread of the year was the spread of **ClickFix**—a social engineering tactic that convinces victims to copy and run malicious commands themselves—across macOS ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/); [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)). In a May 2026 investigation, the Microsoft Defender Security Research Team documented three distinct campaigns distributing fake macOS troubleshooting guides on platforms such as Medium, Craft, and Squarespace ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)). Because scripts launched directly through **Apple Terminal** do not undergo the same **Gatekeeper** (Apple's built-in code-signing and notarization check) evaluation applied to apps opened in Finder, attackers used them to load **infostealers** (credential- and wallet-stealing malware) such as **Macsync**, **SHub Stealer**, and **Atomic Stealer (AMOS)**, harvesting Apple Keychain entries, iCloud data, browser logins, and cryptocurrency wallets ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)).\n\nApple responded with updated **Apple XProtect** signatures and a mitigation starting in **macOS 26.4** that displays a `Possible malware, Paste blocked` warning when a user attempts to paste a potentially malicious command into Terminal ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)). Attackers quickly adapted: in April 2026, [Malwarebytes](https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs) reported a ClickFix variant that skipped Terminal entirely by using the `applescript://` URL scheme to auto-open **Apple Script Editor** with a prefilled \"maintenance\" script promising to reclaim disk space—complete with a fake `Freed 24.7 GB` dialog—while silently fetching an Atomic Stealer payload.\n\n## Meta's Muse drama and Apple's Full Disk Access overhaul\n\nThe year's biggest macOS privacy shift was triggered by desktop AI agents seeking broad system reach ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/); [TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/)). In October 2026, days after *Inc.* columnist Jason Aten reported that Meta's **Muse** desktop AI agent knew the contents of his private messages even though he claimed he had not granted permission—a claim Meta disputed—and after a *Wired* report highlighted a flaw in OpenAI's **ChatGPT** Mac app, Apple warned developers that **Full Disk Access** (a sweeping macOS override originally built for disk backup tools) was being used in ways that could expose files, mail, messages, and browsing history without users' full understanding ([TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/)).\n\nOn November 16, 2026, Apple shipped the resulting overhaul in **macOS 27.3 beta 2** ([Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk)). The update split *Device Control and Data Access* into two separate controls—**System & App Protection Override** (for apps controlling other apps) and **Accessibility** (for assistive technologies)—replaced ad-hoc permission tricks with a single list-based selection flow, guided users to grant access only to specific folders or apps, added an option to make apps ask every time, and introduced a menu bar transparency indicator whenever one app controls another ([Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk)).\n\nAs enterprise device-management vendor [Addigy](https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/) observed in testing, granting Full Disk Access to a new app now opens a full-screen consent screen bearing a red stop sign and the headline *\"Your Mac will not be able to protect your data from [the app],\"* backed by real counts of local messages, photos, and videos (4,039 messages, 734 photos and videos, and 97 recently deleted photos in Addigy's test with the ChatGPT desktop app). Previously granted permissions remain intact, disk-backup and assistive-tech developers can apply for special entitlements, and enterprise **Privacy Preferences Policy Control (PPPC)** profiles continue to grant silent Full Disk Access on managed fleets ([Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk); [Addigy](https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/)).\n\n## AI flooded Apple's bug bounty—and also helped find real flaws\n\nAnother major 2026 theme highlighted in the *Security Bite* recap—and explored on the show with security researchers Patrick Wardle and Kseniia Yamburh—was Apple's reshaping of its **Apple Security Bounty** program ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/)). In August 2026, [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/) reported that Apple capped the number of open vulnerability submissions per researcher after an influx of hallucinated, low-quality reports generated by AI tools overwhelmed human reviewers, though researchers can still request higher limits so critical bugs are not missed.\n\nApple's official [Apple Security Bounty Guidelines](https://security.apple.com/bounty/guidelines/) now explicitly instruct researchers to avoid lengthy AI-generated descriptions, note that Apple receives many large-language-model reports lacking human validation, and warn that repeated ineligible submissions can trigger a **180-day pause**—or permanent removal after more than two pauses. At the same time, Apple uses **Target Flags** (objective markers proving access or privilege escalation) to process accelerated payouts before fixes ship, with top rewards reaching **$2 million** for sophisticated exploit chains and surpassing **$5 million** with bonuses ([Apple Security Research](https://security.apple.com/bounty/guidelines/); [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/)). Tellingly, AI was not purely noise: Apple's iOS 26.6 update fixed nearly 90 vulnerabilities, including issues credited to **Anthropic's Claude** and **OpenAI's Codex Security** ([MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/)).\n\n## Year-end zero-day and encryption patches closed out 2026\n\nEven as macOS privacy and triage workflows dominated the conversation, traditional software flaws remained acute through the final days of December. Following earlier 2026 zero-day fixes in February (a memory-corruption bug) and September (a CoreGraphics vulnerability), Apple released **iOS 27.3.1** and **iPadOS 27.3.1** on December 21 to patch **CVE-2026-145459**, a **zero-day** (a flaw exploited before a patch exists) in the **MobileBackup** component that could trigger arbitrary code execution when processing a malicious SQLite database ([SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/); [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/)).\n\nApple said it was aware of a report that the MobileBackup flaw may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions before iOS 27.3, crediting **Maddie Stone** of OpenAI—who noted that OpenAI's **GPT-6.2 Cyber** model assisted the investigation—and **Bill Marczak** of The Citizen Lab ([SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)). The same December 21 bundle spanned 15 advisories and resolved two other notable bugs: **CVE-2026-114015** (CVSS severity score 8.1 out of 10), a certificate-validation error in the **BoringSSL** cryptography library that could allow traffic interception from a privileged network position, and **CVE-2026-145443**, a **WebKit** browser-engine flaw that could expose a user's IP address even with **iCloud Private Relay** enabled ([SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/); [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/)).",
+      "tags": [
+        "apple-security",
+        "macos",
+        "ios",
+        "full-disk-access",
+        "clickfix",
+        "ai-agents",
+        "bug-bounty",
+        "zero-day"
+      ]
+    },
+    "it": {
+      "title": "Sicurezza Apple nel 2026: dal bilancio di Security Bite a ClickFix, agenti IA e zero-day",
+      "summary": "Nella puntata di chiusura del 2026, il Security Bite Podcast di 9to5Mac ripercorre i nodi che hanno cambiato sicurezza e privacy nell'ecosistema Apple: truffe ClickFix su macOS, il caso Meta Muse, la riforma di Full Disk Access, i limiti al bug bounty contro i report IA e gli zero-day di fine anno.",
+      "body_markdown": "Nell'ultima puntata del 2026 del **Security Bite Podcast**, pubblicata il 31 dicembre, il conduttore Arin Waichulis ha tracciato il bilancio di un anno decisivo per sicurezza e privacy nell'ecosistema Apple, che supera ormai i 2 miliardi di dispositivi ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/)). A segnare il 2026 non è stato un singolo incidente, ma l'incrocio di quattro fenomeni: le campagne di ingegneria sociale **ClickFix** contro Apple macOS, l'impatto degli agenti di intelligenza artificiale (IA) sui permessi di **Accesso completo al disco** (*Full Disk Access*), l'ondata di segnalazioni generate dall'IA nel programma **Apple Security Bounty** e una tornata di patch critiche a fine dicembre guidata da una vulnerabilità **zero-day** (sfruttata prima della correzione) in Apple iOS ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/); [Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk); [Apple Security Research](https://security.apple.com/bounty/guidelines/); [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)).\n\nNel complesso, questi episodi mostrano come la pressione sui sistemi Apple nel 2026 si sia spostata dallo scardinamento puramente tecnico delle difese allo sfruttamento del consenso dell'utente, dell'automazione su desktop e persino dei canali con cui i ricercatori segnalano le falle ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/); [TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/); [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/)).\n\n## I quattro capitoli chiave della sicurezza Apple nel 2026\n\n| Tema | Che cosa è successo nel 2026 | La risposta di Apple |\n| --- | --- | --- |\n| **ClickFix su macOS** | Gli attaccanti hanno pubblicato false guide su Medium, Craft e Squarespace—e poi link `applescript://` per aprire Apple Script Editor—spingendo gli utenti a eseguire comandi che installano infostealer come AMOS, SHub Stealer e Macsync. | Firme aggiornate di Apple XProtect e, da macOS 26.4, avviso `Possible malware, Paste blocked` quando si incolla un comando sospetto in Apple Terminale. |\n| **Agenti IA e Accesso completo al disco** | Dopo il caso dell'app macOS **Muse** di Meta (accusata da un giornalista di aver letto messaggi privati, circostanza contestata da Meta) e una falla segnalata da *Wired* nell'app Mac di OpenAI ChatGPT, i permessi estesi sul disco sono finiti sotto esame. | In macOS 27.3 beta 2 Apple ha separato controllo delle app e accessibilità, introdotto schermate di consenso con inventario reale dei dati, scelta di singole cartelle o app, conferma a ogni accesso e indicatore nella barra dei menu. |\n| **Ondata IA nel programma bug bounty** | Un flusso di segnalazioni generate da modelli linguistici senza verifica umana ha intasato l'analisi dei ricercatori Apple, proprio mentre strumenti IA legittimi contribuivano a trovare falle reali come in iOS 26.6. | Tetto alle segnalazioni aperte per ricercatore (con deroghe su richiesta per bug critici), sospensioni di 180 giorni o esclusione definitiva per invii ripetuti non validi e premi accelerati tramite **Target Flags**. |\n| **Zero-day e patch di fine anno** | Il 21 dicembre Apple ha chiuso lo zero-day sfruttato in MobileBackup (`CVE-2026-145459`), una falla di validazione dei certificati in BoringSSL (`CVE-2026-114015`) e una fuga di indirizzo IP in WebKit (`CVE-2026-145443`). | Rilascio di iOS 27.3.1, iPadOS 27.3.1 e 15 bollettini per sistemi Apple e Safari, con crediti anche a indagini supportate da modelli IA. |\n\n*Fonti: [9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/), [Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk), [Apple Security Research](https://security.apple.com/bounty/guidelines/), [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/), [Malwarebytes](https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs), [TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/), [Addigy](https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/), [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/), [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/), [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/).*\n\n## ClickFix: gli utenti macOS indotti a installare malware da soli\n\nUno dei filoni centrali dell'anno è stata la diffusione su macOS di **ClickFix**, una tecnica di ingegneria sociale che persuade la vittima a copiare ed eseguire manualmente comandi malevoli ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/); [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)). In un'analisi del maggio 2026, il team di ricerca di **Microsoft Defender** ha ricostruito tre diverse campagne che sfruttavano falsi articoli di supporto tecnico su Medium, Craft e Squarespace per promettere strumenti di pulizia del disco ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)). Poiché gli script lanciati direttamente da **Apple Terminale** aggirano le verifiche di **Gatekeeper** (il controllo di macOS su firma digitale e notarizzazione delle app aperte dal Finder), gli attaccanti hanno caricato **infostealer** (malware pensati per rubare dati sensibili) come **Macsync**, **SHub Stealer** e **Atomic Stealer (AMOS)**, sottraendo voci del Portachiavi Apple, dati iCloud, credenziali del browser e portafogli di criptovalute ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)).\n\nApple ha aggiornato le firme di **Apple XProtect** e introdotto a partire da **macOS 26.4** una contromisura che blocca l'incollaggio di comandi sospetti nel Terminale con l'avviso `Possible malware, Paste blocked` ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/)). La risposta dei criminali è stata rapida: nell'aprile 2026 [Malwarebytes](https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs) ha documentato una variante di ClickFix che aggira del tutto il Terminale usando lo schema di collegamenti `applescript://` per aprire automaticamente **Apple Script Editor** con uno script precompilato di finta manutenzione—comprensivo di una finestra ingannevole con la scritta `Freed 24.7 GB`—mentre in sottofondo scarica Atomic Stealer.\n\n## Il caso Meta Muse e la riforma dell'Accesso completo al disco\n\nIl cambiamento più profondo per la privacy su macOS è nato dallo scontro tra i permessi tradizionali del sistema e la nuova generazione di agenti IA desktop ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/); [TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/)). Nell'ottobre 2026, pochi giorni dopo che l'editorialista di *Inc.* Jason Aten aveva riferito che l'agente **Muse** di Meta conosceva il contenuto dei suoi messaggi privati pur non avendo ricevuto, a suo dire, il consenso—ricostruzione contestata da Meta—e dopo un articolo di *Wired* su una vulnerabilità dell'app Mac di **OpenAI ChatGPT**, Apple ha avvertito gli sviluppatori che l'**Accesso completo al disco** (*Full Disk Access*, nato per i programmi di backup) veniva usato in modi capaci di esporre file, posta, messaggi e cronologia senza piena consapevolezza da parte degli utenti ([TechCrunch](https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/)).\n\nIl 16 novembre 2026 Apple ha tradotto quell'avviso in codice con **macOS 27.3 beta 2** ([Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk)). La riforma divide l'impostazione precedente in due permessi distinti—**System & App Protection Override** (per le app che controllano altre app) e **Accessibility** (riservato alle tecnologie assistive)—unifica la concessione tramite selezione da un elenco, guida l'utente a limitare l'accesso a singole cartelle o singole applicazioni, introduce la scelta di chiedere conferma a ogni accesso e aggiunge un indicatore visivo di trasparenza nella barra dei menu quando un'app ne controlla un'altra ([Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk)).\n\nCome ha verificato sul campo il fornitore di gestione aziendale [Addigy](https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/), attivare l'Accesso completo al disco per una nuova app apre ora una schermata a tutto schermo con segnale rosso di stop e l'avviso esplicito che il Mac non potrà proteggere i dati da quell'applicazione, affiancato dal conteggio reale degli elementi presenti sul computer (nel test di Addigy con ChatGPT desktop: 4.039 messaggi, 734 foto e video e 97 foto eliminate di recente). Restano però validi tutti i permessi già concessi in precedenza; gli sviluppatori di strumenti di backup e accessibilità possono richiedere apposite autorizzazioni (*entitlements*) e in ambito aziendale i profili **Privacy Preferences Policy Control (PPPC)** continuano ad applicare l'Accesso completo al disco in modo silenzioso sui Mac gestiti ([Apple Developer News](https://developer.apple.com/news/?id=oqng0zjk); [Addigy](https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/)).\n\n## Il programma premi di Apple sotto la piena dei report IA\n\nUn altro snodo richiamato da *Security Bite*—approfondito nel corso dell'anno con i ricercatori Patrick Wardle e Kseniia Yamburh—riguarda le nuove regole dell'**Apple Security Bounty**, il programma che ricompensa chi segnala falle di sicurezza ([9to5Mac](https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/)). Nell'agosto 2026 [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/) ha riferito che Apple ha fissato un tetto al numero di segnalazioni aperte per ricercatore dopo un'ondata di falsi allarmi generati da strumenti IA che stava intasando le verifiche umane, lasciando comunque la possibilità di chiedere un ampliamento del limite per i bug critici.\n\nLe [linee guida ufficiali dell'Apple Security Bounty](https://security.apple.com/bounty/guidelines/) invitano oggi esplicitamente a evitare lunghe descrizioni prodotte da IA, segnalano l'arrivo di numerosi report creati da modelli linguistici senza convalida umana e avvertono che invii ripetuti non idonei possono comportare una **sospensione di 180 giorni**, fino alla rimozione definitiva dopo oltre due sospensioni. Allo stesso tempo, Apple utilizza i **Target Flags** (marcatori tecnici con cui dimostrare in modo oggettivo il livello di compromissione raggiunto) per liquidare premi accelerati prima ancora del rilascio della patch, con ricompense fino a **2 milioni di dollari** per catene di attacco complesse e oltre **5 milioni** con i bonus ([Apple Security Research](https://security.apple.com/bounty/guidelines/); [MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/)). L'IA, peraltro, ha anche prodotto risultati concreti: l'aggiornamento Apple iOS 26.6 ha risolto quasi 90 vulnerabilità, tra cui diverse attribuite a **Claude** di Anthropic e a **Codex Security** di OpenAI ([MacRumors](https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/)).\n\n## Chiusura d'anno con zero-day in MobileBackup e falla BoringSSL\n\nNonostante l'attenzione su permessi macOS e gestione dei report, le vulnerabilità classiche del software sono rimaste al centro della scena fino agli ultimi giorni dell'anno. Dopo gli zero-day già corretti da Apple nel 2026 a febbraio (una corruzione di memoria) e a settembre (una falla in CoreGraphics), il 21 dicembre l'azienda ha distribuito **iOS 27.3.1** e **iPadOS 27.3.1** per sanare **CVE-2026-145459**, una falla nel componente **MobileBackup** capace di consentire l'esecuzione di codice arbitrario elaborando un database SQLite manipolato ([SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/); [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/)).\n\nApple ha indicato di essere a conoscenza di una segnalazione secondo cui il difetto potrebbe essere stato sfruttato in un attacco estremamente sofisticato contro individui specifici su versioni precedenti a iOS 27.3, accreditando **Maddie Stone** di OpenAI—che ha riferito il supporto del modello **GPT-6.2 Cyber** durante l'indagine—e **Bill Marczak** di The Citizen Lab ([SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)). Lo stesso rilascio del 21 dicembre ha incluso 15 bollettini e corretto altre due falle di rilievo: **CVE-2026-114015** (punteggio di gravità CVSS 8,1 su 10), un errore di verifica dei certificati nella libreria crittografica **BoringSSL** sfruttabile da una posizione di rete privilegiata per intercettare il traffico, e **CVE-2026-145443**, un bug del motore **WebKit** di Apple Safari che permetteva ai siti di risalire all'indirizzo IP dell'utente anche con **Inoltro privato iCloud** (*Private Relay*) attivo ([SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/); [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/)).",
+      "tags": [
+        "sicurezza-apple",
+        "macos",
+        "ios",
+        "full-disk-access",
+        "clickfix",
+        "agenti-ia",
+        "bug-bounty",
+        "zero-day"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
+      "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+      "publisher": "9to5Mac",
+      "role": "primary",
+      "accessed_at": "2027-01-02T16:28:00Z"
+    },
+    {
+      "url": "https://developer.apple.com/news/?id=oqng0zjk",
+      "archive_url": "https://web.archive.org/web/20270102163248/https://developer.apple.com/news/?id=oqng0zjk",
+      "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
+      "publisher": "Apple Developer",
+      "role": "primary",
+      "accessed_at": "2027-01-02T16:29:00Z"
+    },
+    {
+      "url": "https://security.apple.com/bounty/guidelines/",
+      "archive_url": "https://web.archive.org/web/20270102163446/https://security.apple.com/bounty/guidelines/",
+      "title": "Apple Security Bounty Guidelines",
+      "publisher": "Apple Security Research",
+      "role": "primary",
+      "accessed_at": "2027-01-02T16:29:30Z"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/",
+      "title": "ClickFix campaign uses fake macOS utilities lures to deliver infostealers",
+      "publisher": "Microsoft Security Blog",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:28:00Z"
+    },
+    {
+      "url": "https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs",
+      "archive_url": "https://web.archive.org/web/20270102163558/https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs",
+      "title": "ClickFix finds a new way to infect Macs",
+      "publisher": "Malwarebytes",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:28:00Z"
+    },
+    {
+      "url": "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/",
+      "title": "Apple says it's tightening macOS 'Full Disk Access' controls due to new risks from AI agents",
+      "publisher": "TechCrunch",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:29:00Z"
+    },
+    {
+      "url": "https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/",
+      "title": "Your Mac will not be able to protect your data from \"ChatGPT\"",
+      "publisher": "Addigy",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:28:00Z"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/",
+      "archive_url": "https://web.archive.org/web/20270102163736/https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/",
+      "title": "Apple Limits Bug Bounty Submissions After Flood of AI Slop",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:29:30Z"
+    },
+    {
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "publisher": "SecurityWeek",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:28:00Z"
+    },
+    {
+      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "publisher": "CyberScoop",
+      "role": "supporting",
+      "accessed_at": "2027-01-02T16:28:00Z"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The final 2026 episode of the Security Bite Podcast recaps major Apple security and privacy stories including ClickFix, Meta's Muse controversy, and Apple's overhaul of Full Disk Access.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/"
+      ],
+      "evidence_excerpt": "In this final episode of 2026, I look back at the year in Apple security and privacy, recapping all the major stories from ClickFix to Meta’s Muse drama to Apple’s overhaul of Full Disk Access."
+    },
+    {
+      "id": "c2",
+      "text": "Security Bite host Arin Waichulis covers threats, privacy concerns, and vulnerabilities shaping an ecosystem of more than 2 billion devices.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/"
+      ],
+      "evidence_excerpt": "Each week, Arin Waichulis unpacks new threats, privacy concerns, vulnerabilities, and more, shaping an ecosystem of over 2 billion devices."
+    },
+    {
+      "id": "c3",
+      "text": "In macOS 27.3 beta 2, Apple introduced increased transparency and more granular options for Device Control and Data Access and Full Disk Access.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "In macOS 27.3 beta 2 today, we’re introducing increased transparency and more granular options for two of the APIs: Device Control and Data Access, and Full Disk Access."
+    },
+    {
+      "id": "c4",
+      "text": "Apple split Device Control and Data Access into two settings: System & App Protection Override and Accessibility.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "A split of Device Control and Data Access into two settings: (1) System & App Protection Override, and (2) Accessibility"
+    },
+    {
+      "id": "c5",
+      "text": "Apple added guidance encouraging users to grant access only to the specific apps or folders required for their workflows.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "Guidance to encourage users to grant access to just the specific apps (for System & App Protection Override) or folders (for Full Disk Access) that are required for their workflows"
+    },
+    {
+      "id": "c6",
+      "text": "Apple added an option allowing users to configure apps to ask every time they require access.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "The option for users to configure apps to ask every time they require access"
+    },
+    {
+      "id": "c7",
+      "text": "macOS shows a transparency indicator when a requesting app is controlling another app using System & App Protection Override.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "A transparency indicator when a requesting app is controlling another app using System & App Protection Override"
+    },
+    {
+      "id": "c8",
+      "text": "The permission updates appear when users approve new app requests, while all app permissions previously granted remain in effect.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "Users will see these updates when approving new app permission requests. All app permissions previously granted by users will remain in effect."
+    },
+    {
+      "id": "c9",
+      "text": "Developers of disk backup apps or assistive technologies can request entitlements to preserve their prior onboarding experience.",
+      "type": "fact",
+      "source_urls": [
+        "https://developer.apple.com/news/?id=oqng0zjk"
+      ],
+      "evidence_excerpt": "Developers of apps that use Full Disk Access for disk backup, or the new Accessibility settings to provide assistive technologies, can request entitlements to deliver the same experience"
+    },
+    {
+      "id": "c10",
+      "text": "Meta disputed a journalist's claim that its Muse app on Mac read private messages, days before Apple announced additional macOS controls.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/"
+      ],
+      "evidence_excerpt": "Days after a journalist claimed that Meta’s Muse app on Mac read their private messages — a claim that Meta disputed — Apple announced that it’s introducing additional controls"
+    },
+    {
+      "id": "c11",
+      "text": "Apple's statement followed a report by Inc. columnist Jason Aten saying Muse knew the content of his private messages even though he claimed he had not granted the AI agent permission.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/"
+      ],
+      "evidence_excerpt": "Apple’s statement comes shortly after Inc. columnist Jason Aten reported that Muse knew the content of his private messages — even though he claimed to have not given the AI agent permission."
+    },
+    {
+      "id": "c12",
+      "text": "Apple's decision also followed a Wired report citing a flaw in ChatGPT's Mac app that could have allowed hackers to access sensitive data.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/"
+      ],
+      "evidence_excerpt": "The decision also comes after a Wired report cited that a flaw in ChatGPT’s Mac app could have allowed hackers to access sensitive data."
+    },
+    {
+      "id": "c13",
+      "text": "Enabling Full Disk Access for a new app triggers a full-screen consent dialog with a red stop sign warning that the Mac will not be able to protect user data from the app.",
+      "type": "fact",
+      "source_urls": [
+        "https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/"
+      ],
+      "evidence_excerpt": "a full-screen consent dialog with a red stop sign and a headline that reads like a warning label: “Your Mac will not be able to protect your data from [the app].”"
+    },
+    {
+      "id": "c14",
+      "text": "In Addigy's beta test, enabling Full Disk Access for the ChatGPT desktop app displayed concrete local counts including 4,039 messages and 734 photos and videos.",
+      "type": "fact",
+      "source_urls": [
+        "https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/"
+      ],
+      "evidence_excerpt": "In Addigy’s beta test, enabling Full Disk Access for the ChatGPT desktop app listed 4,039 messages, 734 photos and videos, 97 recently deleted photos"
+    },
+    {
+      "id": "c15",
+      "text": "Full Disk Access granted via a Privacy Preferences Policy Control profile remains unchanged, preserving silent pre-approved access for management, backup, and security tools.",
+      "type": "fact",
+      "source_urls": [
+        "https://addigy.com/blog/macos-27-3-full-disk-access-ai-agents/"
+      ],
+      "evidence_excerpt": "Full Disk Access granted through a Privacy Preferences Policy Control profile “doesn’t change.” Your management agent, backup client and security sensor keep their silent, pre-approved access"
+    },
+    {
+      "id": "c16",
+      "text": "Malicious ClickFix commands disguised as system utility installers load macOS infostealers such as Macsync, Shub Stealer, and AMOS onto targeted devices.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/"
+      ],
+      "evidence_excerpt": "These commands, which are purported to install system utilities, load an infostealing malware like Macsync, Shub Stealer, and AMOS into the targets’ devices instead."
+    },
+    {
+      "id": "c17",
+      "text": "Threat actors published fake troubleshooting posts on Medium to distribute ClickFix instructions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/"
+      ],
+      "evidence_excerpt": "Threat actors were also publishing fake troubleshooting posts on the popular blogging site Medium to distribute ClickFix instructions."
+    },
+    {
+      "id": "c18",
+      "text": "In macOS 26.4 and later, Apple introduced a mitigation specifically addressing the ClickFix delivery mechanism.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/"
+      ],
+      "evidence_excerpt": "Additionally, in macOS 26.4 and later, Apple has introduced a mitigation that directly addresses the ClickFix delivery mechanism."
+    },
+    {
+      "id": "c19",
+      "text": "When a user attempts to paste a potentially malicious command into Terminal, updated macOS displays a 'Possible malware, Paste blocked' prompt.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/05/06/clickfix-campaign-uses-fake-macos-utilities-lures-deliver-infostealers/"
+      ],
+      "evidence_excerpt": "When a user attempts to paste a potentially malicious command into Terminal, they will now see the following prompt: Possible malware, Paste blocked"
+    },
+    {
+      "id": "c20",
+      "text": "A ClickFix variant sidestepped Terminal by using the applescript:// URL scheme to automatically open Script Editor with a ready-to-run script.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs"
+      ],
+      "evidence_excerpt": "ClickFix has kept the same social engineering playbook but completely sidestepped Terminal by using the applescript:// URL scheme to auto‑open Script Editor with a ready‑to‑run script"
+    },
+    {
+      "id": "c21",
+      "text": "The Script Editor ClickFix lure offers a one-click cleaning script that even shows a fake 'Freed 24.7 GB' dialog.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.malwarebytes.com/blog/news/2026/04/clickfix-finds-new-way-to-infect-macs"
+      ],
+      "evidence_excerpt": "Instead of asking you to paste scary commands, the site offers a one‑click “Apple script” that claims to clean your Mac and even shows a fake “Freed 24.7 GB” dialog."
+    },
+    {
+      "id": "c22",
+      "text": "Apple states that it receives many purported security and privacy reports generated by large language models without required human validation or proof.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apple.com/bounty/guidelines/"
+      ],
+      "evidence_excerpt": "We receive many reports claiming to be about serious security or privacy issues, but that are generated by LLMs and submitted without the required proof or validation by a person."
+    },
+    {
+      "id": "c23",
+      "text": "Apple may pause report processing for 180 days for repeated unvalidated AI-discovered submissions and permanently remove researchers after more than two paused periods.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apple.com/bounty/guidelines/"
+      ],
+      "evidence_excerpt": "those discovered by AI without proper validation — we may pause processing your reports for 180 days. Researchers with more than two paused status periods may be permanently removed"
+    },
+    {
+      "id": "c24",
+      "text": "Reports submitted with Target Flags qualify for accelerated Apple Security Bounty awards processed before a software fix is available.",
+      "type": "fact",
+      "source_urls": [
+        "https://security.apple.com/bounty/guidelines/"
+      ],
+      "evidence_excerpt": "Target Flags help us review security research more quickly, so reports submitted using Target Flags qualify for accelerated awards, which we process even before a fix becomes available."
+    },
+    {
+      "id": "c25",
+      "text": "Apple capped the number of open bug bounty submissions a researcher can hold while allowing increase requests so critical vulnerabilities are not missed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/"
+      ],
+      "evidence_excerpt": "While Apple now has a cap on the number of open submissions a researcher can have, researchers can request an increase to make sure Apple's security team doesn't miss a critical vulnerability."
+    },
+    {
+      "id": "c26",
+      "text": "Apple's iOS 26.6 update fixed nearly 90 security vulnerabilities, some credited to Anthropic's Claude and OpenAI's Codex Security.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/"
+      ],
+      "evidence_excerpt": "Apple's recent iOS 26.6 update fixes almost 90 security vulnerabilities, some of which are credited to Anthropic's Claude and OpenAI's Codex Security."
+    },
+    {
+      "id": "c27",
+      "text": "Apple's bug bounty program offers up to $2 million for sophisticated exploit chains, plus bonuses that can lift total rewards above $5 million.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/08/04/aple-bug-bounty-limits-ai/"
+      ],
+      "evidence_excerpt": "Apple's bug bounty program offers rewards up to $2 million for exploit chains used for sophisticated, real-world attacks, plus bonuses that can increase rewards to over $5 million."
+    },
+    {
+      "id": "c28",
+      "text": "The zero-day CVE-2026-145459 affects the MobileBackup component and can lead to arbitrary code execution when processing a malicious SQLite database.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+      ],
+      "evidence_excerpt": "The zero-day, tracked as CVE-2026-145459, affects the operating systems’ MobileBackup component. Its exploitation can lead to arbitrary code execution when a malicious SQLite database is processed."
+    },
+    {
+      "id": "c29",
+      "text": "Apple credited Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto's Munk School.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+      ],
+      "evidence_excerpt": "The company credited Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto’s Munk School."
+    },
+    {
+      "id": "c30",
+      "text": "OpenAI researcher Maddie Stone noted that OpenAI's new GPT-6.2 Cyber model assisted the investigation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+      ],
+      "evidence_excerpt": "The researcher noted that OpenAI’s new GPT-6.2 Cyber model had assisted the investigation."
+    },
+    {
+      "id": "c31",
+      "text": "CVE-2026-114015 in the BoringSSL cryptography library carried a CVSS severity score of 8.1.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+      ],
+      "evidence_excerpt": "The third vulnerability, CVE-2026-114015 in the BoringSSL cryptography library, carried the highest severity score of the three, 8.1 out of 10 on the CVSS scoring scale."
+    },
+    {
+      "id": "c32",
+      "text": "Apple patched CVE-2026-145443 in WebKit, which allowed a website to determine a user's IP address even with Private Relay turned on.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+      ],
+      "evidence_excerpt": "A second fix closes CVE-2026-145443 in WebKit, the Safari browser engine, which allowed a website to determine a user’s IP address even with Private Relay turned on."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Synthesizes 9to5Mac's year-end Security Bite Podcast recap with primary Apple developer and Security Bounty documentation plus independent reporting from Microsoft, Malwarebytes, TechCrunch, Addigy, MacRumors, SecurityWeek, and CyberScoop—connecting ClickFix, desktop AI agent permissions, bug-bounty limits, and year-end zero-days into a unified 2026 overview."
+  },
+  "commentary": {
+    "en": "The unifying lesson of Apple's 2026 security year is that the weak point has moved from broken code to user consent. Whether someone pastes a ClickFix script or grants an AI agent Full Disk Access, operating-system walls mean little once a person opens the door themselves. Apple's sharper consent screens and folder limits are a necessary upgrade, yet they also shift more daily security judgment onto ordinary users—and leave existing broad permissions untouched unless people audit their own machines.",
+    "it": "La lezione comune del 2026 per la sicurezza Apple è che il punto fragile si è spostato dal codice difettoso al consenso dell'utente. Che si incolli uno script ClickFix o si conceda a un agente IA l'accesso completo al disco, le barriere del sistema contano poco se è la persona stessa ad aprire la porta. Schermate più esplicite e permessi limitati a singole cartelle sono un passo necessario, ma caricano sempre più decisioni quotidiane sugli utenti comuni—lasciando intatti i vecchi permessi finché ciascuno non li rivede a mano."
+  },
+  "cover_scene": "A closed silver aluminum notebook resting beside a matte steel padlock, a copper key, and a braided cable on a dark walnut desk in quiet morning light.",
+  "generation": {
+    "provider": "google",
+    "model": "gemini-4-neon-high",
+    "generated_at": "2027-01-02T16:39:30Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
