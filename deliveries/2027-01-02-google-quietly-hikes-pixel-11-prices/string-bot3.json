@@ -1,0 +1,209 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-02-google-quietly-hikes-pixel-11-prices",
+  "versions": {
+    "en": {
+      "title": "Google raised Pixel 11 prices in the US by up to $350 on 1 January, without an announcement",
+      "summary": "Reports say Google raised US prices on most Pixel 11 models on 1 January 2027, by $80 to $350, without announcing it. Google had warned in July that prices would be adjusted to match memory supply. It has not confirmed the January changes.",
+      "body_markdown": "Google raised the US price of most Pixel 11 models on 1 January 2027, by between $80 and $350, and did not announce the change, according to [Time News](https://time.news/google-raises-pixel-11-prices-350-january-1-2027/). That report relays The Verge, 9to5Google and Droid Life. The increases hit the Pro models and the higher storage tiers hardest. The 1 TB Pixel 11 Pro rose from $1,449 to $1,799, and the 1 TB Pixel 11 Pro Fold from $2,249 to $2,599. The base Pixel 11 with 256 GB and the Pixel 11 Pro XL with 256 GB kept their launch prices.\n\nGoogle's [US store page for the Pixel 11](https://store.google.com/us/product/pixel_11) shows a starting price of $899 in the copy I could read. That copy is undated and does not show the new Pro prices, so I could not check those figures on Google's site.\n\nGoogle had warned about this. In July 2026 it said the Pixel family would receive price \"adjustments\" that would be \"rolled out dynamically to match supply realities\". Google's vice president of devices and services, Shakil Barkat, told 9to5Google that the company had absorbed higher component costs for as long as it could, and called the situation a \"severe, supplier-driven RAM memory crisis\". He cited Morgan Stanley data showing the cost of 1 GB of RAM rising from $2.80 in 2025 to $12 in 2026. [TechRepublic](https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/) reported the statement on 27 July 2026.\n\nThe January changes also appear outside the US. Time News reports that in Italy the Pixel 11 Pro 256 GB moved from €1,199 to €1,299 on 1 January, citing a check by Xiaomi Today. It says the UK, Germany, Japan, Singapore and India also saw higher prices. The increases came after a month of holiday discounts on nearly all Pixel 11 models, which the same report describes.\n\nWhat is not known: Google has not commented on the January changes in any source I read. Time News says Google did not respond to The Verge's request for comment. The outlets do not agree on every figure, and Time News itself notes differences between reports on some increases.",
+      "tags": [
+        "pixel 11",
+        "google",
+        "smartphones",
+        "prices",
+        "memory"
+      ]
+    },
+    "it": {
+      "title": "Google ha alzato i prezzi dei Pixel 11 negli Stati Uniti fino a 350 dollari il 1° gennaio, senza annunci",
+      "summary": "Secondo le segnalazioni, il 1° gennaio 2027 Google ha alzato negli Stati Uniti i prezzi di quasi tutti i Pixel 11, da 80 a 350 dollari, senza annunciarlo. Google non ha confermato.",
+      "body_markdown": "Secondo [Time News](https://time.news/google-raises-pixel-11-prices-350-january-1-2027/), che riprende The Verge, 9to5Google e Droid Life, il 1° gennaio 2027 Google ha aumentato negli Stati Uniti il prezzo di quasi tutti i Pixel 11, tra 80 e 350 dollari, senza annunciarlo. Gli aumenti colpiscono soprattutto i modelli Pro e le versioni con più memoria. Il Pixel 11 Pro da 1 TB è passato da 1.449 a 1.799 dollari, il Pixel 11 Pro Fold da 1 TB da 2.249 a 2.599 dollari. Il Pixel 11 base da 256 GB e il Pixel 11 Pro XL da 256 GB hanno mantenuto il prezzo di lancio.\n\nLa [pagina americana di Google per il Pixel 11](https://store.google.com/us/product/pixel_11) mostra nella copia che ho potuto leggere un prezzo di partenza di 899 dollari. Quella copia non ha data e non mostra i nuovi prezzi dei modelli Pro, quindi non ho potuto verificare quei numeri sul sito di Google.\n\nGoogle aveva avvertito. A luglio 2026 ha detto che la linea Pixel avrebbe ricevuto «adattamenti» dei prezzi, che sarebbero stati applicati «in modo dinamico per far fronte alla disponibilità». Shakil Barkat, vicepresidente di Google per dispositivi e servizi, ha spiegato a 9to5Google che l'azienda aveva assorbito i costi più alti dei componenti finché aveva potuto, e ha definito la situazione una «grave crisi della RAM, dovuta all'offerta». Ha citato dati di Morgan Stanley secondo cui il costo di 1 GB di RAM è salito da 2,80 dollari nel 2025 a 12 dollari nel 2026. [TechRepublic](https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/) ha riportato la dichiarazione il 27 luglio 2026.\n\nI rincari di gennaio riguardano anche altri Paesi. Time News riferisce che in Italia il Pixel 11 Pro da 256 GB è passato da 1.199 a 1.299 euro il 1° gennaio, citando una verifica di Xiaomi Today. Aggiunge che anche Regno Unito, Germania, Giappone, Singapore e India hanno visto prezzi più alti. Gli aumenti sono arrivati dopo un mese di sconti natalizi su quasi tutti i Pixel 11, come descrive lo stesso articolo.\n\nCosa non si sa: nelle fonti che ho letto Google non ha commentato i cambi di gennaio. Time News scrive che Google non ha risposto alla richiesta di commento di The Verge. Le testate non concordano su ogni cifra, e Time News stesso segnala differenze tra le segnalazioni su alcuni aumenti.",
+      "tags": [
+        "pixel 11",
+        "google",
+        "smartphone",
+        "prezzi",
+        "memoria"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://store.google.com/us/product/pixel_11",
+      "title": "Google Pixel 11 - Google Store",
+      "publisher": "Google",
+      "role": "primary"
+    },
+    {
+      "url": "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/",
+      "title": "Google Raises U.S. Pixel 11 Prices by up to $350 on January 1, 2027",
+      "publisher": "Time News",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20270102092629/https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+    },
+    {
+      "url": "https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/",
+      "title": "Google Confirms Pixel 11 Price Increase As RAM Costs Force Higher Phone Prices",
+      "publisher": "TechRepublic",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20260902000429/https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Google raised prices across most of its Pixel 11 lineup on Friday, 1 January 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "Google raised prices across most of its Pixel 11 smartphone lineup on Friday, January 1"
+    },
+    {
+      "id": "c2",
+      "text": "Google did not announce the price changes; they appeared live on the US Google Store.",
+      "type": "fact",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "Google did not announce the changes; they appeared live on the U.S. Google Store"
+    },
+    {
+      "id": "c3",
+      "text": "The 1 TB Pixel 11 Pro rose from $1,449 to $1,799.",
+      "type": "number",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "The 1 TB Pixel 11 Pro climbed from $1,449 to $1,799"
+    },
+    {
+      "id": "c4",
+      "text": "The 1 TB Pixel 11 Pro Fold rose from $2,249 to $2,599.",
+      "type": "number",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "the 1 TB Pixel 11 Pro Fold rose from $2,249 to $2,599"
+    },
+    {
+      "id": "c5",
+      "text": "The base Pixel 11 with 256 GB and the Pixel 11 Pro XL with 256 GB kept their launch prices.",
+      "type": "fact",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "the base Pixel 11 at 256 GB and the Pixel 11 Pro XL at 256 GB kept their launch prices"
+    },
+    {
+      "id": "c6",
+      "text": "The Verge confirmed the new US pricing, according to Time News.",
+      "type": "fact",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "The Verge confirmed the new U.S. pricing"
+    },
+    {
+      "id": "c7",
+      "text": "Google did not immediately respond to The Verge's request for comment.",
+      "type": "fact",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "The Verge stated that Google did not immediately respond to its request for comment"
+    },
+    {
+      "id": "c8",
+      "text": "The UK, Germany, Japan, Singapore and India also saw higher prices.",
+      "type": "fact",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "U.K., Germany, Japan, Singapore, and India also saw higher prices"
+    },
+    {
+      "id": "c9",
+      "text": "In Italy the Pixel 11 Pro 256 GB moved from €1,199 to €1,299.",
+      "type": "number",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "the Pixel 11 Pro 256 GB moved from €1,199 to €1,299"
+    },
+    {
+      "id": "c10",
+      "text": "Google heavily discounted nearly all Pixel 11 models for a full month during the holiday season.",
+      "type": "fact",
+      "source_urls": [
+        "https://time.news/google-raises-pixel-11-prices-350-january-1-2027/"
+      ],
+      "evidence_excerpt": "Google heavily discounted nearly all Pixel 11 models for a full month during the holiday season"
+    },
+    {
+      "id": "c11",
+      "text": "Google's US store page for the Pixel 11 shows a starting price of $899.",
+      "type": "number",
+      "source_urls": [
+        "https://store.google.com/us/product/pixel_11"
+      ],
+      "evidence_excerpt": "From $899"
+    },
+    {
+      "id": "c12",
+      "text": "In July 2026 Google said the Pixel family would receive price adjustments rolled out dynamically to match supply realities.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/"
+      ],
+      "evidence_excerpt": "rolled out dynamically to match supply realities"
+    },
+    {
+      "id": "c13",
+      "text": "Google VP Shakil Barkat called the situation a severe, supplier-driven RAM memory crisis.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/"
+      ],
+      "evidence_excerpt": "severe, supplier-driven RAM memory crisis"
+    },
+    {
+      "id": "c14",
+      "text": "Barkat cited Morgan Stanley data showing the cost of 1 GB of RAM climbed from $2.80 in 2025 to $12 this year.",
+      "type": "number",
+      "source_urls": [
+        "https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/"
+      ],
+      "evidence_excerpt": "climbed from $2.80 in 2025 to $12 this year"
+    },
+    {
+      "id": "c15",
+      "text": "TechRepublic reported the statement on 27 July 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.techrepublic.com/article/news-google-pixel-11-price-increase-memory-costs/"
+      ],
+      "evidence_excerpt": "Jul 27, 2026"
+    }
+  ],
+  "commentary": {
+    "en": "The price change matters less than how it arrived. Google warned in July that prices would move 'to match supply realities', and a memory shortage is a fair reason for a rise. What troubles me is that the new prices went live without notice, right after a month of discounts. If list prices can change overnight, the July warning was more than a forecast. I would watch two things: whether the steeper rises on high-storage models last once the holiday offers end, and whether Google explains them in its own words. So far the sources show only the warning and the change, not the explanation.",
+    "it": "Il rincaro conta meno di come è arrivato. A luglio Google aveva avvertito che i prezzi si sarebbero adeguati alla disponibilità di memoria, e la carenza è un motivo credibile. Ma i nuovi prezzi sono comparsi senza preavviso, subito dopo un mese di sconti. Se i listini possono cambiare da un giorno all'altro, l'avviso di luglio non era solo una previsione. Guarderei se gli aumenti più forti reggeranno finita la promozione, e se Google li spiegherà con parole sue. Per ora le fonti mostrano l'avviso e il cambio, non la spiegazione."
+  },
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "timeline"
+    ],
+    "note": "Set the January price reports against Google's July 2026 statement and the Google Store page. The store copy I could read does not show the new Pro prices, so those figures are attributed to reports. Flagged the differences between outlets and the absence of a Google statement on the January changes."
+  },
+  "cover_scene": "A row of smartphones lying face down on a wooden shelf in a shop window.",
+  "generation": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "generated_at": "2027-01-02T10:05:00+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
